@@ -1,1 +1,858 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Aushank</title><p style="font:18px system-ui;margin:3em">The Aushank demonstration is being put here. The code: <a href="https://github.com/agdanish/aushank">github.com/agdanish/aushank</a>.</p></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aushank</title>
+<link rel="icon" href="favicon.ico?v=1" sizes="16x16 32x32 48x48"><link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" sizes="any"><link rel="icon" href="favicon.png?v=1" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
+<style>
+/* Inter and IBM Plex Mono: SIL Open Font License. Icons: Lucide, ISC. Texts of the licences: assets/LICENSES.txt */
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(assets/inter-latin.woff2) format("woff2")}
+@font-face{font-family:Plex;font-weight:400;font-display:swap;src:url(assets/plex-mono-400.woff2) format("woff2")}
+@font-face{font-family:Plex;font-weight:600;font-display:swap;src:url(assets/plex-mono-600.woff2) format("woff2")}
+:root{--ink:#15223e;--sub:#51607a;--blue:#2f4fd8;--deep:#1c3cb4;--wash:#edf1ff;--edge:#d8deea;--rule:#e6ebf3;--mist:#f5f7fb;--navy:#12203d;--stop:#a3182d;--stopbg:#ffe6e6;--stopln:#ce2944;--warn:#8a4300;--warnbg:#fff1d2;--warnln:#d38700;--teal:#006858;--tealbg:#def6f0;--mono:Plex,ui-monospace,Consolas,"DejaVu Sans Mono",monospace;--sans:Inter,"Segoe UI",system-ui,Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;--dock:33vh;--ins:clamp(362px,26.6vw,440px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:#fff;font:13.5px/1.5 var(--sans);font-feature-settings:"cv11","ss01"}
+button,input{font:inherit;color:inherit}
+button,.btn{font-weight:550;cursor:pointer;border:0;background:none;border-radius:7px;padding:7px 9px;display:inline-flex;gap:7px;align-items:center;justify-content:center;text-decoration:none;color:inherit;transition:background .12s,color .12s,border-color .12s}
+button:hover{background:var(--wash);color:var(--deep)}
+button:disabled,button[aria-disabled=true]{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #0798ad;outline-offset:1px}
+svg.i{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+b,strong{font-weight:650}
+small{font-size:12px;color:var(--sub)}
+a{color:var(--deep)}
+.code,.mono{font-family:var(--mono);font-size:1.02em;font-weight:400;overflow-wrap:anywhere}
+.grow{flex:1}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.solid,.line-btn,.tools .pct{white-space:nowrap}.hindi .solid,.hindi .line-btn{white-space:normal}
+.solid{color:#fff;background:var(--blue);padding:10px 15px;box-shadow:0 1px 2px #202b5629}
+.solid:hover{color:#fff;background:var(--deep)}
+.line-btn{border:1px solid #c6d0e2;background:#fff;padding:9px 13px}
+.quiet{border:1px solid #c6d0e2;background:#fff;padding:9px 13px}
+.link{color:var(--deep);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#9fb1ee;padding:7px 3px}
+.link:hover{background:none;text-decoration-color:currentColor}
+.on-now{background:#e6ecff;color:var(--deep)}
+.sep{width:1px;height:19px;background:var(--edge);margin:0 5px;flex:none}
+.cap{font-size:11px;font-weight:700;letter-spacing:1.05px;color:var(--sub);text-transform:uppercase}
+.note{color:var(--sub);font-size:12.5px;margin:8px 0}
+.failed{color:var(--stop)}
+.tag{font-size:11.5px;font-weight:650;line-height:1.35;padding:4px 8px;border-radius:5px;display:inline-flex;align-items:center;gap:5px;background:#eef1f7;color:#48577240;color:#485772;white-space:nowrap}
+.tag svg.i{width:14px;height:14px}
+.tag.stop{background:var(--stopbg);color:var(--stop)}.tag.check,.tag.cannot_check,.tag.gap{background:var(--warnbg);color:var(--warn)}.tag.teal{background:var(--tealbg);color:var(--teal)}
+.hi{display:none}.hindi .hi{display:block;font-size:14px;line-height:1.55;font-weight:550}.hindi button .hi,.hindi .btn .hi{font-size:12.5px;line-height:1.3}.hindi button,.hindi .btn{white-space:normal}
+.skip{position:absolute;left:-999px}.skip:focus{left:70px;top:8px;z-index:50;background:#fff;padding:8px 14px;border:1px solid var(--blue);border-radius:7px}
+
+/* ---- shell */
+#shell{height:100dvh;min-height:560px;display:grid;grid-template:56px auto minmax(0,1fr) 28px/56px minmax(0,1fr)}
+nav{grid-area:1/1/-1/2;background:var(--navy);color:#c7d4f8;display:flex;flex-direction:column;align-items:center;gap:7px;padding:12px 0 10px}
+nav button{width:40px;height:40px;padding:0;position:relative;color:inherit}
+nav button svg.i{width:20px;height:20px}
+nav button:hover{background:#2c3f6f;color:#fff}
+nav button[aria-current=page]{background:#3b5af0;color:#fff}
+nav button:focus-visible{outline-color:#59dcd2}
+nav .rule{width:25px;height:1px;background:#314366;margin:3px}
+nav button[data-tip]:hover:after,nav button[data-tip]:focus-visible:after{content:attr(data-tip);position:absolute;left:49px;top:50%;transform:translateY(-50%);background:var(--navy);color:#fff;font-size:12px;font-weight:550;padding:6px 10px;border-radius:6px;white-space:nowrap;z-index:40;box-shadow:0 3px 12px #11234240;pointer-events:none}
+nav .dot{position:absolute;right:5px;top:5px;width:8px;height:8px;border-radius:50%;background:#ffb52e;box-shadow:0 0 0 2px var(--navy)}
+#lang{font-size:11.5px;font-weight:600}
+.logo{width:31px;height:31px;margin-bottom:9px;flex:none}
+header{grid-area:1/2;border-bottom:1px solid var(--edge);display:flex;align-items:center;gap:11px;padding:0 16px;min-width:0;background:#fff}
+h1{font-size:20px;font-weight:720;letter-spacing:-.8px;margin:0}
+header .crumb{display:flex;align-items:center;gap:8px;min-width:0;color:var(--sub)}
+header .crumb svg.i{width:15px;height:15px}
+#docname{font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#doctags{display:flex;gap:7px;align-items:center}
+header .logo{display:none}
+#alerts{grid-area:2/2;min-width:0}
+main{grid-area:3/2;min-width:0;min-height:0;position:relative}
+footer{grid-area:4/2;background:var(--mist);border-top:1px solid #d4ddec;display:flex;align-items:center;gap:13px;padding:0 14px;font-size:11.5px;color:#455370;min-width:0;white-space:nowrap}
+footer>span{overflow:hidden;text-overflow:ellipsis}footer .state{font-weight:600}
+footer .lamp{width:7px;height:7px;border-radius:50%;background:#0b9983;flex:none;overflow:visible}footer .lamp.off{background:var(--stopln)}footer .lamp.wait{background:#e2a000}
+footer button{padding:2px 6px;font-size:11.5px}
+.view-pane{position:absolute;inset:0;overflow:auto}
+
+/* ---- a strip of news over the workspace */
+.band{border-bottom:1px solid var(--edge);padding:7px 16px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;background:#f3f6fb;color:#33415d}
+.band:focus{outline:none}
+.band .big{font-size:12.5px;font-weight:750;letter-spacing:.3px;display:inline-flex;gap:6px;align-items:center}
+.band .rest{font-weight:600;font-size:13px}
+.band.stop{background:var(--stopbg);color:var(--stop);border-color:#f3b9bf}.band.check,.band.cannot_check{background:var(--warnbg);color:var(--warn);border-color:#efd49a}
+.band.silent{background:#fff;color:var(--stop);border:1.5px solid var(--stopln);border-radius:10px;margin:0;padding:16px 18px;display:block}
+.band.silent b{font-size:15px}.band.silent small{display:block;font-size:13px;color:var(--ink);margin-top:4px}
+.band .still{font-size:12.5px}.band .still strong{letter-spacing:.2px}
+.band small{color:inherit;font-size:12.5px}
+.pagechips{display:flex;gap:6px;flex-wrap:wrap;padding:7px 16px;border-bottom:1px solid var(--edge);align-items:center;background:#fff}
+.hitcols .ans .row>button{min-height:38px}
+.pagechips button{border:1px solid var(--edge);padding:4px 10px;font-size:12.5px}.pagechips button[aria-pressed=true]{border-color:var(--blue);background:var(--wash);color:var(--deep)}
+
+/* ---- the workspace */
+#out{height:100%}
+.studio{height:100%;display:grid;grid-template:auto 44px minmax(0,1fr) auto var(--dock)/minmax(0,1fr) var(--ins);min-width:0}
+.studio>.band{grid-area:1/1/2/-1}
+.tools{grid-area:2/1;display:flex;align-items:center;gap:3px;padding:0 10px;border-bottom:1px solid #d0d7e3;background:#fff;min-width:0;overflow:hidden}
+.tools button{padding:6px 7px;font-size:12.5px;min-height:32px;white-space:nowrap}
+.tools .pct{font-size:12px;width:44px;text-align:center}
+.tools>b{font-size:12.5px;margin:0 6px 0 4px;white-space:nowrap}
+.stage{grid-area:3/1;position:relative;overflow:hidden;background:radial-gradient(#bccadd .85px,transparent 1px) 0 0/16px 16px,#e7edf5;min-height:0}
+.ruler{position:absolute;background:#f4f7fb;z-index:2;pointer-events:none}
+.ruler.x{left:18px;right:0;top:0;height:18px;border-bottom:1px solid #cad4e2}.ruler.y{top:18px;left:0;bottom:0;width:18px;border-right:1px solid #cad4e2}.ruler.o{left:0;top:0;width:18px;height:18px;border-right:1px solid #cad4e2;border-bottom:1px solid #cad4e2}
+.ruler canvas{display:block;width:100%;height:100%}
+.view{position:absolute;inset:18px 0 0 18px;overflow:auto;scrollbar-width:thin;scrollbar-color:#a9b8d0 transparent;overscroll-behavior:contain;touch-action:pan-x pan-y}
+.view.hand{cursor:grab}.view.hand.held{cursor:grabbing}.view.hand .paper *{pointer-events:none}
+.world{position:relative}
+.turn{position:absolute}
+.paper{position:absolute;left:0;top:0;transform-origin:0 0;background:#fff;box-shadow:0 0 0 1px #192a4620,0 2px 4px #1a31501d,0 12px 28px #1a315026}
+.paper>img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+.mk{position:absolute;left:0;width:100%;padding:0;border-radius:0;background:none;display:block;border:0}
+.mk:hover{background:#466cff14}
+.mk:focus-visible{outline:3px solid #0798ad;outline-offset:0;z-index:3}
+.mk i{position:absolute;top:0;bottom:0;pointer-events:none}
+.mk .no{left:calc(-1*var(--px)*30);width:calc(var(--px)*27);font:600 calc(var(--px)*11.5)/1 var(--mono);display:grid;place-items:center end;color:#5d6d88;font-style:normal}
+.tiny .mk:not(.sel) .no{display:none}.tiny .mk.sel .cell:before,.tiny .mk.sel .cell:after{display:none}
+.mk .cell{border-bottom:calc(var(--px)*1.6) dotted #476cca}
+.nofields .mk:not(.sel) .cell{display:none}
+.mk.stop:before,.mk.check:before{content:"";position:absolute;left:0;top:0;bottom:0;width:calc(var(--px)*4);background:var(--warnln)}
+.mk.stop:before{background:var(--stopln)}
+.mk.stop .no{color:var(--stop);font-weight:600}.mk.check .no{color:#a65800}
+.mk.sel{outline:calc(var(--px)*1.8) solid #4661da;background:#4a6cff1c;z-index:2}
+.mk.sel.check{outline-color:var(--warnln);background:#ffc83329}.mk.sel.stop{outline-color:var(--stopln);background:#ff5a6b21}
+.mk.sel .no{color:#fff;background:#4661da;border-radius:calc(var(--px)*3);place-items:center;height:calc(var(--px)*20);top:50%;transform:translateY(-50%);bottom:auto}
+.mk.sel.check .no{background:#b36300}.mk.sel.stop .no{background:var(--stopln)}
+.mk.sel .cell{border:1.6px solid var(--blue);border-right:0;background:none;top:-2px;bottom:-2px;margin-left:-3px;-webkit-mask:linear-gradient(90deg,#000 55%,#0000);mask:linear-gradient(90deg,#000 55%,#0000);padding-left:0}   /* where the number begins. Its end is not known: print can run over the column */
+.mk.sel .cell:before,.mk.sel .cell:after{content:"";position:absolute;width:5px;height:5px;background:var(--blue)}
+.mk.sel .cell:before{left:-1px;top:-1px}.mk.sel .cell:after{left:-1px;bottom:-1px}
+.reticle{position:absolute;border:calc(var(--px)*2) solid #0b9983;border-radius:0;background:#0b99830f;box-shadow:0 0 0 calc(var(--px)*1.2) #fff;cursor:move;z-index:4;padding:0;touch-action:none}
+.reticle:hover{background:#0b99831f}
+.pill{position:absolute;left:26px;bottom:8px;background:#fff;border:1px solid #cbd5e6;box-shadow:0 6px 20px #1a315026;border-radius:8px;padding:5px 12px;display:flex;gap:8px;align-items:center;z-index:3;max-width:calc(100% - 28px);font-size:12px;pointer-events:none}
+.pill svg.i{color:#a65800}.pill button{white-space:nowrap}
+.nopic{position:absolute;inset:18px 0 0 18px;display:grid;place-items:center;padding:16px;overflow:auto}
+.nopic>div{background:#fff;border:1px solid #cbd5e6;border-radius:12px;padding:20px 24px;max-width:440px;box-shadow:0 8px 26px #1a31501a}
+.nopic h2{font-size:16px;margin:0 0 4px}
+#lens{position:absolute;z-index:5;background:#14243f;color:#fff;border-radius:11px;box-shadow:0 9px 26px #1123424a;border:1px solid #3c4d70;width:344px;padding:8px 12px 12px;left:20px;top:30px}
+#lens header,#lens .top{display:flex;align-items:center;gap:8px;min-height:30px}
+#lens .cap{color:#afc7ed;letter-spacing:.8px;font-size:10.5px}#lens button{color:#d6e2ff;padding:5px}#lens button:hover{background:#2c3f6f;color:#fff}
+#lens canvas{display:block;width:100%;border-radius:5px;background:#fff}
+#lens p{margin:7px 0 0;font-size:11.5px;color:#a9f0e2}
+.split{grid-area:4/1;height:9px;margin:-4px 0 -4px;position:relative;z-index:6;cursor:row-resize;touch-action:none;background:none}
+.split:before{content:"";position:absolute;left:50%;top:3px;width:46px;height:3px;border-radius:2px;background:#aebbd1;transform:translateX(-50%)}
+.split:hover:before,.split:focus-visible:before{background:var(--blue)}
+.dock{grid-area:5/1;border-top:1px solid #c1cdde;display:flex;flex-direction:column;min-height:0;background:#fff}
+.tabs{display:flex;align-items:center;gap:4px;padding:0 12px;min-height:41px;border-bottom:1px solid var(--edge);flex:none}
+.tabs button{font-size:12.5px;min-height:32px}
+.tabs [role=tab]{height:41px;border-radius:0;border-bottom:2px solid transparent;padding:0 10px}
+.tabs [aria-selected=true]{border-color:var(--blue);color:var(--deep);font-weight:650;background:none}
+.tabs .tag{padding:1px 6px}
+.grid{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#a9b8d0 transparent}
+table{border-collapse:collapse;width:100%}
+.simple th{position:sticky;top:0;background:var(--mist);color:#4d5b76;font-size:11.5px;font-weight:600;text-align:left;padding:6px 10px;z-index:1;box-shadow:inset 0 -1px var(--rule);white-space:nowrap}
+.simple td{padding:5px 10px;border-bottom:1px solid var(--rule);height:35px;vertical-align:middle}
+.simple th:first-child,.simple td:first-child{padding-left:14px;width:74px}
+.simple tr[data-pick]{cursor:pointer}.simple tr[data-pick]:hover td{background:#f7f9ff}
+.simple tr.sel td{background:#eaf0ff}.simple tr.sel td:first-child{box-shadow:inset 3px 0 var(--blue)}
+.simple tr.sel.stop td:first-child{box-shadow:inset 3px 0 var(--stopln)}.simple tr.sel.check td:first-child{box-shadow:inset 3px 0 var(--warnln)}
+.simple .ix{font-family:var(--mono);font-size:12.5px;color:#4d5b76;padding:4px 3px;margin:-4px -3px;font-weight:400;white-space:nowrap}
+.simple tr.sel .ix{color:var(--deep);font-weight:600}
+.simple .med{font-weight:550}.simple .c{font-family:var(--mono);font-size:13px;white-space:nowrap}.simple .c .none{font:12px var(--sans);color:#6b7992;font-style:italic}
+.simple tr.gap td{background:var(--warnbg);color:var(--warn);height:auto}.simple tr.sub td{color:var(--sub);font-size:12px;height:auto;padding-top:0}.simple tr.has td{border-bottom-color:transparent}
+.simple .res{white-space:nowrap}.simple .res small{margin-left:7px;font-weight:600;vertical-align:middle}.simple .res .tag{vertical-align:middle}.tabs small{display:inline-flex;gap:6px;align-items:center}
+.only .simple tr[data-pick]:not(.open),.only .simple tr.sub:not(.open){display:none}
+mark{background:#ffdd96;color:#713200;border-radius:2px;padding:0 .5px}
+.dockfoot{padding:9px 14px 12px;font-size:12px;color:var(--sub);max-width:900px}.dockfoot p{margin:3px 0}
+
+/* ---- the inspector */
+aside{grid-area:2/2/-1/3;border-left:1px solid var(--edge);display:flex;flex-direction:column;min-height:0;background:#fff}
+.bar{min-height:44px;padding:0 10px 0 16px;border-bottom:1px solid #d0d7e3;display:flex;align-items:center;gap:3px;flex:none}
+.bar [role=tab]{height:44px;border-radius:0;border-bottom:2px solid transparent;font-size:13px;padding:0 7px}.bar [aria-selected=true]{border-color:var(--blue);color:var(--deep);font-weight:650;background:none}
+.bar .pos{font-size:12px;color:var(--sub);white-space:nowrap}
+.bar button svg.i{width:18px;height:18px}
+.content{overflow:auto;padding:16px 18px 20px;scrollbar-width:thin;flex:1}
+.content h2{font-weight:680;font-size:20px;line-height:1.22;letter-spacing:-.5px;margin:9px 0 3px;overflow-wrap:anywhere}
+.content h3{font-size:14px;margin:0 0 6px}
+.head{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.meta{color:var(--sub);font-size:12.5px}
+.slice{border:1px solid #cbd4e2;background:#f8faff;border-radius:9px;padding:9px 11px 11px;margin:13px 0}
+.slice .head{min-height:30px}.slice .head button{padding:5px 7px;font-size:12px}
+.snip{border:1px solid #d6dbe4;border-radius:5px;background:#fff;overflow:hidden;margin-top:6px}
+.snip canvas{display:block;width:100%}
+.unknown{border:1px dashed #c3a25a;border-radius:6px;padding:11px 12px;background:repeating-linear-gradient(135deg,#fffaf0 0 9px,#fdf4e1 9px 18px);font-size:12.5px;color:#5c3c05;margin-top:6px}
+.unknown p{margin:0 0 8px}
+.cmp{margin:7px 0 3px;overflow-x:auto;scrollbar-width:thin}
+.glyphs{display:grid;gap:3px;align-items:center;font-size:12px}
+.glyphs .n{font-weight:600;padding-right:8px;white-space:nowrap}
+.glyphs i{font:400 15px/1 var(--mono);height:29px;display:grid;place-items:center;background:#f0f3f9;border-radius:4px;min-width:0}
+.glyphs.many{gap:2px}.glyphs.many i{font-size:14px}.glyphs.lots{gap:2px}.glyphs.lots i{font-size:12.5px;border-radius:3px}.glyphs.lots .n,.glyphs.xl .n{font-size:11.5px;padding-right:5px}.glyphs.xl{gap:1px}.glyphs.xl i{font-size:12px;border-radius:2px}
+.glyphs i.d{background:#ffe5aa;box-shadow:inset 0 0 0 1px #dfa63a;color:#713200;font-weight:600}
+.glyphs i.gone{background:repeating-linear-gradient(135deg,#fff 0 3px,#ffe5aa 3px 6px);box-shadow:inset 0 0 0 1px #dfa63a}
+.glyphs i.void{background:none;box-shadow:inset 0 0 0 1px #e8ecf3}
+.glyphs i.s{color:#7c89a1}
+.glyphs i.l{background:var(--tealbg);color:#00574a}.glyphs i.l.d{background:#cdeee6;box-shadow:inset 0 0 0 1.5px #0b9983;color:#00463c}
+.raw{display:grid;grid-template-columns:auto 1fr auto;gap:0 10px;align-items:center;font-size:12.5px;margin:4px 0 0}
+.raw span{color:var(--sub)}.raw .code{user-select:all}.raw button{padding:4px 6px;font-size:11.5px;color:var(--sub)}.raw button svg.i{width:14px;height:14px}
+.raw>*{border-top:1px solid var(--rule);min-height:30px;display:flex;align-items:center}
+.msg{padding:12px 14px;border-radius:8px;margin:13px 0;line-height:1.5;background:#f2f5fa}
+.msg b.t{font-size:14px;display:flex;gap:7px;align-items:flex-start}.msg p{margin:4px 0 0}
+.msg.stop{background:var(--stopbg);color:#8d1024}.msg.check{background:var(--warnbg);color:#7a3b00}
+.msg .hi{color:inherit}
+.ans:focus{outline:none}.ans .say{font-weight:650;font-size:14px;margin:0 0 9px}
+.ans .row>button,.ans .row>.btn{flex:1 1 100%;min-height:42px}
+.ans .link{min-height:34px}.ans [data-say=unverified]{width:100%;border:1px solid #c6d0e2;text-decoration:none;color:var(--ink);min-height:36px;margin-top:3px}.ans [data-say=unverified]:hover{background:var(--wash)}.ans .btn,.act .btn{color:#fff;background:var(--blue);min-height:42px;padding:10px 15px}.ans .btn:hover,.act .btn:hover{background:var(--deep)}.act .row>button,.act .row>.btn{flex:1 1 100%;min-height:42px}
+form.pack-form{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:9px;margin:8px 0}
+form.pack-form button{grid-column:1/-1;min-height:42px}
+label{font-size:12px;font-weight:600;color:#3c4a66}
+input[type=text]{display:block;width:100%;font:600 16px var(--mono);padding:9px 10px;border:1.5px solid #8b98b0;border-radius:7px;background:#fff;color:var(--ink);margin-top:4px;min-height:42px}
+input[type=text]:focus{border-color:var(--blue);outline:3px solid #2f4fd82e}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:8px 0;align-items:baseline;font-size:12.5px}
+.facts>span{color:var(--sub)}
+.block{border-top:1px solid var(--edge);padding-top:13px;margin-top:15px}
+.block>.head svg.i{color:var(--teal)}
+details>summary{cursor:pointer;font-weight:600;min-height:28px;padding:4px 0}
+.steps{margin:6px 0;padding-left:20px}.steps li{margin:3px 0}
+@media(min-width:1024px) and (min-height:641px){.content:not(.one)>.ev,.content:not(.one)>.do{display:contents}.content:not(.one) .ans:not(:empty),.content:not(.one) .act{position:sticky;bottom:-21px;background:#fff;margin:0 -18px;padding:11px 18px 13px;border-top:1px solid var(--edge);box-shadow:0 -8px 18px -10px #1a315030;z-index:2}.content .ans .note{margin:6px 0 2px}.content .ans .link{min-height:28px;padding-block:3px}}
+.nextrow{display:flex;gap:8px;margin-top:11px}.nextrow button{flex:1;min-height:40px}
+.shot{border:1px solid var(--edge);border-radius:6px;overflow:auto;margin:8px 0}.shot img{display:block;width:100%}
+.big-view .studio{grid-template:auto 44px minmax(0,1fr)/minmax(0,1fr)}.big-view aside,.big-view .dock,.big-view .split{display:none}
+.shut .studio{grid-template-rows:auto 44px minmax(0,1fr) auto 42px}.shut .grid{display:none}
+
+/* ---- read, stored, number */
+.sheet-page{min-height:100%;padding:26px clamp(16px,3.2vw,46px) 34px;background:radial-gradient(#c9d4e4 .8px,transparent 1px) 0 0/16px 16px,#eef2f8}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:20px;max-width:1360px;margin:0 auto;align-items:start}
+.panel{background:#fff;border:1px solid #cfd8e6;border-radius:12px;padding:18px 20px;box-shadow:0 1px 2px #1a315010}
+.panel+.panel{margin-top:16px}
+.panel h2{font-size:17px;letter-spacing:-.3px;margin:0 0 4px;font-weight:680}.panel h2.small{font-size:14px}
+.drop{border:1.5px dashed #a9b7d2;border-radius:11px;background:#fafbff;padding:30px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;margin-top:12px;cursor:pointer;position:relative}
+.drop:hover,.drop.over{border-color:var(--blue);background:var(--wash)}.drop:focus-within{outline:3px solid #0798ad;outline-offset:2px}
+.drop>svg.i{width:30px;height:30px;color:var(--blue)}.drop b{font-size:15px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.samples{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:14px;margin-top:12px}
+.samples button{padding:0;flex-direction:column;align-items:stretch;border:1px solid #cfd8e6;border-radius:9px;overflow:hidden;background:#fff;text-align:left;gap:0;font-size:12.5px}
+.samples button:hover{border-color:var(--blue);background:#fff}
+.samples img{width:100%;height:150px;flex:none;object-fit:cover;object-position:top left;border-bottom:1px solid var(--edge);display:block}
+.samples span{padding:8px 10px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:12.5px;margin:8px 0 0}.kv>span{color:var(--sub)}
+#busy{position:absolute;inset:0;z-index:8;display:grid;grid-template-columns:minmax(0,1fr) var(--ins);background:#fff}
+#busy .pic{background:radial-gradient(#bccadd .85px,transparent 1px) 0 0/16px 16px,#e7edf5;display:grid;place-items:center;padding:26px;min-height:0;overflow:hidden}
+#busy .pic img{max-width:100%;max-height:100%;min-height:0;box-shadow:0 2px 4px #1a31501d,0 12px 28px #1a315026;opacity:.92}
+#busy .pic .paperless{color:var(--sub);display:grid;justify-items:center;gap:8px}
+#busy .side{border-left:1px solid var(--edge);padding:24px 22px}
+#busy h2{font-size:18px;margin:4px 0 2px}
+progress{width:100%;height:6px;appearance:none;border:0;border-radius:3px;overflow:hidden;background:#dde4f2;margin:16px 0 10px}
+.run{height:5px;border-radius:3px;background:#dde4f2;overflow:hidden;margin:16px 0 12px;position:relative}.run:after{content:"";position:absolute;inset:0 65% 0 0;background:var(--blue);border-radius:3px;animation:go 1.5s ease-in-out infinite alternate}
+@keyframes go{to{transform:translateX(186%)}}
+.trouble{max-width:640px;margin:6vh auto;padding:0 18px}
+.bills td,.bills th{padding:8px 10px;text-align:left;border-bottom:1px solid var(--rule);font-size:13px;vertical-align:middle}.bills th{font-size:11.5px;color:var(--sub);font-weight:600}
+.hit{border:1px solid var(--edge);border-radius:10px;padding:13px 15px;margin:11px 0;background:#fff}
+.hitcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:10px 26px}.hitcols .say{font-size:13px}
+.hit .who{font-weight:650;margin:7px 0 2px}
+dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 40px);border:1px solid #cfd8e6;border-radius:13px;padding:0;color:var(--ink);box-shadow:0 14px 60px #11245040}
+dialog::backdrop{background:#10234459}
+dialog .top{display:flex;align-items:center;justify-content:space-between;padding:13px 14px 11px 20px;border-bottom:1px solid var(--edge);position:sticky;top:0;background:#fff;z-index:1}dialog h2{font-size:16px;margin:0}
+dialog .in{padding:14px 20px 20px}
+.entry{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;padding:10px 9px;border-bottom:1px solid var(--rule);border-radius:0;justify-items:start;font-weight:400}.entry .tag{grid-row:1/3;grid-column:2}.entry small{grid-column:1}
+kbd{font:600 12px var(--mono);border:1px solid #c6d0e2;border-bottom-width:2px;border-radius:5px;padding:1px 7px;background:#fff}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;align-items:center}
+#tabbar{display:none}
+/* ---- the Evidence Lab */
+#v-lab .wrap{max-width:1360px;margin:0 auto}#v-lab .intro{margin-bottom:14px}#v-lab .intro h2{font-size:21px;letter-spacing:-.5px;margin:0;font-weight:680}#v-lab .intro p{max-width:820px;margin:5px 0 0}
+#labtabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}#labtabs button{border:1px solid #c6d0e2;background:#fff;padding:9px 14px}#labtabs [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.labcols{display:grid;grid-template-columns:minmax(230px,300px) minmax(0,1fr);gap:16px;align-items:start}.labpick{padding:6px 8px}.labpick .entry:last-child{border-bottom:0}.labpick [aria-current=true]{background:#e6ecff;border-radius:8px;box-shadow:inset 3px 0 var(--blue)}
+.labcard .labpic{display:grid;grid-template-columns:minmax(150px,250px) minmax(0,1fr);gap:14px;align-items:start;margin:12px 0}.labpic figure{margin:0;min-width:0}.labpic .whole{display:block;position:relative;border:1px solid var(--edge);border-radius:8px;overflow:hidden;background:#fff}.labpic img{display:block;width:100%}.labpic i{position:absolute;border:2px solid var(--blue);background:#2f4fd81f;border-radius:3px}.labpic .cut>div{overflow-x:auto;border:1px solid var(--edge);border-radius:8px}.labpic canvas{display:block;width:100%}#labcase{scroll-margin-top:62px}
+.labreads{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.labread{border:1px solid var(--edge);border-radius:9px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;align-items:flex-start;min-width:0}.labread .code{font-size:18px;font-weight:600}.labread .code.none{font-size:14px;color:var(--sub)}.labread.off{border-color:#e7bd66;background:#fffaf0}
+.labsteps,.labverdict{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:14px 0}.labsteps p,.labverdict p{margin:5px 0 0;overflow-wrap:anywhere}.labverdict{border-top:1px solid var(--rule);padding-top:12px}.labverdict svg.i{width:15px;height:15px;vertical-align:-3px;margin-right:5px;color:var(--teal)}.labverdict.broke svg.i{color:var(--warn)}.labcard details{margin:0 0 12px}
+.labflow{padding:0 0 0 22px;margin:16px 0}.labflow li{margin:0 0 12px;padding-left:5px}.labflow p{margin:2px 0}#labnew h2.small{margin-top:16px}
+#labfacts{margin-top:16px}#labfacts.off{display:none}#labfactlist{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px 22px}#labfactlist li{display:grid;grid-template-columns:86px 1fr;gap:10px;border-top:1px solid var(--rule);padding-top:9px;font-size:12.5px}#labfactlist b{font-size:16px}#labfactlist b small{display:block;font-size:11px}#labfactlist em{font-style:normal;font-size:10.5px;padding:2px 6px}
+
+/* ---- laptops, tablets, phones */
+@media(max-height:800px) and (min-width:1024px){.content{padding:12px 16px 16px}.slice,.msg{margin:10px 0}.simple td{height:31px;padding-block:3px}.glyphs i{height:26px}.content h2{font-size:18px;margin-top:6px}}
+@media(max-width:1240px){.wide{display:none}:root{--ins:clamp(338px,30vw,380px)}.tools>b{display:none}}
+@media(max-width:1023px){
+#shell{height:auto;min-height:100dvh;grid-template:52px auto auto 32px/50px minmax(0,1fr)}
+nav{position:sticky;top:0;height:100dvh;align-self:start}main{min-height:calc(100dvh - 84px)}
+.view-pane{position:static;overflow:visible}#v-work{height:auto}#out{height:auto}
+.studio{display:grid;grid-template:auto 46px clamp(280px,44dvh,470px) auto auto/minmax(0,1fr);height:auto}
+.studio>.band{grid-area:1/1}.tools{grid-area:2/1}.stage{grid-area:3/1}aside{grid-area:4/1;border:0;border-top:1px solid var(--edge)}.dock{grid-area:5/1}.split,.dockshut{display:none}
+.grid{overflow:visible}.simple th{position:static}
+.content{overflow:visible;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 26px;align-items:start}.content>.ev{grid-column:1}.content>.do{grid-column:2}.content.one{display:block}
+.tools button{min-width:40px;min-height:40px}.big-view .studio{grid-template:auto 46px calc(100dvh - 160px)/minmax(0,1fr)}
+.cols,.labcols{grid-template-columns:minmax(0,1fr)}
+#busy{position:static;grid-template-columns:minmax(0,1fr);min-height:70dvh}#busy .pic{height:44dvh}#busy .side{border:0;border-top:1px solid var(--edge)}
+}
+@media(max-width:719px){
+body{font-size:14px}.hitcols{grid-template-columns:minmax(0,1fr)}.tools .pct,.tools [data-do=wide],.tools [data-do=pick],.tools [data-do=hand],.tools [data-do=hand]+.sep{display:none}.studio>.band{padding:6px 12px;gap:1px 10px}.studio>.band,.studio>.band .rest,.studio>.band .still,.studio>.band small{font-size:12.5px;line-height:1.38}
+#toask{position:fixed;left:12px;right:12px;bottom:68px;z-index:25;min-height:46px;box-shadow:0 6px 22px #1a31504d}.typing #toask{display:none}
+#shell{display:block;padding-bottom:58px}nav{display:none}footer{display:none}
+header{height:54px;padding:0 12px;gap:7px;position:sticky;top:0;z-index:20}header .logo{display:block;background:var(--navy);border-radius:7px;padding:5px;width:30px;height:30px;margin:0}h1{font-size:18px}
+header .crumb,header .sep,header .wide,header .desk{display:none}#doctags{margin-left:auto;gap:5px}header h1{min-width:0;overflow:hidden;text-overflow:ellipsis}@media(max-width:374px){header .logo{display:none}#doctags .tag{padding:4px 6px}#doctags .tag svg.i{display:none}}
+.studio{grid-template:auto 48px clamp(190px,31dvh,300px) auto auto/minmax(0,1fr)}
+.tools{padding:0 5px;gap:0;overflow-x:auto}.tools button{min-width:42px;min-height:44px}.tools .sep{margin:0 2px}.tools .lbl{display:none}
+.content{display:block;padding:14px 15px 18px}.bar{padding:0 8px;position:static}.bar button{min-height:44px;min-width:42px}
+.link,.raw button,summary,.tabs button{min-height:44px}
+input[type=text]{font-size:17px;min-height:46px}
+.typing .slice{position:sticky;top:54px;z-index:6;box-shadow:0 5px 14px #1a315026}.typing #tabbar{display:none}.typing .slice .snip{max-height:23dvh}
+.simple,.simple tbody{display:block}.simple tr.top{display:none}
+.simple tr[data-pick]{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:1px 6px;padding:9px 12px;border-bottom:1px solid var(--rule);align-items:center}
+.simple td,.simple td:first-child{display:block;border:0;padding:0;height:auto;width:auto;background:none!important}
+.simple tr.sel{background:#eaf0ff;box-shadow:inset 3px 0 var(--blue)}.simple tr.sel td:first-child{box-shadow:none!important}
+.simple td.no{grid-row:1/4}.simple td.med{grid-column:2}.simple td.p{grid-column:2;grid-row:2}.simple td.o{grid-column:2;grid-row:3}.simple td.ex{grid-column:3;grid-row:2;text-align:right;font-size:12.5px}.simple td.res{grid-column:3;grid-row:1;text-align:right}.simple td.res small{display:block;margin:0}
+.simple .c:before{content:attr(data-r);font:12px var(--sans);color:var(--sub);display:inline-block;width:62px}
+.simple tr.sub,.simple tr.gap{display:block;padding:4px 12px 9px 64px;border-bottom:1px solid var(--rule)}.simple tr.gap{background:var(--warnbg);padding-top:9px}.simple tr.sub td:first-child,.simple tr.gap td:first-child{display:none}
+.tabs{gap:0;padding:0 6px}.tabs .desk{display:none}
+.labsteps,.labverdict{grid-template-columns:minmax(0,1fr);gap:11px}.labcard .labpic{grid-template-columns:minmax(0,1fr)}.labpic figure:first-child{order:2;max-width:260px}.labpic canvas{width:900px}#labtabs{display:grid;grid-template-columns:1fr 1fr}#labtabs button{white-space:normal;padding:9px 8px}.sheet-page{padding:14px 12px 22px}.panel{padding:15px}.samples{grid-template-columns:1fr 1fr}.samples img{height:84px}
+.bills thead{display:none}.bills tr{display:block;border-bottom:1px solid var(--rule);padding:8px 0}.bills td{display:block;border:0;padding:2px 0}
+#lens{width:auto;left:8px!important;right:8px}
+#tabbar{position:fixed;left:0;right:0;bottom:0;height:58px;background:var(--navy);color:#c7d4f8;display:grid;grid-template-columns:repeat(6,1fr);z-index:30}
+#tabbar button{flex-direction:column;gap:2px;font-size:10.5px;border-radius:0;padding:4px 0;position:relative}#tabbar button:hover{background:#24365f;color:#fff}#tabbar [aria-current=page]{color:#fff;box-shadow:inset 0 3px #59dcd2}
+#tabbar .dot{position:absolute;right:28%;top:7px;width:8px;height:8px;border-radius:50%;background:#ffb52e}
+.big-view .studio{grid-template:auto 48px calc(100dvh - 190px)/minmax(0,1fr)}
+.nextrow{flex-direction:column}
+}
+@media(max-width:719px) and (max-height:480px){.studio{grid-template-rows:auto 48px 56dvh auto auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.run:after{animation-duration:6s}}
+@media(forced-colors:active){.mk.sel,.simple tr.sel td{outline:2px solid Highlight}}
+</style>
+<link rel="stylesheet" href="demo.css"><script src="demo_bridge.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-scan-line" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><path d="M7 12h10" /></symbol><symbol id="i-file-plus-2" viewBox="0 0 24 24"><path d="M11.35 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5.35" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M14 19h6" /><path d="M17 16v6" /></symbol><symbol id="i-archive" viewBox="0 0 24 24"><rect width="20" height="5" x="2" y="3" rx="1" /><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /><path d="M10 12h4" /></symbol><symbol id="i-search-check" viewBox="0 0 24 24"><path d="m8 11 2 2 4-4" /><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" /></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M10 8h.01" /><path d="M12 12h.01" /><path d="M14 8h.01" /><path d="M16 12h.01" /><path d="M18 8h.01" /><path d="M6 8h.01" /><path d="M7 16h10" /><path d="M8 12h.01" /><rect width="20" height="16" x="2" y="4" rx="2" /></symbol><symbol id="i-circle-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></symbol><symbol id="i-mouse-pointer-2" viewBox="0 0 24 24"><path d="M13.97 15.76a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8l-17-7a1 1 0 0 0-1.3 1.3l7 17a1 1 0 0 0 1.86-.04z" /></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5v14" /></symbol><symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /></symbol><symbol id="i-rotate-cw" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></symbol><symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" x2="16.65" y1="21" y2="16.65" /><line x1="11" x2="11" y1="8" y2="14" /><line x1="8" x2="14" y1="11" y2="11" /></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" /><path d="M21 8V5a2 2 0 0 0-2-2h-3" /><path d="M3 16v3a2 2 0 0 0 2 2h3" /><path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol><symbol id="i-minimize" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3" /><path d="M21 8h-3a2 2 0 0 1-2-2V3" /><path d="M3 16h3a2 2 0 0 1 2 2v3" /><path d="M16 21v-3a2 2 0 0 1 2-2h3" /></symbol><symbol id="i-table-2" viewBox="0 0 24 24"><path d="M3 9h18" /><path d="M9 3v18" /><rect x="3" y="3" width="18" height="18" rx="2" /></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6" /></symbol><symbol id="i-octagon-alert" viewBox="0 0 24 24"><path d="M12 16h.01" /><path d="M12 8v4" /><path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z" /></symbol><symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></symbol><symbol id="i-list-filter" viewBox="0 0 24 24"><path d="M2 5h20" /><path d="M6 12h12" /><path d="M9 19h6" /></symbol><symbol id="i-scan-search" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><circle cx="12" cy="12" r="3" /><path d="m16 16-1.9-1.9" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol><symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" /><rect x="6" y="14" width="12" height="8" rx="1" /></symbol><symbol id="i-circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="12" x2="12" y1="8" y2="12" /><line x1="12" x2="12.01" y1="16" y2="16" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></symbol><symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="22" x2="18" y1="12" y2="12" /><line x1="6" x2="2" y1="12" y2="12" /><line x1="12" x2="12" y1="6" y2="2" /><line x1="12" x2="12" y1="22" y2="18" /></symbol><symbol id="i-image-off" viewBox="0 0 24 24"><line x1="2" x2="22" y1="2" y2="22" /><path d="M10.41 10.41a2 2 0 1 1-2.83-2.83" /><line x1="13.5" x2="6" y1="13.5" y2="21" /><line x1="18" x2="21" y1="12" y2="15" /><path d="M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59" /><path d="M21 15V5a2 2 0 0 0-2-2H9" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></symbol><symbol id="i-circle-dashed" viewBox="0 0 24 24"><path d="M10.1 2.182a10 10 0 0 1 3.8 0" /><path d="M13.9 21.818a10 10 0 0 1-3.8 0" /><path d="M17.609 3.721a10 10 0 0 1 2.69 2.7" /><path d="M2.182 13.9a10 10 0 0 1 0-3.8" /><path d="M20.279 17.609a10 10 0 0 1-2.7 2.69" /><path d="M21.818 10.1a10 10 0 0 1 0 3.8" /><path d="M3.721 6.391a10 10 0 0 1 2.7-2.69" /><path d="M6.391 20.279a10 10 0 0 1-2.69-2.7" /></symbol><symbol id="i-move-horizontal" viewBox="0 0 24 24"><path d="m18 8 4 4-4 4" /><path d="M2 12h20" /><path d="m6 8-4 4 4 4" /></symbol><symbol id="i-scan-eye" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><circle cx="12" cy="12" r="1" /><path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0" /></symbol><symbol id="i-list-ordered" viewBox="0 0 24 24"><path d="M11 5h10" /><path d="M11 12h10" /><path d="M11 19h10" /><path d="M4 4h1v5" /><path d="M4 9h2" /><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" /></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-panel-bottom" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M3 15h18" /></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 3v12" /><path d="m17 8-5-5-5 5" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></symbol></svg>
+<a class="skip" href="#main">To the workspace</a>
+<div id="shell">
+<nav aria-label="Tools">
+<svg class="logo" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M3 29 15 5h7L10 29Z" fill="#fff"/><path d="m20 13 9 16h-7l-5-9Z" fill="#59dcd2"/><path d="M23 5h8v6h-5Z" fill="#809aff"/></svg>
+<button type="button" data-go="work" data-tip="Workspace" aria-label="Workspace"><svg class="i"><use href="#i-scan-line"/></svg></button>
+<button type="button" data-go="read" data-tip="Read a bill" aria-label="Read a bill"><svg class="i"><use href="#i-file-plus-2"/></svg></button>
+<button type="button" data-go="stored" data-tip="Stored bills and new lists" aria-label="Stored bills and new lists"><svg class="i"><use href="#i-archive"/></svg><span class="dot" hidden></span></button>
+<button type="button" data-go="number" data-tip="Check a typed number" aria-label="Check a typed number"><svg class="i"><use href="#i-search-check"/></svg></button>
+<button type="button" data-go="lab" data-tip="Evidence Lab" aria-label="Evidence Lab"><svg class="i"><use href="#i-list-checks"/></svg></button>
+<div class="rule"></div>
+<button type="button" data-do="focus" data-tip="Only the bill (F)" aria-label="Only the bill"><svg class="i"><use href="#i-maximize"/></svg></button>
+<div class="grow"></div>
+<button type="button" id="lang" lang="hi" aria-pressed="false" data-tip="हिन्दी / English">हिन्दी</button>
+<button type="button" data-do="keys" data-tip="Keyboard" aria-label="Keyboard shortcuts"><svg class="i"><use href="#i-keyboard"/></svg></button>
+<button type="button" data-do="limits" data-tip="What this cannot tell you" aria-label="What this cannot tell you"><svg class="i"><use href="#i-circle-help"/></svg></button>
+</nav>
+<header>
+<svg class="logo" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M3 29 15 5h7L10 29Z" fill="#fff"/><path d="m20 13 9 16h-7l-5-9Z" fill="#59dcd2"/><path d="M23 5h8v6h-5Z" fill="#809aff"/></svg>
+<h1>Aushank</h1><span class="sep"></span>
+<div class="crumb"><span id="where">Read a bill</span><svg class="i" id="crumbto" hidden><use href="#i-chevron-right"/></svg><span id="docname"></span><span class="tag wide" id="doctag" hidden></span></div>
+<span class="grow desk"></span>
+<div id="doctags" role="status"></div>
+<button type="button" class="line-btn work-only" id="queue" data-do="queue" hidden><svg class="i"><use href="#i-list-filter"/></svg><span class="wide">Review queue</span></button>
+<button type="button" class="solid work-only desk" id="next" data-do="next" hidden><svg class="i"><use href="#i-scan-search"/></svg>Next warning</button>
+</header>
+<div id="alerts">
+<div class="band check" id="news" role="status" hidden></div>
+<div class="band check" id="pretend" hidden><span><strong>Placeholder replies, not from Patram.</strong> Use them only to look at the screens.</span><span class="hi" lang="hi">ये नमूने के जवाब हैं, Patram के नहीं। इन्हें केवल ऐप देखने के लिए इस्तेमाल करें।</span></div>
+<div class="band check" id="listwarn" hidden></div>
+</div>
+<main id="main" tabindex="-1">
+<div id="busy" role="status" hidden><div class="pic" id="busypic"></div><div class="side"><span class="cap">Reading</span><h2 id="stage">Reading the bill</h2><span class="note"><span id="secs">0</span> s</span><div class="run" aria-hidden="true"></div><p class="note">Nothing has been checked yet. The bill is compared with the lists when both readers are done.</p><p class="note" id="slow" hidden>This takes longer than usual. You can keep waiting, or check a typed batch number.<span class="hi" lang="hi">इसमें ज़्यादा समय लग रहा है। अभी तक कुछ भी जाँचा नहीं गया है।</span></p></div></div>
+<section class="view-pane" id="v-work" aria-label="Workspace" hidden><div id="summary"></div><div id="out" style="height:100%"></div></section>
+<section class="view-pane" id="v-read" aria-labelledby="h-photo"><div class="sheet-page"><div class="cols">
+<div>
+<div class="panel" id="photo"><h2 id="h-photo">Read a bill</h2>
+<div id="own"><p class="note">Lay the bill flat and keep the whole medicine table in view. A carbon copy is fine.<span class="hi" lang="hi">बिल को सीधा रखें। दवाओं की पूरी तालिका फ़ोटो में आनी चाहिए।</span></p>
+<label class="drop" id="take"><svg class="i"><use href="#i-upload"/></svg><b>Take or choose a photo, or a PDF</b><small>or drop the file here</small><input type="file" id="file" accept="image/*,application/pdf"></label></div>
+<p class="note" id="model" role="status" hidden></p>
+<div id="samplebox" hidden><p class="note" id="or" style="margin-top:16px">Or try an invented bill:</p><div class="samples" id="samples"></div></div></div>
+<div class="panel" id="recent" hidden><h2 class="small">Stored bills</h2><div id="lastbills"></div></div>
+</div>
+<div>
+<div class="panel" id="idea"><h2 class="small">One misread character hides a failed batch<span class="hi" lang="hi">एक अक्षर ग़लत पढ़ा गया, और फेल बैच छिप गया</span></h2>
+<p class="note">A search for the exact number misses a batch when one character was misread. Aushank asks which failed batches could hide behind a doubtful reading, and a person looks only at those lines.<span class="hi" lang="hi">सूची में खोजने पर केवल बिल्कुल वही नंबर मिलता है। Aushank देखता है कि संदिग्ध अक्षर के पीछे कौन सा फेल बैच हो सकता है।</span></p>
+<div id="example" hidden></div></div>
+<div class="panel" id="tolab"><h2 class="small">See the evidence<span class="hi" lang="hi">सबूत देखें</span></h2><p class="note">Bills on which one reader failed, a new list that names an old batch, hard cases with their limits, and what it costs to run.</p><button type="button" class="line-btn" data-go="lab"><svg class="i"><use href="#i-list-checks"/></svg>Open the Evidence Lab</button></div>
+<div class="panel"><h2 class="small">Lists of failed batches</h2><div id="listinfo"></div></div>
+<div class="panel"><h2 class="small">What this cannot tell you</h2><p class="note">It never clears a medicine. The government tests only some batches, lists come out weeks later, and not every State reports. "No match" means only that the batch is not in the monthly lists named here. Always compare with the pack before you act.<span class="hi" lang="hi">यह ऐप किसी दवा को कभी सही नहीं ठहराता। कोई कदम उठाने से पहले हमेशा पैक से मिलाएँ।</span></p></div>
+</div></div></div></section>
+<section class="view-pane" id="v-stored" aria-labelledby="h-new" hidden><div class="sheet-page"><div class="cols">
+<div>
+<div class="panel"><h2 id="h-new">A new list came out</h2>
+<p class="note"><span id="stored">No bill is stored yet.</span> When the list files change, the app checks every stored bill again by itself, without a new photo.<span class="hi" lang="hi">नई सूची आने पर ऐप सहेजे गए सभी बिल अपने आप फिर से जाँचता है। नई फ़ोटो की ज़रूरत नहीं।</span></p>
+<p class="note" id="last" hidden></p>
+<button type="button" class="solid" id="re"><svg class="i"><use href="#i-refresh-cw"/></svg>Check stored bills again</button><div id="reout" aria-live="polite"></div></div>
+<div class="panel" id="billbox"><h2 class="small">Stored bills</h2><div id="bills"></div></div>
+</div>
+<div><div class="panel" id="keep"><h2 class="small">Record of checks</h2>
+<p class="note">A table of what was checked, when, against which lists, and what a person decided. It stays on this computer until you save it. An apostrophe in front of a number keeps a spreadsheet from changing it.<span class="hi" lang="hi">कब क्या जाँचा गया, किस सूची से, और आपने क्या तय किया। यह इसी कंप्यूटर पर रहता है।</span></p>
+<a class="btn quiet" id="csv" href="/api/record.csv" download><svg class="i"><use href="#i-download"/></svg>Save the record (CSV)<span class="hi" lang="hi">रिकॉर्ड सहेजें</span></a><p class="note" id="nothing">Nothing is recorded yet.</p></div></div>
+</div></div></section>
+<section class="view-pane" id="v-lab" aria-labelledby="h-lab" hidden><div class="sheet-page"><div class="wrap">
+<div class="intro"><h2 id="h-lab">Evidence Lab<span class="hi" lang="hi">सबूत की जाँच</span></h2><p class="note">See what each reader got wrong, what the rules made of it, and where Aushank itself fails. All bills and lists here are invented. The readings are recorded replies of the real models; the rules run when you open a case.<span class="hi" lang="hi">यहाँ सभी बिल और सूचियाँ काल्पनिक हैं। मॉडल के जवाब पहले से दर्ज हैं, नियम अभी चलते हैं।</span></p></div>
+<div id="labtabs" role="group" aria-label="Parts of the Lab"><button type="button" data-lab="readers" aria-pressed="true">What the readers missed</button><button type="button" data-lab="newlist" aria-pressed="false">A new list arrives</button><button type="button" data-lab="challenge" aria-pressed="false">Challenge Aushank</button><button type="button" data-lab="cost" aria-pressed="false">What it costs</button></div>
+<div id="labout"></div>
+<div class="panel" id="labfacts" hidden><h2 class="small">What 340 invented bills showed</h2><p class="note">Single cases prove nothing. These are the counts over all pages. "Registered" was fixed before the pages were scored; "described" was counted in the same run without a claim fixed before; "exploratory" was looked at afterwards.</p><ul id="labfactlist"></ul></div>
+</div></div></section>
+<section class="view-pane" id="v-number" aria-labelledby="h-type" hidden><div class="sheet-page"><div class="cols"><div class="panel"><h2 id="h-type">Check a typed number</h2><p class="note">For a pack without a bill. It is compared with the lists held, and noted in the record.</p>
+<form id="look" class="pack-form"><label>Batch number on the pack<span class="hi" lang="hi">पैक पर छपा बैच नंबर</span><input type="text" id="b" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+<label>Expiry<input type="text" id="e" placeholder="MM/YY" autocomplete="off"></label><button class="solid">Check</button></form>
+<div id="lookout" aria-live="polite"></div></div>
+<div class="panel"><h2 class="small">How it is compared</h2><p class="note">Strokes, dashes and spaces are left out. A number that is one character away from a listed one, holds a listed one or stands inside one comes back as a question, whatever the expiry says.</p><p class="note">"No match" does not clear a medicine. It means only that the number is not near a batch on the lists held.</p></div></div></div></section>
+</main>
+<footer><span class="lamp" id="lamp"></span><span id="mode">Starting</span><span class="sep"></span><span id="foot-list"></span><span class="grow"></span><span class="state" id="foot-state"></span><span class="sep"></span><button type="button" data-do="keys"><svg class="i"><use href="#i-keyboard"/></svg>Shortcuts</button></footer>
+</div>
+<div id="tabbar" role="navigation" aria-label="Tools">
+<button type="button" data-go="work"><svg class="i"><use href="#i-scan-line"/></svg>Bill</button><button type="button" data-go="read"><svg class="i"><use href="#i-file-plus-2"/></svg>Read</button><button type="button" data-go="stored"><svg class="i"><use href="#i-archive"/></svg>Stored<span class="dot" hidden></span></button><button type="button" data-go="number"><svg class="i"><use href="#i-search-check"/></svg>Number</button><button type="button" data-go="lab"><svg class="i"><use href="#i-list-checks"/></svg>Lab</button><button type="button" data-do="more"><svg class="i"><use href="#i-circle-help"/></svg>More</button></div>
+<button type="button" class="solid" id="toask" data-do="ask" hidden><svg class="i"><use href="#i-chevron-down"/></svg><span></span></button>
+<dialog id="dlg" aria-labelledby="dlg-t"><div class="top"><h2 id="dlg-t"></h2><button type="button" data-do="shut" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div><div class="in" id="dlg-in"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),cap=t=>t?t[0].toUpperCase()+t.slice(1):'',plain=s=>String(s??'').replace(/[^0-9A-Za-z]/g,'').toUpperCase();
+const hi=t=>`<span class="hi" lang="hi">${t}</span>`;
+const WORD={stop:'STOP SALE',check:'CHECK BY EYE',no_match:'No match',cannot_check:'CANNOT CHECK'};
+const HINDI={stop:'बिक्री रोकें। पैक से मिलाएँ और सप्लायर को बताएँ।',check:'नीचे की लाइनों को पैक से मिलाकर देखें।',no_match:'हमारे पास की सूचियों में कोई मेल नहीं मिला। इससे दवा के बारे में कुछ साबित नहीं होता।',cannot_check:'जाँच नहीं हो सकी। पूरी तालिका की साफ़ फ़ोटो लें, या पैक का बैच नंबर लिखें।',missing:'हो सकता है कोई लाइन छूट गई हो। बिल की लाइनें गिनें।',silent:'Patram से जवाब नहीं मिला। कुछ भी जाँचा नहीं गया।',nothing:'कुछ भी जाँचा नहीं गया।',unread:'यह पन्ना पढ़ा नहीं गया। इस पर कुछ भी जाँचा नहीं गया।'};
+const HINDI_WORD={stop:'बिक्री रोकें',check:'पैक से मिलाकर देखें',no_match:'सूचियों में कोई मेल नहीं',cannot_check:'जाँच नहीं हो सकी',missing:'हो सकता है कोई लाइन छूट गई हो',unread:'पढ़ा नहीं गया'};
+// The warnings of the app and of src/aushank/check.py, by a part of their English text. tests/test_app_store.py checks that none is missing here.
+const HINDI_NOTE=[['photo is blurred','फ़ोटो धुंधली है। अक्षर ग़लत पढ़े जाने की संभावना ज़्यादा है। पास से, हाथ स्थिर रखकर साफ़ फ़ोटो लें।'],['gave no probabilities','सर्वर ने यह नहीं बताया कि Patram को अपने पढ़े पर कितना भरोसा था। इसलिए यह जाँच कमज़ोर है।'],['was cut off','Patram का एक जवाब अधूरा रह गया। हो सकता है कुछ लाइनें छूट गई हों।'],
+['gave no table','पन्ने के एक हिस्से की तालिका पढ़ी नहीं जा सकी।'],['rows of the model','Patram के जवाब की कुछ लाइनें काम में नहीं ली जा सकीं।'],['repeated some rows','Patram ने कुछ लाइनें दो बार लिखीं। दोहराई गई लाइनें हटा दी गईं।'],['disagree on most lines','पन्ने को दो बार पढ़ने पर ज़्यादातर लाइनें अलग निकलीं। ज़्यादा साफ़ फ़ोटो लें।']];
+const HINDI_WHY=[['number and expiry match','बैच नंबर और एक्सपायरी, दोनों फेल सूची के एक बैच से मिलते हैं।'],['number and product match','बैच नंबर और दवा का नाम, दोनों फेल सूची के एक बैच से मिलते हैं।'],['two looks at this batch number disagree','इस बैच नंबर को दो बार पढ़ने पर अलग नंबर मिले। उनमें से एक फेल सूची में है।'],['nothing else on the line confirms it','यह बैच नंबर फेल सूची में है। लाइन की और कोई बात इसकी पुष्टि नहीं करती।'],
+['but the expiry differs','यह बैच नंबर फेल सूची में है, पर एक्सपायरी अलग है।'],['doubtful characters away','एक या दो संदिग्ध अक्षर बदलने पर यह फेल सूची का एक नंबर बनता है।'],['number not readable','बैच नंबर पढ़ा नहीं जा सका।'],['only plain OCR did','Patram ने इस लाइन का बैच नंबर नहीं दिया। केवल साधारण OCR ने दिया।'],['unreadable in one look','एक बार पढ़ने पर Patram ने इस बैच नंबर को अपठनीय बताया।'],
+['no other look confirms it','Patram को इस बैच नंबर पर बहुत कम भरोसा था, और दूसरी बार पढ़ने से पुष्टि नहीं हुई।'],['stands on another medicine','यही बैच नंबर इस बिल की दूसरी दवा पर भी है। हो सकता है यह ग़लत लाइन से पढ़ा गया हो।'],['a part of what stands in the batch column','बैच के ख़ाने में लिखी बात का एक हिस्सा फेल सूची का एक नंबर है।']];
+const whyHindi=(rs,fake)=>{const t=rs.map(r=>(HINDI_WHY.find(([k])=>r.includes(k))||[0,'ऊपर अंग्रेज़ी में कारण लिखा है।'])[1]).join(' ');return fake?t.replaceAll('Patram','नमूना पाठक'):t};
+const noteHindi=w=>(HINDI_NOTE.find(([k])=>w.includes(k))||[0,'ध्यान दें: ऊपर अंग्रेज़ी में एक चेतावनी लिखी है।'])[1];
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'],LAB={central:'central laboratories',cdsco:'central laboratories',state:'State laboratories',fssai:'FSSAI'};
+const day=t=>{const m=/^(\d{4})-(\d\d)-(\d\d) (.+)$/.exec(t||'');return m?`${+m[3]} ${MONTHS[m[2]-1]} ${m[1]}, ${m[4]}`:t||''};
+const list=l=>{const m=/^(\w+)-(\d{4})-(\d\d)$/.exec(l||'');return m?`${MONTHS[m[3]-1]} ${m[2]}, ${LAB[m[1]]||m[1]}`:l};
+const month=m=>{if(!m)return'not given';const[y,k]=m.split('-');return`${k}/${y}`};
+const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+
+// ---- what was read, set under what is on the list, character by character
+function align(a,b){const n=a.length,m=b.length,D=Array.from({length:n+1},(_,i)=>Array.from({length:m+1},(_,j)=>i&&j?0:i+j));
+for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)D[i][j]=Math.min(D[i-1][j-1]+(a[i-1]!==b[j-1]),D[i-1][j]+1,D[i][j-1]+1);
+const at=Array(n).fill(''),extra=Array(n+1).fill('');let i=n,j=m;
+while(i||j){if(i&&j&&D[i][j]===D[i-1][j-1]+(a[i-1]!==b[j-1])){at[--i]=b[--j]}else if(j&&D[i][j]===D[i][j-1]+1){extra[i]=b[--j]+extra[i]}else i--}
+return{at,extra,far:D[n][m]}}
+const LOOK={f:'on the whole page',s:'enlarged',p:'letter by letter'};
+function looks(x){if(x.views){const v=bothReadings(x).filter(([,t])=>/\d/.test(plain(t))).map(([n,t])=>[plain(t),[],n]);return v.length?v:[[plain(x.batch),[],'Read on the bill']]}
+const by=new Map();for(const[k,v]of Object.entries(x.readings||{})){const t=plain(v);if(/\d/.test(t))by.set(t,[...(by.get(t)||[]),LOOK[k[0]]||''])}if(!by.size&&x.batch)by.set(plain(x.batch),[]);
+const all=[...by],near=([t])=>align(plain(x.candidates?.[0]?.batch||t),t).far<4,ours=all.filter(([,w])=>w.some(Boolean));if(ours.length===1)ours.push(...all.filter(z=>z!==ours[0]&&near(z)));return ours.length?ours:all}
+const FAKE='Placeholder reply, not from Patram';
+const readBy=(w,fake)=>{const p=[...new Set(w.filter(Boolean))];return p.length?fake?`${FAKE}, ${and(p)}`:`Read by Patram ${and(p)}`:'Read by plain OCR'};
+function words(L,g,several,typed){if(!g)return'Every character is the same.';const out=[];
+for(let i=0;i<=L.length;i++){if(g.extra[i])out.push(`an extra ${g.extra[i]} was ${typed?'typed':'read'}`);if(i<L.length&&g.at[i]!==L[i])out.push(g.at[i]?`${typed?'you typed':'read as'} ${g.at[i]}, the failed batch has ${L[i]}`:`the failed batch has one more ${L[i]}`)}
+return out.length>3?'One look gave quite another number.':(several?'One look differs: ':out.length>1?`${out.length} places differ: `:'One place differs: ')+out.join('; ')+'.'}
+
+function facts(c){const row=(a,b)=>b?`<span>${a}</span><div>${b}</div>`:'';
+return`<div class="facts">${row('Failed medicine',esc(c.product))}${row('Expiry on the list',month(c.expiry)+(c.expiry_agrees===true?' (same as on the bill)':c.expiry_agrees===false?' <b>(the bill says something else)</b>':''))}${row('Maker',esc(c.maker))}${row('Why it failed',esc((c.reason||'').replace(/\s\?\s+/g,': ')))}${row('List',esc(list(c.list))+(/^https?:/.test(c.source)?` <a href="${esc(c.source)}" target="_blank" rel="noopener">source</a>`:''))}</div>`}
+const NUMBER=x=>x.no?esc(x.no):esc(x.sno||x.index+1).replace(/\.$/,'');
+const WHERE=x=>x.place?esc(x.place.text):x.sno?'Line '+NUMBER(x):'Row '+(x.index+1)+' as read; no line number was read';
+const BETWEEN=x=>{const p=x.place;return p&&p.row&&(p.after||p.before)?`<p class="note place">${p.after&&p.before?`On the bill between ${esc(p.after)} and ${esc(p.before)}.`:p.after?`On the bill after ${esc(p.after)}, as the last line read.`:`On the bill before ${esc(p.before)}, as the first line read.`}</p>`:''};
+// ---- what a person decided about a line. The app keeps it, and a line that is confirmed gets a slip to print
+const SAID={confirmed:['The pack shows the failed batch. Keep it apart, stop selling it, and tell your supplier and the drugs inspector.','पैक पर यही फेल बैच है। इसे अलग रखें, बेचना बंद करें, और सप्लायर तथा औषधि निरीक्षक को बताएँ।'],different:['You looked: the pack shows a different batch.','आपने देखा: पैक पर दूसरा बैच है।'],looked:['You looked at the pack.','आपने पैक देख लिया है।']};
+const PRESS={confirmed:['The pack shows the failed batch','पैक पर यही फेल बैच है'],different:['The pack shows a different batch','पैक पर दूसरा बैच है'],looked:['I have looked at the pack','मैंने पैक देख लिया है']};
+const decided=d=>`<p tabindex="-1"><b>${SAID[d.decision][0]}${hi(SAID[d.decision][1])}</b></p><div class="row">${d.slip?`<a class="btn" href="${esc(d.slip)}" target="_blank" rel="noopener">Return slip to print${hi('वापसी की पर्ची छापें')}</a>`:''}<button type="button" class="link" data-do="undo">Change${hi('बदलें')}</button></div><p class="note">Noted ${esc(day(d.at))} in the record on this computer.</p>`;
+const choose=x=>`<div class="row">${(x.candidates.length?['confirmed','different']:['looked']).map(k=>`<button type="button" class="quiet" data-do="${k}">${PRESS[k][0]}${hi(PRESS[k][1])}</button>`).join('')}</div>`;
+const act=x=>`<div class="act" role="group" aria-label="Your answer for line ${NUMBER(x)}" data-key="${esc(x.key)}" data-line="${x.index}" data-ask="${esc(JSON.stringify(x.candidates.length?1:0))}">${x.decided?decided(x.decided):choose(x)}</div>`;
+async function decide(b){const box=b.closest('.act'),kind=b.dataset.do,wait=[...box.querySelectorAll('button')];if(box.dataset.busy)return;box.dataset.busy=1;wait.forEach(z=>z.setAttribute('aria-disabled',true));
+try{const d=await ask('/api/decide',JSON.stringify({key:box.dataset.key,line:+box.dataset.line,decision:kind}));box.innerHTML=d.decision?decided(d):choose({candidates:box.dataset.ask==='1'?[1]:[]});(box.querySelector('p')||box.querySelector('button')).focus();strictSaid(box,d);status()}
+catch(e){box.querySelector('.failed')?.remove();wait.forEach(z=>z.removeAttribute('aria-disabled'));box.insertAdjacentHTML('beforeend',`<p class="failed" role="alert"><b>This was not noted.</b> ${esc(e.message)}${hi('यह दर्ज नहीं हुआ।')}</p>`)}delete box.dataset.busy}
+const acts=root=>root.querySelectorAll('.act').forEach(z=>z.onclick=e=>{const b=e.target.closest('[data-do]');if(b)decide(b)});
+const PROOF={sum:'the amounts add up to the printed total',count:'the printed item count agrees',serial:'the numbering has no gap'};
+function sure(r){if(r.status==='cannot_check')return r.lines.length?'The lines below were read, but nothing was checked. The app keeps a note of that.'+hi('नीचे की लाइनें पढ़ी गईं, पर कुछ भी जाँचा नहीं गया।'):'Nothing was checked. The app keeps a note of that.';const n=r.lines.length;
+if(r.rows_proven)return`The ${n} lines look complete: ${and(r.proof.map(p=>PROOF[p]))}.${hi('जोड़, गिनती या क्रम के हिसाब से लाइनें पूरी लगती हैं।')}`;
+const g=r.unread_numbers||[];return`${g.length?`<strong>Number ${and(g)} ${g.length>1?'were':'was'} not read.</strong> `:''}${n} lines were read, and nothing confirms that these are all: ${r.problems.map(esc).join('; ')}.${hi(`${g.length?`नंबर ${g.join(', ')} की लाइन पढ़ी नहीं गई। `:''}${n} लाइनें पढ़ी गईं। कुछ भी पक्का नहीं करता कि यही सब लाइनें हैं।`)}`}
+const large=h=>{const m=/^(STOP SALE|CHECK BY EYE|CANNOT CHECK|A LINE MAY BE MISSING|COUNT THE LINES): (.+)$/.exec(h)||(/^No match /.test(h)?[0,'NO MATCH',cap(h.slice(9))]:0);return m?`<b class="big" role="heading" aria-level="2">${m[1]}</b><span class="rest">${esc(cap(m[2]))}</span>`:`<b role="heading" aria-level="2">${esc(h)}</b>`};
+const HINDI_SIMPLE=[['this number is on the failed list','यह बैच नंबर फेल सूची में है।'],['readers gives a number','दो में से एक पाठक ने जो नंबर दिया, वह फेल सूची में है।'],['is close to what was read','फेल सूची का एक नंबर पढ़े गए नंबर से मिलता-जुलता है।'],['one step away from a listed one','फेल सूची का एक नंबर एक अक्षर दूर है, और एक्सपायरी मिलाई नहीं जा सकी।'],['no batch number could be read','बैच नंबर पढ़ा नहीं जा सका।'],
+['only plain OCR did','Patram ने बैच नंबर नहीं दिया। केवल साधारण OCR ने दिया।'],['that looks like','बैच के ख़ाने में बैच नंबर नहीं, कुछ और लिखा लगता है।'],['beside something else','बैच के ख़ाने में लिखी बात का एक हिस्सा फेल सूची का एक नंबर है।'],['not a month and a year','एक्सपायरी समझ में नहीं आई।'],['stand on another line','यही बैच और दवा इस पन्ने की दूसरी लाइन पर भी है।'],['gave different numbers','दो पाठकों ने अलग नंबर दिए।'],['you typed','यह नंबर आपने पैक से लिखा है।'],['a person typed this line','यह लाइन आपने लिखी है।'],['there is no list','मिलाने के लिए कोई सूची नहीं है।']];
+const simpleHindi=(rs,fake)=>{const t=rs.map(r=>(HINDI_SIMPLE.find(([k])=>r.includes(k))||[0,'ऊपर अंग्रेज़ी में कारण लिखा है।'])[1]).join(' ');return fake?t.replaceAll('Patram','नमूना पाठक'):t};
+const same=(a,b)=>plain(a)===plain(b),READER={'Patram':'Patram read','plain OCR':'Plain OCR read'};
+const readerName=(n,fake)=>n==='Patram'&&fake?FAKE:READER[n]||n;
+function bothReadings(x,what='batch'){const v=Object.entries(x.views||{});if(x.fixed&&what==='batch')return[['You typed',x.batch]];if(x.added)return[['You typed',x[what]]];
+if(v.length===2&&same(v[0][1][what],v[1][1][what]))return[[x.fake?FAKE+', and plain OCR':'Both readers read',v[0][1][what]||v[1][1][what]]];return v.map(([n,r])=>[readerName(n,x.fake),r[what]])}
+const mono=t=>t?`<b class="code">${esc(t)}</b>`:'<i>nothing that can be used</i>';
+function fixForm(x,open){return`<form class="pack-form fix" data-line="${x.index}"${open?'':' hidden'}><label>Batch number on the pack${hi('पैक पर छपा बैच नंबर')}<input type="text" name="batch" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80" required></label><label>Expiry<input type="text" name="expiry" placeholder="MM/YY" autocomplete="off" maxlength="12"></label><button class="solid">Check this number${hi('यह नंबर जाँचें')}</button></form>`}
+const CANNOT=['I cannot check this line now','मैं यह लाइन अभी नहीं जाँच सकता'];
+function answerBox(x){const d=x.decided,need=x.needs,has=x.candidates.length>0,b=(k,t,h,c='quiet')=>`<button type="button" class="${c}" data-say="${k}" data-line="${x.index}">${t}${hi(h)}</button>`;
+if(!need)return`<div class="ans" tabindex="-1">${d?`<p><b>${SAID[d.decision][0]}${hi(SAID[d.decision][1])}</b></p><div class="row">${d.slip?`<a class="btn" href="${esc(d.slip)}" target="_blank" rel="noopener">Return slip to print${hi('वापसी की पर्ची छापें')}</a>`:''}${b('undo','Change','बदलें','link')}</div><p class="note">Noted ${esc(day(d.at))} in the record on this computer.</p>`:''}</div>`;
+const left=d&&d.decision==='unverified'?`<p class="failed"><b>You said that you cannot check this line now. The bill stays open.</b>${hi('यह लाइन अभी जाँची नहीं गई। बिल खुला रहेगा।')}</p>`:b('unverified',CANNOT[0],CANNOT[1],'link');
+const ask={confirm:'Does the pack show the listed batch?',type:'Type the batch number that is printed on the pack. The app compares it with the list.',again:'Type the same number once more. One typing mistake must not clear this line.',differs:'The number that you typed is close to a listed one, but not the same. Look at the marked places again.'}[need];
+const askHi={confirm:'क्या पैक पर यही बैच है?',type:'पैक पर छपा बैच नंबर लिखें। ऐप उसे सूची से मिलाएगा।',again:'वही नंबर एक बार फिर लिखें।',differs:'आपका नंबर सूची के नंबर से मिलता-जुलता है, पर वही नहीं है। फिर से देखें।'}[need];
+return`<div class="ans" tabindex="-1" role="group" aria-label="Your answer for ${WHERE(x)}"><p class="say">${ask}${hi(askHi)}</p>${need==='confirm'?`<div class="row">${b('confirmed','Yes, the pack shows the listed batch',PRESS.confirmed[1],'solid')}${`<button type="button" class="quiet" data-open="${x.index}" aria-expanded="false">No, it shows another number: type it${hi('नहीं, दूसरा नंबर है: यहाँ लिखें')}</button>`}</div>`:need==='differs'?`<div class="row">${b('different','I looked again: it is not the listed batch','फिर से देखा: यह सूची वाला बैच नहीं है')}</div>`:''}${fixForm(x,need==='type'||need==='again')}<p class="note">No pack at hand? Then compare with the printed line of the bill, not with what the app read.</p>${left}</div>`}
+const loud=x=>x.notes.filter(n=>!n.startsWith('the two readers gave different')&&!n.startsWith('only Patram gave this line'));
+const undoTyped=x=>x.fixed?`<button type="button" class="link" data-unfix="${x.index}">Take my number back${hi('मेरा नंबर हटाएँ')}</button>`:x.added&&x.status==='no_match'?`<button type="button" class="link" data-remove="${x.index}">Remove this line again${hi('यह लाइन हटाएँ')}</button>`:'';
+const icon=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`,still=()=>matchMedia('(prefers-reduced-motion: reduce)').matches,phone=()=>innerWidth<720,desk=()=>innerWidth>=1024;
+const TAGICON={stop:'octagon-alert',check:'triangle-alert',cannot_check:'circle-alert'};
+const tagOf=(s,extra='')=>`<span class="tag ${s}">${TAGICON[s]?icon(TAGICON[s]):''}${extra}${WORD[s]}${hi(HINDI_WORD[s])}</span>`;
+
+// ---- the readings of a line, sign under sign. Every string stands as it was read. Signs that the search leaves out (stroke, dash, space) are grey and count as no difference
+const SEP=/[^0-9A-Za-z]/,up=c=>c.toUpperCase();
+function fit(P,S){const n=P.length,m=S.length,gap=c=>SEP.test(c)?.4:1,sub=(a,b)=>up(a)===up(b)?0:SEP.test(a)&&SEP.test(b)?.2:SEP.test(a)||SEP.test(b)?1.7:1;
+const D=Array.from({length:n+1},()=>Array(m+1).fill(0));for(let i=1;i<=n;i++)D[i][0]=D[i-1][0]+gap(P[i-1]);for(let j=1;j<=m;j++)D[0][j]=D[0][j-1]+gap(S[j-1]);
+for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)D[i][j]=Math.min(D[i-1][j-1]+sub(P[i-1],S[j-1]),D[i-1][j]+gap(P[i-1]),D[i][j-1]+gap(S[j-1]));
+const at=Array(n).fill(''),extra=Array.from({length:n+1},()=>[]);let i=n,j=m;const near=(a,b)=>Math.abs(a-b)<1e-6;
+while(i||j){if(i&&j&&near(D[i][j],D[i-1][j-1]+sub(P[i-1],S[j-1]))){at[--i]=S[--j]}else if(j&&near(D[i][j],D[i][j-1]+gap(S[j-1])))extra[i].unshift(S[--j]);else i--}
+return{at,extra}}
+const SHORT={'Patram':'Patram','plain OCR':'Plain OCR'};
+function strings(x){if(x.typed)return[['You typed',x.batch||'']];const v=x.views?Object.entries(x.views).filter(([n])=>n!=='a person').map(([n,r])=>[n==='Patram'&&x.fake?'Placeholder':SHORT[n]||n,r.batch||'']):x.readings?(()=>{const g=x.readings,f=g.f??Object.entries(g).find(([k])=>k!=='o')?.[1];return[[x.fake?'Placeholder':'Patram',f||''],...(g.o!==undefined?[['Plain OCR',g.o||'']]:[])]})():[];
+if(x.fixed||x.added)v.push(['You typed',x.batch||'']);return v}
+function glyphs(rows,listed){const full=rows.filter(([,t])=>t);if(!full.length&&!listed)return{html:'',places:0};
+const P=[...(listed||full[full.length-1][1])],got=full.map(([n,t])=>({n,t,...fit(P,[...t])})),room=Array.from({length:P.length+1},(_,i)=>Math.max(0,...got.map(g=>g.extra[i].length)));
+const odd=P.map((c,i)=>got.some(g=>g.at[i]===''?!SEP.test(c):up(g.at[i])!==up(c)&&!(SEP.test(c)&&SEP.test(g.at[i])))),wide=room.map((k,i)=>Array.from({length:k},(_,j)=>got.some(g=>g.extra[i][j]&&!SEP.test(g.extra[i][j]))));
+const places=odd.filter(Boolean).length+wide.flat().filter(Boolean).length;
+const line=(name,at,extra,l)=>{let h=`<span class="n">${esc(name)}</span>`;for(let i=0;i<=P.length;i++){for(let k=0;k<room[i];k++){const c=extra&&extra[i][k];h+=c?`<i class="${SEP.test(c)?'s':'d'}">${esc(c)}</i>`:'<i class="void" title="no sign here"></i>'}
+if(i<P.length){const c=at[i];h+=c===''?`<i class="${odd[i]?'gone':'void'}" title="no sign here"></i>`:`<i class="${l?'l ':''}${odd[i]&&(l||up(c)!==up(P[i])||!listed)?'d':SEP.test(c)?'s':''}">${esc(c)}</i>`}}return h};
+const n=P.length+room.reduce((a,b)=>a+b,0);
+if(!listed&&places>.5*Math.max(...got.map(g=>g.t.length)))return{places,html:`<div class="facts">${got.map(g=>`<span>${esc(g.n)}</span><div><b class="code" style="font-size:16px">${esc(g.t)}</b></div>`).join('')}</div>`};      // two numbers with little in common: signs under signs would only mislead
+return{places,html:`<div class="cmp"><div class="glyphs ${n>22?'xl':n>14?'lots':n>10?'many':''}" style="grid-template-columns:max-content repeat(${n},minmax(${n>22?12:0}px,34px))">${got.map(g=>line(g.n,g.at,g.extra)).join('')}${listed?line('Failed list',P,null,1):''}</div></div>`}}
+function marked(a,b){if(!a||!b||same(a,b))return esc(a||'');const f=fit([...b],[...a]);let h='';f.extra.forEach((e,i)=>{h+=e.map(c=>SEP.test(c)?esc(c):`<mark>${esc(c)}</mark>`).join('');if(i<f.at.length){const c=f.at[i];h+=!c?'':up(c)===up(b[i])||SEP.test(c)?esc(c):`<mark>${esc(c)}</mark>`}});return h}
+const raw=rows=>`<details class="rawbox"><summary>Raw text, to copy</summary><div class="raw">${rows.map(([n,t])=>`<span>${esc(n)}</span><span>${t?`<b class="code">${esc(t)}</b>`:'<i>nothing that can be used</i>'}</span><span>${t?`<button type="button" data-copy="${esc(t)}" aria-label="Copy the text of ${esc(n)}">${icon('copy')}Copy</button>`:''}</span>`).join('')}</div></details>`;
+function sentence(x,c){const L=plain(c.batch),every=looks(x).map(([t])=>({t,...align(L,t)})).sort((p,q)=>q.far-p.far).slice(0,3),wild=x.views?every.filter(g=>g.far>4):[],got=every.filter(g=>!wild.includes(g)),near=got.filter(g=>g.far).sort((p,q)=>p.far-q.far)[0];
+return words(L,near||(got.length?null:wild[0]),got.length>1,x.typed||x.fixed||x.added).replace(/^One look/,x.views?'One reading':'One look')}
+function compare(x,c){const rows=strings(x),g=glyphs(rows,c.batch);return{html:g.html,said:sentence(x,c),places:g.places,rows}}
+
+// ---- the page and its lines
+const trusted=(x,r)=>!!(r.paper&&x.band&&!x.place_is_a_guess);                       // a guess between two neighbours is no place: then the person puts the magnifier there
+const isOpen=(x,r)=>r.status!=='cannot_check'&&(x.needs!==undefined?!!x.needs:x.status!=='no_match'&&!x.decided);
+const queue=r=>r.error?[]:[...r.lines.filter(x=>isOpen(x,r)).sort((a,b)=>(b.status==='stop')-(a.status==='stop')||a.index-b.index).map(x=>x.index),...(r.to_count||r.missing?['page']:[])];
+const SEL={},SHOWS={},VIEW={},DRAFT={},HITS={};
+const lineOf=r=>r.lines.find(x=>x.index===SEL[r.key])||r.lines[0];
+function first(r){if(SEL[r.key]===undefined||!r.lines.some(x=>x.index===SEL[r.key])){const q=queue(r).filter(i=>i!=='page');SEL[r.key]=q.length?q[0]:r.lines[0]?.index}SHOWS[r.key]??=!r.lines.length||queue(r)[0]==='page'?'page':'line'}
+
+function sourceBox(x,r){const known=trusted(x,r),mine=LENS.at&&LENS.key===r.key;
+if(x.added)return'<p class="note">You typed this line. It has no place on the picture.</p>';
+if(!r.paper)return`<div class="slice"><div class="head"><span class="cap">Printed line</span></div><p class="note">The app keeps the reading of a stored bill, not its picture. Look at the paper.</p></div>`;
+return`<div class="slice"><div class="head"><span class="cap">${known&&!mine?'On the bill':mine?'Magnifier':'On the bill'}</span><span class="row" style="gap:2px">${known&&!mine?`${x.span?`<button type="button" data-crop="cell" aria-pressed="${CROP==='cell'}" class="${CROP==='cell'?'on-now':''}">Batch</button><button type="button" data-crop="row" aria-pressed="${CROP==='row'}" class="${CROP==='row'?'on-now':''}">Whole line</button>`:''}<button type="button" data-do="goto" title="Enlarge this line on the bill" aria-label="Enlarge this line on the bill">${icon('zoom-in')}</button>`:mine&&known?'<button type="button" data-do="back">Back to the line</button>':''}</span></div>
+${known||mine?`<div class="snip" tabindex="0" role="img" aria-label="Enlarged part of the picture${mine?', at the place that you chose':`, ${WHERE(x)}`}"><canvas data-snip="${mine?'lens':x.span?CROP:'row'}"></canvas></div>${mine?'<p class="note" style="margin-bottom:0">You chose this place. No reader gave it.</p>':''}`:`<div class="unknown"><p><b>Place on the picture not known.</b> Plain OCR did not find this line. Look for it yourself.</p><button type="button" class="line-btn" data-do="place">${icon('crosshair')}Put the magnifier on it</button></div>`}</div>`}
+let CROP='cell';
+
+function compareBox(x){const c=x.candidates[0],m=c?compare(x,c):null,rows=strings(x),g=m||{...glyphs(rows,null),rows},v=x.views?Object.values(x.views):[],full=rows.filter(([,t])=>t);
+const bare=t=>t.replace(/[^0-9A-Za-z]/g,'').toUpperCase(),off=c?full.filter(([,t])=>bare(t)!==bare(c.batch)).map(([n])=>n==='You typed'?'your number':n):[];
+const head=c?off.length?`${cap(off.join(' and '))} differ${off.length>1?'':'s'} from the list`:'Every sign is the same':full.length<2?full.length?'One reader only':'No number read':g.places?'The readers differ':'The readers agree';
+return`<div class="head"><span class="cap">Batch number</span><small>${head}</small></div>${g.html||'<p class="note"><i>Neither reader gave a batch number.</i></p>'}${m&&m.places?`<p class="note">${esc(m.said)}${hi('पीले खानों में फ़र्क़ है। इन्हें पैक से मिलाएँ।')}</p>`:''}${v.length===2&&v[0].expiry!==v[1].expiry?`<p class="note">Expiry: ${Object.entries(x.views).map(([n,z])=>`${esc(readerName(n,x.fake))} <b class="code">${esc(z.expiry||'nothing')}</b>`).join(', ')}.</p>`:''}`}
+
+const NOMATCH='This does not clear the medicine. The number is not near a batch on the lists held. Both readers can make the same mistake.';
+function reasonBox(x,r){const cannot=r.status==='cannot_check',s=cannot?'cannot_check':x.status,why=x.reasons.map(t=>esc(cap(t))+'.').join(' '),also=(x.notes?loud(x):[]).map(esc).join('; ');
+const title=cannot?'Nothing was checked':s==='stop'?'Stop sale: on the failed list':s==='check'?(x.candidates.length?'Close to a failed batch':'This line needs your eye'):'No match in the lists held';
+return`<div class="msg ${s==='stop'?'stop':s==='no_match'?'':'check'}"><b class="t">${icon(TAGICON[s]||'info')}${title}</b>${why?`<p>${why}</p>`:''}${s==='no_match'?`<p>${NOMATCH}</p>`:''}${also?`<p>Also: ${also}.</p>`:''}${s==='no_match'?hi(HINDI.no_match):hi(x.views?simpleHindi(x.reasons,x.fake):whyHindi(x.reasons,x.fake))}</div>`}
+function listBox(x,r){const c=x.candidates;return`<div class="block"><div class="head"><span class="cap">${c.length?'Entry on the failed list':'Lists held'}</span>${icon('list-checks')}</div>${c[0]?`<p style="margin:6px 0 0"><b class="code">${esc(c[0].batch)}</b></p>${facts(c[0])}`:''}${c[1]?`<details><summary>${same(c[0].batch,c[1].batch)?'This number stands on the lists a second time':'Another listed batch is close as well'}: <b class="code">${esc(c[1].batch)}</b></summary>${facts(c[1])}</details>`:''}<p class="note">${r.no_list?'No list is held on this computer.':`${esc(cap(r.coverage))}. ${r.list_size.toLocaleString('en-IN')} batches.`}</p></div>`}
+function nextRow(x,r){const q=queue(r),i=q.indexOf(x.index),more=q.filter(k=>k!==x.index).length;return more?`<div class="nextrow"><button type="button" class="line-btn" data-do="next">${i<0?'Next warning':'Leave it open, next warning'}${icon('arrow-right')}</button></div>`:''}
+function simpleCard(x){const r=PAGES[x.key],[at,why]=(x.place?x.place.text:'').split('; '),meta=[x.qty&&`Quantity ${esc(x.qty)}`,x.expiry&&`Expiry ${esc(x.expiry)}`].filter(Boolean).join(' &nbsp;·&nbsp; '),fix=x.status==='no_match'&&!x.fixed&&!x.added&&r.status!=='cannot_check';
+return`<div class="ev"><div class="head"><span class="cap">${esc(at)}</span>${r.status==='cannot_check'?'<span class="tag cannot_check">not checked</span>':tagOf(x.status)}</div><h2 aria-label="${WHERE(x)}: ${esc(x.product||'medicine name not read')}">${esc(x.product||'Medicine name not read')}</h2><div class="meta">${meta}</div>${why?`<p class="note">Counted as read, not as printed: ${esc(why)}. ${trusted(x,r)?'':BETWEEN(x).replace(/<[^>]+>/g,'')}</p>`:trusted(x,r)?'':BETWEEN(x)}${sourceBox(x,r)}${compareBox(x)}</div>
+<div class="do">${reasonBox(x,r)}${r.status==='cannot_check'?'':answerBox(x)+undoTyped(x)}${fix?`<button type="button" class="link" data-open="${x.index}" aria-expanded="false">The pack shows another number: type it${hi('पैक पर दूसरा नंबर है: यहाँ लिखें')}</button>${fixForm(x,false)}`:''}${nextRow(x,r)}${listBox(x,r)}${raw(strings(x))}</div>`}
+function countCard(r){const n=r.shown,c=r.counted,k=r.missing,must=r.count_page;
+const add=`<form class="pack-form add" data-form="add"><label style="grid-column:1/-1">Medicine<input type="text" name="product" autocomplete="off" maxlength="80"></label><label>Batch number${hi('बैच नंबर')}<input type="text" name="batch" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80"></label><label>Expiry<input type="text" name="expiry" placeholder="MM/YY" autocomplete="off" maxlength="12"></label><button class="solid">Add this line${hi('यह लाइन जोड़ें')}</button></form>`;
+const form=`<form class="pack-form count" data-form="count"><label style="grid-column:1/-1">Medicine lines printed on the bill${hi('बिल पर छपी दवाओं की लाइनें')}<input type="text" name="printed" inputmode="numeric" pattern="[0-9]{1,3}" autocomplete="off" required></label><button class="solid">Save the count${hi('गिनती दर्ज करें')}</button></form>`;
+const said=c?`<p><b>You counted ${c.printed} printed line${c.printed===1?'':'s'}. The app shows ${n}.</b>${hi(`आपने ${c.printed} लाइनें गिनीं। ऐप ${n} लाइनें दिखाता है।`)}</p>${k?`<p class="failed"><b>${k} printed line${k>1?'s are':' is'} not on the screen.</b> Find ${k>1?'them':'it'} on the bill and type ${k>1?'each one':'it'} here.${hi(`${k} छपी हुई लाइनें यहाँ नहीं हैं। उन्हें बिल पर ढूँढकर यहाँ लिखें।`)}</p>${add}`:c.printed<n?'<p class="note">The app shows more lines than are printed. One printed line may stand here twice, once from each reader. Nothing is taken away.</p>':''}<button type="button" class="link" data-uncount="1">Count again${hi('फिर से गिनें')}</button>`:form;
+return`<div class="countbox"><div class="head"><span class="cap">Is every line on the screen?</span>${must&&!c||k?`<span class="tag check">${icon('triangle-alert')}COUNT THE LINES${hi('लाइनें गिनें')}</span>`:''}</div><h2>How many medicine lines are printed on this bill?</h2>${must?`<ul class="steps">${r.why_count.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:`<p class="note">${r.count_notes.map(esc).join(' ')} The app does not ask for a count here, but you can count.</p>`}<div class="ans" tabindex="-1">${said}</div></div>`}
+const tell=x=>(x.notes||[]).filter(n=>!n.startsWith('the two readers gave different')&&!/^only (Patram|plain OCR) gave this line/.test(n));
+function simpleTable(r){const cannot=r.status==='cannot_check',lost=new Set(r.gaps||r.unread_numbers||[]),sel=SEL[r.key];let last=0;
+const gap=x=>{const k=x.added?0:+(/\d{1,3}/.exec(x.sno||'')||[0])[0];let h='';for(let g=last+1;last&&g<k;g++)if(lost.has(g))h+=`<tr class="gap"><td>${g}</td><td colspan="5"><b>Not read.</b> Look at this line on the bill.${hi('यह लाइन पढ़ी नहीं गई। इसे बिल पर देखें।')}</td></tr>`;last=k||last;return h};
+const say=(x,w)=>{const v=x.views?x.views[w]?.batch:w==='Patram'?strings(x)[0]?.[1]:x.readings?.o;return v||''},none=(x,w)=>x.added?'':`<span class="none">${x.views&&!x.views[w]?'did not give this line':'no number'}</span>`;
+return`<table class="simple"><thead><tr class="top"><th>Line</th><th>Medicine</th><th>${r.fake?'Placeholder':'Patram'}</th><th>Plain OCR</th><th>Expiry</th><th>Result</th></tr></thead><tbody>${r.lines.map(x=>{const a=say(x,'Patram'),b=say(x,'plain OCR'),open=isOpen(x,r),on=x.index===sel,ex=x.views?[...new Set(Object.values(x.views).map(v=>v.expiry).filter(Boolean))]:[x.expiry];
+return`${gap(x)}<tr data-pick="${x.index}" class="${cannot?'':x.status}${on?' sel':''}${open?' open':''}${tell(x).length?' has':''}"><td class="no"><button type="button" class="ix" data-pick="${x.index}" aria-pressed="${on}" aria-label="${WHERE(x)}: ${esc(x.product||'medicine name not read')}">${NUMBER(x)}</button></td><td class="med">${esc(x.product||'name not read')}</td><td class="c p" data-r="${r.fake?'Placehold.':'Patram'}">${x.fixed||x.added?`${a?`<s>${esc(a)}</s> `:''}<b>${esc(x.batch||'')}</b>`:marked(a,b)||none(x,'Patram')}</td><td class="c o" data-r="Plain OCR">${marked(b,a)||none(x,'plain OCR')}</td><td class="ex">${ex.length>1?ex.map(esc).join(' <span class="note">or</span> '):esc(x.expiry||'?')}</td><td class="res">${cannot?'<span class="tag">not checked</span>':tagOf(x.status)}${open?'<small class="openword">open</small>':x.decided||x.fixed?'<small>answered</small>':''}</td></tr>${tell(x).length?`<tr class="sub${open?' open':''}"><td></td><td colspan="5">${tell(x).map(n=>esc(cap(n))).join('. ')}.</td></tr>`:''}`}).join('')}</tbody></table>`}
+function openWords(r){const a=r.to_look_at.length,p=[];if(a)p.push(`${a} line${a>1?'s':''} to check against the pack`);if(r.to_count)p.push('the printed lines to count');if(r.missing)p.push(`${r.missing} printed line${r.missing>1?'s':''} to type in`);return p}
+const bandClass=r=>r.finished&&!r.confirmed?'no_match':r.status;
+function simpleInner(r){const cannot=r.status==='cannot_check',flagged=r.lines.some(x=>x.status!=='no_match'),left=openWords(r),had=flagged||r.count_page||r.ruled_out,ic=icon(TAGICON[bandClass(r)]||'info');
+return`${r.finished&&had&&!r.confirmed?`<b class="big" role="heading" aria-level="2">${icon('circle-check')}ALL QUESTIONS ANSWERED</b><span class="rest">${r.ruled_out?`On ${r.ruled_out} flagged line${r.ruled_out>1?'s':''} you typed a number that is not the listed one.`:'Nothing is open on this page.'}</span>`:large(r.headline).replace('role="heading" aria-level="2">',m=>m+ic)}
+${left.length&&!cannot?`<span class="still"><strong>NOT COMPLETE. Still open: ${and(left)}.${r.cannot_verify?` ${r.cannot_verify} of them you could not check.`:''}</strong></span>`:r.confirmed&&r.finished?'<span class="still">All questions on this page are answered.</span>':''}<small>${cannot?(r.lines.length?'The lines were read, but nothing was checked. The app keeps them until there is a list.':'Nothing was checked. The app keeps a note of that.'):'"No match" does not clear a medicine.'}</small>${hi(cannot?HINDI.cannot_check:r.finished&&!r.confirmed?(had?'इस पन्ने के सभी सवालों के जवाब दर्ज हैं।':HINDI.no_match):(flagged?HINDI[r.status]+' ':'')+(r.to_count?'बिल पर छपी लाइनें गिनें।':''))}`}
+function fine(r){if(r.status==='cannot_check')return'';return`<p>${r.readers?`${r.fake?'The placeholder reader':'Patram'} gave ${r.readers.Patram} row${r.readers.Patram===1?'':'s'}, plain OCR ${r.readers['plain OCR']}. Every row of either is shown.${r.finished&&!r.counted?' A row that both left out would not show.':''}`:sure(r)}</p><p>"No match" does not clear a medicine: it means only that its number is not near a batch on the lists held. ${r.system==='simple'?'Patram and plain OCR can make the same mistake: that both agree is no proof. ':''}Lists held: ${esc(r.coverage)}, ${r.list_size.toLocaleString('en-IN')} batches. ${r.fake?FAKE+'.':r.replayed?'Recorded reply of Patram.':r.seconds?`Read in ${r.seconds} s.`:''}</p>`}
+function pageCard(r){const cannot=r.status==='cannot_check';return`${cannot?`<h2>${esc(r.lines.length?'The lines were read, but not checked':'No line could be read')}</h2><p>${esc(large(r.headline).replace(/<[^>]+>/g,' '))}</p><button type="button" class="line-btn" data-go="number">${icon('search-check')}Check a typed number</button>`:r.system==='simple'?countCard(r):`<h2>Is every line on the screen?</h2><p>${sure(r)}</p>`}
+${r.warnings.length?`<div class="block"><span class="cap">Please note</span>${r.warnings.map(w=>`<div class="msg check"><p>${esc(w)}${hi(noteHindi(w))}</p></div>`).join('')}</div>`:''}
+${r.other_rows&&r.other_rows.length?`<div class="block"><span class="cap">Rows beside the lines</span><p><b>Plain OCR also saw ${r.other_rows.length} row${r.other_rows.length>1?'s':''} that the app did not take for medicine lines.</b></p><p class="note">Is one of them a medicine? Count the printed lines above, then type it.</p><ul class="steps">${r.other_rows.map(o=>`<li>${[o.product,o.batch,o.expiry,o.amount].filter(Boolean).map(esc).join(', ')||'a row without words'}</li>`).join('')}</ul></div>`:''}
+<div class="block"><span class="cap">What gave this answer</span>${fine(r)}${r.versions?`<div class="kv"><span>System</span><div>${esc(r.versions.system)}</div><span>Questions added</span><div>${esc(r.versions.guard)}</div><span>List</span><div>${esc(r.versions.list)}</div></div>${r.key?`<div class="row" style="margin-top:10px"><a class="btn quiet" href="/evidence/${esc(r.key)}" target="_blank" rel="noopener">${icon('file-text')}Evidence record of this bill</a></div>`:''}`:'<p class="note">System: the strict first app (V1).</p>'}</div>`}
+function takeIn(r){const old=PAGES[r.key]||{},pics=Object.fromEntries((old.lines||[]).map(x=>[x.index,x.picture]));r.fake=r.simulated??old.fake;for(const k of['sheet','paper','replayed','seconds','label'])r[k]??=old[k];
+if(old.warnings)r.warnings=[...new Set([...old.warnings,...r.warnings])];r.lines.forEach(x=>{x.fake=r.fake;x.key=r.key;x.bare=!r.paper;x.picture??=pics[x.index]});return PAGES[r.key]=r}
+
+// ---- a line of the strict first app (V1): its own questions and answers
+function strictCard(x,r){const c=x.candidates[0];return`<div class="ev"><div class="head"><span class="cap">${esc(WHERE(x))}</span>${tagOf(x.status)}</div><h2>${esc(x.product||'Medicine name not read')}</h2><div class="meta">Quantity on the bill: ${esc(x.qty||'not read')} &nbsp;·&nbsp; Expiry ${esc(x.expiry||'not read')}</div>${sourceBox(x,r)}${compareBox(x)}${x.once?`<p class="note"><strong>A plain search finds nothing.</strong> The look at the whole page gave ${esc(plain(x.once))}, and that number is not on the list.${hi('साधारण खोज में कुछ नहीं मिलता। पढ़ा गया नंबर सूची में नहीं है।')}</p>`:''}</div>
+<div class="do">${reasonBox(x,r)}${x.status==='no_match'||r.status==='cannot_check'?'':c?act(x):`<form class="pack-form pack" data-key="${esc(x.key)}" data-line="${x.index}"><label style="grid-column:1/-1">Batch number on the pack${hi('पैक पर छपा बैच नंबर')}<input type="text" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="solid">Check</button></form><div class="packout" aria-live="polite"></div>${act(x)}`}${nextRow(x,r)}${listBox(x,r)}${raw(strings(x))}</div>`}
+
+// An answer in the strict app changes the counters and the table at once, and leaves the answer itself where it stands
+function strictSaid(at,d){const r=PAGES[at.dataset.key],rt=at.closest('.studio');if(!r||!rt)return;const x=r.lines.find(z=>z.index===+at.dataset.line);x.decided=d.decision?d:null;const g=rt.querySelector('.grid .simple');if(g)g.outerHTML=simpleTable(r);const n=queue(r).filter(i=>i!=='page').length;rt.querySelector('.tabs [data-do=only] .tag').textContent=n;rt.querySelector('.tabs [data-do=only]').disabled=!n;bar(r)}
+
+// ---- the studio: one bill in three views that point to the same line
+const tool=(d,ic,title,label='',more='')=>`<button type="button" data-do="${d}" title="${title}" aria-label="${title}" ${more}>${icon(ic)}${label?`<span class="lbl">${label}</span>`:''}</button>`;
+function studio(r){const pic=!!r.paper;return`<div class="onepage studio" data-key="${esc(r.key)}"><div class="band" data-part="strip" tabindex="-1"></div>
+<div class="tools" role="toolbar" aria-label="The picture"><b>Source bill</b>${pic?`${tool('pick','mouse-pointer-2','Select lines','','aria-pressed="true"')}${tool('hand','hand','Drag the picture','','aria-pressed="false"')}<span class="sep"></span>${tool('minus','minus','Smaller')}<span class="mono pct" aria-live="off"></span>${tool('plus','plus','Larger')}${tool('fit','scan','Fit the whole bill','<span class="wide">Fit</span>')}${tool('wide','move-horizontal','Fit the width')}${tool('turn','rotate-cw','Turn the picture')}<span class="grow"></span>${tool('lens','zoom-in','Magnifier (L)','Lens','aria-pressed="false"')}${tool('fields','layers','Mark every batch number that was located','<span class="wide">Batch fields</span>','aria-pressed="true"')}`:'<span class="grow"></span>'}<span class="sep"></span>${tool('focus','maximize','Only the bill (F)')}</div>
+<div class="stage">${pic?`<div class="ruler o"></div><div class="ruler x"><canvas></canvas></div><div class="ruler y"><canvas></canvas></div><div class="view" tabindex="0" role="group" aria-label="The bill. The arrow keys move it, plus and minus change its size"><div class="world"><div class="turn"><div class="paper" style="--px:1px"><img alt="The bill as the readers got it" draggable="false" src="${r.paper.src}"><div class="marks"></div></div></div></div></div><div id="lens" hidden></div><div class="pill" hidden></div>`:`<div class="nopic"><div><h2>${icon('image-off')} The picture is not kept</h2><p class="note">The app stores the reading of a bill as text, not its picture. The lines, both readings and every answer are here. To see the print, look at the paper, or photograph the bill again.</p><button type="button" class="line-btn" data-go="read">${icon('camera')}Read a bill</button></div></div>`}</div>
+<div class="split" role="separator" aria-orientation="horizontal" aria-label="Height of the table" tabindex="0"></div>
+<div class="dock"><div class="tabs" role="tablist" aria-label="Lines"></div><div class="grid" tabindex="-1"></div></div>
+<aside aria-label="Inspector"><div class="bar"></div><div class="content"></div></aside></div>`}
+function marks(r){if(!r.paper)return'';const{w,h}=r.paper,sel=SEL[r.key],cannot=r.status==='cannot_check';return r.lines.filter(x=>trusted(x,r)).map(x=>{const[a,b]=x.band;return`<button type="button" tabindex="-1" class="mk ${cannot?'':x.status} ${x.index===sel?'sel':''}" data-pick="${x.index}" aria-label="${WHERE(x)}: ${esc(x.product||'')}" style="top:${100*a/h}%;height:${100*(b-a)/h}%"><i class="no">${x.index===sel?esc(String(x.no??x.sno??'').replace(/^row /,'r').slice(0,4)):esc(String(x.place?x.place.printed||'':x.sno||'').replace(/\.$/,'').slice(0,4))}</i>${x.span?`<i class="cell" style="left:${100*x.span[0]/w}%;width:${100*(x.span[1]-x.span[0])/w}%"></i>`:''}</button>`}).join('')}
+function paint(root,r,o={}){if(root.classList.contains('hit')){const k=root.dataset.key+':'+root.dataset.line,x=r.lines.find(z=>z.index===+root.dataset.line);if(x&&HITS[k]){HITS[k]={...HITS[k],...x,bill:HITS[k].bill,new:HITS[k].new};root.innerHTML=hitIn(HITS[k])}return}
+first(r);const x=lineOf(r),part=s=>root.querySelector(s),simple=r.system==='simple',q=queue(r),open=q.filter(i=>i!=='page').length;
+const strip=part('[data-part=strip]');strip.className='band '+bandClass(r);strip.innerHTML=simple?simpleInner(r):`${large(r.headline).replace('role="heading" aria-level="2">',m=>m+icon(TAGICON[r.status]||'info'))}<small>${sure(r)}</small>${hi(HINDI[r.status])}`;
+if(r.paper)part('.marks').innerHTML=marks(r);
+const only=root.classList.contains('only')&&open;root.classList.toggle('only',!!only);
+part('.tabs').innerHTML=`<button type="button" role="tab" data-do="all" aria-selected="${!only}">${icon('table-2')}All lines <span class="tag">${r.lines.length}</span></button><button type="button" role="tab" data-do="only" aria-selected="${!!only}" ${open?'':'disabled'}>${icon('flag')}Open <span class="tag ${open?'check':''}">${open}</span></button><span class="grow"></span><small class="desk">${icon('list-ordered')} In the order of the bill</small><button type="button" class="dockshut" data-do="dock" title="Fold or open the table" aria-label="Fold or open the table">${icon(document.body.classList.contains('shut')?'chevron-up':'chevron-down')}</button>`;
+const grid=part('.grid'),was=grid.scrollTop;grid.innerHTML=r.lines.length?simpleTable(r)+`<div class="dockfoot">${fine(r)}</div>`:`<div class="dockfoot"><p>No line was read.</p></div>`;grid.scrollTop=was;
+inspector(root,r,x);bar(r);if(!o.keep)place(root,o.move!==false);foot(r)}
+function inspector(root,r,x){const box=root.querySelector('.content'),show=x?SHOWS[r.key]:'page',at=document.activeElement,form=at&&box.contains(at)&&at.form,mem=form&&{k:formKey(root,form),n:at.name,a:at.selectionStart};
+const i=r.lines.indexOf(x),need=r.to_count||r.missing;root.querySelector('.bar').innerHTML=`<span role="tablist" aria-label="Inspector" class="row" style="gap:2px;flex-wrap:nowrap"><button type="button" role="tab" data-do="line" aria-selected="${show==='line'}" ${x?'':'disabled'}>Line</button><button type="button" role="tab" data-do="page" aria-selected="${show==='page'}">Whole bill${need?' <span class="tag check">!</span>':''}</button></span><span class="grow"></span>${x&&show==='line'?`<button type="button" data-do="prev" title="Line above" aria-label="Line above">${icon('chevron-left')}</button><span class="pos" title="Place in the table, not a number on the bill">${i+1} of ${r.lines.length}</span><button type="button" data-do="after" title="Line below" aria-label="Line below">${icon('chevron-right')}</button>`:''}`;
+box.classList.toggle('one',show!=='line');box.innerHTML=show==='line'?(r.system==='simple'?simpleCard(x):strictCard(x,r)):pageCard(r);
+box.querySelectorAll('form').forEach(f=>{const d=DRAFT[formKey(root,f)];if(d){f.hidden=false;for(const n in d)if(f.elements[n])f.elements[n].value=d[n]}});
+if(mem){const f=[...box.querySelectorAll('form')].find(z=>formKey(root,z)===mem.k),e=f&&f.elements[mem.n];if(e){e.focus({preventScroll:true});try{e.setSelectionRange(mem.a,mem.a)}catch{}}}
+if(r.system!=='simple'){acts(box);const f=box.querySelector('form.pack');if(f){f.onsubmit=e=>{e.preventDefault();e.stopPropagation();lookup(f.querySelector('input').value,'',f.nextElementSibling,{key:f.dataset.key,line:+f.dataset.line})};f.oninput=()=>drop(f.nextElementSibling)}}
+snip(root,r,x)}
+const formKey=(root,f)=>`${root.dataset.key}|${f.classList.contains('fix')?'fix'+f.dataset.line:f.classList.contains('count')?'count':f.classList.contains('add')?'add':'pack'}`;
+function bar(r){const s=r.error?0:r.lines.filter(x=>x.status==='stop').length,q=queue(r),c=q.filter(i=>i!=='page'&&r.lines.find(x=>x.index===i).status!=='stop').length,n=q.includes('page');
+$('doctags').innerHTML=r.status==='cannot_check'?`<span class="tag cannot_check">${icon('circle-alert')}not checked</span>`:`${s?`<span class="tag stop">${icon('octagon-alert')}${s} stop</span>`:''}${c?`<span class="tag check">${icon('triangle-alert')}${c} to check</span>`:''}${n?`<span class="tag check">${icon('list-ordered')}<span>count<span class="wide"> the lines</span></span></span>`:''}${!r.error&&!q.length?`<span class="tag">nothing open</span>`:''}`;
+$('queue').disabled=$('next').disabled=!q.length;$('docname').textContent=r.label||'';const t=$('doctag');t.hidden=HERE!=='work'||!(r.replayed||r.fake||!r.paper);t.textContent=r.fake?'Placeholder replies':r.replayed?'Recorded reply':'Stored reading'}
+function foot(r){ahead();$('foot-state').textContent=!r?'':r.error?'Not read':r.system!=='simple'?'Strict first app (V1)':r.status==='cannot_check'?'Not checked':r.finished?(r.lines.some(x=>x.status!=='no_match')||r.count_page||r.ruled_out?'Every question answered':'No open question'):'Not complete'}
+
+// On a phone the question can lie below the picture. This leads to it, and goes when it is in sight
+let seen;function ahead(){seen?.disconnect();const b=$('toask'),a=document.querySelector('#out .content .ans form:not([hidden]),#out .content .ans [data-say]')?.closest('.ans'),r=page();b.hidden=true;if(!a||desk()||!r||!queue(r).length)return;b.querySelector('span').textContent=SHOWS[r.key]==='page'?'Count the lines':`To the question for ${NUMBER(lineOf(r)).startsWith('row')?NUMBER(lineOf(r)):'line '+NUMBER(lineOf(r))}`;seen=new IntersectionObserver(e=>{b.hidden=e[0].isIntersecting||HERE!=='work'||e[0].boundingClientRect.top<0},{rootMargin:'0px 0px -110px 0px'});seen.observe(a)}
+
+// ---- the picture: size, turn, marks, rulers
+let HAND=false;const LENS={on:false,at:null,key:null},IMG=()=>document.querySelector('#out .paper>img');
+const page=()=>shownNow&&shownNow.pages[NOW],root=()=>document.querySelector('#out .studio'),view=()=>document.querySelector('#out .view');
+const V=r=>VIEW[r.key]??={z:0,rot:0,how:''};
+function room(r){const v=view(),o=V(r),side=o.rot%180!==0,W=side?r.paper.h:r.paper.w,H=side?r.paper.w:r.paper.h;return{W,H,all:Math.min((v.clientWidth-(phone()?34:84))/W,(v.clientHeight-(phone()?14:34))/H),wide:(v.clientWidth-(phone()?34:84))/W}}
+function place(rt,move=true){const r=PAGES[rt.dataset.key];if(!r||!r.paper||!rt.isConnected||!view()||!view().clientWidth)return;const v=view(),o=V(r),f=room(r);
+if(!o.how){const h=r.lines.filter(x=>x.band).map(x=>x.band[1]-x.band[0]).sort((a,b)=>a-b),mid=h[h.length>>1]||0;o.how=(mid?mid*f.all<15:f.all<.3)&&f.wide>f.all*1.15?'wide':'all'}
+if(o.how==='all')o.z=f.all;if(o.how==='wide')o.z=f.wide;o.z=Math.min(4,Math.max(.05,o.z));rt.querySelector('.paper').classList.toggle('tiny',(r.lines.find(x=>x.band)?.band||[0,99]).reduce((a,b)=>b-a)*o.z<13);
+const w=r.paper.w*o.z,h=r.paper.h*o.z,side=o.rot%180!==0,W=side?h:w,H=side?w:h,pad=phone()?[28,8]:[46,17],ww=Math.max(v.clientWidth,W+2*pad[0]),wh=Math.max(v.clientHeight,H+2*pad[1]),wo=rt.querySelector('.world'),t=rt.querySelector('.turn'),p=rt.querySelector('.paper');
+wo.style.cssText=`width:${ww}px;height:${wh}px`;t.style.cssText=`left:${(ww-W)/2}px;top:${(wh-H)/2}px;width:${W}px;height:${H}px`;p.style.width=w+'px';p.style.height=h+'px';p.style.transform={0:'none',90:`translateX(${h}px) rotate(90deg)`,180:`translate(${w}px,${h}px) rotate(180deg)`,270:`translateY(${w}px) rotate(270deg)`}[o.rot];
+rt.querySelector('.pct').textContent=Math.round(100*o.z)+'%';if(move)centre(rt);else rulers();lens()}
+function centre(rt){const m=rt.querySelector('.mk.sel .cell')||rt.querySelector('.mk.sel'),v=view();if(!m||!v)return rulers();const a=m.getBoundingClientRect(),b=v.getBoundingClientRect(),row=rt.querySelector('.mk.sel').getBoundingClientRect();
+if(row.top<b.top+24||row.bottom>b.bottom-24)v.scrollTop+=(row.top+row.bottom)/2-(b.top+b.bottom)/2;if(a.left<b.left+10||a.right>b.right-10)v.scrollLeft+=(a.left+a.right)/2-(b.left+b.right)/2;rulers()}
+function zoom(k,cx,cy){const r=page(),rt=root();if(!r||!r.paper)return;const v=view(),o=V(r),b=v.getBoundingClientRect(),p=rt.querySelector('.turn').getBoundingClientRect();cx??=b.left+b.width/2;cy??=b.top+b.height/2;const fx=(cx-p.left)/p.width,fy=(cy-p.top)/p.height;
+o.how='own';o.z*=k;place(rt,false);const n=rt.querySelector('.turn').getBoundingClientRect();v.scrollLeft+=n.left+fx*n.width-cx;v.scrollTop+=n.top+fy*n.height-cy;rulers()}
+function enlarge(){const r=page(),x=lineOf(r),o=V(r);if(!trusted(x,r))return;const want=Math.min(3.5,(phone()?34:46)/(x.band[1]-x.band[0]));o.how='own';o.z=Math.max(want,o.z>want*.98?o.z*1.4:want);place(root());const m=root().querySelector('.mk.sel .cell')||root().querySelector('.mk.sel'),a=m.getBoundingClientRect(),b=view().getBoundingClientRect();view().scrollLeft+=(a.left+a.right)/2-(b.left+b.right)/2;view().scrollTop+=(a.top+a.bottom)/2-(b.top+b.bottom)/2;rulers()}
+function rulers(){const rt=root(),r=page();if(!rt||!r||!r.paper)return;const v=view().getBoundingClientRect(),p=rt.querySelector('.turn').getBoundingClientRect(),z=V(r).z,s=rt.querySelector('.mk.sel'),c=s&&(s.querySelector('.cell')||s).getBoundingClientRect(),sr=s&&s.getBoundingClientRect(),dpr=devicePixelRatio||1;
+const step=[10,20,50,100,200,500,1000].find(k=>k*z>=52)||2000;for(const axis of['x','y']){const el=rt.querySelector(`.ruler.${axis} canvas`),X=axis==='x',L=X?v.width:v.height,o=X?p.left-v.left:p.top-v.top,len=X?p.width:p.height;if(!el)return;el.width=Math.round((X?L:18)*dpr);el.height=Math.round((X?18:L)*dpr);const g=el.getContext('2d');g.scale(dpr,dpr);
+if(c){const a=X?c.left-v.left:sr.top-v.top,b=X?c.width:sr.height;g.fillStyle='#cdd9ff';X?g.fillRect(a,0,b,18):g.fillRect(0,a,18,b)}
+g.fillStyle='#e4eaf4';X?(g.fillRect(0,0,Math.max(0,o),18),g.fillRect(o+len,0,L,18)):(g.fillRect(0,0,18,Math.max(0,o)),g.fillRect(0,o+len,18,L));
+g.strokeStyle='#7d8fac';g.fillStyle='#3f4e69';g.lineWidth=1;g.font='500 9.5px Inter,sans-serif';for(let k=0,n=len/z;k<=n+.5;k+=step/5){const q=Math.round(o+k*z)+.5,big=Math.abs(k/step-Math.round(k/step))<1e-6;if(q<-40||q>L+40)continue;g.beginPath();X?(g.moveTo(q,big?7:13),g.lineTo(q,18)):(g.moveTo(big?7:13,q),g.lineTo(18,q));g.stroke();if(big&&k>0){if(X)g.fillText(Math.round(k),q+3,9);else{g.save();g.translate(9,q+3);g.rotate(Math.PI/2);g.fillText(Math.round(k),0,0);g.restore()}}}}
+if(LENS.on)hang()}
+
+// ---- the magnifier: always points of the picture itself, never text that was read
+// Around a batch number there is more room on the right than on the left: print runs over the end of its column
+function region(r,x,how){const P=r.paper;if(how==='lens'&&LENS.at){const w=P.w*.24,h=w*.3;return clampR({x:LENS.at.x-w/2,y:LENS.at.y-h/2,w,h},P)}
+if(!x||!x.band)return null;const h=x.band[1]-x.band[0],p=h*.25;if(how==='row'||!x.span)return clampR({x:0,y:x.band[0]-p,w:P.w,h:h+2*p},P);const H=h+2*p,w=Math.max(x.span[1]-x.span[0]+h*2.9,H*4.1);return clampR({x:x.span[0]-h*.7,y:x.band[0]-p,w,h:H},P)}
+const clampR=(q,P)=>({...q,x:Math.max(0,Math.min(q.x,P.w-q.w)),y:Math.max(0,Math.min(q.y,P.h-q.h))});
+function crop(cv,r,q,cssW){const img=IMG();if(!img||!q)return;if(!img.complete||!img.naturalWidth){img.addEventListener('load',()=>crop(cv,r,q,cssW),{once:true});return}
+const rot=V(r).rot,side=rot%180!==0,k=img.naturalWidth/r.paper.w,W=cssW||cv.parentElement.clientWidth||300,s=W/(side?q.h:q.w),H=(side?q.w:q.h)*s,d=devicePixelRatio||1;cv.width=Math.round(W*d);cv.height=Math.round(H*d);cv.style.width=W+'px';cv.style.height=H+'px';const g=cv.getContext('2d');g.imageSmoothingQuality='high';g.scale(d,d);g.fillStyle='#fff';g.fillRect(0,0,W,H);g.translate(W/2,H/2);g.rotate(rot*Math.PI/180);g.drawImage(img,q.x*k,q.y*k,q.w*k,q.h*k,-q.w*s/2,-q.h*s/2,q.w*s,q.h*s)}
+function snip(rt,r,x){const cv=rt.querySelector('canvas[data-snip]');if(!cv||!r.paper)return;const how=cv.dataset.snip,q=region(r,x,how);if(!q)return;const box=cv.parentElement;if(how==='row'){box.style.overflow='auto';crop(cv,r,q,V(r).rot%180?undefined:Math.max(box.clientWidth,q.w*(44/q.h)));if(x.span)box.scrollLeft=(x.span[0]+x.span[1])/2/r.paper.w*cv.clientWidth-box.clientWidth/2}else crop(cv,r,q)}
+function lens(){const rt=root(),r=page();if(!rt||!r||!r.paper)return;const x=lineOf(r),box=$('lens'),known=x&&trusted(x,r);if(LENS.key&&LENS.key!==r.key)Object.assign(LENS,{at:null,key:null});
+rt.querySelector('[data-do=lens]').setAttribute('aria-pressed',LENS.on);rt.querySelector('[data-do=lens]').classList.toggle('on-now',LENS.on);
+let ret=rt.querySelector('.reticle');const how=LENS.at?'lens':'cell',q=LENS.on?region(r,x,how):null,pill=rt.querySelector('.pill');
+pill.hidden=!(x&&!known&&!x.added&&!LENS.at&&SHOWS[r.key]==='line');pill.innerHTML=pill.hidden?'':`${icon('circle-dashed')}<span><b>${esc((x.place?x.place.text:'This line').split(';')[0])}:</b> place not known, so nothing is marked</span>`;
+if(!q){ret?.remove();box.hidden=true;return}
+if(!ret){ret=document.createElement('button');ret.type='button';ret.className='reticle';ret.setAttribute('aria-label','The magnifier. Drag it, or move it with the arrow keys');rt.querySelector('.paper').append(ret)}
+ret.style.cssText=`left:${100*q.x/r.paper.w}%;top:${100*q.y/r.paper.h}%;width:${100*q.w/r.paper.w}%;height:${100*q.h/r.paper.h}%`;
+if(!box.firstChild||box.dataset.how!==how+(x&&x.index)){box.dataset.how=how+(x&&x.index);box.innerHTML=`<div class="top"><span class="cap grow">${LENS.at?'Place chosen by you':`${esc((x.place?x.place.text:WHERE(x)).split(';')[0])} &nbsp;/&nbsp; batch number`}</span>${LENS.at&&known?'<button type="button" data-do="back" title="Back to the line">Back</button>':''}<button type="button" data-do="lens" aria-label="Close the magnifier">${icon('x')}</button></div><canvas></canvas><p>${LENS.at?'From the picture. No reader gave this place.':'From the picture, enlarged. Not what was read.'}</p>`}
+box.hidden=false;crop(box.querySelector('canvas'),r,q,box.clientWidth-26);hang()}
+function hang(){const box=$('lens'),ret=root()?.querySelector('.reticle');if(!box||box.hidden||!ret)return;const s=box.parentElement.getBoundingClientRect(),a=ret.getBoundingClientRect(),h=box.offsetHeight,w=box.offsetWidth,below=a.bottom-s.top+12,top=below+h<s.height-6?below:a.top-s.top-h-12;box.style.top=Math.max(22,Math.min(s.height-h-6,top))+'px';box.style.left=Math.max(22,Math.min(s.width-w-8,(a.left+a.right)/2-s.left-w/2))+'px'}
+function toPaper(e){const r=page(),p=root().querySelector('.turn').getBoundingClientRect(),o=V(r),u=(e.clientX-p.left)/o.z,v=(e.clientY-p.top)/o.z,{w,h}=r.paper;return{0:{x:u,y:v},90:{x:v,y:h-u},180:{x:w-u,y:h-v},270:{x:w-v,y:u}}[o.rot]}
+function aim(at){const r=page(),had=!!LENS.at;LENS.on=true;LENS.key=r.key;LENS.at={x:Math.max(0,Math.min(r.paper.w,at.x)),y:Math.max(0,Math.min(r.paper.h,at.y))};lens();if(!had)inspector(root(),r,lineOf(r));else snip(root(),r,lineOf(r))}
+function hold(rt){const v=rt.querySelector('.view');if(!v)return;let g=null,two=null;const ends=()=>{g=null;two=null;v.classList.remove('held')};
+v.addEventListener('pointerdown',e=>{if(e.target.closest('.reticle')){g={lens:1};v.setPointerCapture(e.pointerId);e.preventDefault()}else if(HAND||e.button===1){g={x:e.clientX,y:e.clientY,l:v.scrollLeft,t:v.scrollTop};v.setPointerCapture(e.pointerId);v.classList.add('held');e.preventDefault()}});
+v.addEventListener('pointermove',e=>{if(!g)return;if(g.lens)aim(toPaper(e));else{v.scrollLeft=g.l+g.x-e.clientX;v.scrollTop=g.t+g.y-e.clientY}});v.addEventListener('pointerup',ends);v.addEventListener('pointercancel',ends);
+v.addEventListener('scroll',rulers,{passive:true});v.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoom(Math.exp(-e.deltaY/300),e.clientX,e.clientY)},{passive:false});
+const far=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);v.addEventListener('touchstart',e=>{if(e.touches.length===2)two=far(e.touches)},{passive:true});v.addEventListener('touchmove',e=>{if(two&&e.touches.length===2){e.preventDefault();const d=far(e.touches);zoom(d/two,(e.touches[0].clientX+e.touches[1].clientX)/2,(e.touches[0].clientY+e.touches[1].clientY)/2);two=d}},{passive:false});
+rt.querySelector('.paper').addEventListener('click',e=>{if(LENS.on&&LENS.at&&!e.target.closest('.mk,.reticle'))aim(toPaper(e))});
+v.addEventListener('keydown',e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(e.target.closest('.reticle')&&d){e.preventDefault();e.stopPropagation();const r=page(),q=region(r,lineOf(r),LENS.at?'lens':'cell'),s=r.paper.w*(e.shiftKey?.03:.008);aim({x:q.x+q.w/2+d[0]*s,y:q.y+q.h/2+d[1]*s})}else if(d)e.stopPropagation()});
+const sp=rt.querySelector('.split');sp.addEventListener('pointerdown',e=>{sp.setPointerCapture(e.pointerId);const box=rt.getBoundingClientRect();sp.onpointermove=m=>dock(box.bottom-m.clientY);sp.onpointerup=sp.onpointercancel=()=>{sp.onpointermove=null}});sp.addEventListener('keydown',e=>{const d={ArrowUp:24,ArrowDown:-24}[e.key];if(d){e.preventDefault();e.stopPropagation();dock(rt.querySelector('.dock').offsetHeight+d)}});sp.addEventListener('dblclick',()=>dock(null))}
+function dock(px){const b=document.body;b.classList.remove('shut');if(px===null)document.documentElement.style.removeProperty('--dock');else{const most=root().clientHeight-250;if(px<96)b.classList.add('shut');document.documentElement.style.setProperty('--dock',Math.round(Math.max(120,Math.min(most,px)))+'px')}try{px===null?localStorage.removeItem('dock'):localStorage.setItem('dock',document.documentElement.style.getPropertyValue('--dock'))}catch{}place(root(),false)}
+
+// ---- one line, wherever it was picked. Picking writes nothing
+function pick(i,o={}){const r=page(),rt=root();if(!r||!rt||r.error)return;if(i==='page'){SHOWS[r.key]='page'}else{if(!r.lines.some(x=>x.index===+i))return;SEL[r.key]=+i;SHOWS[r.key]='line';LENS.at=null;const x=lineOf(r);if(rt.classList.contains('only')&&!isOpen(x,r))rt.classList.remove('only')}
+paint(rt,r);rt.querySelector('.content').scrollTop=0;const tr=rt.querySelector('tr.sel');if(tr&&desk()){const g=rt.querySelector('.grid'),a=tr.getBoundingClientRect(),b=g.getBoundingClientRect();if(a.top<b.top+30)g.scrollTop-=b.top+34-a.top;else if(a.bottom>b.bottom)g.scrollTop+=a.bottom-b.bottom+6}
+if(!desk()&&o.show!==false){const a=rt.querySelector(phone()||i==='page'?'aside':'.stage');scrollTo({top:a.getBoundingClientRect().top+scrollY-(phone()?(i==='page'?60:rt.querySelector('.stage').offsetHeight+112):60),behavior:still()?'auto':'smooth'})}
+if(o.focus)(i==='page'?rt.querySelector('.countbox .ans')||rt.querySelector('.content'):rt.querySelector('tr.sel .ix'))?.focus({preventScroll:true});address()}
+function next(){const r=page();if(!r)return;const q=queue(r);if(!q.length)return;const now=SHOWS[r.key]==='page'?'page':SEL[r.key],i=q.indexOf(now);pick(q[(i+1)%q.length],{focus:true})}
+function step(d){const r=page();if(!r||!r.lines||!r.lines.length)return;const only=root().classList.contains('only'),L=r.lines.filter(x=>!only||isOpen(x,r)),i=L.indexOf(lineOf(r));pick(L[(i+d+L.length)%L.length].index,{focus:document.activeElement?.closest?.('.grid')!=null,show:false})}
+
+const PAGES={};let shownNow=null,NOW=0;
+const stale=()=>{const q=$('reout').querySelector('p[tabindex]');if(q)q.innerHTML='<b>You have answered since this check.</b> Press "Check stored bills again" for a new count.'};
+async function redraw(){for(const z of document.querySelectorAll('.onepage:not(.hit)'))try{const r=takeIn((await ask('/api/look',JSON.stringify({key:z.dataset.key}))).page);if(shownNow)shownNow.pages=shownNow.pages.map(p=>p.key===r.key?r:p);paint(z,r,{move:false});$('summary').innerHTML=summary(shownNow)}catch(e){z.querySelector('[data-part=strip]')?.insertAdjacentHTML('afterbegin','<span class="failed"><b>This answer may be out of date.</b> Read the bill again.</span>')}}
+async function answer(root,url,body,back,form){if(root.dataset.busy)return;root.dataset.busy=1;const key=root.dataset.key,fk=form&&formKey(root,form);
+try{const r=takeIn((await ask(url,JSON.stringify({key,...body}))).page);if(fk)delete DRAFT[fk];if(shownNow)shownNow.pages=shownNow.pages.map(p=>p.key===key?r:p);document.querySelectorAll('.onepage').forEach(z=>{if(z!==root&&z.dataset.key===key)paint(z,r,{move:false})});stale();paint(root,r,{move:false});if(shownNow)$('summary').innerHTML=summary(shownNow);const at=back(root)||root.querySelector('.band')||root;at.focus({preventScroll:true});if(!desk())at.scrollIntoView({block:'center'});status()}
+catch(e){root.querySelector('.failed.now')?.remove();const where=back(root)||root.querySelector('.content')||root;where.insertAdjacentHTML('beforeend',`<p class="failed now" role="alert"><b>This was not noted.</b> ${esc(e.message)}${hi('यह दर्ज नहीं हुआ।')}</p>`);root.querySelector('.failed.now').scrollIntoView({block:'nearest'})}delete root.dataset.busy}
+function wire(root){const card=z=>z.querySelector('.do .ans')||z.querySelector('.ans'),count=z=>z.querySelector('.countbox .ans');
+root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){const t=e.target.closest('tr[data-pick]');if(t&&!String(getSelection()))pick(t.dataset.pick);return}const d=b.dataset;
+if(d.say)answer(root,'/api/decide',{line:+d.line,decision:d.say},card);
+else if(d.open){const f=[...root.querySelectorAll('form.fix')].find(z=>z.dataset.line===d.open);f.hidden=!f.hidden;b.setAttribute('aria-expanded',!f.hidden);if(!f.hidden)f.batch.focus()}
+else if(d.unfix)answer(root,'/api/correct',{line:+d.unfix},card);else if(d.remove)answer(root,'/api/add',{remove:+d.remove},count);else if(d.uncount)answer(root,'/api/count',{printed:null},count);
+else if(d.pick)pick(d.pick,{focus:!!b.closest('.grid')});else if(d.crop){CROP=d.crop;inspector(root,PAGES[root.dataset.key],lineOf(PAGES[root.dataset.key]));root.querySelector(`[data-crop=${CROP}]`).focus()}});
+root.addEventListener('input',e=>{const f=e.target.form;if(f&&f.matches('.fix,.count,.add'))DRAFT[formKey(root,f)]=Object.fromEntries([...f.elements].filter(z=>z.name).map(z=>[z.name,z.value]))});
+root.addEventListener('submit',e=>{const f=e.target;if(!f.matches('.fix,.count,.add'))return;e.preventDefault();const v=n=>f.elements[n]?.value.trim()||'';
+if(f.matches('.fix'))answer(root,'/api/correct',{line:+f.dataset.line,batch:v('batch'),expiry:v('expiry')},card,f);
+else if(f.matches('.count'))answer(root,'/api/count',{printed:+v('printed')},count,f);else answer(root,'/api/add',{batch:v('batch'),expiry:v('expiry'),product:v('product')},count,f)})}
+const silent=(head,why,hindi=HINDI.nothing)=>`<div class="band silent" tabindex="-1" role="alert"><b>${esc(head)}</b>${hi(hindi)}<small>${esc(why)}</small></div>`;
+function summary(d){if(!d||!d.pages)return'';const P=d.pages,many=P.length>1||d.of>P.length;if(!many)return'';
+return`${d.of>P.length?`<div class="band check"><b class="big">${icon('triangle-alert')}${d.of} PAGES</b><span class="rest">Only the first ${P.length} were read. Nothing was checked on the others.</span>${hi(`${d.of} पन्ने। केवल पहले ${P.length} पढ़े गए। बाकी पन्नों पर कुछ भी जाँचा नहीं गया।`)}</div>`:''}<div class="pagechips" role="group" aria-label="Pages"><span class="cap">${d.of} pages</span>${P.map((p,k)=>{const w=p.error?'unread':p.status==='check'&&!p.rows_proven&&!p.lines.some(x=>x.status!=='no_match')?'missing':p.status;return`<button type="button" data-page="${k}" aria-pressed="${k===NOW}"><b>Page ${k+1}</b> ${{unread:'NOT READ',missing:'A LINE MAY BE MISSING'}[w]||WORD[w]}${p.open?`, open: ${and(openWords(p))}`:p.system==='simple'&&p.finished&&w!=='no_match'?', all answered':''}${hi(HINDI_WORD[w])}</button>`}).join('')}</div>`}
+function open(k){NOW=k;const r=shownNow.pages[k];$('summary').innerHTML=summary(shownNow);Object.assign(LENS,{at:null});LENS.on=false;
+if(r.error){$('out').innerHTML=`<div class="sheet-page"><div class="trouble">${silent('This page was not read.',r.error,HINDI.unread)}</div></div>`;bar({...r,label:r.label||'',lines:[]});foot(r);return}
+if(r.system==='simple')takeIn(r);else{PAGES[r.key]=r;r.fake=r.simulated;r.lines.forEach(x=>{x.fake=r.fake;x.key=r.key})}
+$('out').innerHTML=studio(r);const rt=root();wire(rt);hold(rt);paint(rt,r);address();if(r.paper)IMG().addEventListener('load',()=>{if(rt.isConnected){snip(rt,r,lineOf(r));lens()}},{once:true})}
+function show(d){shownNow=d;d.pages.forEach(p=>{if(!p.error&&p.system==='simple')takeIn(p)});const worst=d.pages.findIndex(p=>!p.error&&p.status==='stop'),any=d.pages.findIndex(p=>!p.error&&queue(p).length);d.pages.forEach(p=>{if(!p.kept&&!p.error)delete SEL[p.key],delete SHOWS[p.key]});go('work');open(Math.max(0,worst>=0?worst:any));root()?.querySelector('.band').focus({preventScroll:true});status()}
+async function reopen(key,line){if(shownNow&&shownNow.pages.some(p=>p.key===key)){go('work');const k=shownNow.pages.findIndex(p=>p.key===key);if(k!==NOW||!root())open(k);if(line!=null)pick(line);return}
+try{const r=(await ask('/api/look',JSON.stringify({key}))).page;r.kept=1;takeIn(r);if(line!=null){SEL[key]=+line;SHOWS[key]='line'}shownNow={pages:[r],of:1};go('work');open(0)}catch(e){go('work');shownNow=null;$('summary').innerHTML='';$('out').innerHTML=`<div class="sheet-page"><div class="trouble">${silent('This bill cannot be opened.',e.message,'')}</div></div>`}}
+
+// ---- where the person is. Going back or forward changes the view and nothing else
+const NAMES={work:'Workspace',read:'Read a bill',stored:'Stored bills',number:'Typed number',lab:'Evidence Lab'};let HERE='read',mute=false;
+function go(v,o={}){HERE=v;for(const k in NAMES)$('v-'+k).hidden=k!==v;document.querySelectorAll('nav [data-go],#tabbar [data-go]').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));document.body.classList.remove('big-view');
+const w=v==='work'&&shownNow;$('where').textContent=NAMES[v];$('crumbto').toggleAttribute('hidden',!w);$('docname').hidden=!w;if(!w)$('doctag').hidden=$('toask').hidden=true;document.querySelectorAll('.work-only').forEach(b=>b.hidden=!w);$('doctags').hidden=!w;$('foot-state').hidden=!w;
+if(v==='work'&&!shownNow&&!busy)$('out').innerHTML=`<div class="sheet-page"><div class="trouble"><div class="panel"><h2>No bill is open</h2><p class="note">Read a bill, or open one that is stored.</p><div class="row"><button type="button" class="solid" data-go="read">${icon('file-plus-2')}Read a bill</button><button type="button" class="line-btn" data-go="stored">${icon('archive')}Stored bills</button></div></div></div></div>`;
+if(w&&root()){bar(page());place(root(),false)}if(v==='stored')bills();if(v==='read')bills($('lastbills'),4);if(v==='lab')lab();if(!desk()&&o.top!==false)scrollTo(0,0);if(!mute)address(true)}
+function address(push){if(mute)return;const p=page(),h=HERE==='work'&&p&&p.key?`#bill=${p.key}${SEL[p.key]!==undefined?`&line=${SEL[p.key]}`:''}`:'#'+HERE;if(location.hash===h)return;history[push?'pushState':'replaceState'](null,'',h)}
+function route(){const h=location.hash,m=/^#bill=([\w-]{1,60})(?:&line=(\d{1,4}))?$/.exec(h);mute=true;const done=()=>{mute=false};if(m)reopen(m[1],m[2]).finally(done);else{go(NAMES[h.slice(1)]?h.slice(1):'read');done()}}
+addEventListener('popstate',()=>{if($('dlg').open)$('dlg').close();route()});
+function box(title,html){$('dlg-t').textContent=title;$('dlg-in').innerHTML=html;if(!$('dlg').open)$('dlg').showModal();$('dlg-in').scrollTop=0}
+function review(){const r=page();if(!r)return;const q=queue(r),f=r.lines.filter(x=>x.status!=='no_match').sort((a,b)=>isOpen(b,r)-isOpen(a,r)||(b.status==='stop')-(a.status==='stop')||a.index-b.index);
+box('Review queue',`<p class="note">Flagged lines stand first here. Each one says where it stands on the bill. The table in the workspace is in the order of the bill.</p>${f.map(x=>`<button type="button" class="entry" data-jump="${x.index}"><b>${WHERE(x).split(';')[0]}: ${esc(x.product||'medicine name not read')}</b><small>${isOpen(x,r)?'open':'answered'} &nbsp;·&nbsp; <span class="code">${esc(x.batch||'no number read')}</span></small>${tagOf(x.status)}</button>`).join('')}${q.includes('page')?`<button type="button" class="entry" data-jump="page"><b>Count the printed lines</b><small>${esc((r.why_count||[])[0]||'A printed line is not on the screen.')}</small><span class="tag check">${icon('triangle-alert')}open</span></button>`:''}${f.length||q.length?'':'<p>No line of this bill is flagged. That does not clear a medicine.</p>'}`)}
+const KEYS=[['↑ ↓','Line above, line below'],['W','Next warning'],['Q','Review queue'],['L','Magnifier'],['+ −','Larger, smaller'],['0','Fit the whole bill'],['R','Turn the picture'],['F','Only the bill, and back'],['Esc','Close the magnifier or this window']];
+const DO={ask(){const a=document.querySelector('#out .content .ans');a.scrollIntoView({block:'center',behavior:still()?'auto':'smooth'});a.focus({preventScroll:true})},focus(){if(HERE!=='work'||!root())return;document.body.classList.toggle('big-view');place(root())},keys(){box('Keyboard',`<div class="keys">${KEYS.map(([k,t])=>`<span>${k.split(' ').map(z=>`<kbd>${z}</kbd>`).join(' ')}</span><span>${t}</span>`).join('')}</div><p class="note">These keys do nothing while you type. No key answers a question or closes a warning.</p>`)},
+limits(){box('What this cannot tell you',`<p>It never clears a medicine. The government tests only some batches, lists come out weeks later, and not every State reports. "No match" means only that the batch is not in the monthly lists held.</p><p>Patram and plain OCR can make the same mistake, and both can leave out the same line. Always compare with the pack before you act.</p>${hi('यह ऐप किसी दवा को कभी सही नहीं ठहराता। कोई कदम उठाने से पहले हमेशा पैक से मिलाएँ।')}<p class="note">Nobody has tested this screen with people yet. Fonts and icons: <a href="assets/LICENSES.txt" target="_blank" rel="noopener">licences</a>.</p>`)},
+more(){box('More',`<div class="row"><button type="button" class="line-btn" data-do="tongue">${icon('languages')}हिन्दी / English</button><button type="button" class="line-btn" data-do="limits">${icon('circle-help')}What this cannot tell you</button></div>`)},tongue(){$('lang').click();$('dlg').close()},shut(){$('dlg').close()},queue:review,next,
+pick(){HAND=false;hands()},hand(){HAND=true;hands()},plus:()=>zoom(1.25),minus:()=>zoom(.8),fit(){V(page()).how='all';place(root())},wide(){V(page()).how='wide';place(root())},turn(){const o=V(page());o.rot=(o.rot+90)%360;if(o.how==='own')o.how='all';place(root());snip(root(),page(),lineOf(page()))},
+lens(){LENS.on=!LENS.on;if(!LENS.on){const had=LENS.at;LENS.at=null;lens();if(had)inspector(root(),page(),lineOf(page()))}else if(!trusted(lineOf(page()),page()))DO.place();else{SHOWS[page().key]='line';lens()}},back(){LENS.at=null;lens();inspector(root(),page(),lineOf(page()))},goto:enlarge,
+place(){const v=view().getBoundingClientRect();if(!desk())view().scrollIntoView({block:'center'});const b=view().getBoundingClientRect();aim(toPaper({clientX:b.left+b.width/2,clientY:b.top+b.height/2}));root().querySelector('.reticle').focus({preventScroll:true})},
+fields(b){root().classList.toggle('nofields');const on=!root().classList.contains('nofields');b.setAttribute('aria-pressed',on);b.classList.toggle('on-now',on)},
+all(){root().classList.remove('only');paint(root(),page(),{move:false})},only(){root().classList.add('only');const r=page();if(!isOpen(lineOf(r),r))SEL[r.key]=queue(r).find(i=>i!=='page');SHOWS[r.key]='line';paint(root(),r)},dock(){document.body.classList.toggle('shut');paint(root(),page())},
+line(){SHOWS[page().key]='line';paint(root(),page())},page(){pick('page')},prev:()=>step(-1),after:()=>step(1)};
+function hands(){view().classList.toggle('hand',HAND);for(const[k,on]of[['pick',!HAND],['hand',HAND]]){const b=root().querySelector(`[data-do=${k}]`);b.setAttribute('aria-pressed',on);b.classList.toggle('on-now',on)}}
+document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;if(d.go){$('dlg').open&&$('dlg').close();go(d.go)}else if(d.jump){$('dlg').close();pick(d.jump,{focus:true})}else if(d.page)open(+d.page);else if(d.bill)reopen(d.bill,d.at);else if(d.copy)navigator.clipboard?.writeText(d.copy).then(()=>{b.lastChild.textContent='Copied';setTimeout(()=>b.lastChild.textContent='Copy',1400)},()=>{});else if(d.do&&DO[d.do]&&!b.closest('.act'))DO[d.do](b)});
+document.addEventListener('keydown',e=>{if($('dlg').open||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable]')||e.isComposing)return;if(HERE!=='work'||!root()||busy)return;const pic=!!page().paper,k=e.key.toLowerCase();
+const f={arrowdown:()=>step(1),arrowup:()=>step(-1),w:next,q:review,f:DO.focus,escape(){if(LENS.on)DO.lens();else document.body.classList.contains('big-view')&&DO.focus()},...(pic?{l:DO.lens,'+':DO.plus,'=':DO.plus,'-':DO.minus,0:DO.fit,r:DO.turn}:{})}[k];if(f){e.preventDefault();f()}});
+document.addEventListener('focusin',e=>document.body.classList.toggle('typing',!!e.target.closest?.('aside input')));document.addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement?.closest?.('aside input'))document.body.classList.remove('typing')},60));
+let sized;addEventListener('resize',()=>{clearTimeout(sized);sized=setTimeout(()=>{if(HERE==='work'&&root()&&page()?.paper){place(root(),false);snip(root(),page(),lineOf(page()))}},60)});
+// ---- what it would cost. Sums only: nothing is stored or sent. Values: product/costs.json (scripts/cost_facts.py). The same sums as month() there, tests/test_costs.py compares the two
+const calcNumber=(v,most=1e6)=>{const n=!calcPlain(v)?NaN:typeof v==='number'?v:parseFloat(String(v??'').replace(/[,\s]/g,''));return Number.isFinite(n)?Math.min(most,Math.max(0,n)):0};
+// Commas are taken out only where they part thousands or lakhs: 1,50,000. Anything else that is no plain number is named and not guessed: 1,5 is not 15
+const calcPlain=v=>{const s=String(v??'').trim().replace(/\s/g,'');return typeof v==='number'?Number.isFinite(v):s===''||/^\d+(\.\d*)?$|^\.\d+$|^\d{1,3}(,\d{2,3})*,\d{3}(\.\d*)?$/.test(s)};
+const calcMap=l=>Object.fromEntries((l||[]).map(x=>[x.id,x.value]));
+function calcMath(input,costs){const m=calcMap(costs.measured),x={reader:input.reader==='cpu'?'cpu':'gpu'};
+for(const[k,most]of Object.entries({bills:1e5,lines:500,days:31,hours:24,price:1e5,start:600,flagged:100,minutes:600,wage:1e5,hosting:1e8}))x[k]=calcNumber(input[k],most);
+const card=x.reader==='gpu',pages=x.bills*x.days,need=card?x.bills/(60*m.card_pages):x.bills*m.cpu_mean/3600,price=card?x.price:0,working=x.bills>0&&x.days>0;
+const billed=card&&working?Math.max(need,x.hours)+x.start/60:0,reading=need*x.days*price,idle=card&&working?Math.max(0,billed*x.days*price-reading):0;
+const lines=pages*x.lines*x.flagged/100,review=lines*x.minutes/60,people=review*x.wage,total=reading+idle+people+x.hosting,fits=need<=x.hours,unread=Object.keys(x).filter(k=>k!=='reader'&&!calcPlain(input[k]));
+const day=x.days?review/x.days:0,most=Math.floor(x.hours*(card?60*m.card_pages:3600/m.cpu_mean)+1e-9),warn=[];
+if(!working)warn.push('Put in bills a day and working days. Without them there is nothing to work out.');
+if(working&&!fits)warn.push(card?`One card cannot read this pile in the hours given: it needs ${calcTime(need)} a day. The sum counts the hours it needs.${need>24?' That is more than a day has, so you would need more than one card.':''}`:`One processor machine cannot keep up: it needs ${calcTime(need)} for each day's bills. ${need>24?'More hours do not help. Use a card or more machines.':'Give it more hours, or use a card.'}`);
+if(card&&working&&fits&&idle>reading)warn.push('More is paid for starting and waiting than for reading. A card pays only when more bills share it, or when it is switched off at once.');
+if(day>2)warn.push(`People have to look for ${calcTime(day)} on every working day. That is work somebody must have time for, or the flags will be ignored.`);
+if(working&&x.bills<20)warn.push('With so few bills, a person can type the batch numbers under "Check a typed number". That needs no model and no second machine.');
+if(working&&x.lines>15)warn.push('The times were measured on bills of about ten lines. Longer bills take longer than shown here.');
+return{input:x,unread,pages,need,fits,most,billed,reading,idle,flagged_lines:lines,review_hours:review,review_day:day,people,hosting:x.hosting,total,per_bill:pages?total/pages:null,warn}}
+function calcTime(h){const m=h*60;return m<1?(m>0?'less than a minute':'0 min'):m<90?Math.round(m)+' min':(m/60).toLocaleString('en-IN',{maximumFractionDigits:1})+' h'}
+const calcRupees=v=>v===null?'not worked out':'₹ '+v.toLocaleString('en-IN',{maximumFractionDigits:v&&v<100?2:0});
+const CALC_FIELDS=[['bills','Bills a day'],['lines','Printed lines on a bill'],['days','Working days a month'],['hours','Hours a day the reader runs','A rented card is paid for all of them, also when it waits.'],['price','Card, rupees an hour, before tax'],['start','Minutes to start the card, once a day'],['minutes','Minutes of a person for one flagged line'],['wage','Rupees for an hour of that person'],['hosting','Machine, storage, support: rupees a month']];
+const CALC_KIND={measured:['teal','measured'],input:['','your input'],assumed:['check','assumption'],sum:['','estimate']};
+const calcTag=k=>`<span class="tag ${CALC_KIND[k][0]}">${CALC_KIND[k][1]}</span>`;
+function calcView(box,costs){const m=calcMap(costs.measured),first=costs.scenarios[0],mine=new Set();let state={...first.input},chosen=first.id;
+const kind=k=>mine.has(k)?'input':k==='price'?'measured':'assumed';
+box.innerHTML=`<style>.calc-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px 16px;margin-top:14px}.calc-in label,.calc-in fieldset{display:block;font-weight:550;min-width:0}.calc-in label>span:first-child,.calc-in legend{display:flex;justify-content:space-between;align-items:center;gap:8px}.calc-in fieldset{border:0;padding:0;margin:0}.calc-in fieldset label{display:flex;gap:8px;align-items:center;font-weight:400;padding:5px 0}.calc-out>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 12px;padding:9px 0;border-top:1px solid var(--rule)}.calc-out b{font-variant-numeric:tabular-nums}.calc-out .calc-total{font-size:16px;border-top:2px solid var(--ink)}</style>
+<div class="panel"><h2 class="small">What it would cost</h2><p class="note">Sums for one month from your own numbers. Nothing is stored or sent. This is no offer and no forecast, and it says nothing about money saved.</p>
+<div class="row" role="group" aria-label="Examples">${costs.scenarios.map(s=>`<button type="button" class="line-btn" data-calc="${esc(s.id)}" aria-pressed="false">${esc(s.label)}</button>`).join('')}</div>
+<p class="note">The examples are invented starting points, not shops that we know.</p>
+<div class="calc-in"><fieldset><legend>Patram runs on</legend>${[['cpu','A processor, 4 cores'],['gpu','A rented graphics card']].map(([v,t])=>`<label><input type="radio" name="calc-reader" value="${v}">${t}</label>`).join('')}</fieldset>
+<fieldset><legend>Pictures</legend>${[['flagged','Like the invented bills of the main test'],['flagged_bad','Bad: like the simulated damage']].map(([v,t])=>`<label><input type="radio" name="calc-quality" value="${v}"><span>${t}: ${m[v]} of 100 lines to check</span></label>`).join('')}${calcTag('measured')}</fieldset>
+${CALC_FIELDS.map(([k,t,more])=>`<label data-calc-of="${k}" for="calc-${k}"><span>${t}<span data-calc-kind="${k}"></span></span><input type="text" inputmode="decimal" autocomplete="off" id="calc-${k}">${more?`<small>${more}</small>`:''}</label>`).join('')}</div></div>
+<div class="panel" style="margin-top:16px"><div data-calc-out aria-live="polite"></div>
+<details><summary>Where the figures come from</summary>${costs.measured.map(x=>`<p class="note">${calcTag('measured')} ${esc(x.label)}: <b>${x.value.toLocaleString('en-IN')}</b> ${esc(x.unit)}. <span class="code">${esc(x.source)}</span></p>`).join('')}${costs.assumptions.map(x=>`<p class="note">${calcTag('assumed')} ${esc(x.label)}: <b>${x.value}</b> ${esc(x.unit)}, ${esc(x.why)}.</p>`).join('')}<p class="note">Plain OCR comes on top of the reading time: a few seconds a bill on a processor. Tax is not in any figure. The measured shares come from invented bills; a real shop can differ.</p></details></div>`;
+const names=Object.fromEntries(CALC_FIELDS.map(([k,t])=>[k,t])),at=s=>box.querySelector(s),line=(t,v,k,more='')=>`<div><span>${t}${more?`<br><small>${more}</small>`:''}</span><span class="row"><b>${v}</b>${calcTag(k)}</span></div>`;
+function out(){const r=calcMath(state,costs),card=r.input.reader==='gpu',none='not priced',gap=!card&&!r.hosting?', without the machine':'';for(const[k]of CALC_FIELDS)at(`[data-calc-kind=${k}]`).innerHTML=calcTag(kind(k));
+for(const k of['price','start'])at(`[data-calc-of=${k}]`).hidden=!card;box.querySelectorAll('[data-calc]').forEach(b=>{const on=b.dataset.calc===chosen;b.setAttribute('aria-pressed',on);b.classList.toggle('on-now',on)});
+if(r.unread.length){at('[data-calc-out]').innerHTML=r.unread.map(k=>`<div class="msg check" style="margin:0 0 8px">${icon('triangle-alert')} ${esc(names[k]||k)}: "${esc(state[k])}" is not a number that can be read. Write it like 1.5 or 1200. Nothing is worked out until then.</div>`).join('');return}
+at('[data-calc-out]').innerHTML=r.warn.map(w=>`<div class="msg check" style="margin:0 0 8px">${icon('triangle-alert')} ${esc(w)}</div>`).join('')+`<div class="calc-out">`+
+line('Bills a month',r.pages.toLocaleString('en-IN'),'sum')+line('Patram reads each day for',calcTime(r.need),'sum',card?`from ${m.card_pages} measured pages a minute`:`from ${m.cpu_mean} measured seconds a bill, mean`)+
+line('One machine keeps up',!r.pages?'nothing to read':r.fits?'yes':'no','sum',`in these hours it can read about ${r.most.toLocaleString('en-IN')} bills a day`)+
+line('Reading by the model alone',card?calcRupees(r.reading):none,'sum',card?'':'we rented no processor machine. Put its cost into the monthly field')+(card?line('Card starting and waiting',calcRupees(r.idle),'sum'):'')+
+line('People who check flagged lines',calcRupees(r.people),'sum',`${Math.round(r.flagged_lines).toLocaleString('en-IN')} lines, ${calcTime(r.review_hours)} a month`)+line('Machine, storage, support',calcRupees(r.hosting),kind('hosting'))+
+`<div class="calc-total"><span><b>Total for a month${gap}</b></span><span class="row"><b>${calcRupees(r.total)}</b>${calcTag('sum')}</span></div>`+line('Total for one bill'+gap,calcRupees(r.per_bill),'sum')+`</div>`}
+function fill(){for(const[k]of CALC_FIELDS)at('#calc-'+k).value=state[k];at(`[name=calc-reader][value=${state.reader}]`).checked=true;at(`[name=calc-quality][value=${state.quality||'flagged'}]`).checked=true;out()}
+box.oninput=e=>{const t=e.target;if(t.name==='calc-reader')state.reader=t.value;else if(t.name==='calc-quality'){state.quality=t.value;state.flagged=m[t.value]}else if(t.id.startsWith('calc-')){const k=t.id.slice(5);state[k]=t.value;mine.add(k)}else return;out()};
+box.onclick=e=>{const b=e.target.closest('[data-calc]');if(!b)return;chosen=b.dataset.calc;state={...costs.scenarios.find(s=>s.id===chosen).input};mine.clear();fill()};fill()}
+// ---- the Evidence Lab: invented bills with recorded readings. The rules run when a case is opened; nothing here reaches the stored bills or the lists held
+const LABS={d:null,tab:'readers',at:{},busy:0},LABTABS={readers:'What the readers missed',newlist:'A new list arrives',challenge:'Challenge Aushank',cost:'What it costs'};
+const labIn=t=>t==='challenge'?LABS.d.challenge:LABS.d.examples;
+async function lab(){const box=$('labout');if(!LABS.d){box.innerHTML='<div class="run"></div>';try{LABS.d=await ask('/api/lab')}catch(e){box.innerHTML=silent('The Lab cannot be shown.',e.message);return}
+const f=LABS.d.facts||[];$('labfacts').hidden=!f.length;$('labfactlist').innerHTML=f.map(x=>`<li><b class="mono">${esc(x.value)}${x.of!=null&&x.of!==''?` <small>of ${esc(x.of)}</small>`:''}</b><span>${esc(x.text)} <em class="tag${x.kind==='registered'?' teal':''}">${esc(x.kind)}</em></span></li>`).join('')}
+labTab(LABS.tab)}
+function labTab(t){LABS.tab=t;document.querySelectorAll('#labtabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lab===t));const box=$('labout');$('labfacts').classList.toggle('off',t!=='readers');
+if(t==='cost'){box.innerHTML='<div id="labcost"></div>';if(LABS.d.costs)calcView($('labcost'),LABS.d.costs);else $('labcost').innerHTML=silent('No cost figures are held.','');return}
+if(t==='newlist'){box.innerHTML=`<div class="panel"><h2>Last month nothing was found on a bill. Today a new list names one of its batches.${hi('पिछले महीने बिल में कुछ नहीं मिला। आज नई सूची में उसका एक बैच है।')}</h2><p class="note">Press the button. The app stores recorded readings of invented bills, checks them against invented list A, takes in invented list B, and checks the stored readings again. It runs now, in a folder of its own. Your stored bills and the lists held are not touched.</p><div class="row"><button type="button" class="solid" data-labrun="newlist">${icon('refresh-cw')}Run it now</button><span class="tag">recorded readings</span><span class="tag">invented lists</span></div><div id="labnew" aria-live="polite"></div></div>`;return}
+const m=labIn(t);if(!m.length){box.innerHTML=silent('No case is held.','');return}
+box.innerHTML=`<div class="labcols"><div class="panel labpick" role="group" aria-label="Cases">${m.map(x=>`<button type="button" class="entry" data-case="${esc(x.id)}"><b>${esc(x.title)}</b><small>${esc(x.question||'')}</small></button>`).join('')}</div><div id="labcase" aria-live="polite"></div></div>`;
+labCase(LABS.at[t]||m[0].id)}
+async function labCase(id,fresh){const t=LABS.tab,n=++LABS.busy,box=$('labcase');if(/^new-?list$/.test(id))return labTab('newlist');LABS.at[t]=id;document.querySelectorAll('[data-case]').forEach(b=>b.setAttribute('aria-current',b.dataset.case===id));
+box.innerHTML=`<div class="panel"><div class="run"></div>${fresh?'<p class="note">Patram is reading this picture now. On a computer without a GPU this takes minutes.</p>':''}</div>`;
+let r;try{r=await ask('/api/lab/run/'+encodeURIComponent(id)+(fresh?'?fresh=1':''),'')}catch(e){if(n===LABS.busy)box.innerHTML=`<div class="panel">${silent(fresh?'There is no fresh reading.':'This case could not be run.',e.message)}<div class="row"><button type="button" class="line-btn" data-case="${esc(id)}">Show the recorded reading</button></div></div>`;return}
+if(n!==LABS.busy||!box.isConnected)return;box.innerHTML=labCard(r);labPicture(box,r)}
+const labMonth=e=>{const m=/^(\d{4})-(\d\d)$/.exec(e||'');return m?m[2]+'/'+m[1]:e||''};
+const labWord=s=>s==='no_match'?'<span class="tag">No match</span>':tagOf(s);
+function labReader(name,x,other,found,truth){if(!x)return`<div class="labread"><span class="cap">${name}</span><b class="code none">nothing read here</b><small>${truth?'No row of this reading was joined to this line.':''}</small></div>`;
+return`<div class="labread${x.right===false?' off':''}"><span class="cap">${name}</span><b class="code">${x.batch?marked(x.batch,other):'no number'}</b><small>expiry ${esc(x.expiry||'not read')}</small>${x.right==null?'':`<span class="tag ${x.right?'teal':'check'}">${icon(x.right?'check':'x')}${x.right?'as printed':'not as printed'}</span>`}${found==null?'':`<small>A plain search with it ${found?'<b>finds</b>':'<b>misses</b>'} the listed batch.</small>`}</div>`}
+function labCard(r){const l=r.line,p=l&&l.printed,c=l&&(l.candidates||[])[0],why=[...(l?l.reasons||[]:[]),...(r.page_reasons||[])],fresh=r.readings==='fresh';
+return`<div class="panel labcard"><div class="head"><h2>${esc(r.title)}</h2><span class="tag ${fresh?'teal':''}">${fresh?'fresh reading':'recorded reading'}</span></div>
+<p class="note">${esc(r.question||'')}</p>
+<div class="labpic"><figure><a class="whole" href="${esc(r.image)}" target="_blank" rel="noopener" title="Open the whole bill"><img src="${esc(r.image)}" alt="Invented bill: ${esc(r.title)}. Opens in full size"></a></figure><figure class="cut" hidden><div tabindex="0" role="img" aria-label="The printed line, enlarged"><canvas></canvas></div><figcaption class="note">The line, enlarged. Its place is known from the program that drew this invented bill, not from a reader.</figcaption></figure></div>
+${r.rows?`<p class="note">Lines of this bill: ${r.lines_printed!=null?`${esc(r.lines_printed)} printed, `:''}${esc(r.rows.Patram)} read by Patram, ${esc(r.rows['plain OCR'])} by plain OCR.</p>`:''}${l&&(p||l.index!=null)?`<div class="labreads">${p?`<div class="labread"><span class="cap">Printed</span><b class="code">${esc(p.batch||'no number')}</b><small>expiry ${esc(labMonth(p.expiry)||'none')}</small><small>${esc(p.product||'')}</small></div>`:''}${labReader('Patram 1.5 read',l.patram&&l.patram.has_line===false?null:l.patram,p?p.batch:l.ocr&&l.ocr.batch,p?l.exact_patram:null,p)}${labReader('Plain OCR read',l.ocr&&l.ocr.has_line===false?null:l.ocr,p?p.batch:l.patram&&l.patram.batch,p?l.exact_ocr:null,p)}</div>`:''}
+<div class="labsteps"><div><span class="cap">Rules, run now in ${esc(r.seconds)} s</span><p>${why.length?why.map(w=>esc(cap(w))).join('. ').replace(/\.\./g,'.')+(/[.]$/.test(why[why.length-1])?'':'.'):'No rule asks anything here.'}</p>${c?`<p class="note">On the invented list: <b class="code">${esc(c.batch)}</b>${c.expiry?`, expiry ${esc(labMonth(c.expiry))}`:''}</p>`:''}</div>
+<div><span class="cap">Answer of Aushank</span><p>${labWord(l&&l.status||r.status)}</p><p class="note">${esc(r.headline||'')}</p></div>
+<div><span class="cap">What a person does</span><p>${esc((l&&l.human)||r.human||'Nothing is asked on this line. That does not clear a medicine.')}</p></div></div>
+<div class="labverdict ${r.holds?'held':'broke'}"><div><span class="cap">Expected</span><p>${esc(r.expected||'')}</p></div><div><span class="cap">Observed now</span><p>${icon(r.holds?'check':'triangle-alert')}${r.holds?'':'<b>Not as expected: a miss of Aushank.</b> '}${esc(r.observed||'')}</p></div><div><span class="cap">What remains</span><p>${esc(r.limitation||'')}</p></div></div>
+<details><summary>Where this comes from</summary><p class="note">How it was chosen: ${esc(r.rule||'')}${r.matching!=null?` ${esc(r.matching)} fit this rule.`:''}</p><p class="note">Reader: ${esc(r.model||'not recorded')}. List: ${esc(r.list?`${r.list.name}, ${r.list.entries} entries`:'not recorded')}, invented for this case. The bill is invented.</p></details>
+<div class="row"><button type="button" class="line-btn" data-case="${esc(r.id)}">${icon('refresh-cw')}Run the rules again</button>${LABS.d.live?`<button type="button" class="line-btn" data-labfresh="${esc(r.id)}">${icon('scan-line')}Let Patram read it now</button>`:'<small>A fresh reading needs a connected Patram. This one is recorded.</small>'}</div></div>`}
+function labPicture(box,r){const img=box.querySelector('.whole img'),b=r.crop;if(!b)return;const go_=()=>{const w=img.naturalWidth,h=img.naturalHeight,m=document.createElement('i');if(!w||!box.isConnected)return;m.style.cssText=`left:${b[0]/w*100}%;top:${b[1]/h*100}%;width:${(b[2]-b[0])/w*100}%;height:${(b[3]-b[1])/h*100}%`;img.parentNode.append(m);
+const c=box.querySelector('canvas'),pad=(b[3]-b[1])*.9,y=Math.max(0,b[1]-pad),H=Math.min(h-y,b[3]-b[1]+2*pad);c.width=b[2]-b[0];c.height=H;c.getContext('2d').drawImage(img,b[0],y,b[2]-b[0],H,0,0,c.width,c.height);c.closest('figure').hidden=false;const s=c.parentNode;s.scrollLeft=(s.scrollWidth-s.clientWidth)/2};img.complete&&img.naturalWidth?go_():img.addEventListener('load',go_,{once:true})}
+async function labNew(){const box=$('labnew'),n=++LABS.busy;box.innerHTML='<div class="run"></div><p class="note">Running the app\'s own check, twice.</p>';let r;try{r=await ask('/api/lab/newlist','')}catch(e){if(box.isConnected)box.innerHTML=silent('The run did not finish.',e.message);return}
+if(n!==LABS.busy||!box.isConnected)return;
+box.innerHTML=`<ol class="labflow">${r.steps.map(s=>`<li><b>${esc(s.title)}</b><p>${esc(s.text)}</p><small class="mono">${esc(s.seconds)} s</small> <small>${s.model_calls===0?'no call to a model':`${esc(s.model_calls)} recorded model replies used`}</small>${s.list?` <small>· ${esc(s.list.name)}, ${esc(s.list.entries)} entries</small>`:''}</li>`).join('')}</ol>
+<h2 class="small">Found on stored bills</h2>${r.affected.length?r.affected.map(a=>`<div class="msg ${a.status==='stop'?'stop':'check'}"><b class="t">${tagOf(a.status,a.new?'NEW: ':'')}</b><p>${esc(a.bill)}, ${esc(a.line)}: read <b class="code">${esc(a.batch||'nothing')}</b>, listed <b class="code">${esc(a.listed||'')}</b></p><p class="note">${(a.reasons||[]).map(x=>esc(cap(x))).join('. ')}</p><p><b>To do:</b> ${esc(a.action)}</p></div>`).join(''):'<p>No stored line is near the new entry.</p>'}
+<h2 class="small">Still open, before and after</h2>${r.still_open.length?`<ul class="steps">${r.still_open.map(a=>`<li><b>${esc(a.bill)}</b>: ${esc(a.why)}</li>`).join('')}</ul>`:'<p>Nothing was open.</p>'}
+<p class="note">${esc(r.bills)} invented bills, ${esc(r.lines)} lines. The times are measured on this computer, now. A bill that could not be read stays open whatever a new list says.</p><div class="row"><button type="button" class="line-btn" data-labrun="newlist">${icon('refresh-cw')}Run it again</button><button type="button" class="line-btn" data-go="stored">${icon('archive')}The same for your own bills</button></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lab],[data-case],[data-labfresh],[data-labrun]');if(!b)return;const d=b.dataset;if(d.labrun)labNew();else if(d.labfresh)labCase(d.labfresh,true);else if(d.case)labCase(d.case).then(()=>{if(innerWidth<1024)$('labcase')?.scrollIntoView({block:'start',behavior:still()?'auto':'smooth'})});else if(LABS.d)labTab(d.lab)});
+// ---- talking to the app
+// Phone cameras make files of 10 to 30 MB. Print is still sharp at 4,500 pixels, and a shop's connection is slow.
+async function lighter(f){if(!f.type.startsWith('image/')||f.size<4e6)return f;try{const b=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,4500/Math.max(b.width,b.height)),c=document.createElement('canvas');
+c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(x=>r(x||f),'image/jpeg',.93))}catch{return f}}
+async function ask(url,body){let r,d;try{r=await fetch(url,body===undefined?{}:{method:'POST',body});d=await r.json()}catch{throw Error('The app itself does not answer. Is it still running?')}if(!r.ok)throw Object.assign(Error(d.error||'Something went wrong. Nothing was checked.'),{silent:d.no_model});return d}
+var busy=false;let runs=0,SIM=false;const me=Math.random().toString(36).slice(2,12);
+async function run(url,make,look){if(busy)return;busy=true;const name=me+(++runs),named=url==='/api/check'?url+'?ask='+name:url;shownNow=null;$('summary').innerHTML='';$('out').innerHTML='';$('docname').textContent='';go('work');drop($('reout'));$('stage').textContent='Reading the bill';$('slow').hidden=true;$('secs').textContent=0;
+$('busypic').innerHTML=look?`<img src="${esc(look)}" alt="The bill that is being read">`:`<div class="paperless">${icon('file-text')}<span>The file is being read</span></div>`;$('busy').hidden=false;document.querySelectorAll('#samples button,#see,#file').forEach(b=>b.disabled=true);let n=0;
+const t=setInterval(async()=>{$('secs').textContent=++n;$('slow').hidden=n<45;try{const p=await(await fetch('/api/progress?ask='+name)).json();if(busy&&p.text)$('stage').textContent=(p.of>1?`Page ${p.page} of ${p.of}. `:'')+(SIM?p.text.replaceAll('Patram','The placeholder reader'):p.text)}catch{}},1000);
+const done=()=>{busy=false;clearInterval(t);$('busy').hidden=true;document.querySelectorAll('#samples button,#see,#file').forEach(b=>b.disabled=false)};
+try{const d=await ask(named,await make());done();show(d)}catch(e){done();go('work');$('out').innerHTML=`<div class="sheet-page"><div class="trouble">${silent(e.silent?'Patram did not answer. Nothing was checked.':'The bill was not read. Nothing was checked.',e.message,e.silent?HINDI.silent:'बिल पढ़ा नहीं गया। कुछ भी जाँचा नहीं गया।')}<div class="row" style="margin-top:14px"><button type="button" class="solid" id="again">${icon('refresh-cw')}Try again</button><button type="button" class="line-btn" data-go="read">Another bill</button><button type="button" class="line-btn" data-go="number">${icon('search-check')}Check a typed number</button></div></div></div>`;$('again').onclick=()=>run(url,make,look);$('out').querySelector('.band').focus();status()}}
+function send(f){if(!f||busy)return;const copy=new File([f],f.name,{type:f.type});run('/api/check',()=>lighter(copy),f.type.startsWith('image/')?URL.createObjectURL(copy):'')}
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;send(f);e.target.value=''};
+for(const k of['dragover','dragleave','drop'])$('take').addEventListener(k,e=>{e.preventDefault();$('take').classList.toggle('over',k==='dragover');if(k==='drop')send(e.dataTransfer.files[0])});
+// A sample that is read again starts over: what was answered on it is gone. So the page asks first.
+async function sample(s){const go_=()=>run('/api/sample/'+s.id,()=>'',s.image);let b;try{b=(await ask('/api/bills')).bills.find(z=>z.key===s.id)}catch{}
+if(!b||!b.answered)return go_();box('This bill is stored with your answers',`<p>${b.answered} answer${b.answered>1?'s are':' is'} kept with it. Reading it again starts over, and the answers no longer count.</p><div class="row"><button type="button" class="solid" data-bill="${esc(s.id)}" id="keepit">Open the stored bill</button><button type="button" class="line-btn" id="over">Read it again, start over</button></div>`);$('over').onclick=()=>{$('dlg').close();go_()};$('keepit').addEventListener('click',()=>$('dlg').close())}
+// An answer belongs to one number. It goes when the field changes, and an answer that comes late is dropped.
+const turn=new WeakMap(),drop=where=>{const k=(turn.get(where)||0)+1;turn.set(where,k);where.innerHTML='';return k};
+const about=r=>`<p class="note">You asked about: <strong class="code">${esc(r.batch)||'nothing'}</strong>, ${r.expiry?`expiry ${month(r.expiry)}`:'without an expiry'}.${r.expiry_unclear?` "${esc(r.expiry_unclear)}" is not an expiry that can be used: write MM/YY.${hi('एक्सपायरी समझ में नहीं आई। MM/YY लिखें, जैसे 06/27।')}`:''}</p>`;
+async function lookup(b,e,where,line={}){const k=drop(where);let r;try{r=await ask('/api/lookup',JSON.stringify({batch:b,expiry:e,...line}))}catch(x){if(turn.get(where)===k)where.innerHTML=silent('Nothing was checked.',x.message);return}
+if(turn.get(where)!==k)return;
+where.innerHTML=`<div class="msg ${r.status==='stop'?'stop':r.status==='no_match'?'':'check'}"><b class="t">${icon(TAGICON[r.status]||'info')}${WORD[r.status].toUpperCase()}${r.status==='no_match'?` in the lists held (${esc(r.coverage)})`:''}</b>${hi(HINDI[r.status==='check'?'stop':r.status]&&(r.status==='check'?'यह नंबर एक फेल बैच से मिलता-जुलता है। पैक से मिलाएँ।':HINDI[r.status]))}<p>${{no_match:'This does not clear the medicine. It means only that the number is not near a batch on the lists held.',cannot_check:r.no_list?'No list of failed batches is held on this computer, so nothing can be compared.':'Type the batch number as it is printed on the pack. It has at least one digit.',stop:'The batch number is on the failed list. Keep the pack apart, compare the expiry as well, and tell your supplier.',check:'This number is on the failed list, or close to a number on it. Compare every character with the pack.'}[r.status]}</p></div>${about(r)}${r.candidates.map(c=>compare({batch:r.batch,typed:1},c)).map((m,i)=>m.html+`<p class="note">${esc(m.said)}</p>`+facts(r.candidates[i])).join('<hr>')}`}
+$('look').onsubmit=e=>{e.preventDefault();lookup($('b').value,$('e').value,$('lookout'))};
+$('look').oninput=()=>drop($('lookout'));
+$('re').onclick=()=>again('/api/recheck','');
+async function bills(at=$('bills'),most=99){let r;try{r=(await ask('/api/bills')).bills}catch(e){at.innerHTML=`<p class="failed">${esc(e.message)}</p>`;return}
+$('recent').hidden=!r.length;r=r.slice(0,most);at.innerHTML=r.length?`<table class="bills"><thead><tr><th>Bill</th><th>Lines</th><th>Result now</th><th>Open</th><th></th></tr></thead><tbody>${r.map(b=>b.damaged?`<tr><td><b>${esc(b.label)}</b></td><td colspan="4" class="failed">${esc(b.damaged)}</td></tr>`:`<tr><td><b>${esc(b.label)}</b></td><td>${b.shown} line${b.shown===1?'':'s'}</td><td>${b.finished&&b.answered&&b.status!=='stop'?'<span class="tag">Answered</span>':tagOf(b.status)}</td><td>${b.finished?'nothing open':b.status==='cannot_check'?'not checked':esc(and(openWords({...b,to_look_at:Array(b.to_look_at)})))}</td><td style="white-space:nowrap"><button type="button" class="line-btn" data-bill="${esc(b.key)}">Open</button> <a class="link" href="/evidence/${esc(b.key)}" target="_blank" rel="noopener">Evidence</a></td></tr>`).join('')}</tbody></table><p class="note">Stored as text. The picture of a bill is not kept.</p>`:`<p class="note">No bill is stored yet. Read a bill first.${hi('अभी कोई बिल सहेजा नहीं गया है।')}</p>`}
+function hit(h){h.fake=h.simulated;const simple=h.needs!==undefined;HITS[h.key+':'+h.index]=h;return`<div class="hit${simple?' onepage':''}" data-key="${esc(h.key)}" data-line="${h.index}">${hitIn(h)}</div>`}
+function hitIn(h){const c=h.candidates[0],simple=h.needs!==undefined;return`<div class="hitcols"><div><div class="head"><span class="tag ${h.status}">${TAGICON[h.status]?icon(TAGICON[h.status]):''}${h.new?'NEW: ':''}${WORD[h.status]}${hi((h.new?'नया: ':'')+HINDI_WORD[h.status])}</span></div><p class="who">${esc(h.product||'medicine name not read')}</p><p class="note" style="margin-top:0">${esc(h.bill)}. ${WHERE(h)}.</p>${c?compare(h,c).html+`<p class="note">On the list of ${esc(list(c.list))}: <b class="code">${esc(c.batch)}</b></p>`:`<p class="note">Batch <b class="code">${esc(h.batch||'not readable')}</b></p>`}${c?`<details><summary>Entry on the failed list</summary>${facts(c)}</details>`:''}${simple?`<button type="button" class="line-btn" data-bill="${esc(h.key)}" data-at="${h.index}">Open the bill${icon('arrow-right')}</button>`:''}</div><div>${simple?answerBox(h):act(h)}</div></div>`}
+async function again(url,body,go_){const box=$('reout'),k=drop(box);box.innerHTML='<div class="run"></div>';let r;try{r=await ask(url,body)}catch(x){if(turn.get(box)===k)box.innerHTML=silent('Nothing was checked.',x.message);return}
+if(turn.get(box)!==k)return;
+if(!r.bills&&!r.unread.length){box.innerHTML=`<p><b>No bill is stored yet.</b> Read a bill first.${hi('अभी कोई बिल सहेजा नहीं गया है।')}</p>`;return}
+const left=r.hits.filter(h=>h.needs!==undefined?h.needs:!h.decided).length;
+box.innerHTML=`<p tabindex="-1"><b>${left} of ${r.lines} stored lines ${left===1?'needs':'need'} attention.</b> ${r.hits.length>left?`${r.hits.length-left} more ${r.hits.length-left>1?'were':'was'} already looked at by a person. `:''}${r.bills} bill${r.bills>1?'s':''} checked in ${r.seconds} s, without a new photo. Lists held: ${esc(r.coverage)}.${r.unread.length?` <b>${r.unread.length} page${r.unread.length>1?'s':''} or part${r.unread.length>1?'s':''} of a file could not be checked, see below.</b>`:''}${r.hits.some(h=>h.new)?' <b>New</b> means: not flagged when the bill was read.':' Nothing new since these bills were read.'}${hi(`${r.bills} बिल, ${r.lines} लाइनें जाँची गईं। ${r.unread.length?`${r.unread.length} पन्ने या हिस्से जाँचे नहीं गए, नीचे देखें। `:''}${left?`${left} लाइनों पर ध्यान दें। `:r.hits.length?'':'किसी लाइन का मेल नहीं मिला। इससे दवाओं के बारे में कुछ साबित नहीं होता। '}${r.hits.some(h=>h.new)?'NEW का मतलब है: बिल पढ़ते समय यह लाइन चिह्नित नहीं थी।':'बिल पढ़ने के बाद से कुछ नया नहीं मिला।'}`)}</p>${r.hits.sort((a,b)=>!!a.decided-!!b.decided||b.new-a.new).map(hit).join('')}${r.unread.length?`<div class="msg check"><b class="t">${icon('circle-alert')}${r.unread.length} page${r.unread.length>1?'s':''} or part${r.unread.length>1?'s':''} of a file not checked</b>${hi('ये पन्ने जाँचे नहीं गए। जो पन्ना पढ़ा ही नहीं गया, उसे कोई सूची सही नहीं ठहरा सकती। इन्हें काग़ज़ पर देखें या फिर से फ़ोटो लें।')}<p>No list can clear a page that was never read. Look at these on paper, or photograph them again:</p>${r.unread.map(u=>`<p><strong>${esc(u.bill)}</strong>: ${esc(u.why)}${u.key?` <button type="button" class="link" data-key="${esc(u.key)}">I have looked at it${hi('मैंने इसे देख लिया है')}</button>`:''}</p>`).join('')}</div>`:''}${r.maybe_missing.length?`<p><span class="tag check">A line may be missing</span> No list can clear a line that was never read. Count the lines on: ${r.maybe_missing.map(esc).join('; ')}.${hi('इन बिलों में '+HINDI_WORD.missing+'। बिल की लाइनें गिनें।')}</p>`:''}${r.warnings.map(w=>`<p class="note">${esc(w.text)} This is about: ${w.bills.map(esc).join('; ')}.${hi(noteHindi(w.text))}</p>`).join('')}`;
+acts(box);box.querySelectorAll('.onepage').forEach(wire);redraw();bills();box.querySelectorAll('button[data-key]').forEach(b=>b.onclick=()=>again('/api/looked',JSON.stringify({key:b.dataset.key})));if(go_)box.querySelector('p').focus();status()}
+let poll,shown='';
+function news(s){const a=s.again,n=a?a.new:0,at=$('news');$('csv').hidden=!s.noted;$('nothing').hidden=s.noted;document.querySelectorAll('[data-go=stored] .dot').forEach(d=>d.hidden=!n);
+const text=n?`<b class="big">${icon('triangle-alert')}NEW LIST</b><span class="rest">${n} line${n>1?'s':''} on bills you read before ${n>1?'are':'is'} on a list now, or close to it</span>${hi(`पहले पढ़े गए बिलों की ${n} लाइनें अब सूची में हैं या उससे मिलती-जुलती हैं।`)}<small>Checked again${a.by_itself?' by the app itself':''}, ${esc(day(a.at))}.</small><button type="button" class="line-btn" id="open" style="padding:4px 11px">Show the lines${hi('लाइनें देखें')}</button>`:'';
+if(at.dataset.text!==text){at.dataset.text=text;at.innerHTML=text;if(n)redraw();if(n)$('open').onclick=()=>{go('stored');again('/api/recheck','',true)}}at.hidden=!n;
+$('last').hidden=!a;if(a)$('last').innerHTML=`Last checked again${a.by_itself?' by the app itself':''}: ${esc(day(a.at))}, ${a.bills} bill${a.bills===1?'':'s'} with ${a.lines} lines, against ${esc(a.coverage)}. ${a.open?`${a.open} line${a.open>1?'s need':' needs'} attention.`:'No line is waiting for you.'}${a.unread?` ${a.unread} page${a.unread>1?'s were':' was'} not checked.`:''}${a.maybe_missing?` On ${a.maybe_missing} bill${a.maybe_missing>1?'s':''} a line may be missing.`:''}${hi(`सहेजे गए बिल फिर से जाँचे गए। ${a.open} लाइनों पर ध्यान देना बाकी है।${a.unread?` ${a.unread} पन्ने जाँचे नहीं गए।`:''}${a.maybe_missing?` ${a.maybe_missing} बिलों में हो सकता है कोई लाइन छूट गई हो।`:''}`)}`}
+function example(s){const e=s.example,key=JSON.stringify(e||0);if(key===shown)return;shown=key;$('example').hidden=!e;if(!e)return;
+const g=glyphs([[s.simulated?'Placeholder':'Patram',e.read]],e.listed);
+$('example').innerHTML=`<p class="note">${esc(e.title)}, an invented bill.${s.simulated?'':' Read by Patram, recorded.'}</p>${g.html}
+<ul class="steps"><li>Plain search: <strong>finds nothing</strong>${hi('साधारण खोज: कुछ नहीं मिला')}</li><li>Aushank: <strong>CHECK BY EYE</strong>${hi('Aushank: '+HINDI_WORD.check)}</li></ul><button type="button" class="line-btn" id="see">See it on the bill${hi('बिल पर देखें')}</button>`;$('see').onclick=()=>sample(s.samples.find(z=>z.id===e.id))}
+async function status(){let s;try{s=await ask('/api/status')}catch(e){$('model').hidden=false;$('model').innerHTML=`<b>${esc(e.message)}</b>`;$('lamp').className='lamp off';$('mode').textContent='The app does not answer';clearTimeout(poll);poll=setTimeout(status,8000);return}
+SIM=s.simulated;const n=s.batches.toLocaleString('en-IN');$('listinfo').innerHTML=`<div class="kv"><span>Held</span><div><b>${n} batches</b></div><span>Months</span><div>${esc(cap(s.coverage))}</div></div>`;$('foot-list').textContent=s.batches?`Lists: ${s.coverage}, ${n} batches`:'No list is held';
+const bad=[s.sample_list?'<strong>This is only the small sample list. Most failed batches are not on it.</strong>':'',s.trouble?`<strong>${esc(s.trouble)}</strong>`:'',s.stale&&s.batches?`This list is old: update it before relying on a result.${hi('यह सूची पुरानी है। नतीजे पर भरोसा करने से पहले इसे अपडेट करें।')}`:''].filter(Boolean);$('listwarn').hidden=!bad.length;$('listwarn').innerHTML=bad.length?icon('triangle-alert')+`<span>${bad.join(' ')}</span>`:'';
+$('stored').textContent=s.stored?`${s.stored} bill${s.stored>1?'s are':' is'} stored as text, without the picture.`:'No bill is stored yet.';$('pretend').hidden=!s.simulated;$('billbox').hidden=s.system!=='simple';
+const m=s.model,rec=s.mode==='recorded';$('own').hidden=rec;$('h-photo').textContent=rec?'Try a sample bill':'Read a bill';$('or').textContent=rec?'Pick an invented bill:':'Or try an invented bill:';$('model').hidden=m.state==='ok';
+$('lamp').className='lamp'+(m.state==='down'?' off':m.state==='ok'||rec?'':' wait');$('mode').textContent=`${s.simulated?'Placeholder reader':rec?'Patram 1.5, recorded replies':{ok:'Patram 1.5 is ready',asking:'Looking for Patram',slow:'Patram is slow',down:'Patram does not answer'}[m.state]}  ·  ${s.system==='simple'?'with plain OCR':'strict first app (V1)'}`;
+$('model').innerHTML={recorded:'This is the recorded demo. Your own photos need a Patram server: see "Your own bills" in the README.',asking:'Looking for the Patram server ...',slow:`${esc(m.why)} Reading may take long.`,down:`<b>Photos cannot be read now.</b> ${esc(m.why)} The sample bills and typed batch numbers still work.${hi('अभी फ़ोटो पढ़ी नहीं जा सकती। बैच नंबर लिखकर जाँच सकते हैं।')}`}[m.state]||'';
+news(s);example(s);
+clearTimeout(poll);poll=setTimeout(status,m.state==='asking'||s.searching||s.checking?1500:21000);
+if(s.samples.length&&!$('samples').children.length){$('samplebox').hidden=false;$('samples').innerHTML=s.samples.map(x=>`<button type="button" data-id="${esc(x.id)}"><img src="${esc(x.image)}" alt=""><span>${esc(x.title)}</span></button>`).join('');$('samples').querySelectorAll('button').forEach(b=>b.onclick=()=>sample(s.samples.find(z=>z.id===b.dataset.id)))}}
+function tongue(on){document.body.classList.toggle('hindi',on);$('lang').setAttribute('aria-pressed',on);$('lang').textContent=on?'Eng':'हिन्दी';$('lang').lang=on?'en':'hi'}
+$('lang').onclick=()=>{const on=!document.body.classList.contains('hindi');tongue(on);try{localStorage.setItem('hindi',on?1:'')}catch{}};
+try{tongue(!!localStorage.getItem('hindi'));const d=localStorage.getItem('dock');if(d)document.documentElement.style.setProperty('--dock',d)}catch{}
+route();status();
+</script>
+</body>
+</html>

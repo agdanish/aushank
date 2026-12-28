@@ -1,0 +1,10 @@
+Third-party software in this folder, unchanged:
+
+Pyodide (pyodide.mjs, pyodide.asm.mjs, pyodide.asm.wasm, pyodide-lock.json): Mozilla Public License 2.0.
+  Licence and source: https://github.com/pyodide/pyodide
+Python and its standard library (inside pyodide.asm.wasm and python_stdlib.zip): Python Software Foundation License.
+  Licence and source: https://github.com/python/cpython
+NumPy (the .whl file): BSD 3-Clause. The licence texts are inside the wheel.
+  Source: https://github.com/numpy/numpy
+
+The code and pictures of Aushank: Apache License 2.0, https://github.com/agdanish/aushank

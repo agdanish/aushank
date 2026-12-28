@@ -1,0 +1,10 @@
+#demobar{position:sticky;top:0;z-index:40;background:#fff1d2;color:#4a2a00;border-bottom:1px solid #d38700;padding:6px 14px;font:13px/1.4 var(--sans)}
+#demobar a{color:#1c3cb4;text-decoration:underline}
+#demostate{display:inline-block;font-weight:600;color:#15223e}#demostate.bad{color:#a3182d}#demostate[hidden]{display:none}
+#shell{height:calc(100dvh - var(--bar,32px))}
+@media(max-width:1023px){#shell{height:auto;min-height:calc(100dvh - var(--bar,32px))}nav{top:var(--bar,32px)!important;height:calc(100dvh - var(--bar,32px))!important}}
+@media(max-width:719px){#demobar{font-size:12px;padding:5px 12px}header{top:var(--bar,32px)!important}.typing .slice{top:calc(54px + var(--bar,32px))!important}}
+@media print{#demobar{display:none}}
+.demo-wait .panel:has(#take)>*{display:none}
+.demo-wait .panel:has(#take)::before{content:"The demo is loading. The sample bills appear here in a moment.";font-size:16px;font-weight:600}
+.demo-bad .panel:has(#take)::before{content:"The demo could not start in this browser."}
