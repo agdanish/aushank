@@ -1,0 +1,5296 @@
+{
+ "what": "V3 development: how should a small piece of a page be handed to Patram? 212 questions on invented pages, the plan fixed before any reply. EXPLORATORY, no result for the report.",
+ "version": "probe2",
+ "primary": "part A, raw against prep, clean pages of 20, exact two-sided sign test",
+ "questions": 212,
+ "minutes_expected": 136,
+ "choice": {
+  "pages looked at": 96,
+  "too wide, or drawing and ink do not agree": 30,
+  "no fitting line for Cother": 6
+ },
+ "struck_out": {},
+ "prompts": {
+  "page": "This is a purchase bill from a medicine distributor to a medicine shop. Read the table of medicines. Reply with JSON only: an object with the key lines, a list with one object per row, each with the keys sno (the serial number printed at the start of the row), product (the medicine name as printed), batch (the batch number: copy every letter and digit exactly, one by one), expiry (the expiry month and year as printed), qty (the billed quantity as printed, without the free quantity), amount (the last amount printed on the row, at the right-hand edge). One object per printed row, in order from top to bottom. Never skip a row and never repeat one. Do not read total rows. Reply with JSON only. Use null for anything that is not on the page.",
+  "v1": "This picture is one strip cut from the table of medicines on a distributor's bill. The first line is the column headings. Read the rows under it. Reply with JSON only: an object with the key lines, a list with one object per row, each with the keys sno (the serial number printed at the start of the row), product (the medicine name as printed), batch (the batch number: copy every letter and digit exactly, one by one), expiry (the expiry month and year as printed), qty (the billed quantity as printed, without the free quantity), amount (the last amount printed on the row, at the right-hand edge). A row cut off at the edge of the picture still counts. One object per printed row, in order from top to bottom. Never skip a row and never repeat one. Do not read total rows. Reply with JSON only. Use null for anything that is not on the page.",
+  "kind": "This picture shows two pieces cut from one page of a medicine distributor's bill: at the top the column headings of the table of medicines, and under them one single printed line. That line may be a medicine row. It may also be something else, such as a total, a tax line, an address or a note. Read that one line only. Reply with JSON only: an object with the keys kind (one of: medicine, other, unreadable), sno (the serial number printed at the start of the row), product (the medicine name as printed), batch (the batch number: copy every letter and digit exactly, one by one), expiry (the expiry month and year as printed), qty (the billed quantity as printed, without the free quantity), amount (the last amount printed on the row, at the right-hand edge). If the line or its batch number cannot be read, set kind to unreadable and do not guess. Use null for anything that is not on the page.",
+  "empty": "This picture is one single printed line cut from a medicine distributor's bill, with the column headings of the table of medicines above it. Read that one line only. Reply with JSON only: an object with the key lines, a list with one object for that line, with the keys sno (the serial number printed at the start of the row), product (the medicine name as printed), batch (the batch number: copy every letter and digit exactly, one by one), expiry (the expiry month and year as printed), qty (the billed quantity as printed, without the free quantity), amount (the last amount printed on the row, at the right-hand edge). If the line is not a medicine row but, for example, a total, a tax line, an address or a note, the list is empty. If the batch number cannot be read, its value is null: never guess. Use null for anything that is not on the page."
+ },
+ "items": [
+  {
+   "id": "A-tune-0021",
+   "part": "A",
+   "doc_id": "tune-0021",
+   "layout": "ruled",
+   "recipe": "faded_scan",
+   "head": [
+    141,
+    167
+   ],
+   "letter": 15.0,
+   "cut": [
+    141,
+    201
+   ],
+   "printed": [
+    {
+     "product": "ASPIRIN 75 TAB",
+     "batch": "SAC-6734",
+     "expiry": "2029-09"
+    }
+   ]
+  },
+  {
+   "id": "A-tune-0055",
+   "part": "A",
+   "doc_id": "tune-0055",
+   "layout": "boxed",
+   "recipe": "worn_scan",
+   "head": [
+    169,
+    194
+   ],
+   "letter": 16.0,
+   "cut": [
+    169,
+    259
+   ],
+   "printed": [
+    {
+     "product": "CLOTRIMAZOLE CREAM 15GM",
+     "batch": "73MJ5494",
+     "expiry": "2028-12"
+    },
+    {
+     "product": "METFORMIN 500 SR TAB",
+     "batch": "73MJ5497",
+     "expiry": "2028-02"
+    }
+   ]
+  },
+  {
+   "id": "A-tune-0054",
+   "part": "A",
+   "doc_id": "tune-0054",
+   "layout": "open",
+   "recipe": "clean_scan",
+   "head": [
+    162,
+    193
+   ],
+   "letter": 17.5,
+   "cut": [
+    162,
+    265
+   ],
+   "printed": [
+    {
+     "product": "ALBENDAZOLE 400 TAB",
+     "batch": "HS-79079",
+     "expiry": "2029-07"
+    },
+    {
+     "product": "AMBROXOL SYRUP 100ML",
+     "batch": "R26/1340",
+     "expiry": "2028-07"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0101",
+   "part": "A",
+   "doc_id": "calibration-0101",
+   "layout": "boxed",
+   "recipe": "carbon_scan",
+   "head": [
+    167,
+    193
+   ],
+   "letter": 16.0,
+   "cut": [
+    167,
+    230
+   ],
+   "printed": [
+    {
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "3348943",
+     "expiry": "2028-02"
+    }
+   ]
+  },
+  {
+   "id": "A-tune-0048",
+   "part": "A",
+   "doc_id": "tune-0048",
+   "layout": "dotmatrix",
+   "recipe": "faded_scan",
+   "head": [
+    188,
+    213
+   ],
+   "letter": 14.0,
+   "cut": [
+    188,
+    285
+   ],
+   "printed": [
+    {
+     "product": "ONDANSETRON 4 TAB",
+     "batch": "466-9205",
+     "expiry": "2029-09"
+    },
+    {
+     "product": "IRON FOLIC ACID TAB",
+     "batch": "WE5ED450",
+     "expiry": "2029-08"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0192",
+   "part": "A",
+   "doc_id": "calibration-0192",
+   "layout": "boxed",
+   "recipe": "faded_scan",
+   "head": [
+    184,
+    210
+   ],
+   "letter": 16.0,
+   "cut": [
+    184,
+    288
+   ],
+   "printed": [
+    {
+     "product": "TELMISARTAN 40 TAB",
+     "batch": "PVI59221",
+     "expiry": "2028-09"
+    },
+    {
+     "product": "ONDANSETRON 4 TAB",
+     "batch": "HL50509",
+     "expiry": "2028-06"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0112",
+   "part": "A",
+   "doc_id": "calibration-0112",
+   "layout": "open",
+   "recipe": "photocopy",
+   "head": [
+    168,
+    193
+   ],
+   "letter": 15.0,
+   "cut": [
+    168,
+    230
+   ],
+   "printed": [
+    {
+     "product": "CEFIXIME 200 TAB",
+     "batch": "MA-450",
+     "expiry": "2029-09"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0137",
+   "part": "A",
+   "doc_id": "calibration-0137",
+   "layout": "ruled",
+   "recipe": "carbon_scan",
+   "head": [
+    147,
+    173
+   ],
+   "letter": 16.0,
+   "cut": [
+    147,
+    209
+   ],
+   "printed": [
+    {
+     "product": "INSULIN REGULAR 40IU",
+     "batch": "ZJ917011",
+     "expiry": "2028-05"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0107",
+   "part": "A",
+   "doc_id": "calibration-0107",
+   "layout": "open",
+   "recipe": "forwarded",
+   "head": [
+    152,
+    172
+   ],
+   "letter": 13.0,
+   "cut": [
+    152,
+    247
+   ],
+   "printed": [
+    {
+     "product": "PREGABALIN 75 CAP",
+     "batch": "80GP323",
+     "expiry": "2028-09"
+    },
+    {
+     "product": "ONDANSETRON 4 TAB",
+     "batch": "DR823",
+     "expiry": "2029-08"
+    },
+    {
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "AG88/84",
+     "expiry": "2029-03"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0191",
+   "part": "A",
+   "doc_id": "calibration-0191",
+   "layout": "ruled",
+   "recipe": "carbon_scan",
+   "head": [
+    159,
+    185
+   ],
+   "letter": 16.0,
+   "cut": [
+    159,
+    224
+   ],
+   "printed": [
+    {
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "PTC5049",
+     "expiry": "2027-08"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0003",
+   "part": "A",
+   "doc_id": "calibration-0003",
+   "layout": "dense",
+   "recipe": "faded_scan",
+   "head": [
+    138,
+    160
+   ],
+   "letter": 13.0,
+   "cut": [
+    138,
+    220
+   ],
+   "printed": [
+    {
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "E42909",
+     "expiry": "2029-01"
+    },
+    {
+     "product": "VITAMIN D3 60K CAP",
+     "batch": "BDI4327",
+     "expiry": "2028-06"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0170",
+   "part": "A",
+   "doc_id": "calibration-0170",
+   "layout": "boxed",
+   "recipe": "forwarded",
+   "head": [
+    171,
+    192
+   ],
+   "letter": 13.0,
+   "cut": [
+    171,
+    275
+   ],
+   "printed": [
+    {
+     "product": "AZITHROMYCIN 500 TAB",
+     "batch": "48897058",
+     "expiry": "2029-10"
+    },
+    {
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "JGY05D517",
+     "expiry": "2029-04"
+    },
+    {
+     "product": "POVIDONE IODINE 5% 100ML",
+     "batch": "NZ/D/85 3",
+     "expiry": "2027-11"
+    }
+   ]
+  },
+  {
+   "id": "A-tune-0038",
+   "part": "A",
+   "doc_id": "tune-0038",
+   "layout": "boxed",
+   "recipe": "carbon_scan",
+   "head": [
+    168,
+    195
+   ],
+   "letter": 16.0,
+   "cut": [
+    168,
+    236
+   ],
+   "printed": [
+    {
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "9890",
+     "expiry": "2027-04"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0139",
+   "part": "A",
+   "doc_id": "calibration-0139",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    209,
+    230
+   ],
+   "letter": 14.0,
+   "cut": [
+    209,
+    310
+   ],
+   "printed": [
+    {
+     "product": "VITAMIN D3 60K CAP",
+     "batch": "8128576T485",
+     "expiry": "2027-06"
+    },
+    {
+     "product": "DICLOFENAC GEL 30GM",
+     "batch": "TD526087",
+     "expiry": "2029-05"
+    }
+   ]
+  },
+  {
+   "id": "A-tune-0020",
+   "part": "A",
+   "doc_id": "tune-0020",
+   "layout": "boxed",
+   "recipe": "carbon_scan",
+   "head": [
+    169,
+    195
+   ],
+   "letter": 15.0,
+   "cut": [
+    169,
+    262
+   ],
+   "printed": [
+    {
+     "product": "GENTAMICIN 80MG INJ",
+     "batch": "FFEM - 7519",
+     "expiry": "2027-05"
+    },
+    {
+     "product": "ZINC SULPHATE 20 TAB",
+     "batch": "BGE-5587",
+     "expiry": "2029-02"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0064",
+   "part": "A",
+   "doc_id": "calibration-0064",
+   "layout": "dotmatrix",
+   "recipe": "worn_scan",
+   "head": [
+    208,
+    233
+   ],
+   "letter": 14.0,
+   "cut": [
+    208,
+    274
+   ],
+   "printed": [
+    {
+     "product": "CALCIUM D3 TAB",
+     "batch": "DDA4864",
+     "expiry": "2028-12"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0103",
+   "part": "A",
+   "doc_id": "calibration-0103",
+   "layout": "ruled",
+   "recipe": "photocopy",
+   "head": [
+    147,
+    173
+   ],
+   "letter": 16.0,
+   "cut": [
+    147,
+    208
+   ],
+   "printed": [
+    {
+     "product": "AMOXY CLAV 625 TAB",
+     "batch": "749172",
+     "expiry": "2028-09"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0001",
+   "part": "A",
+   "doc_id": "calibration-0001",
+   "layout": "open",
+   "recipe": "worn_scan",
+   "head": [
+    175,
+    197
+   ],
+   "letter": 14.0,
+   "cut": [
+    175,
+    268
+   ],
+   "printed": [
+    {
+     "product": "DOMPERIDONE 10 TAB",
+     "batch": "BDJ- 8033",
+     "expiry": "2029-06"
+    },
+    {
+     "product": "HYDROCHLOROTHIAZIDE 12.5",
+     "batch": "BDJ- 8031",
+     "expiry": "2028-11"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0058",
+   "part": "A",
+   "doc_id": "calibration-0058",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    187,
+    208
+   ],
+   "letter": 14.0,
+   "cut": [
+    187,
+    251
+   ],
+   "printed": [
+    {
+     "product": "ASPIRIN 75 TAB",
+     "batch": "F3DV69",
+     "expiry": "2029-01"
+    }
+   ]
+  },
+  {
+   "id": "A-calibration-0029",
+   "part": "A",
+   "doc_id": "calibration-0029",
+   "layout": "ruled",
+   "recipe": "carbon_scan",
+   "head": [
+    144,
+    169
+   ],
+   "letter": 15.0,
+   "cut": [
+    144,
+    235
+   ],
+   "printed": [
+    {
+     "product": "LOSARTAN 50 TAB",
+     "batch": "TSV46143",
+     "expiry": "2029-08"
+    },
+    {
+     "product": "VITAMIN B COMPLEX CAP",
+     "batch": "TSV46149",
+     "expiry": "2028-02"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0153",
+   "part": "B",
+   "doc_id": "calibration-0153",
+   "layout": "ruled",
+   "recipe": "clean_scan",
+   "head": [
+    193,
+    220
+   ],
+   "letter": 18.0,
+   "cut": [
+    268,
+    299
+   ],
+   "band": [
+    275,
+    292
+   ],
+   "span": [
+    878,
+    1011
+   ],
+   "printed": [
+    {
+     "product": "AMBROXOL SYRUP 100ML",
+     "batch": "DWKDM963",
+     "expiry": "2029-04"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0004",
+   "part": "B",
+   "doc_id": "calibration-0004",
+   "layout": "ruled",
+   "recipe": "photocopy",
+   "head": [
+    142,
+    167
+   ],
+   "letter": 15.5,
+   "cut": [
+    204,
+    231
+   ],
+   "band": [
+    210,
+    225
+   ],
+   "span": [
+    813,
+    910
+   ],
+   "printed": [
+    {
+     "product": "INSULIN REGULAR 40IU",
+     "batch": "SVT-71006",
+     "expiry": "2027-10"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0008",
+   "part": "B",
+   "doc_id": "calibration-0008",
+   "layout": "dense",
+   "recipe": "forwarded",
+   "head": [
+    137,
+    154
+   ],
+   "letter": 11.0,
+   "cut": [
+    622,
+    641
+   ],
+   "band": [
+    626,
+    637
+   ],
+   "span": [
+    616,
+    687
+   ],
+   "printed": [
+    {
+     "product": "SALBUTAMOL INHALER",
+     "batch": "TS48-9915",
+     "expiry": "2028-04"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0144",
+   "part": "B",
+   "doc_id": "calibration-0144",
+   "layout": "boxed",
+   "recipe": "clean_scan",
+   "head": [
+    214,
+    248
+   ],
+   "letter": 19.0,
+   "cut": [
+    298,
+    333
+   ],
+   "band": [
+    306,
+    325
+   ],
+   "span": [
+    551,
+    656
+   ],
+   "printed": [
+    {
+     "product": "AMLODIPINE 5 TAB",
+     "batch": "YT810047",
+     "expiry": "2029-08"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0012",
+   "part": "B",
+   "doc_id": "calibration-0012",
+   "layout": "open",
+   "recipe": "faded_scan",
+   "head": [
+    163,
+    188
+   ],
+   "letter": 14.0,
+   "cut": [
+    227,
+    253
+   ],
+   "band": [
+    233,
+    247
+   ],
+   "span": [
+    649,
+    742
+   ],
+   "printed": [
+    {
+     "product": "FLUCONAZOLE 150 TAB",
+     "batch": "G5827835",
+     "expiry": "2029-01"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0045",
+   "part": "B",
+   "doc_id": "calibration-0045",
+   "layout": "open",
+   "recipe": "clean_scan",
+   "head": [
+    174,
+    205
+   ],
+   "letter": 18.0,
+   "cut": [
+    345,
+    378
+   ],
+   "band": [
+    352,
+    370
+   ],
+   "span": [
+    704,
+    785
+   ],
+   "printed": [
+    {
+     "product": "ASPIRIN 75 TAB",
+     "batch": "4K9830",
+     "expiry": "2027-11"
+    }
+   ]
+  },
+  {
+   "id": "B-tune-0019",
+   "part": "B",
+   "doc_id": "tune-0019",
+   "layout": "open",
+   "recipe": "worn_scan",
+   "head": [
+    186,
+    212
+   ],
+   "letter": 15.0,
+   "cut": [
+    289,
+    315
+   ],
+   "band": [
+    295,
+    309
+   ],
+   "span": [
+    624,
+    756
+   ],
+   "printed": [
+    {
+     "product": "TELMISARTAN 40 TAB",
+     "batch": "FZD3453450ZN",
+     "expiry": "2027-07"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0076",
+   "part": "B",
+   "doc_id": "calibration-0076",
+   "layout": "open",
+   "recipe": "photocopy",
+   "head": [
+    167,
+    192
+   ],
+   "letter": 15.0,
+   "cut": [
+    346,
+    372
+   ],
+   "band": [
+    352,
+    366
+   ],
+   "span": [
+    616,
+    729
+   ],
+   "printed": [
+    {
+     "product": "LOSARTAN 50 TAB",
+     "batch": "TSMVC-087",
+     "expiry": "2028-08"
+    }
+   ]
+  },
+  {
+   "id": "B-tune-0040",
+   "part": "B",
+   "doc_id": "tune-0040",
+   "layout": "dense",
+   "recipe": "photocopy",
+   "head": [
+    157,
+    179
+   ],
+   "letter": 13.0,
+   "cut": [
+    463,
+    486
+   ],
+   "band": [
+    468,
+    481
+   ],
+   "span": [
+    739,
+    770
+   ],
+   "printed": [
+    {
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "154",
+     "expiry": "2028-07"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0040",
+   "part": "B",
+   "doc_id": "calibration-0040",
+   "layout": "dense",
+   "recipe": "photocopy",
+   "head": [
+    138,
+    160
+   ],
+   "letter": 13.0,
+   "cut": [
+    446,
+    469
+   ],
+   "band": [
+    451,
+    464
+   ],
+   "span": [
+    740,
+    819
+   ],
+   "printed": [
+    {
+     "product": "VITAMIN D3 60K CAP",
+     "batch": "XCTT-962",
+     "expiry": "2027-06"
+    }
+   ]
+  },
+  {
+   "id": "B-tune-0039",
+   "part": "B",
+   "doc_id": "tune-0039",
+   "layout": "dense",
+   "recipe": "faded_scan",
+   "head": [
+    137,
+    158
+   ],
+   "letter": 13.0,
+   "cut": [
+    331,
+    354
+   ],
+   "band": [
+    336,
+    349
+   ],
+   "span": [
+    743,
+    821
+   ],
+   "printed": [
+    {
+     "product": "ORS POWDER 21GM",
+     "batch": "7J025157",
+     "expiry": "2029-08"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0035",
+   "part": "B",
+   "doc_id": "calibration-0035",
+   "layout": "ruled",
+   "recipe": "forwarded",
+   "head": [
+    161,
+    182
+   ],
+   "letter": 12.0,
+   "cut": [
+    408,
+    430
+   ],
+   "band": [
+    413,
+    425
+   ],
+   "span": [
+    698,
+    770
+   ],
+   "printed": [
+    {
+     "product": "DICLOFENAC GEL 30GM",
+     "batch": "S85B5077",
+     "expiry": "2028-10"
+    }
+   ]
+  },
+  {
+   "id": "B-tune-0058",
+   "part": "B",
+   "doc_id": "tune-0058",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    177,
+    202
+   ],
+   "letter": 14.0,
+   "cut": [
+    251,
+    277
+   ],
+   "band": [
+    257,
+    271
+   ],
+   "span": [
+    602,
+    712
+   ],
+   "printed": [
+    {
+     "product": "AMOXY CLAV 625 TAB",
+     "batch": "80019795",
+     "expiry": "2028-10"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0180",
+   "part": "B",
+   "doc_id": "calibration-0180",
+   "layout": "boxed",
+   "recipe": "clean_scan",
+   "head": [
+    172,
+    203
+   ],
+   "letter": 18.0,
+   "cut": [
+    252,
+    286
+   ],
+   "band": [
+    260,
+    278
+   ],
+   "span": [
+    546,
+    652
+   ],
+   "printed": [
+    {
+     "product": "VITAMIN D3 60K CAP",
+     "batch": "APS-6445",
+     "expiry": "2028-06"
+    }
+   ]
+  },
+  {
+   "id": "B-calibration-0100",
+   "part": "B",
+   "doc_id": "calibration-0100",
+   "layout": "boxed",
+   "recipe": "worn_scan",
+   "head": [
+    156,
+    181
+   ],
+   "letter": 15.0,
+   "cut": [
+    451,
+    478
+   ],
+   "band": [
+    457,
+    472
+   ],
+   "span": [
+    479,
+    540
+   ],
+   "printed": [
+    {
+     "product": "ORS POWDER 21GM",
+     "batch": "93791",
+     "expiry": "2027-09"
+    }
+   ]
+  },
+  {
+   "id": "B-tune-0013",
+   "part": "B",
+   "doc_id": "tune-0013",
+   "layout": "boxed",
+   "recipe": "photocopy",
+   "head": [
+    176,
+    201
+   ],
+   "letter": 15.0,
+   "cut": [
+    253,
+    280
+   ],
+   "band": [
+    259,
+    274
+   ],
+   "span": [
+    480,
+    580
+   ],
+   "printed": [
+    {
+     "product": "AMOXY CLAV 625 TAB",
+     "batch": "GFE46LEL",
+     "expiry": "2029-05"
+    }
+   ]
+  },
+  {
+   "id": "Cspoilt-calibration-0154",
+   "part": "C",
+   "doc_id": "calibration-0154",
+   "layout": "boxed",
+   "recipe": "worn_scan",
+   "head": [
+    198,
+    223
+   ],
+   "letter": 15.0,
+   "cut": [
+    524,
+    554
+   ],
+   "band": [
+    531,
+    547
+   ],
+   "span": [
+    495,
+    618
+   ],
+   "printed": [
+    {
+     "product": "AMOXY CLAV 625 TAB",
+     "batch": "VG/LED3369",
+     "expiry": "2028-03"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-calibration-0089",
+   "part": "C",
+   "doc_id": "calibration-0089",
+   "layout": "dotmatrix",
+   "recipe": "forwarded",
+   "head": [
+    188,
+    208
+   ],
+   "letter": 12.0,
+   "cut": [
+    362,
+    384
+   ],
+   "band": [
+    367,
+    379
+   ],
+   "span": [
+    523,
+    603
+   ],
+   "printed": [
+    {
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "MDY7356",
+     "expiry": "2027-11"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cspoilt-calibration-0135",
+   "part": "C",
+   "doc_id": "calibration-0135",
+   "layout": "boxed",
+   "recipe": "clean_scan",
+   "head": [
+    170,
+    200
+   ],
+   "letter": 18.0,
+   "cut": [
+    243,
+    275
+   ],
+   "band": [
+    250,
+    268
+   ],
+   "span": [
+    545,
+    627
+   ],
+   "printed": [
+    {
+     "product": "METFORMIN 500 SR TAB",
+     "batch": "934685",
+     "expiry": "2028-12"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-tune-0018",
+   "part": "C",
+   "doc_id": "tune-0018",
+   "layout": "open",
+   "recipe": "clean_scan",
+   "head": [
+    179,
+    210
+   ],
+   "letter": 17.0,
+   "cut": [
+    320,
+    351
+   ],
+   "band": [
+    327,
+    344
+   ],
+   "span": [
+    740,
+    841
+   ],
+   "printed": [
+    {
+     "product": "DICLOFENAC GEL 30GM",
+     "batch": "HS-06055",
+     "expiry": "2028-08"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cspoilt-calibration-0013",
+   "part": "C",
+   "doc_id": "calibration-0013",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    179,
+    204
+   ],
+   "letter": 14.0,
+   "cut": [
+    286,
+    312
+   ],
+   "band": [
+    292,
+    306
+   ],
+   "span": [
+    592,
+    731
+   ],
+   "printed": [
+    {
+     "product": "ATORVASTATIN 10 TAB",
+     "batch": "DLX-114588",
+     "expiry": "2029-01"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-calibration-0130",
+   "part": "C",
+   "doc_id": "calibration-0130",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    208,
+    230
+   ],
+   "letter": 14.0,
+   "cut": [
+    280,
+    307
+   ],
+   "band": [
+    286,
+    301
+   ],
+   "span": [
+    609,
+    707
+   ],
+   "printed": [
+    {
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "31GR463",
+     "expiry": "2029-04"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cspoilt-calibration-0128",
+   "part": "C",
+   "doc_id": "calibration-0128",
+   "layout": "dense",
+   "recipe": "carbon_scan",
+   "head": [
+    169,
+    191
+   ],
+   "letter": 13.0,
+   "cut": [
+    490,
+    516
+   ],
+   "band": [
+    496,
+    510
+   ],
+   "span": [
+    738,
+    841
+   ],
+   "printed": [
+    {
+     "product": "ALBENDAZOLE 400 TAB",
+     "batch": "HRB95-0220",
+     "expiry": "2028-07"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-calibration-0199",
+   "part": "C",
+   "doc_id": "calibration-0199",
+   "layout": "dense",
+   "recipe": "worn_scan",
+   "head": [
+    161,
+    182
+   ],
+   "letter": 13.0,
+   "cut": [
+    530,
+    553
+   ],
+   "band": [
+    535,
+    548
+   ],
+   "span": [
+    750,
+    865
+   ],
+   "printed": [
+    {
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "YFN- 5258893",
+     "expiry": "2028-12"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cspoilt-calibration-0091",
+   "part": "C",
+   "doc_id": "calibration-0091",
+   "layout": "boxed",
+   "recipe": "worn_scan",
+   "head": [
+    152,
+    178
+   ],
+   "letter": 16.0,
+   "cut": [
+    217,
+    246
+   ],
+   "band": [
+    224,
+    240
+   ],
+   "span": [
+    480,
+    555
+   ],
+   "printed": [
+    {
+     "product": "AMBROXOL SYRUP 100ML",
+     "batch": "VT6413",
+     "expiry": "2028-11"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-calibration-0198",
+   "part": "C",
+   "doc_id": "calibration-0198",
+   "layout": "dotmatrix",
+   "recipe": "clean_scan",
+   "head": [
+    222,
+    248
+   ],
+   "letter": 17.0,
+   "cut": [
+    526,
+    557
+   ],
+   "band": [
+    533,
+    550
+   ],
+   "span": [
+    685,
+    765
+   ],
+   "printed": [
+    {
+     "product": "ZINC SULPHATE 20 TAB",
+     "batch": "77480",
+     "expiry": "2029-02"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cspoilt-calibration-0125",
+   "part": "C",
+   "doc_id": "calibration-0125",
+   "layout": "ruled",
+   "recipe": "forwarded",
+   "head": [
+    161,
+    182
+   ],
+   "letter": 13.0,
+   "cut": [
+    349,
+    371
+   ],
+   "band": [
+    354,
+    366
+   ],
+   "span": [
+    694,
+    773
+   ],
+   "printed": [
+    {
+     "product": "LEVOCETIRIZINE 5 TAB",
+     "batch": "ZRRT-5038",
+     "expiry": "2027-05"
+    }
+   ],
+   "spoil": "row"
+  },
+  {
+   "id": "Cspoilt-calibration-0036",
+   "part": "C",
+   "doc_id": "calibration-0036",
+   "layout": "boxed",
+   "recipe": "clean_scan",
+   "head": [
+    207,
+    237
+   ],
+   "letter": 19.0,
+   "cut": [
+    322,
+    356
+   ],
+   "band": [
+    330,
+    348
+   ],
+   "span": [
+    551,
+    653
+   ],
+   "printed": [
+    {
+     "product": "HYDROCHLOROTHIAZIDE 12.5",
+     "batch": "ASF71757",
+     "expiry": "2028-05"
+    }
+   ],
+   "spoil": "batch"
+  },
+  {
+   "id": "Cother-calibration-0119",
+   "part": "C",
+   "doc_id": "calibration-0119",
+   "layout": "dotmatrix",
+   "recipe": "carbon_scan",
+   "head": [
+    206,
+    231
+   ],
+   "letter": 14.0,
+   "cut": [
+    755,
+    777
+   ],
+   "band": [
+    760,
+    772
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0090",
+   "part": "C",
+   "doc_id": "calibration-0090",
+   "layout": "open",
+   "recipe": "clean_scan",
+   "head": [
+    177,
+    207
+   ],
+   "letter": 17.5,
+   "cut": [
+    21,
+    48
+   ],
+   "band": [
+    27,
+    42
+   ],
+   "where": "above",
+   "printed": []
+  },
+  {
+   "id": "Cother-tune-0004",
+   "part": "C",
+   "doc_id": "tune-0004",
+   "layout": "open",
+   "recipe": "photocopy",
+   "head": [
+    147,
+    173
+   ],
+   "letter": 15.0,
+   "cut": [
+    461,
+    480
+   ],
+   "band": [
+    465,
+    476
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-tune-0035",
+   "part": "C",
+   "doc_id": "tune-0035",
+   "layout": "ruled",
+   "recipe": "forwarded",
+   "head": [
+    170,
+    195
+   ],
+   "letter": 13.0,
+   "cut": [
+    103,
+    126
+   ],
+   "band": [
+    108,
+    121
+   ],
+   "where": "above",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0067",
+   "part": "C",
+   "doc_id": "calibration-0067",
+   "layout": "dotmatrix",
+   "recipe": "photocopy",
+   "head": [
+    198,
+    223
+   ],
+   "letter": 14.0,
+   "cut": [
+    717,
+    740
+   ],
+   "band": [
+    722,
+    735
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-tune-0028",
+   "part": "C",
+   "doc_id": "tune-0028",
+   "layout": "open",
+   "recipe": "worn_scan",
+   "head": [
+    142,
+    167
+   ],
+   "letter": 14.5,
+   "cut": [
+    70,
+    92
+   ],
+   "band": [
+    75,
+    87
+   ],
+   "where": "above",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0188",
+   "part": "C",
+   "doc_id": "calibration-0188",
+   "layout": "dotmatrix",
+   "recipe": "forwarded",
+   "head": [
+    206,
+    226
+   ],
+   "letter": 12.0,
+   "cut": [
+    652,
+    675
+   ],
+   "band": [
+    657,
+    670
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0129",
+   "part": "C",
+   "doc_id": "calibration-0129",
+   "layout": "boxed",
+   "recipe": "faded_scan",
+   "head": [
+    153,
+    178
+   ],
+   "letter": 15.0,
+   "cut": [
+    47,
+    73
+   ],
+   "band": [
+    53,
+    67
+   ],
+   "where": "above",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0189",
+   "part": "C",
+   "doc_id": "calibration-0189",
+   "layout": "ruled",
+   "recipe": "clean_scan",
+   "head": [
+    180,
+    210
+   ],
+   "letter": 17.0,
+   "cut": [
+    485,
+    504
+   ],
+   "band": [
+    489,
+    500
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0037",
+   "part": "C",
+   "doc_id": "calibration-0037",
+   "layout": "open",
+   "recipe": "worn_scan",
+   "head": [
+    160,
+    185
+   ],
+   "letter": 15.0,
+   "cut": [
+    53,
+    75
+   ],
+   "band": [
+    58,
+    70
+   ],
+   "where": "above",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0117",
+   "part": "C",
+   "doc_id": "calibration-0117",
+   "layout": "dotmatrix",
+   "recipe": "clean_scan",
+   "head": [
+    206,
+    236
+   ],
+   "letter": 16.0,
+   "cut": [
+    798,
+    821
+   ],
+   "band": [
+    803,
+    816
+   ],
+   "where": "below",
+   "printed": []
+  },
+  {
+   "id": "Cother-calibration-0049",
+   "part": "C",
+   "doc_id": "calibration-0049",
+   "layout": "dense",
+   "recipe": "photocopy",
+   "head": [
+    169,
+    190
+   ],
+   "letter": 13.0,
+   "cut": [
+    37,
+    80
+   ],
+   "band": [
+    47,
+    70
+   ],
+   "where": "above",
+   "printed": []
+  }
+ ],
+ "order": [
+  {
+   "item": "A-tune-0021",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1432,
+    60
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "229b9ee5e609276b"
+  },
+  {
+   "item": "A-tune-0021",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1432,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "1982bd8d472476ad"
+  },
+  {
+   "item": "A-tune-0021",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "53365746d5d24f16"
+  },
+  {
+   "item": "A-tune-0055",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1429,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "29433c372849026e"
+  },
+  {
+   "item": "A-tune-0055",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "6e255caf87831596"
+  },
+  {
+   "item": "A-tune-0055",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1429,
+    90
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "01a8ecb603007153"
+  },
+  {
+   "item": "A-tune-0054",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "08ff8b729c8604d5"
+  },
+  {
+   "item": "A-tune-0054",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1619,
+    103
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "6dd621300716d9e0"
+  },
+  {
+   "item": "A-tune-0054",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1619,
+    378
+   ],
+   "tiles": [
+    1,
+    6
+   ],
+   "collapses": false,
+   "tokens": 1236,
+   "pixels": "420bec1814fae9ac"
+  },
+  {
+   "item": "A-calibration-0101",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1430,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "b974c9038e003008"
+  },
+  {
+   "item": "A-calibration-0101",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "98b42d54e94a2e03"
+  },
+  {
+   "item": "A-calibration-0101",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1430,
+    63
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "9144c446782dcdb6"
+  },
+  {
+   "item": "A-tune-0048",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "50877abdc37fd089"
+  },
+  {
+   "item": "A-tune-0048",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1436,
+    97
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "c88edc5dea34e322"
+  },
+  {
+   "item": "A-tune-0048",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1436,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "83d71b0697a5924a"
+  },
+  {
+   "item": "A-calibration-0192",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "b4c3cb9a4a7056d4"
+  },
+  {
+   "item": "A-calibration-0192",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1443,
+    104
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "db69f2bba2afcbe0"
+  },
+  {
+   "item": "A-calibration-0192",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1443,
+    378
+   ],
+   "tiles": [
+    1,
+    6
+   ],
+   "collapses": false,
+   "tokens": 1236,
+   "pixels": "8f37b92a48668796"
+  },
+  {
+   "item": "A-calibration-0112",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1432,
+    62
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "7102e847f5ead790"
+  },
+  {
+   "item": "A-calibration-0112",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1432,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "c3b547944c5327b4"
+  },
+  {
+   "item": "A-calibration-0112",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "2e3a406b9245306d"
+  },
+  {
+   "item": "A-calibration-0137",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "cbfbaf5357e307ce"
+  },
+  {
+   "item": "A-calibration-0137",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1428,
+    62
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "737949d1d46afa07"
+  },
+  {
+   "item": "A-calibration-0137",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1428,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "c934fd745e67208a"
+  },
+  {
+   "item": "A-calibration-0107",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1253,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "73b34c9337b76b8a"
+  },
+  {
+   "item": "A-calibration-0107",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "8b68b836f9923dfa"
+  },
+  {
+   "item": "A-calibration-0107",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1253,
+    95
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "b449c6c7c1f4c69d"
+  },
+  {
+   "item": "A-calibration-0191",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "ec81a895499e605b"
+  },
+  {
+   "item": "A-calibration-0191",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1426,
+    65
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "644a4674563654a4"
+  },
+  {
+   "item": "A-calibration-0191",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1426,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "17458e35cf5c8ff7"
+  },
+  {
+   "item": "A-calibration-0003",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1426,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "4ffa8a663e004055"
+  },
+  {
+   "item": "A-calibration-0003",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "95a87a9874cfa615"
+  },
+  {
+   "item": "A-calibration-0003",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1426,
+    82
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "5f79e3eaa7f162a0"
+  },
+  {
+   "item": "A-calibration-0170",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "6d6f3bc8fd7a50c5"
+  },
+  {
+   "item": "A-calibration-0170",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1244,
+    104
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "91e41e33103590d0"
+  },
+  {
+   "item": "A-calibration-0170",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1244,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "975bbcc8018d5bc9"
+  },
+  {
+   "item": "A-tune-0038",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1429,
+    68
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "978b9609cb5318b1"
+  },
+  {
+   "item": "A-tune-0038",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1429,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "0dfe62d5bc2fa2fd"
+  },
+  {
+   "item": "A-tune-0038",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "c139651cf13cfc14"
+  },
+  {
+   "item": "A-calibration-0139",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1449,
+    101
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "b2d5e289f8dcc9ca"
+  },
+  {
+   "item": "A-calibration-0139",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1449,
+    378
+   ],
+   "tiles": [
+    1,
+    6
+   ],
+   "collapses": false,
+   "tokens": 1236,
+   "pixels": "52975083c74a4c5c"
+  },
+  {
+   "item": "A-calibration-0139",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "7928fdc84f8c6ffa"
+  },
+  {
+   "item": "A-tune-0020",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "5bac5c676109c615"
+  },
+  {
+   "item": "A-tune-0020",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1440,
+    93
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "3c6a0b0286499f2f"
+  },
+  {
+   "item": "A-tune-0020",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1440,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "bfdd0c61042f8988"
+  },
+  {
+   "item": "A-calibration-0064",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1452,
+    66
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "8acc7198e259c13c"
+  },
+  {
+   "item": "A-calibration-0064",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1452,
+    378
+   ],
+   "tiles": [
+    1,
+    6
+   ],
+   "collapses": false,
+   "tokens": 1236,
+   "pixels": "f93fb02cd4dd9388"
+  },
+  {
+   "item": "A-calibration-0064",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "b28c2970258ed60c"
+  },
+  {
+   "item": "A-calibration-0103",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1423,
+    61
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "9ebcba61613b20db"
+  },
+  {
+   "item": "A-calibration-0103",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1423,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "035b101b6347fc0d"
+  },
+  {
+   "item": "A-calibration-0103",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "a9a95341f02e6c2b"
+  },
+  {
+   "item": "A-calibration-0001",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1433,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "a5bce34d8323ca16"
+  },
+  {
+   "item": "A-calibration-0001",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "d51b6661eef4a17f"
+  },
+  {
+   "item": "A-calibration-0001",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1433,
+    93
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "6615a4208426c741"
+  },
+  {
+   "item": "A-calibration-0058",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1424,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "0d66a7fee3889865"
+  },
+  {
+   "item": "A-calibration-0058",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1502,
+   "pixels": "2d177f1af8d69314"
+  },
+  {
+   "item": "A-calibration-0058",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1424,
+    64
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "33fc1956c637b365"
+  },
+  {
+   "item": "A-calibration-0029",
+   "part": "A",
+   "arm": "raw",
+   "ask": "page",
+   "size": [
+    1424,
+    91
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 578,
+   "pixels": "8294e3f172946f86"
+  },
+  {
+   "item": "A-calibration-0029",
+   "part": "A",
+   "arm": "sheet",
+   "ask": "page",
+   "size": [
+    1424,
+    378
+   ],
+   "tiles": [
+    1,
+    5
+   ],
+   "collapses": false,
+   "tokens": 1110,
+   "pixels": "e5f939cbc791eb77"
+  },
+  {
+   "item": "A-calibration-0029",
+   "part": "A",
+   "arm": "prep",
+   "ask": "page",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1376,
+   "pixels": "46a68d767a58eacb"
+  },
+  {
+   "item": "B-calibration-0153",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    6480,
+    256
+   ],
+   "tiles": [
+    1,
+    24
+   ],
+   "collapses": false,
+   "tokens": 3655,
+   "pixels": "e51fbfd09070e53c"
+  },
+  {
+   "item": "B-calibration-0153",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "9a5018c38ee28729"
+  },
+  {
+   "item": "B-calibration-0153",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "9a5018c38ee28729"
+  },
+  {
+   "item": "B-calibration-0153",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "9a5018c38ee28729"
+  },
+  {
+   "item": "B-calibration-0153",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1620,
+    64
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "85b706f3eb2a1366"
+  },
+  {
+   "item": "Cspoilt-calibration-0154",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "71921f3910e3d17f"
+  },
+  {
+   "item": "Cspoilt-calibration-0154",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "71921f3910e3d17f"
+  },
+  {
+   "item": "Cspoilt-calibration-0154",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "71921f3910e3d17f"
+  },
+  {
+   "item": "Cother-calibration-0119",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "e4eea451663f0e7c"
+  },
+  {
+   "item": "Cother-calibration-0119",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "e4eea451663f0e7c"
+  },
+  {
+   "item": "Cother-calibration-0119",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "e4eea451663f0e7c"
+  },
+  {
+   "item": "B-calibration-0004",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1441,
+    58
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "d320fbee52953462"
+  },
+  {
+   "item": "B-calibration-0004",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5764,
+    232
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "24c20dd2fa41b31e"
+  },
+  {
+   "item": "B-calibration-0004",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "8c4449531edf33a3"
+  },
+  {
+   "item": "B-calibration-0004",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "8c4449531edf33a3"
+  },
+  {
+   "item": "B-calibration-0004",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "8c4449531edf33a3"
+  },
+  {
+   "item": "Cspoilt-calibration-0089",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "0f689baedee271ec"
+  },
+  {
+   "item": "Cspoilt-calibration-0089",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "0f689baedee271ec"
+  },
+  {
+   "item": "Cspoilt-calibration-0089",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "0f689baedee271ec"
+  },
+  {
+   "item": "Cother-calibration-0090",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "76d310b481cd7f59"
+  },
+  {
+   "item": "Cother-calibration-0090",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "76d310b481cd7f59"
+  },
+  {
+   "item": "Cother-calibration-0090",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "76d310b481cd7f59"
+  },
+  {
+   "item": "B-calibration-0008",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1244,
+    42
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "e989ab0b8d90aafe"
+  },
+  {
+   "item": "B-calibration-0008",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    4976,
+    168
+   ],
+   "tiles": [
+    1,
+    19
+   ],
+   "collapses": false,
+   "tokens": 2997,
+   "pixels": "fa325933e1bc855f"
+  },
+  {
+   "item": "B-calibration-0008",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1667,
+   "pixels": "4c49b0b678c7467a"
+  },
+  {
+   "item": "B-calibration-0008",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1680,
+   "pixels": "4c49b0b678c7467a"
+  },
+  {
+   "item": "B-calibration-0008",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1668,
+   "pixels": "4c49b0b678c7467a"
+  },
+  {
+   "item": "Cspoilt-calibration-0135",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "0ed6e361c04891be"
+  },
+  {
+   "item": "Cspoilt-calibration-0135",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "0ed6e361c04891be"
+  },
+  {
+   "item": "Cspoilt-calibration-0135",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "0ed6e361c04891be"
+  },
+  {
+   "item": "Cother-tune-0004",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "2cd644b019b43988"
+  },
+  {
+   "item": "Cother-tune-0004",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "2cd644b019b43988"
+  },
+  {
+   "item": "Cother-tune-0004",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "2cd644b019b43988"
+  },
+  {
+   "item": "B-calibration-0144",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1629,
+    75
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "d5280de62013924e"
+  },
+  {
+   "item": "B-calibration-0144",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    6496,
+    299
+   ],
+   "tiles": [
+    1,
+    24
+   ],
+   "collapses": false,
+   "tokens": 3655,
+   "pixels": "4e933ef125e4570c"
+  },
+  {
+   "item": "B-calibration-0144",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "6bd983ce378496f9"
+  },
+  {
+   "item": "B-calibration-0144",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "6bd983ce378496f9"
+  },
+  {
+   "item": "B-calibration-0144",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "6bd983ce378496f9"
+  },
+  {
+   "item": "Cspoilt-tune-0018",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "fd1c2618de83bfc5"
+  },
+  {
+   "item": "Cspoilt-tune-0018",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "fd1c2618de83bfc5"
+  },
+  {
+   "item": "Cspoilt-tune-0018",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "fd1c2618de83bfc5"
+  },
+  {
+   "item": "Cother-tune-0035",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "16604c9a22866000"
+  },
+  {
+   "item": "Cother-tune-0035",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "16604c9a22866000"
+  },
+  {
+   "item": "Cother-tune-0035",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "16604c9a22866000"
+  },
+  {
+   "item": "B-calibration-0012",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "ef790edd302b4dec"
+  },
+  {
+   "item": "B-calibration-0012",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1426,
+    57
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "37fd53784e122698"
+  },
+  {
+   "item": "B-calibration-0012",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5704,
+    228
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "04b5190c0c2e755e"
+  },
+  {
+   "item": "B-calibration-0012",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "ef790edd302b4dec"
+  },
+  {
+   "item": "B-calibration-0012",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "ef790edd302b4dec"
+  },
+  {
+   "item": "Cspoilt-calibration-0013",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "39e34ef6301bd715"
+  },
+  {
+   "item": "Cspoilt-calibration-0013",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "39e34ef6301bd715"
+  },
+  {
+   "item": "Cspoilt-calibration-0013",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "39e34ef6301bd715"
+  },
+  {
+   "item": "Cother-calibration-0067",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "f1f8c63cbd80ae9e"
+  },
+  {
+   "item": "Cother-calibration-0067",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "f1f8c63cbd80ae9e"
+  },
+  {
+   "item": "Cother-calibration-0067",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "f1f8c63cbd80ae9e"
+  },
+  {
+   "item": "B-calibration-0045",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "0ad64ade52e07e36"
+  },
+  {
+   "item": "B-calibration-0045",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "0ad64ade52e07e36"
+  },
+  {
+   "item": "B-calibration-0045",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1625,
+    70
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "9ad806b084797249"
+  },
+  {
+   "item": "B-calibration-0045",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    6496,
+    283
+   ],
+   "tiles": [
+    1,
+    24
+   ],
+   "collapses": false,
+   "tokens": 3655,
+   "pixels": "0073362ac80983b7"
+  },
+  {
+   "item": "B-calibration-0045",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "0ad64ade52e07e36"
+  },
+  {
+   "item": "Cspoilt-calibration-0130",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "0dee08c74be49436"
+  },
+  {
+   "item": "Cspoilt-calibration-0130",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "0dee08c74be49436"
+  },
+  {
+   "item": "Cspoilt-calibration-0130",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "0dee08c74be49436"
+  },
+  {
+   "item": "Cother-tune-0028",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "5f35daff6ac19cb2"
+  },
+  {
+   "item": "Cother-tune-0028",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "5f35daff6ac19cb2"
+  },
+  {
+   "item": "Cother-tune-0028",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "5f35daff6ac19cb2"
+  },
+  {
+   "item": "B-tune-0019",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "1fe9cc0397b3b373"
+  },
+  {
+   "item": "B-tune-0019",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "1fe9cc0397b3b373"
+  },
+  {
+   "item": "B-tune-0019",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1436,
+    58
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "7f7b8a77201d04a1"
+  },
+  {
+   "item": "B-tune-0019",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5744,
+    232
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "56da3a5c161282f7"
+  },
+  {
+   "item": "B-tune-0019",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "1fe9cc0397b3b373"
+  },
+  {
+   "item": "Cspoilt-calibration-0128",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "434fb827e8d64492"
+  },
+  {
+   "item": "Cspoilt-calibration-0128",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "434fb827e8d64492"
+  },
+  {
+   "item": "Cspoilt-calibration-0128",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "434fb827e8d64492"
+  },
+  {
+   "item": "Cother-calibration-0188",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "a8d3fbff9ebdb34a"
+  },
+  {
+   "item": "Cother-calibration-0188",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "a8d3fbff9ebdb34a"
+  },
+  {
+   "item": "Cother-calibration-0188",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "a8d3fbff9ebdb34a"
+  },
+  {
+   "item": "B-calibration-0076",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1423,
+    57
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "bd806289ee8328c5"
+  },
+  {
+   "item": "B-calibration-0076",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5692,
+    228
+   ],
+   "tiles": [
+    1,
+    21
+   ],
+   "collapses": false,
+   "tokens": 3263,
+   "pixels": "1c1fe5fae52d3302"
+  },
+  {
+   "item": "B-calibration-0076",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "b2fc5adeacb10cf0"
+  },
+  {
+   "item": "B-calibration-0076",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "b2fc5adeacb10cf0"
+  },
+  {
+   "item": "B-calibration-0076",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "b2fc5adeacb10cf0"
+  },
+  {
+   "item": "Cspoilt-calibration-0199",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "8322387d55567509"
+  },
+  {
+   "item": "Cspoilt-calibration-0199",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "8322387d55567509"
+  },
+  {
+   "item": "Cspoilt-calibration-0199",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "8322387d55567509"
+  },
+  {
+   "item": "Cother-calibration-0129",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "42867e82fefc4586"
+  },
+  {
+   "item": "Cother-calibration-0129",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "42867e82fefc4586"
+  },
+  {
+   "item": "Cother-calibration-0129",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "42867e82fefc4586"
+  },
+  {
+   "item": "B-tune-0040",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1425,
+    51
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "489b2d960d509d28"
+  },
+  {
+   "item": "B-tune-0040",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5700,
+    204
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "7354ee918b695ecf"
+  },
+  {
+   "item": "B-tune-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "8818e9090f9abd49"
+  },
+  {
+   "item": "B-tune-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "8818e9090f9abd49"
+  },
+  {
+   "item": "B-tune-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "8818e9090f9abd49"
+  },
+  {
+   "item": "Cspoilt-calibration-0091",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "3fefa1b9f7e5c8d6"
+  },
+  {
+   "item": "Cspoilt-calibration-0091",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "3fefa1b9f7e5c8d6"
+  },
+  {
+   "item": "Cspoilt-calibration-0091",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "3fefa1b9f7e5c8d6"
+  },
+  {
+   "item": "Cother-calibration-0189",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "369bdb25e6ea66b2"
+  },
+  {
+   "item": "Cother-calibration-0189",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "369bdb25e6ea66b2"
+  },
+  {
+   "item": "Cother-calibration-0189",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "369bdb25e6ea66b2"
+  },
+  {
+   "item": "B-calibration-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "5b8854a8b00b5c2e"
+  },
+  {
+   "item": "B-calibration-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "5b8854a8b00b5c2e"
+  },
+  {
+   "item": "B-calibration-0040",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1424,
+    51
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "401b2689df77af97"
+  },
+  {
+   "item": "B-calibration-0040",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5696,
+    204
+   ],
+   "tiles": [
+    1,
+    21
+   ],
+   "collapses": false,
+   "tokens": 3263,
+   "pixels": "a38fd7fd8e6e9dbf"
+  },
+  {
+   "item": "B-calibration-0040",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "5b8854a8b00b5c2e"
+  },
+  {
+   "item": "Cspoilt-calibration-0198",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "7ba923dd6390901f"
+  },
+  {
+   "item": "Cspoilt-calibration-0198",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "7ba923dd6390901f"
+  },
+  {
+   "item": "Cspoilt-calibration-0198",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "7ba923dd6390901f"
+  },
+  {
+   "item": "Cother-calibration-0037",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "cf35f168c92de8b4"
+  },
+  {
+   "item": "Cother-calibration-0037",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "cf35f168c92de8b4"
+  },
+  {
+   "item": "Cother-calibration-0037",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "cf35f168c92de8b4"
+  },
+  {
+   "item": "B-tune-0039",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "7ee9f3f0d41266c4"
+  },
+  {
+   "item": "B-tune-0039",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "7ee9f3f0d41266c4"
+  },
+  {
+   "item": "B-tune-0039",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "7ee9f3f0d41266c4"
+  },
+  {
+   "item": "B-tune-0039",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1425,
+    50
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "9b92b9a0682b5477"
+  },
+  {
+   "item": "B-tune-0039",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5700,
+    200
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "d85e2b7c8a29f534"
+  },
+  {
+   "item": "Cspoilt-calibration-0125",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "0451f3ce169cae24"
+  },
+  {
+   "item": "Cspoilt-calibration-0125",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "0451f3ce169cae24"
+  },
+  {
+   "item": "Cspoilt-calibration-0125",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "0451f3ce169cae24"
+  },
+  {
+   "item": "Cother-calibration-0117",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "6723d9eff60a74cf"
+  },
+  {
+   "item": "Cother-calibration-0117",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "6723d9eff60a74cf"
+  },
+  {
+   "item": "Cother-calibration-0117",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "6723d9eff60a74cf"
+  },
+  {
+   "item": "B-calibration-0035",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "860d5c87b4001ac4"
+  },
+  {
+   "item": "B-calibration-0035",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "860d5c87b4001ac4"
+  },
+  {
+   "item": "B-calibration-0035",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1244,
+    49
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "302adf1d2732bc9d"
+  },
+  {
+   "item": "B-calibration-0035",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    4976,
+    196
+   ],
+   "tiles": [
+    1,
+    19
+   ],
+   "collapses": false,
+   "tokens": 2997,
+   "pixels": "b79e1613b576c51f"
+  },
+  {
+   "item": "B-calibration-0035",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "860d5c87b4001ac4"
+  },
+  {
+   "item": "Cspoilt-calibration-0036",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "2af20333428b06a2"
+  },
+  {
+   "item": "Cspoilt-calibration-0036",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "2af20333428b06a2"
+  },
+  {
+   "item": "Cspoilt-calibration-0036",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "2af20333428b06a2"
+  },
+  {
+   "item": "Cother-calibration-0049",
+   "part": "C",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1668,
+   "pixels": "b22b27bfb7e373bc"
+  },
+  {
+   "item": "Cother-calibration-0049",
+   "part": "C",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1667,
+   "pixels": "b22b27bfb7e373bc"
+  },
+  {
+   "item": "Cother-calibration-0049",
+   "part": "C",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2506,
+    378
+   ],
+   "tiles": [
+    1,
+    9
+   ],
+   "collapses": false,
+   "tokens": 1680,
+   "pixels": "b22b27bfb7e373bc"
+  },
+  {
+   "item": "B-tune-0058",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1527,
+   "pixels": "4eff95bf1cbd3596"
+  },
+  {
+   "item": "B-tune-0058",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1540,
+   "pixels": "4eff95bf1cbd3596"
+  },
+  {
+   "item": "B-tune-0058",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    2240,
+    378
+   ],
+   "tiles": [
+    1,
+    8
+   ],
+   "collapses": false,
+   "tokens": 1528,
+   "pixels": "4eff95bf1cbd3596"
+  },
+  {
+   "item": "B-tune-0058",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1432,
+    57
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "feb93fe4530e9826"
+  },
+  {
+   "item": "B-tune-0058",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5728,
+    228
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "3a5c7188019e5e5e"
+  },
+  {
+   "item": "B-calibration-0180",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "a0067328836984ec"
+  },
+  {
+   "item": "B-calibration-0180",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "a0067328836984ec"
+  },
+  {
+   "item": "B-calibration-0180",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "a0067328836984ec"
+  },
+  {
+   "item": "B-calibration-0180",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1625,
+    71
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "b8ef9fe3e4e21137"
+  },
+  {
+   "item": "B-calibration-0180",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    6496,
+    283
+   ],
+   "tiles": [
+    1,
+    24
+   ],
+   "collapses": false,
+   "tokens": 3655,
+   "pixels": "45c3d071acacc74a"
+  },
+  {
+   "item": "B-calibration-0100",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "ab59d25d314fbaff"
+  },
+  {
+   "item": "B-calibration-0100",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1424,
+    58
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "016ec3aaeabefdcb"
+  },
+  {
+   "item": "B-calibration-0100",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5696,
+    232
+   ],
+   "tiles": [
+    1,
+    21
+   ],
+   "collapses": false,
+   "tokens": 3263,
+   "pixels": "d75dd69a941d34cd"
+  },
+  {
+   "item": "B-calibration-0100",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "ab59d25d314fbaff"
+  },
+  {
+   "item": "B-calibration-0100",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "ab59d25d314fbaff"
+  },
+  {
+   "item": "B-tune-0013",
+   "part": "B",
+   "arm": "raw",
+   "ask": "v1",
+   "size": [
+    1439,
+    58
+   ],
+   "tiles": [
+    1,
+    1
+   ],
+   "collapses": true,
+   "tokens": 603,
+   "pixels": "54f5111650e4da05"
+  },
+  {
+   "item": "B-tune-0013",
+   "part": "B",
+   "arm": "v1",
+   "ask": "v1",
+   "size": [
+    5756,
+    232
+   ],
+   "tiles": [
+    1,
+    22
+   ],
+   "collapses": false,
+   "tokens": 3389,
+   "pixels": "f690cebb3518af23"
+  },
+  {
+   "item": "B-tune-0013",
+   "part": "B",
+   "arm": "prep",
+   "ask": "v1",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1401,
+   "pixels": "395992c04f3f4a27"
+  },
+  {
+   "item": "B-tune-0013",
+   "part": "B",
+   "arm": "prep",
+   "ask": "kind",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1414,
+   "pixels": "395992c04f3f4a27"
+  },
+  {
+   "item": "B-tune-0013",
+   "part": "B",
+   "arm": "prep",
+   "ask": "empty",
+   "size": [
+    1974,
+    378
+   ],
+   "tiles": [
+    1,
+    7
+   ],
+   "collapses": false,
+   "tokens": 1402,
+   "pixels": "395992c04f3f4a27"
+  }
+ ]
+}

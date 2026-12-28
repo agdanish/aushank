@@ -1,0 +1,2297 @@
+{
+ "what": "Choose the 300 locked receipts of V3 and look for near-duplicates between the parts, by program. Writes ids, hashes and counts only: results/v3/receipts_locked.json.",
+ "word": "aushank-v3-receipts",
+ "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+ "near_bits": 60,
+ "distances_between_dev_receipts": {
+  "smallest_five": [
+   0,
+   0,
+   0,
+   70,
+   78
+  ],
+  "percent_1": 100,
+  "median": 126
+ },
+ "near_duplicates": {
+  "test_and_validation": [
+   [
+    "cord-test-038",
+    "cord-validation-059",
+    0,
+    true
+   ],
+   [
+    "cord-test-068",
+    "cord-validation-073",
+    130,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-validation-027",
+    96,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-validation-044",
+    96,
+    true
+   ]
+  ],
+  "dev_and_train": [
+   [
+    "cord-test-005",
+    "cord-train-345",
+    142,
+    true
+   ],
+   [
+    "cord-test-010",
+    "cord-train-268",
+    130,
+    true
+   ],
+   [
+    "cord-test-010",
+    "cord-train-204",
+    124,
+    true
+   ],
+   [
+    "cord-test-010",
+    "cord-train-391",
+    124,
+    true
+   ],
+   [
+    "cord-test-010",
+    "cord-train-119",
+    126,
+    true
+   ],
+   [
+    "cord-test-025",
+    "cord-train-133",
+    2,
+    true
+   ],
+   [
+    "cord-test-028",
+    "cord-train-589",
+    0,
+    true
+   ],
+   [
+    "cord-test-029",
+    "cord-train-426",
+    2,
+    true
+   ],
+   [
+    "cord-test-031",
+    "cord-train-785",
+    0,
+    true
+   ],
+   [
+    "cord-test-033",
+    "cord-train-797",
+    0,
+    true
+   ],
+   [
+    "cord-test-036",
+    "cord-train-377",
+    130,
+    true
+   ],
+   [
+    "cord-test-044",
+    "cord-train-428",
+    4,
+    true
+   ],
+   [
+    "cord-test-044",
+    "cord-train-382",
+    124,
+    true
+   ],
+   [
+    "cord-test-050",
+    "cord-train-251",
+    4,
+    false
+   ],
+   [
+    "cord-test-067",
+    "cord-train-212",
+    116,
+    true
+   ],
+   [
+    "cord-test-067",
+    "cord-train-648",
+    0,
+    false
+   ],
+   [
+    "cord-test-067",
+    "cord-train-073",
+    98,
+    true
+   ],
+   [
+    "cord-test-067",
+    "cord-train-309",
+    108,
+    true
+   ],
+   [
+    "cord-test-068",
+    "cord-train-506",
+    138,
+    true
+   ],
+   [
+    "cord-test-068",
+    "cord-train-047",
+    106,
+    true
+   ],
+   [
+    "cord-test-068",
+    "cord-train-672",
+    106,
+    true
+   ],
+   [
+    "cord-test-069",
+    "cord-train-766",
+    0,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-121",
+    124,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-217",
+    124,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-354",
+    136,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-131",
+    124,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-597",
+    134,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-394",
+    118,
+    true
+   ],
+   [
+    "cord-test-073",
+    "cord-train-643",
+    120,
+    true
+   ],
+   [
+    "cord-test-075",
+    "cord-train-044",
+    0,
+    true
+   ],
+   [
+    "cord-test-077",
+    "cord-train-061",
+    138,
+    true
+   ],
+   [
+    "cord-test-077",
+    "cord-train-225",
+    126,
+    true
+   ],
+   [
+    "cord-test-077",
+    "cord-train-485",
+    118,
+    true
+   ],
+   [
+    "cord-test-077",
+    "cord-train-228",
+    138,
+    true
+   ],
+   [
+    "cord-test-077",
+    "cord-train-125",
+    126,
+    true
+   ],
+   [
+    "cord-test-078",
+    "cord-train-798",
+    126,
+    true
+   ],
+   [
+    "cord-test-078",
+    "cord-train-380",
+    128,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-121",
+    114,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-217",
+    120,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-354",
+    4,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-131",
+    128,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-597",
+    130,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-394",
+    122,
+    true
+   ],
+   [
+    "cord-test-079",
+    "cord-train-643",
+    112,
+    true
+   ],
+   [
+    "cord-test-080",
+    "cord-train-765",
+    2,
+    true
+   ],
+   [
+    "cord-test-086",
+    "cord-train-107",
+    2,
+    true
+   ],
+   [
+    "cord-test-090",
+    "cord-train-223",
+    82,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-train-055",
+    100,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-train-080",
+    132,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-train-663",
+    100,
+    true
+   ],
+   [
+    "cord-test-093",
+    "cord-train-164",
+    132,
+    true
+   ],
+   [
+    "cord-test-095",
+    "cord-train-006",
+    2,
+    true
+   ],
+   [
+    "cord-test-096",
+    "cord-train-258",
+    142,
+    true
+   ],
+   [
+    "cord-test-096",
+    "cord-train-155",
+    136,
+    true
+   ],
+   [
+    "cord-validation-004",
+    "cord-train-409",
+    124,
+    true
+   ],
+   [
+    "cord-validation-004",
+    "cord-train-536",
+    116,
+    true
+   ],
+   [
+    "cord-validation-006",
+    "cord-train-221",
+    0,
+    true
+   ],
+   [
+    "cord-validation-012",
+    "cord-train-247",
+    104,
+    true
+   ],
+   [
+    "cord-validation-016",
+    "cord-train-166",
+    134,
+    true
+   ],
+   [
+    "cord-validation-016",
+    "cord-train-463",
+    122,
+    true
+   ],
+   [
+    "cord-validation-016",
+    "cord-train-127",
+    122,
+    true
+   ],
+   [
+    "cord-validation-027",
+    "cord-train-055",
+    88,
+    true
+   ],
+   [
+    "cord-validation-027",
+    "cord-train-080",
+    116,
+    true
+   ],
+   [
+    "cord-validation-027",
+    "cord-train-663",
+    88,
+    true
+   ],
+   [
+    "cord-validation-027",
+    "cord-train-164",
+    116,
+    true
+   ],
+   [
+    "cord-validation-028",
+    "cord-train-283",
+    2,
+    true
+   ],
+   [
+    "cord-validation-030",
+    "cord-train-234",
+    0,
+    false
+   ],
+   [
+    "cord-validation-031",
+    "cord-train-189",
+    114,
+    true
+   ],
+   [
+    "cord-validation-032",
+    "cord-train-620",
+    138,
+    true
+   ],
+   [
+    "cord-validation-035",
+    "cord-train-015",
+    0,
+    true
+   ],
+   [
+    "cord-validation-036",
+    "cord-train-353",
+    4,
+    true
+   ],
+   [
+    "cord-validation-038",
+    "cord-train-166",
+    134,
+    true
+   ],
+   [
+    "cord-validation-038",
+    "cord-train-463",
+    122,
+    true
+   ],
+   [
+    "cord-validation-038",
+    "cord-train-127",
+    122,
+    true
+   ],
+   [
+    "cord-validation-044",
+    "cord-train-055",
+    88,
+    true
+   ],
+   [
+    "cord-validation-044",
+    "cord-train-080",
+    116,
+    true
+   ],
+   [
+    "cord-validation-044",
+    "cord-train-663",
+    88,
+    true
+   ],
+   [
+    "cord-validation-044",
+    "cord-train-164",
+    116,
+    true
+   ],
+   [
+    "cord-validation-045",
+    "cord-train-325",
+    2,
+    true
+   ],
+   [
+    "cord-validation-047",
+    "cord-train-634",
+    144,
+    true
+   ],
+   [
+    "cord-validation-051",
+    "cord-train-085",
+    118,
+    true
+   ],
+   [
+    "cord-validation-053",
+    "cord-train-084",
+    4,
+    true
+   ],
+   [
+    "cord-validation-058",
+    "cord-train-010",
+    126,
+    true
+   ],
+   [
+    "cord-validation-065",
+    "cord-train-056",
+    4,
+    true
+   ],
+   [
+    "cord-validation-067",
+    "cord-train-489",
+    0,
+    true
+   ],
+   [
+    "cord-validation-073",
+    "cord-train-506",
+    114,
+    true
+   ],
+   [
+    "cord-validation-073",
+    "cord-train-047",
+    120,
+    true
+   ],
+   [
+    "cord-validation-073",
+    "cord-train-672",
+    118,
+    true
+   ],
+   [
+    "cord-validation-077",
+    "cord-train-396",
+    120,
+    true
+   ],
+   [
+    "cord-validation-077",
+    "cord-train-530",
+    116,
+    true
+   ],
+   [
+    "cord-validation-085",
+    "cord-train-183",
+    126,
+    true
+   ],
+   [
+    "cord-validation-089",
+    "cord-train-733",
+    2,
+    false
+   ],
+   [
+    "cord-validation-096",
+    "cord-train-627",
+    2,
+    false
+   ],
+   [
+    "cord-validation-097",
+    "cord-train-483",
+    2,
+    true
+   ],
+   [
+    "cord-validation-098",
+    "cord-train-420",
+    2,
+    true
+   ]
+  ]
+ },
+ "passed_over": [
+  [
+   "cord-train-061",
+   "cord-test-077"
+  ],
+  [
+   "cord-train-396",
+   "cord-validation-077"
+  ],
+  [
+   "cord-train-055",
+   "cord-test-093"
+  ],
+  [
+   "cord-train-080",
+   "cord-test-093"
+  ],
+  [
+   "cord-train-765",
+   "cord-test-080"
+  ],
+  [
+   "cord-train-056",
+   "cord-validation-065"
+  ],
+  [
+   "cord-train-166",
+   "cord-validation-016"
+  ],
+  [
+   "cord-train-283",
+   "cord-validation-028"
+  ],
+  [
+   "cord-train-798",
+   "cord-test-078"
+  ],
+  [
+   "cord-train-627",
+   "cord-validation-096"
+  ],
+  [
+   "cord-train-506",
+   "cord-test-068"
+  ],
+  [
+   "cord-train-010",
+   "cord-validation-058"
+  ],
+  [
+   "cord-train-561",
+   "cord-train-531"
+  ],
+  [
+   "cord-train-268",
+   "cord-test-010"
+  ],
+  [
+   "cord-train-380",
+   "cord-test-078"
+  ],
+  [
+   "cord-train-029",
+   "cord-train-256"
+  ],
+  [
+   "cord-train-133",
+   "cord-test-025"
+  ],
+  [
+   "cord-train-221",
+   "cord-validation-006"
+  ],
+  [
+   "cord-train-212",
+   "cord-test-067"
+  ],
+  [
+   "cord-train-044",
+   "cord-test-075"
+  ],
+  [
+   "cord-train-325",
+   "cord-validation-045"
+  ],
+  [
+   "cord-train-085",
+   "cord-validation-051"
+  ],
+  [
+   "cord-train-223",
+   "cord-test-090"
+  ],
+  [
+   "cord-train-530",
+   "cord-validation-077"
+  ],
+  [
+   "cord-train-753",
+   "cord-train-474"
+  ],
+  [
+   "cord-train-034",
+   "cord-train-148"
+  ],
+  [
+   "cord-train-183",
+   "cord-validation-085"
+  ],
+  [
+   "cord-train-409",
+   "cord-validation-004"
+  ],
+  [
+   "cord-train-121",
+   "cord-test-073"
+  ],
+  [
+   "cord-train-650",
+   "cord-train-477"
+  ],
+  [
+   "cord-train-189",
+   "cord-validation-031"
+  ],
+  [
+   "cord-train-377",
+   "cord-test-036"
+  ],
+  [
+   "cord-train-107",
+   "cord-test-086"
+  ],
+  [
+   "cord-train-234",
+   "cord-validation-030"
+  ],
+  [
+   "cord-train-225",
+   "cord-test-077"
+  ],
+  [
+   "cord-train-116",
+   "cord-train-102"
+  ],
+  [
+   "cord-train-047",
+   "cord-test-068"
+  ],
+  [
+   "cord-train-244",
+   "cord-train-046"
+  ],
+  [
+   "cord-train-209",
+   "cord-train-360"
+  ],
+  [
+   "cord-train-204",
+   "cord-test-010"
+  ],
+  [
+   "cord-train-391",
+   "cord-test-010"
+  ],
+  [
+   "cord-train-362",
+   "cord-train-349"
+  ],
+  [
+   "cord-train-485",
+   "cord-test-077"
+  ],
+  [
+   "cord-train-060",
+   "cord-train-626"
+  ]
+ ],
+ "sample": [
+  {
+   "doc_id": "cord-train-379",
+   "picture": "afe83a748c6a590750301b7bb1ecfff18ba2a0a51ff9dfeb4803aa32c68b1826",
+   "label": "61e6536b05c3ebe845c9aba6f497b6eddd49f7ad8445cd754433d23a0510f7ee"
+  },
+  {
+   "doc_id": "cord-train-346",
+   "picture": "ad91e6586c42560cc3772ffc8a3daae06ea47f954039b882414e0c1f7a9d446e",
+   "label": "1eea35f962fbbe4539a1edf380f43c24543e13cd691266b123c6b006996d31fe"
+  },
+  {
+   "doc_id": "cord-train-660",
+   "picture": "7b1717839f4fe7b0f88d0be3a66f998373a3b38b7711f4958e0ceaf1fbb3a695",
+   "label": "bdac4a9ab03b7701c12fe6c86b1e4222e21cc5826000e40972a3d37ff8512f74"
+  },
+  {
+   "doc_id": "cord-train-106",
+   "picture": "a2f7c4a4fb0f1733dcd28435e9c8e1bbf76d48dc73f43eab53a96601986b71a7",
+   "label": "6005030eb74febd6a19c554ff49930a453d79b9fda8db0b78b6c2feb6b310e68"
+  },
+  {
+   "doc_id": "cord-train-401",
+   "picture": "2c0083879d642f3fe95ed1b8f3de93dcd69fb90d9e8a34e165325ef519195d9b",
+   "label": "4772f0d1d7bffc97263b4bdaa4ddfdff7c8bc4901c1949ae068b0d685100c91d"
+  },
+  {
+   "doc_id": "cord-train-289",
+   "picture": "775d1046d5ccdccd1528d72e06411d1543306c3d1f68463f044c151da97c0f82",
+   "label": "3f9ce70ee4430a5818f57d47927237ddb808ed961dcd0fbe954236e308b0d6c8"
+  },
+  {
+   "doc_id": "cord-train-076",
+   "picture": "9135858b51792269271463fca53e6e66bb9dda0199db9537b5c8ba790efdaf52",
+   "label": "ce4675a0382e327ec3d1218842cb00a1e7cf01294504ed7cfa55f988d172e9af"
+  },
+  {
+   "doc_id": "cord-train-290",
+   "picture": "0f35166fb99146c46042398b0e3850a966a488e7d4f5d7bf2a6296580e1dff5b",
+   "label": "1cb4927995c65221906aaa90da97093ca026ad1b549c21f031c4bb48566dd712"
+  },
+  {
+   "doc_id": "cord-train-270",
+   "picture": "0abaa97feb48499a97492d09f80cda6446774b4f1cdd552834919266c4c1ead5",
+   "label": "6786fae157cbd2fc85fc900be63952cd426e44eb1318a0ef68655bb9e67bcd5b"
+  },
+  {
+   "doc_id": "cord-train-467",
+   "picture": "626e963cf61b58a57f1d407a589b5a2a1c8d9ad2c35cb7b2aa637f9b6aa2398d",
+   "label": "7e6cb6521568b2f27b580ee10004db3710442cbe49bf4fd9f1c657e13444bb50"
+  },
+  {
+   "doc_id": "cord-train-545",
+   "picture": "b9b8d3c542de67144a03cf2b8d3b8fa82649d61717b62a37347593aac8220ca7",
+   "label": "6a66abf060917a2302260a82df8c550783e913005f4f172072a8b0a43219ad54"
+  },
+  {
+   "doc_id": "cord-train-182",
+   "picture": "8c6fb303691abc03f16c56eb5488bf09fcb4a728a25216aea7356fdc8e54bc05",
+   "label": "5b10f7031ef234203aade120e4f612e20ae66df7da90091817f3fdf7a6880751"
+  },
+  {
+   "doc_id": "cord-train-286",
+   "picture": "5e33994b14eb06b1c7f6ff6ea7df0e41adf66671f1486c3a3edaaefe0f75699f",
+   "label": "cf4d7fd8b74c2da51d534eeb5f1b3009987fb2ba02d3aa134eb163df081cd42a"
+  },
+  {
+   "doc_id": "cord-train-450",
+   "picture": "06168c7459b90acd8dd9610edc84429b4bbfb80b2bfecfc8b3b1676949cda270",
+   "label": "28185d2af3c7e36013fad48a50469454dcdcdad2bac63270dac07bc190f147f4"
+  },
+  {
+   "doc_id": "cord-train-571",
+   "picture": "1fe149ab047daee8d54c027a82fa84be5263e5a8743ca49459aee178aa77e4b3",
+   "label": "332c723381552783ed359b606f9c8a80e23c4cbd4d7038b078cc892420bdf6ce"
+  },
+  {
+   "doc_id": "cord-train-776",
+   "picture": "4c864aa6a7e77099f6c0842bddb7763574650fb5f8b8482fba1aa5f6e40e64d8",
+   "label": "32fd08da768f22be26f0fda681c7e74494c57e0ff99024a2db8bcee6754441a3"
+  },
+  {
+   "doc_id": "cord-train-745",
+   "picture": "e7a3853a9b57a6d65e0c6eabcdb155e1ed59ae325864d7d4f1b20b402db2fcaf",
+   "label": "d168e3b5fe2325df3df973c315660b8674c16fbd7141d049a4fa25afd459413e"
+  },
+  {
+   "doc_id": "cord-train-298",
+   "picture": "1335818e9528bed4de045b366f79b455f47e5dea93f9453ff820151e77282ff4",
+   "label": "033c5a0e9dc4930de74c1e239e1176ab43c89ea126a823b8930e567336fe6d3c"
+  },
+  {
+   "doc_id": "cord-train-556",
+   "picture": "d6787cb2f956cf3ce98f02e0f036d87923441304edf3356ae40ee3ff0dab1fc4",
+   "label": "60e1ec993e2f68810ba89af4b986a88689185343d2ac12b680089eaad256c23d"
+  },
+  {
+   "doc_id": "cord-train-478",
+   "picture": "5803c7f93240ad967d8a97c779634c246686d4a0c9cea6d8245bc4927a851615",
+   "label": "4436aabf5071b17a2e213138fbef771f05ca1fc7ff1949cdb52a9cbe5edd6da8"
+  },
+  {
+   "doc_id": "cord-train-666",
+   "picture": "549b5eeeee94947a194d37b4eb5fae74da568796ee797312ecdef3a0001a25cd",
+   "label": "db4bed320ad259237da0ed7242e1159aecf27d7b1ac5e5e8c0054f41022d7474"
+  },
+  {
+   "doc_id": "cord-train-219",
+   "picture": "8d2c9ce1f9f8b026e142dd732618123295e4126716537ecb60c9ed65ff8ec36e",
+   "label": "4ab6379d66c31490a6a238e2705424e037d9cb730e4b231c5de25a6e3b1c808e"
+  },
+  {
+   "doc_id": "cord-train-374",
+   "picture": "d61774665a6e97f16dc2a950920c4aff9716be67f12ddfb97d4b46dbce313101",
+   "label": "89ca2b62ee6972eb7b67831cfec1f52017ba57d33d6ae9939089cf0044a9e914"
+  },
+  {
+   "doc_id": "cord-train-407",
+   "picture": "8e55ea5b31e88c476d20459f728e00de30fe2282b3441e4af16c9c80def57ad4",
+   "label": "15b0cb34dd8eb18450624b4c6bed51e0ba9b9a50595b801f3a57e18797f69ac6"
+  },
+  {
+   "doc_id": "cord-train-522",
+   "picture": "c9dcb23392d83ff6be23716e6c543678280b6c978fe6448ef3725ff1d1fee6d1",
+   "label": "f01d0c65eb3ee8a6d3350b05c8775187446a19a0e791c0934742ef5f2a657502"
+  },
+  {
+   "doc_id": "cord-train-192",
+   "picture": "d0e157697694d87ed3b82b1af61d0dd570599c8f03b6b23abc4e401878af7a05",
+   "label": "6c4c89dfbf083dd25dc89fa10479f5cdfb432ca632bff7ec6bd8e58a1854c871"
+  },
+  {
+   "doc_id": "cord-train-293",
+   "picture": "1c03f97eda0fdd05c7dabe98b8417b45f2c5620344e80c37dc84b5a77eb4d32f",
+   "label": "332cfff7492446c588145e15a6f82c2a1e26b15d1cc585da2cbda0e9df4c4fb3"
+  },
+  {
+   "doc_id": "cord-train-742",
+   "picture": "19854605c88221f0df456e2d2db023d5e9da8fe941af29d2d75b1fdae5f440c8",
+   "label": "b8316764f4e4f06d403e1441200ccf0c2380b3b011d7508a6f6a5e1eb84558ad"
+  },
+  {
+   "doc_id": "cord-train-532",
+   "picture": "a00705bb75e8d2f3aff1e738ba3508eecba03f6ea077bc94dbb4bb84ff87d98b",
+   "label": "ed117167a991593337820df3949ef74b23717b6a5298974a2154fbb7731a8c7f"
+  },
+  {
+   "doc_id": "cord-train-596",
+   "picture": "f98f3748940ec827dcf3d8392dafea20fd587dd5fbcf7a90d471f977d5655c68",
+   "label": "26b0cbf724b59062a6772bb6d8e217d2381db48c473ff0197bc96e5fac4ec171"
+  },
+  {
+   "doc_id": "cord-train-100",
+   "picture": "3cc7c13e84296fba3e71cc6e0ca3ddf4ca2c73a8c2d226c1acce6e5273815ff3",
+   "label": "40519ddfa086c397c3e6419c190279bb63e84e040f09879444ae9626be4b571b"
+  },
+  {
+   "doc_id": "cord-train-582",
+   "picture": "dcea7ae044175849faeb85115f66e20cd7e95ab1e90d6f66f0ee40a3af3be007",
+   "label": "1c99b93e999e5594c304bcfce58e0a9b3a44c702ad9dbb73f4e70f3a0123f93b"
+  },
+  {
+   "doc_id": "cord-train-578",
+   "picture": "366cdecf3837ffbc06d35975a2f7d45323b1a4ac11d08d7264078c8d7f561fdf",
+   "label": "87e190116cdf9910eb46388f504746d12c5816924021d29f7d19da67b0a4466f"
+  },
+  {
+   "doc_id": "cord-train-678",
+   "picture": "e4f15545931e91b6b173e5af2d56de3288777ea4f38928b602b068104ad324e9",
+   "label": "775c9d9d0a619ce9862a6217c6550e7b14c44d64d5f74a82a291792e604ccbb9"
+  },
+  {
+   "doc_id": "cord-train-068",
+   "picture": "72532d86a788e5e3fb0c500500b5fdbc3a6091a872586f77e0d544f0d756ea83",
+   "label": "87a493b9aa5a6b93593678c46bc5e316fbfe41754b1d16c011deda402f67dcc8"
+  },
+  {
+   "doc_id": "cord-train-128",
+   "picture": "50796b35f2eacd54275f2244a077678f3f58b958c63edc51c74da40b68f9a560",
+   "label": "a616ba7654ca83bb36220b1f6e3dfffbafa7db502ea17a001c0e64ec41f3aca0"
+  },
+  {
+   "doc_id": "cord-train-232",
+   "picture": "b1db380216e8786a066c862d743e6d40b716c58ef0d6e6086d4432480c9db249",
+   "label": "327757957a6efe5e07c77708f8314a6360504efa25d64cc30be1609716a6b026"
+  },
+  {
+   "doc_id": "cord-train-364",
+   "picture": "ec9ca5a22d38786147682c6dc43f936d901df80af7745f693a3247f688b098e8",
+   "label": "f27223cce4cc31e533d5380dba1e9bb2f51441e6f1a82a17a818d19e7e7fa0e2"
+  },
+  {
+   "doc_id": "cord-train-075",
+   "picture": "25da1a35a35029f815170f20f4573fe0667d8f6d5f88d29498956654a5777ffd",
+   "label": "5beda12a3b1d83eb8e4c692194d7a8bac52df15c5cc4222db9b918dff9e03ebc"
+  },
+  {
+   "doc_id": "cord-train-019",
+   "picture": "0f9ec32a7610abd218813a9f89abd88718a3adab73fb15f38114b259540e01b1",
+   "label": "6637ed96038edfc648b31bcf1a114ccb3b3f33fefee72b64ee3b1e629714db30"
+  },
+  {
+   "doc_id": "cord-train-135",
+   "picture": "bdae09633c3df55bee3491ddd57a2e853c41409b7502d02dc74dd7de2254b0ba",
+   "label": "398cca11837ca74bd0b792f4757d7ac317cdf567090b03507958054d983f52db"
+  },
+  {
+   "doc_id": "cord-train-503",
+   "picture": "781eafcff58d0c72be1ef27d267b8e0453af5affa877fdcdcf90682f049609ef",
+   "label": "7e588a4c578520d7c45bed45acbb0ce705538c5eec0774c0721787199e9c037a"
+  },
+  {
+   "doc_id": "cord-train-512",
+   "picture": "b3aa71773b137c6b7689a14406eefad8d0afb58e39fa89abd54d6a047f5dd1cc",
+   "label": "1015df04ee6e9504379111e3f4ce38d68c0587f9c699b4063e39245379a8d305"
+  },
+  {
+   "doc_id": "cord-train-226",
+   "picture": "7ceb266239fb7a3677c0b7905d19f14076b87a2393768e94a4b58050e60737df",
+   "label": "f8872682d44d7a2ad7c3bd58ab4264e87374f92dc7014bbe470aadf6a64fa368"
+  },
+  {
+   "doc_id": "cord-train-492",
+   "picture": "10ace19da94685a78ef59353cf2076d8c053c77a4af632547d66ab6ee4a6e2c6",
+   "label": "7cb363baf34cd78ba8915c07ddec16ac7d4ed950053fbbf5f655b10a3e86e622"
+  },
+  {
+   "doc_id": "cord-train-386",
+   "picture": "5413ed63db80a452c34191077708c1a78bac7a16b6d4b8c96383dd46a40a72d3",
+   "label": "4f54c0cbef1842703c7b724d53033bd4517e3819a4b5c7385ef7ba5de17f7dcc"
+  },
+  {
+   "doc_id": "cord-train-005",
+   "picture": "869d1c7dbbf3cc89fd5e84bcd8b14751341d8adbd89bef9a7d4a72060954e540",
+   "label": "ce1237f8aa95ad96983b43b4c666f7e670c63f6a5b3fe7b9ee1523e9c3e8c6c4"
+  },
+  {
+   "doc_id": "cord-train-009",
+   "picture": "0422ba24bb9491b49c2f0e9e39379d6adb32792633519ef884bcc8baf8d98936",
+   "label": "0514d5e06c3a309eff0acc7294d605061db01e7b784a7f12ee7198e42b7300f8"
+  },
+  {
+   "doc_id": "cord-train-177",
+   "picture": "3042a72a54be761810edd68e554fe94a638229d51363654af41f280dc4091965",
+   "label": "85549d342320da281a133f952ccf7b9fa48ce9d951417f632baf6bdd7a25513f"
+  },
+  {
+   "doc_id": "cord-train-152",
+   "picture": "6f6beb598380d458eaa88165c435739f2ddb172f74b1a74e26266b242a668d94",
+   "label": "6c53207f82fc3e80c4aedd9682a8f78f6df03e310f7c32c3614cd72838c2dfcf"
+  },
+  {
+   "doc_id": "cord-train-256",
+   "picture": "975755b5bdf4a6d71de359c78bd0a9645a50537ea90ec90626fd4067ee5873eb",
+   "label": "a45d37219733cc57a956450def9f882bd39fe709f1dda0180eca04c86631d999"
+  },
+  {
+   "doc_id": "cord-train-300",
+   "picture": "052cfac22cb019cd5b1c5e2e48388c6f25d5d30f7af5e479341f387b9fe5c2f4",
+   "label": "df8963ff92eb9f246d7cb4e84045346295eab095789b8be4b16b4ea659d524e3"
+  },
+  {
+   "doc_id": "cord-train-172",
+   "picture": "4639ac021ccd5bb591fd6e94a8c0b2ad234d2449fa3b7b9c45035154e38eebb7",
+   "label": "4f79b0832c3a86cc71e60d99417f3e9c5f24bd95dcf3ffbcac41515c0857c3a1"
+  },
+  {
+   "doc_id": "cord-train-581",
+   "picture": "dd0c2a959fbcd555bde7abd4a16cfe5f5ac77166ff1d7ddc92365896d09584b2",
+   "label": "dadd5f1d1bf36d0239cd51354908f9a61ab2f259ce119e45123011d333925a24"
+  },
+  {
+   "doc_id": "cord-train-791",
+   "picture": "ed782f746b07c386784627311af7de9af996697730d6183546f8715cff3c7fb8",
+   "label": "e3505d257c91172bcec00548a306f927e54315aaa422cdb4cd7c9399394a8677"
+  },
+  {
+   "doc_id": "cord-train-746",
+   "picture": "ac23e9ef23e212afb1d5f23c435314326149b07dc639dccabd12a4fbd41a58b7",
+   "label": "cc9fb4364590f6bdd22a99248d6378048555dc1a793e6a7280d1ed787a4c2c78"
+  },
+  {
+   "doc_id": "cord-train-470",
+   "picture": "b5a135f24550939da373aa2b35665b69d19f64eb860d43197f9929345b28fd4c",
+   "label": "2d149d699c0beacd7390af6fef61e47e657a4208932c2404b19c002c6bda6d85"
+  },
+  {
+   "doc_id": "cord-train-626",
+   "picture": "06f2fe59acdf3a606127afa4c678e0c7f1e87a7f815ad3bb61f2c083352db25d",
+   "label": "d1c64b32f57c35f31f6418b2bca64a94806e52db83065a7d19663d2c650a46db"
+  },
+  {
+   "doc_id": "cord-train-649",
+   "picture": "d8cbbe689d276f49c2041b286465f8ae67217c7356e06d3f22a3ec82387af7c3",
+   "label": "6c2a8633a38d29638b6b20703773202bae9f481478908bcfe52fe666d45ae178"
+  },
+  {
+   "doc_id": "cord-train-312",
+   "picture": "b230024f49e2bff0b7f68cc0acf607699d7700508084dc163f25b7d9bb9483a7",
+   "label": "fe62b75bf2501d6d987d11f2b3a1625a0623ae53b9b618f38180b5880f114887"
+  },
+  {
+   "doc_id": "cord-train-535",
+   "picture": "71ce613e89fb06d29c3d05c06cbe91f7c804aa18d6955c63b4f53871436d66f4",
+   "label": "c366764620ccf2d7f9dd3a3843d37750d39b1d0580954d8558f6983b057fac63"
+  },
+  {
+   "doc_id": "cord-train-224",
+   "picture": "ac1f7778f19bfa70102abde4f1c39ace9105b7b73ead86388b382852d0bff15a",
+   "label": "b39194050ee10e1caf4071831c6131b998489c81b73dd1cd3f7ec07f5d6899fe"
+  },
+  {
+   "doc_id": "cord-train-464",
+   "picture": "3d3956ee849b9bc1086ad1bf0c6e1b637415f5c9756821ae8e6a05dd7749243d",
+   "label": "d5e52544f93146b9803d6c0e35b7c7dd3b8e1d892275403ed19004637cc75ce1"
+  },
+  {
+   "doc_id": "cord-train-091",
+   "picture": "9430a940e9f4fc49105727c865cc889e19eb1a57e3020e44ee1118a9c9520e1b",
+   "label": "9cd87ce2c925dd4a25399054348b3777715bd7f2a26d8c9e521c6d428a560875"
+  },
+  {
+   "doc_id": "cord-train-027",
+   "picture": "eacfb69045e209a082dabbf211f61287c64235cbb33fa735483b09610b301d67",
+   "label": "8b5d9b60535587853ab4b8b333c1fecd06acd1e2608671dcde4db7e8dd84eaf7"
+  },
+  {
+   "doc_id": "cord-train-331",
+   "picture": "f54bbee59eab050c0d87625efe69a2ded0c66f46b2d72365ddac7853e5be928e",
+   "label": "1fe54d7c1dd32ecefb52a0c669f393491c88a7677941d51ee1097845a73bfa99"
+  },
+  {
+   "doc_id": "cord-train-487",
+   "picture": "7188048fee25edaec99f4ac8553bc5ce4e468a083b001a887fad28ef60517c78",
+   "label": "c15bc270b19802ac9e8cca2a7a6f21a0ca59d562dadcce1a8b35389ba5bf4d0a"
+  },
+  {
+   "doc_id": "cord-train-156",
+   "picture": "0be67dbd71d60ec49a7ebbe60d8bf94442bf4749721d0658f17848a2a2f1d987",
+   "label": "7930e34d634e5bc082a7904150c53422bd7f0123ee36e3040ebaad67cbf1309f"
+  },
+  {
+   "doc_id": "cord-train-355",
+   "picture": "ba6ec77637003d9ca250e6ea4112e4cf16c5338f794152bd68196f640744c425",
+   "label": "e5ff7bdda98fb2851fe543a68c461a50cdadeccb7e206e62ed5989f257d04f21"
+  },
+  {
+   "doc_id": "cord-train-170",
+   "picture": "02fe924805cb4b4cc7074e38d80d192185aadab3189a20d1f4be84d211b1ff9a",
+   "label": "b9aa13eba459882a192491ad533046a3fdce1599d75d5b6d9a25e0c703085e65"
+  },
+  {
+   "doc_id": "cord-train-725",
+   "picture": "b6064c6451140dd47cdb01a5199386378059e642cb844529507061ba7ea422db",
+   "label": "24609ba9a03f59a3875474fa7a9e692ee09e9534162e2c8c46552c7e68667fff"
+  },
+  {
+   "doc_id": "cord-train-199",
+   "picture": "b889a3ebec39ad64544402f8e495ee41138542f63ae9e5716af188f07fb226b9",
+   "label": "90121613f9e0f475794dd129c4873bf8675a773899b6ed8131d20274e388fd31"
+  },
+  {
+   "doc_id": "cord-train-793",
+   "picture": "60188ad69ab374bbf0236438e3cc1d0709da3289f31e10e030c7b3f230d08faa",
+   "label": "77da6203b54ef84d2682bd88b5304932d23d61173751504d43d3081e902af67b"
+  },
+  {
+   "doc_id": "cord-train-688",
+   "picture": "8bb21b850fe4ed0758195f6a37f75678baedd48ad7d62f4379242a5170e606cb",
+   "label": "06776a0a4bddc2f4faa585ab4fd30ce71dc6088cffcb498b3fd3c98e2b34f6af"
+  },
+  {
+   "doc_id": "cord-train-371",
+   "picture": "4c0b28fe6f5d916f4883dbbb56e75b621733dc1afd6fb4deeb91a7c0052ae335",
+   "label": "f01ec8447c8c4b882cc493798c29a8e86089221cb8056cf1f385288a771ddbc5"
+  },
+  {
+   "doc_id": "cord-train-646",
+   "picture": "d896244464d9f7cfd8d88e6c04e8673de0f18e701d47aac0a654a923c0294e3d",
+   "label": "a76fd25e7cb0e4d7141532c2329a44ea37b91edd923db0e35ad121c73fb5dee6"
+  },
+  {
+   "doc_id": "cord-train-094",
+   "picture": "21c8c5af7cea10b7f5f4a15a9252d1c77bc99759389d2681526595f6664dbc4a",
+   "label": "e6249cb50ee1d55b9b2ca03fd63e755710cf2c0aff672f9d55e16158bab04f4c"
+  },
+  {
+   "doc_id": "cord-train-347",
+   "picture": "b8ea4b75da8c669cd160df14c231c30a4fe439d3cd9fc5000ae192899a380158",
+   "label": "6ae84735ebfac1b8864790e6e5868f8ae6da9f1ef269010c3e6e9fa15aba7f44"
+  },
+  {
+   "doc_id": "cord-train-477",
+   "picture": "c13d82d692bc339f9f6d8a080109d49a1b6ee502163092a9d3a3bffc02706e15",
+   "label": "64a2b2b93753c52d90f4b9f6f7935f065cbb80bb8d423ccff48b0fdb2e6b9f55"
+  },
+  {
+   "doc_id": "cord-train-721",
+   "picture": "f41ad706a4ced91c0212cfb30cfaaf767b47d5ba9ffedc9f34c11ec1c16557c5",
+   "label": "3f4d820dafc10175ce0eeb1da7a95014b945183cca3688ba6b9dc69f1cf87770"
+  },
+  {
+   "doc_id": "cord-train-419",
+   "picture": "41e788a458e878fa0a1db9fb10ee25a536aa1064d45cd4f89529c780183805cb",
+   "label": "bd7388304239815d5a2175701b8eba4c9e71c0558f646eba205f609d09b2d913"
+  },
+  {
+   "doc_id": "cord-train-332",
+   "picture": "eb243bfe03fcc30a33e43733a0f33ce9a84942a766aabc2a09258e46242e9c7e",
+   "label": "afd3c0e449c62be2bcd044356814f29c859ad6f2ac016e88b2f7d8f2e0cba7c7"
+  },
+  {
+   "doc_id": "cord-train-008",
+   "picture": "a2071158a469ec678f67c70e29c9c8ab600a1f905167000c0106b2beac408530",
+   "label": "5e3298fa65281cb8a125600e88c500da4c306af7d33a4a9aef287c1d3da76934"
+  },
+  {
+   "doc_id": "cord-train-344",
+   "picture": "d40956c4b442188dd96753306539aeb529910305a0a095c401cc84657706bd0d",
+   "label": "b3aa45fd491d9bdf8e16e829639226e038d3b91af016339c298c5d7af8c3e3cf"
+  },
+  {
+   "doc_id": "cord-train-314",
+   "picture": "791bcea69cabe75179b8f873bc4894f7b3a3a2360a4ab727d5281e8cbed3601f",
+   "label": "3c187426c5c599e8171ce32ef7da002c42a2e1f7d2ff85cc6ac449323c627446"
+  },
+  {
+   "doc_id": "cord-train-271",
+   "picture": "edf6d39802b63c0a0c38d9544a9a0dc635ef24af74da7ac7b4742e83951498eb",
+   "label": "efaa5f02a82f6fb93add7080374cbfc5cd8040702c126df7cd3d65351cc97476"
+  },
+  {
+   "doc_id": "cord-train-349",
+   "picture": "7a9fcc3add811dc88794d6e315617eb745c8eb643ced032ea2736c756ffdfe81",
+   "label": "9003ef454aa558aec69c3bd1c3635e1fcdccfa8c403a264568a738511b57869e"
+  },
+  {
+   "doc_id": "cord-train-395",
+   "picture": "07624563c41258a16b5305140cd12f7f8aa9052f02ae75b854f7e210d1c539b3",
+   "label": "4bd806c8128468dbbf332677c18ec45d2dd0415798d7f9d7afb2d24865e5f3d9"
+  },
+  {
+   "doc_id": "cord-train-253",
+   "picture": "3e79e425e8bd363e828bc1204c5144224266366d24cd0c9d92c2e34b031d1d58",
+   "label": "5158ec679ef9ceb3da1371a203370cbe8ef6fbc838fc980515a610720e4fd28c"
+  },
+  {
+   "doc_id": "cord-train-138",
+   "picture": "348f3fb076626b504f194c97fd3f528b1997f5b0f738da11a57ba2178efc66bc",
+   "label": "871110bab7820e5e3d9968e26607714ff07b61d030d7f4559a11aae884e522a1"
+  },
+  {
+   "doc_id": "cord-train-153",
+   "picture": "919c28c3d2a889b8bbf5fcf1eb0f84b46f790d70b597d13fb2ef16f5b1a3eed4",
+   "label": "a32125c205b341bfe515341ad9f65c2686f4a0036de81701d1abf709c61e5139"
+  },
+  {
+   "doc_id": "cord-train-613",
+   "picture": "68d976ad010b7f79a6cb2505bf19e22640019130c8f4423a937e6ab60dccfe42",
+   "label": "24866354c7c277cc37ab53a36426c2ad822781e9d7f6dc0164b602c3e571a898"
+  },
+  {
+   "doc_id": "cord-train-441",
+   "picture": "5585a0fba133e175368d5db4ad150959ccf773fdcdba918e0b2b94803c79be9d",
+   "label": "075617254836de7f1b5707868e956949be94cdfce2bef6b096f61eb14210499b"
+  },
+  {
+   "doc_id": "cord-train-738",
+   "picture": "cd7e6b371699f63007d00264b60d6acc568f94630d5c60b21e1c8920fa9864de",
+   "label": "a3bd5e21c69ad650ae44134cf2c828f6e98cffb39384fb3727eacb09b6d6983b"
+  },
+  {
+   "doc_id": "cord-train-045",
+   "picture": "d801384af2c5518ad7a5e9dafef26566a3620f075b10eaf165353a34e88160d5",
+   "label": "3fbdff59a13e1146025f9b6899570c1b887a2916620eb2c946a7573e5440cb10"
+  },
+  {
+   "doc_id": "cord-train-471",
+   "picture": "201a601b54b25793bc581964a1bababc91a76adae6ec22144dd1a12e98be2290",
+   "label": "8be7234a5643ccfb1c81edba53b1c9251aea423dec96d1ff273f2bfbfa52e2a4"
+  },
+  {
+   "doc_id": "cord-train-457",
+   "picture": "a2afb1bc077d5bc09dab7b02e813537764f66327eaebcf474736abea084e3653",
+   "label": "c44beca895713456e955f983b1f28b1dd150ade216cdbf8bd6a106f4ab526e56"
+  },
+  {
+   "doc_id": "cord-train-531",
+   "picture": "0843715c3573a51c867f8ec79f57c346faa8c4f4c19f697db326cd7227d6e991",
+   "label": "b2505bcc7f5bf531500652b58870de8706d8679e470f5f35dd4df2fd350681b0"
+  },
+  {
+   "doc_id": "cord-train-510",
+   "picture": "18ed4cf47facbaef40739407df0405c4b4a5b82f9b7205c31d8785476ec43660",
+   "label": "bdcd384328a6d3ff5e230672e11a358f68ffe05abd04923ee8ae60931b5de5c9"
+  },
+  {
+   "doc_id": "cord-train-363",
+   "picture": "b311c3de875b66e39621c3aa47b15fc0af7345ca396e153b5905508272debf4c",
+   "label": "62d75661806e4957572ee786a40c868af689010666e7f76b1e4e9bce64270e00"
+  },
+  {
+   "doc_id": "cord-train-227",
+   "picture": "a92e5d4e1575cfdb3154ca0dae6e47ba5c5eb3b6164683da7e283c3092e2f2d3",
+   "label": "20b8ff47c221ddde0af3b8d20d12d5b4f7aa3589f137892bd6d892a146a3e35b"
+  },
+  {
+   "doc_id": "cord-train-057",
+   "picture": "ddd0d628f90771e545e05d3d67832f40f232d1e21d2af746b82846e70cb23e19",
+   "label": "76983eaf1779a4fe2d0854d5ccdcdfc349289a09678b3bf38628d906ee6364dd"
+  },
+  {
+   "doc_id": "cord-train-612",
+   "picture": "a07b5f092b16236e3a2032523f643420b9aff8773d822051464145e825a9cd61",
+   "label": "b58ef4d36bba549d92c398749077b43e7bddd9bb34a63e14925d2e34bb1da4e8"
+  },
+  {
+   "doc_id": "cord-train-267",
+   "picture": "9cfaef75a09e44d752440675f0b14b082fa4f3cef01061e05b8b140e2af1dd9e",
+   "label": "ed4b14265877cfa99a9e6667d013fa301acde1488ed19043a86fca8c3150c591"
+  },
+  {
+   "doc_id": "cord-train-726",
+   "picture": "c533e5eb61baa1c578dd2bf91daa82f011976e2547045ad0284a42116ee7547e",
+   "label": "f44de159c07373882cd123764ac6f4c771b578321d6201a031a31f048c5659bb"
+  },
+  {
+   "doc_id": "cord-train-328",
+   "picture": "589d2d2dab50a2a2ce88964073113081ec130ee0bcd5b3f6e7d5ddde10527b8b",
+   "label": "2daa6eb54aaa60be743637f73ab4db3f66c00adc0f382989fa9fb956aff51f76"
+  },
+  {
+   "doc_id": "cord-train-190",
+   "picture": "03246fdb1e0ff9dec1420f886087b52906a29eb549f04f2c85032d31b9dafca1",
+   "label": "4785735a6b6e571193778663f78b5d9105437afbda6615438f48718356b2ddb4"
+  },
+  {
+   "doc_id": "cord-train-501",
+   "picture": "8fda5261d036449b91156dff8afd10012fcfe97d91c24025b709c854c835e9bd",
+   "label": "7d1e90cb2185ccc402b753b09dfdeebfaa0ac7ebef091fbc662031a56ac9ffb7"
+  },
+  {
+   "doc_id": "cord-train-458",
+   "picture": "9e209286ecd5edea09d303dc6a3333d09ffe8f8d4fcaaa667bacbb4e8ca9c4f5",
+   "label": "42c20e7afaf2069e4f41e52a22a4924cead86b3b5c0f0ab19d9975a85ef7a9c5"
+  },
+  {
+   "doc_id": "cord-train-732",
+   "picture": "bd1f9e5b2d89a61e80320fb2bc88ae8fc904af337eda47e29445be19a602e744",
+   "label": "4b8a3c6f9110838a3ab162c40b767d5eebf936d3180b246300a6df8f0c036b52"
+  },
+  {
+   "doc_id": "cord-train-533",
+   "picture": "0c067a9a162ccd9a73b772fc60010b7d35889028a68edd72b3ae8234d2bc68a9",
+   "label": "be040ce42350c1ef94e4229f9e4825c135902b37170caac4329f1ca4521c506a"
+  },
+  {
+   "doc_id": "cord-train-198",
+   "picture": "12e0ebc5f336ae25df2b878977ca21b0c27d5ece1209bc3f924ceb6e2ab61089",
+   "label": "88ef2baed2bcbbbb2af1cb3915b0464a5af0878c8c45f55e67c3dd6ffba1b094"
+  },
+  {
+   "doc_id": "cord-train-279",
+   "picture": "d134d578d120d99a46efff9c1c9a4ebd7024279a4fee19414251d9ee823e0529",
+   "label": "940f4095d07bea975033003078e4bf226a4000f40e8099bb7dfc7c91b17060ff"
+  },
+  {
+   "doc_id": "cord-train-334",
+   "picture": "fcacac64babda45efd8fc30fc74ee928806af72667557d6090d8b359f716c219",
+   "label": "330bf55f0f626bd80fb24e2f9e8ad21159a75a38807346eca06a10c003b778cd"
+  },
+  {
+   "doc_id": "cord-train-445",
+   "picture": "136458228dba9d058f07ac44cd5de780bfa1c8e4614823cfe9528241b0acd44e",
+   "label": "1c37d387b751cb8b293f2f1f8dfe109e7b5cf6ae59a6af341a4eeec77d751671"
+  },
+  {
+   "doc_id": "cord-train-031",
+   "picture": "e4b75fe6416f369c13fd1b34bf972f0973834464013673386d1aad0c604b4bae",
+   "label": "65dd4992480bb11c26216995ebc40c3e53a5145e3849b01a9f402c47daf537d3"
+  },
+  {
+   "doc_id": "cord-train-550",
+   "picture": "cfa6e61e6b43cdb6f324bb22b37fbb1d4a7057d6290cf93b56784eabe3766ae1",
+   "label": "30de82f0adfea52fa4c176596d195f8086e134e3bd6e4b3b2f6bd84916200471"
+  },
+  {
+   "doc_id": "cord-train-474",
+   "picture": "1130bd303090aabf07873adb37056971b0801e356fc9cb7513814383297a01ad",
+   "label": "c779f82f55b97c879c21f8201e699998a6375f3083544f0ca4ca224768aa2f6f"
+  },
+  {
+   "doc_id": "cord-train-773",
+   "picture": "84c7d629311c347566439d8ce0d89f16ab7ebc10ac11cc111176378dbc69f0e0",
+   "label": "bb1e20d388defd6dc497cf08d74e7e9560ed844774bf2e572e4d6b29d6882237"
+  },
+  {
+   "doc_id": "cord-train-102",
+   "picture": "0ad7a2334660fd5a487a900ba1d3e14f1060c612848e6eafccd4bc4a205c2f86",
+   "label": "5460e576653dfd71463bbb8e85bc498551a6964f3c2c7468e09eedd284025d26"
+  },
+  {
+   "doc_id": "cord-train-398",
+   "picture": "848b9337c2752663cabf7cc21903497e2aaa1fd26c3b5db73bd9024b3dae217d",
+   "label": "cdb892d1e38d127faaa3ee59416204be2b20b628dcf438856d11a360364c7f0c"
+  },
+  {
+   "doc_id": "cord-train-603",
+   "picture": "44b395a14930467d2a1dd37dfda3c0ee08996c625b2b96dd8c2be9997d410f4a",
+   "label": "5468354bf12985299bc3cb3eda590165324fb00bbd329fd96b44d43b8ea97196"
+  },
+  {
+   "doc_id": "cord-train-715",
+   "picture": "adc585204e83042bccfa2d4c5813210b259ec0c474484db64ce05909c6734998",
+   "label": "81c15a99460dce6a9d88cd35ba4c28f085a5ad21c8e701193f340dd10b1e2f32"
+  },
+  {
+   "doc_id": "cord-train-505",
+   "picture": "1c5d2532f0f3dc56e2ff3120e9d4837a6009404777f0ad2ac6a38757e8849c1e",
+   "label": "abda76be8eb2c7aa2075709beb5b0bc9aadfc1ed1e9db76760ac2fcd17de1075"
+  },
+  {
+   "doc_id": "cord-train-782",
+   "picture": "bc65981cfa8daa99009c8f563f6f1f688e776b38795100ec7e2ba1043bced4d4",
+   "label": "bb0d19dc54e4c7ef38720aec4280bb5f73337603c5f1fe8b5014a9fb0afcc5a8"
+  },
+  {
+   "doc_id": "cord-train-277",
+   "picture": "777349f8e3735ecf0af335d49bed4953a3982edfc171b40821391d1441a00660",
+   "label": "71a88238a33b9c271b37e07a41b48f34446bb62d541668dd3dc16ba662832b61"
+  },
+  {
+   "doc_id": "cord-train-020",
+   "picture": "693bcc5ac5d66f4cbe55afc9242d8a776450c66a0169774bd968dddd7841f8cb",
+   "label": "6e658585c69fed9ca7497f2cd47896f533ed1a6ae5ea411281b0168bd905bed4"
+  },
+  {
+   "doc_id": "cord-train-560",
+   "picture": "33890f815962aca62809c04c1f3e44cd62d2e6c1efdae1caec7c86674853e503",
+   "label": "d20bfca0e5e64f821ceb107d7eace6772f2db8bc471d4f88ecaac793be5d0877"
+  },
+  {
+   "doc_id": "cord-train-675",
+   "picture": "a97b88933d0348c0cde3f58daac5a735555d4ebe1f25ddf617963242e8d6468a",
+   "label": "dfb4869ac03bae6182f4713d64bd125248be0642f284051b8e389dcb96e41033"
+  },
+  {
+   "doc_id": "cord-train-037",
+   "picture": "c9ae237889ae6a78bc5bade9a8d4ab672876a115c6c5d96b7209025f8a63a100",
+   "label": "cd47584f5d1e7435f845347db8ac3c23ab8217f930745cbd79e466783e8bd8aa"
+  },
+  {
+   "doc_id": "cord-train-652",
+   "picture": "52b016e32a25e7a189bd05ad5bafc8266b719033a31185d5b75ba593577ec620",
+   "label": "fbbd4b46765a7473c5e657c1a74ed2f3a279bb1e27a622df57cbd816a3a8b8ce"
+  },
+  {
+   "doc_id": "cord-train-574",
+   "picture": "4d158d7bf6fb951d9c24816020368ca3306bbc45ee46a9309a2af74445dabe4e",
+   "label": "97b5cf1df5080f5a6fb470431252626e15249a41f02c65051bdb993a1f8bd03a"
+  },
+  {
+   "doc_id": "cord-train-682",
+   "picture": "8c233b8b530aa8d44036c6417b8a8a1c1673085b5ce3db9ffee5d233dbcd8776",
+   "label": "6ebdd7cdb4fe2b3bd4e488e70eb354dda16898afc792b65bb7518cb8491bce07"
+  },
+  {
+   "doc_id": "cord-train-384",
+   "picture": "cae04f3f2ad284564846c87038d880e6a643fc3a57469a8e86104f6714ba8729",
+   "label": "37fd76deeafa62ab476aec003aa6fafb9782a6eab75b6b3ec9a363012a979177"
+  },
+  {
+   "doc_id": "cord-train-016",
+   "picture": "763c62b1641d150477617137d9719b58d5eb2c4294f8e66d69fe2cb74070ede5",
+   "label": "5cf88b25737cb4bb7aa07729637bf7d35f79d47c74cc6dd84c0f403784c72c92"
+  },
+  {
+   "doc_id": "cord-train-052",
+   "picture": "61da282278cc2b0b0fe7b272dfe245b3f6e9e539ee9802b0348857f0e6d71bff",
+   "label": "59f9a2c3eba3f8e7ab7bcebadfad06550dc01e9e44b555ed516a25c02a5d02f3"
+  },
+  {
+   "doc_id": "cord-train-262",
+   "picture": "f71d1f9cb2603134a4eb30865e56bd90c1f90599d04120dc3abf5841de48d553",
+   "label": "ec377779a5d19b0b9de3e51124131df5122ff599b06c134a933d706fc4b6f542"
+  },
+  {
+   "doc_id": "cord-train-329",
+   "picture": "a6e62c0aee939643a7e4b2ca98be2163cea371f743b38d673bcf921b0d5dc36c",
+   "label": "fe56a9928a70264d364510a619144a17914bc52b1ff2794742865ebac412338b"
+  },
+  {
+   "doc_id": "cord-train-610",
+   "picture": "e3350d91da474daf7bb25f9e24acd7dd408483937ed008900af80c954c5a8f7f",
+   "label": "a0abb804e52693814121f5af7a6dd3b5a5f348c1a10f2c2ada07112d66fe0dba"
+  },
+  {
+   "doc_id": "cord-train-664",
+   "picture": "a45def1c892c9f4d1794837772f4f739c3c3ea98c9a55b6494b60089842d8120",
+   "label": "1a9de51e1a01e6167d00f4ee392c2d7a8d5c61ecdcae4346803d7dcd058d31b2"
+  },
+  {
+   "doc_id": "cord-train-498",
+   "picture": "b536f547839e653704c22cdc22230233c147d7ce6f11eee5d70c4bde97c87a98",
+   "label": "f5d30c506015b14f70323be9301e86022d1c59cb16e178fc58c0c3ad82d79f0e"
+  },
+  {
+   "doc_id": "cord-train-254",
+   "picture": "b546f59339c1923517bfef26f8519591fd1790347b816cabc446d75af6fabdab",
+   "label": "9a50052ea8a17d7d7449654b32c196050918564e086c313b2dd1d5cea3d3196c"
+  },
+  {
+   "doc_id": "cord-train-755",
+   "picture": "75df1f4ac3fb394f9e4bf76ba416584756e5e8be8e0659ee75d5b69b62392d94",
+   "label": "c614375100b8cc882365b7ffd7a2ff493edc660b2fc180d27391c3aca117d9aa"
+  },
+  {
+   "doc_id": "cord-train-017",
+   "picture": "0a163171afef516072127f6d8374a4c206cc8351b6a739ed28751eb9b70dec91",
+   "label": "673af491c9597520992c8da6fbeb4f64d064be632ffe02eebf8a7cc7b6a705bc"
+  },
+  {
+   "doc_id": "cord-train-088",
+   "picture": "636bb07be6371356185077a6d62197f8262b10f6b891f1f62cffdf4bead1b3bb",
+   "label": "f6d3efbc6f4b8da30e563893f582dcf8c7886a2a4f764474da5b49fb4fa34cc9"
+  },
+  {
+   "doc_id": "cord-train-148",
+   "picture": "c3049905bad057335a1f535ca82f3d98796e726d243c276d33355927b91af5e1",
+   "label": "7c3e80dc5cda936a9f0a8eecd8a474a206f2468c6ac5da2c67a391e81cdb0479"
+  },
+  {
+   "doc_id": "cord-train-370",
+   "picture": "f9890ea76fd10085ae192d0ec69af934a32d122ef96d5273d4861d046109ac56",
+   "label": "f87363d6ca76e1f5b340e9f7bf68b97df77cf2cde342675d928dc9f8073ada11"
+  },
+  {
+   "doc_id": "cord-train-079",
+   "picture": "ec45ca99c246d50c83487b2e3cfd950f976250b4208ed1232cabe335201a32b2",
+   "label": "a9cf5fcc92800a8ee33fc65b1b86e283a4e03b54e337061c56589c644ed949ae"
+  },
+  {
+   "doc_id": "cord-train-205",
+   "picture": "85c5a076fe86641776e08ef57d82d335b73eb2c24dba9a36e51094008afe6076",
+   "label": "2d8570a80d51e76aca1eca7617c11f36a669a824e33dd5e6a4e049fdd3a6b6c7"
+  },
+  {
+   "doc_id": "cord-train-659",
+   "picture": "0b11a053c9097ba4f2a771c274c97f7ce423baf4a64d6a3aa438437856ab7578",
+   "label": "915797c09494b30135c151ae88513b18afbaa2bb458c157968b4927a203c1145"
+  },
+  {
+   "doc_id": "cord-train-710",
+   "picture": "0ad232e23d2693beb25697a1ef03f0b1aabbbefcd1f75d52724d9dad0d27895c",
+   "label": "0b7dbbbe75ff1f1c6bb3b8999cec1c803361073a68dd557e098bf88d1d2ad1f8"
+  },
+  {
+   "doc_id": "cord-train-519",
+   "picture": "d6cd2d88985967efe0fc5f9ed15f388091f7d2db80024f32009687020ec9de8a",
+   "label": "36601113ddebf2ce243947239ba37ec6e1a7fe5a9b0e026cc62eabbbafc0e0d2"
+  },
+  {
+   "doc_id": "cord-train-714",
+   "picture": "8167a3b5cec55f28e0e907e2acc12c476f2d96c93da816dca10906dbbea31b8e",
+   "label": "48b19f4f3bb41c2478009b02745433634233f814874fa9494163936ba3987d4e"
+  },
+  {
+   "doc_id": "cord-train-202",
+   "picture": "86882ba813c56cfaa159153ee31fb196cedb053dc1f00cf222739de2849bce1a",
+   "label": "c0450b7b280ac37e47e4166612ad924e7f93287a87c4be843f19547f903f1c98"
+  },
+  {
+   "doc_id": "cord-train-586",
+   "picture": "3735ba2ef1f62f5da8429af5a3a828df451a4a7a5ee5705a4e1beb89054b02a7",
+   "label": "0a9584b15e2aa98c34cd13d18ea6b58e7cc5d81d12dd6c7c0f442e60fd204bf9"
+  },
+  {
+   "doc_id": "cord-train-285",
+   "picture": "2aaa5b74a200cfc6802f77d85204790ff4c74ae252eaf94e50acf6ca02306c22",
+   "label": "22143285dd4595f02c4c02316a17ef6525bd33497465307633cd0967b4d278e6"
+  },
+  {
+   "doc_id": "cord-train-062",
+   "picture": "3dfba6b1e12cb68df13a674240d245c87c228fce6883cfc2a3a9b36c9651e0aa",
+   "label": "1f232179fefe39ffe3da88abae9cebae39c59d98e38f81265afd1ec22b796fd3"
+  },
+  {
+   "doc_id": "cord-train-097",
+   "picture": "b870353f119e54f33c90496cefff66110736adf144eeac1a0e3360bd5b1a35f3",
+   "label": "fa2342cbea6707094c5c5c16b47ca6ea1ff3792dd28b250c834bdc53374e7195"
+  },
+  {
+   "doc_id": "cord-train-004",
+   "picture": "9e200c30d71d9cdf673319abf9740d5b3847a79857d91a1a2049c49269f912b9",
+   "label": "9b407ec18b37aaeb616b20727a6fda56b1bfaac6ab24552f62445fa6eb05cfb8"
+  },
+  {
+   "doc_id": "cord-train-628",
+   "picture": "b6b147125822d4f4e1722fc5fe639203681f41d09fa8ae84e524e89f9dd1f3e3",
+   "label": "8d878b090175dca8ffd43fb01616b451a0ae0ce589ed6b15edbdff4c2d142f45"
+  },
+  {
+   "doc_id": "cord-train-521",
+   "picture": "538c766bd299cd0f0b32500072f0f7f9b3dffb082f04a3400c4db179714d9f3c",
+   "label": "1e33aff87c6ee9711037c6ff382c21b930f1e118710f82155849f9df10f745ef"
+  },
+  {
+   "doc_id": "cord-train-308",
+   "picture": "07f4fd0c7b06d2177bf2d79c842c5e6fb316f72c0e42eabdfa542abde206124c",
+   "label": "5a121ae69028bdbf772cce86b30caad5e14f0c2da41c2a6f3919ed9d693ace4e"
+  },
+  {
+   "doc_id": "cord-train-796",
+   "picture": "4e45072c07a1116df72e370cf621f6e4b1152948689cbdaa466cff37b8acd2d2",
+   "label": "3971ad14c668ed27e8cf3a2d71f4601023754cf165c629aeceeb33d8b5c8210c"
+  },
+  {
+   "doc_id": "cord-train-038",
+   "picture": "d455f98a08f6bddb591de449f62e91d731768b33b0a5126cb1dab1101361e745",
+   "label": "bfae08e15160be083f437bde226c5e5a3bc1a3455b1ba7ddd585b039de53aeb4"
+  },
+  {
+   "doc_id": "cord-train-360",
+   "picture": "9a2cf7e19873b53db92808948280525985e257f282099093eaccd281575a5e02",
+   "label": "d1c2ec4d830cf91529139bd4ad6be76f7766409f456bbc8ac3864d7c60600b10"
+  },
+  {
+   "doc_id": "cord-train-658",
+   "picture": "9d8c92f912209a9157862bdfe78a49a319bb68dd9a935364be8d1771d41e499e",
+   "label": "3c868933f2d8a8015b42d277af9aeb0a19f51f8387cab219c913e0e4ee20c116"
+  },
+  {
+   "doc_id": "cord-train-488",
+   "picture": "154a59bb6a5c593a88d5be04d01ca10e748d5a376234631bae578f8ff32ed789",
+   "label": "876437bc23d703a333485908bdbabddd611c11368ef98b945ce8795d2c7d7610"
+  },
+  {
+   "doc_id": "cord-train-465",
+   "picture": "b0a6f033fe9cc3217a9ed7f6519124cfb569a39c0fe8ddd070f386e0efcda5c5",
+   "label": "230aae8365343b31c73c01128245442333399e876ce435d90bc7bdb8a39814d8"
+  },
+  {
+   "doc_id": "cord-train-435",
+   "picture": "7521382c15971a57e3db723cc76adebd8e82157623952ee623901b60ff4a2c12",
+   "label": "4907c440bda8413d1ee694f70cf973a57da22119cd18474a4384dbbd8bc7565b"
+  },
+  {
+   "doc_id": "cord-train-655",
+   "picture": "d62fbc5f80dcaaefa2ba64c098ab9525669795f755a286409f0feaa091dd9c74",
+   "label": "888f7cdead3cd9d0d25763d0f858fa91a293183d83b5231e7f96d910d9bde28f"
+  },
+  {
+   "doc_id": "cord-train-759",
+   "picture": "c8d798c6f63e18f6c0e35af01332d4d98d93e82f4c0ecb1d5558617272a3e5b3",
+   "label": "e7d9e08ea7faf508ecf628c17566ec2f0bda3721dbcef71cf96db0250382e7b1"
+  },
+  {
+   "doc_id": "cord-train-186",
+   "picture": "8a4131a8da589719e2d3fb2fa39f6092a06997e97a3dd7a6e94d35d30a967e47",
+   "label": "04efd4c7436b31edc380b270f2e401c7ae55edfcdc451224998657b07623a7d7"
+  },
+  {
+   "doc_id": "cord-train-712",
+   "picture": "4180a5b4d1c8e19967c0a39d3264be3713cae8f7f3879bfd0f61278aba458158",
+   "label": "e43ac19062f6fe34906e9d3f0462bf49c97377f74ff3a70b1e516cc0a7684af0"
+  },
+  {
+   "doc_id": "cord-train-118",
+   "picture": "7222617e997917d06d64f76b25fd3a50d1df225bcb8cbdbdeba4f35db0ce1845",
+   "label": "f308126afbeaed7953a113f3382fc2770a0e984b3f1cbf86057e06502283ae5e"
+  },
+  {
+   "doc_id": "cord-train-547",
+   "picture": "c12d477c3e59bf01314a36676758a86f8482b5a6b87c34fef2474a9988720e85",
+   "label": "84ef7e4cd6e97c7f1510128c1ae630d8e0bfcffe72e6ae21d85e2d653a7daa84"
+  },
+  {
+   "doc_id": "cord-train-558",
+   "picture": "12cb759fb434c9a4c1b30dac8462828b65d629f7670454f60f962b849c18b905",
+   "label": "0671ba6bf7fd66b922042969755eb9547b9a65ee628f75a1722534a4437ad0bd"
+  },
+  {
+   "doc_id": "cord-train-690",
+   "picture": "4e285bb97d8e130f388741a128719f79f1f7b379cd9b0719b7d1577b6e45c5d2",
+   "label": "9ff27053159bc19319a9536ebe91620edac17be998862c0fa639ee4f721e4c30"
+  },
+  {
+   "doc_id": "cord-train-636",
+   "picture": "458e6073b99726602af7331164ff8a5e61fa68907a6d33a71a48596fe8211da4",
+   "label": "81953a49093548e91755de1f558f41694cbf2014b131aa5eea2a56cf653c4afe"
+  },
+  {
+   "doc_id": "cord-train-001",
+   "picture": "a43a430908190f38a8e4145298ec09f60a112906ab4f33840894ff5700a758bc",
+   "label": "fc9caa749a81f5a344525605c0906b070deb99eb9f2a5d3075e5174668ea9a98"
+  },
+  {
+   "doc_id": "cord-train-763",
+   "picture": "d2b5da77b0d3b4f585f1a1cf9e607783af71ff50fd361572d85621456c9cef0f",
+   "label": "731eaee846b148be7550873e466f0ff8e37a999621678f4e554eabd4b0cf2795"
+  },
+  {
+   "doc_id": "cord-train-608",
+   "picture": "18ca08c30ef5024263a0363c66f9e5a622a5864be4e4f4d9fe888fecfbf489f6",
+   "label": "dea3f14f5a8de27f75d69821e2fff37423d5ad8fcbb09e4ce95b2b4764279e79"
+  },
+  {
+   "doc_id": "cord-train-687",
+   "picture": "2fed63a46af76abac0d9bea9f89fcd94b2b03dff71cb18e5e31acdaebefa8422",
+   "label": "cbda71fd5629d06ea4b994e90c2cc726af3f42273634b98043cf679a848796b8"
+  },
+  {
+   "doc_id": "cord-train-706",
+   "picture": "b925e7c33a47a2907d69107d02cbba0b1580c53744ceced5d0dd7478883759a6",
+   "label": "977c3398230a1a1d4de2df617434bf29b97af317690dd71d6872e62f0ff1e5ea"
+  },
+  {
+   "doc_id": "cord-train-180",
+   "picture": "645923fd91eb6d1a09cf45e79e3dab88e32e6252d4d4b55acfc48aded7200d53",
+   "label": "ed5efa6269c32e65070f23a2bf147654f0912772d6bd8ebb558ff2c005ff5ae2"
+  },
+  {
+   "doc_id": "cord-train-602",
+   "picture": "eed24239f8ff8ae72e98f2913b24363f876d7ab45ab17cd59884bdcb0564999d",
+   "label": "568ea8ac3afa93be46194182f27a222b825309535cfafb04986c1d00a5b8fb7b"
+  },
+  {
+   "doc_id": "cord-train-590",
+   "picture": "339081edd2f5b85c1b4d0d8ebf9829b14e96553e9c20c380ddb7c84784196ae6",
+   "label": "52b876fbf38cf9ab64a0edd4817f5645ff558ec4eacf470a37a58d38a557dc6c"
+  },
+  {
+   "doc_id": "cord-train-134",
+   "picture": "18840c9acba879c053f739fd263646894038c44090d83fc58ea5907e66e28e8d",
+   "label": "cb785b7e7b26212862d25794afe652808d62d990cd0dc95907835fd3c15d7d0c"
+  },
+  {
+   "doc_id": "cord-train-018",
+   "picture": "3fd9c2b1175941d32f1151920176002e4a607e6d6f3d2b3c3f937b3ad67bfc22",
+   "label": "29082ae36309e8e9655639e7847638024a841a87a98c3ca027340b4391f12e97"
+  },
+  {
+   "doc_id": "cord-train-461",
+   "picture": "c741e8d06381e161603152a6652cf04048d7ffbd2af1cdf1c09e04c526d898a4",
+   "label": "1329ee86f14d5bc7193ca15156bcf0307707ec7f0ec14900478a28154fc92040"
+  },
+  {
+   "doc_id": "cord-train-429",
+   "picture": "c09f0a3936c5f217684405d73867f5b6aa323e77a8426168cfa4e9ab72e9a7c1",
+   "label": "54279fe27e96331fa7e49d1cae995f74892eccfe897860dff17d54f467dae03b"
+  },
+  {
+   "doc_id": "cord-train-215",
+   "picture": "3b4c96e1c91a956b6b9feb3ea4dbe2ca1b8c54f8cd49930f11ce73963940a877",
+   "label": "83109b4aef51684491f4a080029ea9178c6b6b526cccb843893891780e0d3f30"
+  },
+  {
+   "doc_id": "cord-train-115",
+   "picture": "8018917cdf5d83d687454d1b81073eff43539168f304b15fa55d47a85e1f155c",
+   "label": "d56b1719db72735a5203915112a5d5257ea7c9edda60586589e851c70b1f615b"
+  },
+  {
+   "doc_id": "cord-train-175",
+   "picture": "20af6f7dd28923358bf1667da4d3af825e39c658a573db0fa658637f4ece0cf4",
+   "label": "5b57d432d45933db16e0182d53afee4736b9ef29480bb9b335c0acdefd8722c0"
+  },
+  {
+   "doc_id": "cord-train-792",
+   "picture": "9760fa7f03f40c2911116d651346dc536a4ea2d2906ee308f98849bef40d9c3a",
+   "label": "beb06ea8523e09c67b122aac3b750fd878910a3b834c9fe53726ee8b3de8f88e"
+  },
+  {
+   "doc_id": "cord-train-423",
+   "picture": "10c2988f6460b7874082d828a5db6c0709753b87e8c3fbe917a494e017797727",
+   "label": "c4ab4241a759da567afbab92afc8e6120c0a98dd944aec26efe9bb9f231ccd8a"
+  },
+  {
+   "doc_id": "cord-train-303",
+   "picture": "07ade877112bc0c6e3546cc279155f904786fcd42eeb4ba9b87f11f9059fffa2",
+   "label": "a8d072479fd822ca24395b589f14169eef731c125bda5fe5c357d71ef2a806a7"
+  },
+  {
+   "doc_id": "cord-train-568",
+   "picture": "e458e8063bbb20db8b586dd266523d43f56daf5cb3ef1b78e6ab3bf043f04fb4",
+   "label": "59f71abb0d313795ee37bed1b30ab53ef64497cbbb0a599046016ef3d8a579e6"
+  },
+  {
+   "doc_id": "cord-train-713",
+   "picture": "c2dbffbe2da9da264a839ad124875ba91b5d0b17377552e15efa0bba215b8c05",
+   "label": "d23118e70348a9800e253c3e41352559a023a57387389ee31f9f0083f3ef7ad2"
+  },
+  {
+   "doc_id": "cord-train-408",
+   "picture": "80056936737cb61331f57243735a9aae1c053c92a35f5099c838a2540294b5b9",
+   "label": "5c279bc9552a0ba11705f24d3426877ee9948727bd5be968b63742dced599266"
+  },
+  {
+   "doc_id": "cord-train-466",
+   "picture": "71881a52ae6b77308c13b9e1a14dcbb65555f0c935053632540833ef5b3190ae",
+   "label": "48264d00daba3bbb9f106c13bca05c08de142c6a216eb94d01bbad1d8911ee33"
+  },
+  {
+   "doc_id": "cord-train-449",
+   "picture": "708facf9bb82f8f796fb19f6373bbb412607c826267b5d028835726accd23c82",
+   "label": "11a2a30b939998bc054b579e5b443fd362d0cac38a223a4cfe7a84dfe6ff503f"
+  },
+  {
+   "doc_id": "cord-train-771",
+   "picture": "d8c5ee12c5f60c7e1b99437868ead65a221c579b13fb608d15219f0e668b5f2d",
+   "label": "f8537ea09082fbf496184557720cbca18ead5abf9b750f1dc0a82f3b480aad53"
+  },
+  {
+   "doc_id": "cord-train-003",
+   "picture": "91a6b599b27f4049cc4e56997ffce29da8efe9b4e30038d2a500fa068b4eb781",
+   "label": "5bb45676ae4cac6a30cc454fdd889cd440f59d68e634e9f9362d4292e66ad5b9"
+  },
+  {
+   "doc_id": "cord-train-527",
+   "picture": "aebea18b352b784dcd1070a58f28af397a6989f2540fd751d90520c7efc29735",
+   "label": "df07e3256e4c1584a60936c6b3d654634bf2643f8a0b69dc69af588a50b8e35e"
+  },
+  {
+   "doc_id": "cord-train-752",
+   "picture": "856fcce6e32f6d35e8d866a0e75d09428357cfb14113f955a6da470fbf163afa",
+   "label": "4309dbe61a55290b69e5dd568147b6fdcc02cb18e1aba8dda6050a0e0011adff"
+  },
+  {
+   "doc_id": "cord-train-011",
+   "picture": "f376cbc7f370ce5d17b8b4f4a04a07d6528aeefdc5615f9aa04b6368d92ca2d4",
+   "label": "78daa9adfb4eaf7218847ee7b1e1974be3db98afaa35ef2d6ff917a668d4a77d"
+  },
+  {
+   "doc_id": "cord-train-436",
+   "picture": "95ae28a7446e217350b2315e3af1baed7cf3d21fdfbd1a966ac41db65a2708e5",
+   "label": "b240d6fe5c0027e0e96a4bbc0e88600fb3a48aa40be2d19d6f4ddfdcb95789c2"
+  },
+  {
+   "doc_id": "cord-train-486",
+   "picture": "090289d0ef6aa2626182f423cd4e3315355f7dd01ed2810836c43c15d2a21403",
+   "label": "aa2663271e795457ce30a448745ce3cbc1bacb4accbed48b2f85afbab16fa3b7"
+  },
+  {
+   "doc_id": "cord-train-497",
+   "picture": "b88c7196401f4f85bb3744771038cb66fa77d7795ed0d68f857166519c1d3080",
+   "label": "2c34195ee896caca3605a95133c30841c70c177e20f31db9fe3474b2fdc3e2a0"
+  },
+  {
+   "doc_id": "cord-train-502",
+   "picture": "200c029f6d6df3bda8d9dbb01c5e6cb9da8bdb0a97ea735eeebd03acc6af2409",
+   "label": "1ea5ef01d073e2314d3650761e829d50d1e2a2b7e9acc2539048933b4b6fd7e9"
+  },
+  {
+   "doc_id": "cord-train-261",
+   "picture": "08258b14ad5ca9ac1eda8878406d6352c8b29523cd81d8e062b1c42b6402792f",
+   "label": "47e63ae829d3656e8d2e0d1e002fe615a71cc6a884d659a708cf079a389ef693"
+  },
+  {
+   "doc_id": "cord-train-680",
+   "picture": "30d80e5bcef5d7c0a24a41a13c1f677398034d5106ea5beca9d86d1bd27dc942",
+   "label": "79fc8f48f1f8f0dbb73ff2da28d36a689646fcf8d12045265bded72a82e94505"
+  },
+  {
+   "doc_id": "cord-train-333",
+   "picture": "a01e9f0f685144c418890e2cf7b98d1096599b52797e5dcedb52c033b3af585c",
+   "label": "f980d919662d7ca6f757341eb7d2479de559faa793b80dc6dc9aeb171192f1e0"
+  },
+  {
+   "doc_id": "cord-train-028",
+   "picture": "5da9b3d83615078fc320a822109a2bb9976bae31114e90016e58795c679fadb5",
+   "label": "6099c5d9a64e6d78971fbd63e21c50c048b7734bd8320494d89af6c191f721db"
+  },
+  {
+   "doc_id": "cord-train-638",
+   "picture": "f49fcef2e832b50e329078835b154af7d9a252a1b26afe1b42d64c4876be0f87",
+   "label": "70e74803e63c12e968c95cfaa9919bdd3336276ee53d63db74bdc4487482dbaf"
+  },
+  {
+   "doc_id": "cord-train-424",
+   "picture": "f2a326be82aeecff3540760ac8bc7483d2f5ddae104f105606ff35f00858bf58",
+   "label": "f0aa1765c71c2eab628607d02a3942ef8f897f8ff5286307224ebe67fa88943d"
+  },
+  {
+   "doc_id": "cord-train-046",
+   "picture": "3608d0b5981da4b3e798ec9ab23076f1f08052738fded9528fe9cb8b64a2936c",
+   "label": "bc6e97566fecc0ba34b84acadbad92fe803d1eb2942630c10da6a2f0e382c370"
+  },
+  {
+   "doc_id": "cord-train-367",
+   "picture": "b86ac031615c25bc5f05e16e4feba9671aef5ad5ec0c15399d5205e46611ac49",
+   "label": "4fb127bc846687117c5527568ce4f9e6f403260c8a75a2689188d1bb74fa94f0"
+  },
+  {
+   "doc_id": "cord-train-635",
+   "picture": "27ebc73153ea666c7c617e2ed49f3fb052321ab86812112fb5cbcd4a40206086",
+   "label": "adb6b46d5ca52c687491c3fcd62d8ab9b32ce4c688b8e0f1619add17b086a12e"
+  },
+  {
+   "doc_id": "cord-train-701",
+   "picture": "a341690b0e13df4a4155071c0ae5b854d4e2ea2c56f3e17049fe8a170695f6ce",
+   "label": "1bdce890649a437f37125176d37ac1ec6a1baf1bdb7c320b5168871af4716c14"
+  },
+  {
+   "doc_id": "cord-train-693",
+   "picture": "15e4be73319e7c57ee3c129bd4e56f9fbed95f0b2260124840d1428ba96a4656",
+   "label": "21905a990259f0112758bffb374a4dccc131954580875588477b8265c53c6efb"
+  },
+  {
+   "doc_id": "cord-train-187",
+   "picture": "6abaada2943062fcd1ca1140d610c94db6ee2fa183ef7375a4f2e5a85a6c8cb6",
+   "label": "2992302d7e876375e08c2ba541db9e2d21160c501f57cd783fa80b8183d1d64f"
+  },
+  {
+   "doc_id": "cord-train-000",
+   "picture": "a36cd6a022b3ddce17c8bc9639c9cc19fbede010ea89c3357a8c8c81a06939eb",
+   "label": "75e37658963bfb3152e7c055e173d6dfd9cc90d7f855aedc2d7280c553d8bf1c"
+  },
+  {
+   "doc_id": "cord-train-770",
+   "picture": "c0afcb2cfaf92a86712d4a4ac86cb71765135a210bdf403ddbf7ec32d5e584e6",
+   "label": "f3effa737446ed2eddecd4763fc560a00e97fdecce93c60536917bf204b03862"
+  },
+  {
+   "doc_id": "cord-train-141",
+   "picture": "0254d2af53f0b695b98069040bffac69fa64e656f839383f63030cd852925f00",
+   "label": "bc6641c90d4bec32f61950a6a231be2ba5fdbe16457cceff6636c790a1bc67c1"
+  },
+  {
+   "doc_id": "cord-train-674",
+   "picture": "96b958c88f7513c6a37a2bee631cc57cf06a4b3c948935646252282dd4c58ff2",
+   "label": "5912bee80767d90962fa8828b3c54a2d1ba5b9ea263422e75765c74745c7293f"
+  },
+  {
+   "doc_id": "cord-train-050",
+   "picture": "13eafd0c25fa52bec39e3c115691a232cb8e478ef1fbafc8125ef0ace1f9a32c",
+   "label": "e81bf5a4bae1bd7489b8b62c5bd65f4d5055e542f162681e53d3e3e3193d939b"
+  },
+  {
+   "doc_id": "cord-train-451",
+   "picture": "118585480bbecdfa8bcb7ccbcd8c1de108b984199c4544b249f6399877912091",
+   "label": "d4a7cbf3edd9b3296a7b780c21abd0ef6034efe355f2d0e83035a813a970b2a5"
+  },
+  {
+   "doc_id": "cord-train-274",
+   "picture": "e1097926210811d8ce2fc3e1171eebef3628d0f74f8442223fd50fa4b8a990ef",
+   "label": "2cde9ab4af683d133727c3d0e2a8e7a274804b70303439c0458821354284b732"
+  },
+  {
+   "doc_id": "cord-train-444",
+   "picture": "8bbe6ea3e000ab09c8f37fb807a9c40e5c367d745dda898263d37214b4465406",
+   "label": "99e8b48300ae002cef33f58f39297794ba5a26987b57dbe8667f3271febdc8db"
+  },
+  {
+   "doc_id": "cord-train-071",
+   "picture": "adc28dbabbde704e5b2dc07d0342498aefc1b3134b4361370d4527eb1a2887f8",
+   "label": "089fbf1622aa3e93017570998bc6a7182834045cda80ec68edf5e5d352e2e505"
+  },
+  {
+   "doc_id": "cord-train-453",
+   "picture": "82514e1ad48cde6bab8f3557ce954f6bbc785127035b04847116e5cb97aaeef4",
+   "label": "aeac1edb24a10251f8716eda22924d98d698c5eb334a9011a06bc5d3c4c89b4c"
+  },
+  {
+   "doc_id": "cord-train-059",
+   "picture": "40a0b12c648fa31f510c73bbc071a2ac1814d3de400eaa2af161a6c55fe11530",
+   "label": "965145b29e6ddfd86f38378e2a4d81fb65a2f95599d618a628d5cd19be00a1d1"
+  },
+  {
+   "doc_id": "cord-train-406",
+   "picture": "8815d479da12de2744913229c72d3fadcd227361ec8d207a378e9370fd991c64",
+   "label": "08fbf2d08871246193e6ace5d659c8eac74cd51e65e167013234baf49c48abf0"
+  },
+  {
+   "doc_id": "cord-train-104",
+   "picture": "6dc0d52983e80ef130bacae03217486ddb083dba4445f7a756b11f6613589ce3",
+   "label": "5e48a477f1124642a9af36ae82960e733b88e04c7251cf2d6053e50f03bd4bfc"
+  },
+  {
+   "doc_id": "cord-train-469",
+   "picture": "dd5e02cb8017a7d18accc970a3ed24b8f133568050cf027de17f385a1ef11962",
+   "label": "8ac6d4775e1e5fbb5059e5195539de7c02ab566ccf3ee47ae47eb6b9cc971d1c"
+  },
+  {
+   "doc_id": "cord-train-553",
+   "picture": "b8ecb987672d179152590283e18405872cfb8c63ff5433887b1d74c4e51ab902",
+   "label": "39d1d654899c5efbd50c8848d98d49f603cebffe119764bbef7cc972a2aa6d6a"
+  },
+  {
+   "doc_id": "cord-train-580",
+   "picture": "d8905ee72397fe552b5eecdd5f26dba90c321e4e85641d2219ef30635a694dda",
+   "label": "82c3e4985cc515da9af834d506ba75a295a67dea2e7546f4a0730ff36bad0bde"
+  },
+  {
+   "doc_id": "cord-train-272",
+   "picture": "885a1144feb4e8f49db8b8793dfbf7d9ca807d40972e0e2ca5e0409a39996774",
+   "label": "1c825659fab8209c8856500026d810b46c27664de0667cfbdeb79395c6a549cb"
+  },
+  {
+   "doc_id": "cord-train-576",
+   "picture": "50f4c5e62337c4c95ed761cadd1b3eac439a23391a2823164efc097d2bfd6021",
+   "label": "9e69142b16babccda5a62e885f5be72bd25251f686a2ac43f948d722467e4c9d"
+  },
+  {
+   "doc_id": "cord-train-588",
+   "picture": "7b85e9ea9f7bd171ba8a22e18126416d5ae36fb37adb74a1f73b4166282bfe3c",
+   "label": "ffb166f84d654fcedb389e7f0b067cad58b38f5410852c60fa4f5dc608c8cbd6"
+  },
+  {
+   "doc_id": "cord-train-647",
+   "picture": "585f8b17e4fa32e14eb1bec177409df648d7204f2d793ab445f82f113714bcea",
+   "label": "f154eeba5851d2021630d844b6959ee53e2cbc47dc0d1a36ae678ab44e58deeb"
+  },
+  {
+   "doc_id": "cord-train-151",
+   "picture": "d85b90a89d581aeb4b3bfeffe3fd8848144e4a069dd8bfeadafba76361ee7d3a",
+   "label": "9927e5b1538430ba82658a16286fc54eda1be74a611a263ae9086d8baba3b045"
+  },
+  {
+   "doc_id": "cord-train-087",
+   "picture": "52ae81bc87616583591ca538bab6124901f5feb17b6846538df4b8e18d9be72b",
+   "label": "6e703c57fb4f3e7e522218903048438c875762ac684af1b5c33692609381ca84"
+  },
+  {
+   "doc_id": "cord-train-124",
+   "picture": "676da3f2c9a8a1e45a7e992900c2b29200ccca33b87659608c415313454a8082",
+   "label": "be4febdbc3ff599b6132c3fbdf57d6de95d3a0b7d156923bd1495d23c454d634"
+  },
+  {
+   "doc_id": "cord-train-440",
+   "picture": "0c554c938ead55825dfc65fae39e217aa6ecc6849f011ed94e0dec6262f6d08f",
+   "label": "dcf314f0d491719af9b1fbae076dfc6896baf26f44aa66ddc95854a860fdbde3"
+  },
+  {
+   "doc_id": "cord-train-549",
+   "picture": "acf558d47db889a7262bf34f2f918d3bb198f43aa9e35823ff7966e337e5b6e5",
+   "label": "e6030887eb5e78aae66d6835f86ce0c76a834e3f824cd5deb3010fbc01643b23"
+  },
+  {
+   "doc_id": "cord-train-495",
+   "picture": "10d88c70fce6096a83b773dccefdc9c60b7276386c97756a43e658e947eb6441",
+   "label": "870d6c24b454a7ab7045599ccfb5508db33ab6e894dcaee3c2db9882cc4d299f"
+  },
+  {
+   "doc_id": "cord-train-575",
+   "picture": "486f9afe47da61c26610d6d1e918203c8fec7a0b0d5a1f20401e97c55c53fc36",
+   "label": "55bfa1af887005896f18e4f93f800ba3dbed6ddc5d395e3e53f96ac1a1bf6b37"
+  },
+  {
+   "doc_id": "cord-train-494",
+   "picture": "39cdc873f232805e2a5c38253b0ee10f310dafbfa237b3e79deab71b930cc009",
+   "label": "665cb6457915a064476b13699a65ba921cd333ade07715f7594f7ff27aef08d5"
+  },
+  {
+   "doc_id": "cord-train-233",
+   "picture": "5f0fa4fc74feafc2025fef1cf484dfe61104ed0634fcc341b3c15dcca3962a21",
+   "label": "e5964cd4824f00ff88b028c6021fe2501ff9d24117c42755e7ac8dc9ec07efc6"
+  },
+  {
+   "doc_id": "cord-train-176",
+   "picture": "5af62d38f6f12e7e9fee2637367f3eb0c691694c4cff8897128b445936260b7a",
+   "label": "c1e60c3b378be6ff4b651580b913527fd8e1131c52a5f852a0b9789fba651dc1"
+  },
+  {
+   "doc_id": "cord-train-534",
+   "picture": "3de67478740cbabb8288c0c1af26e94612b070cd963836ea33126f54a706e2ed",
+   "label": "e64548a9dc6cde428aab5a3691174fd78a4439f602594aa6a26a3d554251f3d0"
+  },
+  {
+   "doc_id": "cord-train-414",
+   "picture": "cbedee4647b4cfa16ca3aa6d6d5954e8b666187df3389ccb857328c585aec6e2",
+   "label": "afa2f083f9e28f94d96882effae7d91e0abee0319acf3f31fda5addb5bbfc424"
+  },
+  {
+   "doc_id": "cord-train-741",
+   "picture": "52387af0353448215640088e9b5139a3f3af2dd1250071fb350f039c4e98c22b",
+   "label": "94d2f94ffead63ae144e44ebd9451b12a1361734aaa04290c9f5e4dca3297ccc"
+  },
+  {
+   "doc_id": "cord-train-239",
+   "picture": "a9c2c3c27d51f0bdca58efbf50694c94ab0145220d19e40f7554ccc468334651",
+   "label": "9ad0624844c59c1c1440c1fd59121cb1e5f3c9b8a71d8aab4a04857fca74ebd3"
+  },
+  {
+   "doc_id": "cord-train-437",
+   "picture": "175969f258145e918ffff64baa2d75cc874afc6c33d0ff4ef64096aa1e6769d7",
+   "label": "a87d50cc6df52753eec71b2c452782aa2c54aeeea5ff6c1b7a6d297ca2c0aaed"
+  },
+  {
+   "doc_id": "cord-train-361",
+   "picture": "06846c6a563465cb26a0caa70b1e59de63b5798e5953602bcff573c4b0a02677",
+   "label": "723ccc676d540b39bc11ae9ce1c4bc5617eea61c035c260581e8ec151362f201"
+  },
+  {
+   "doc_id": "cord-train-421",
+   "picture": "c2aa8f2d7bbd06eaf7470407f0769dd3be248a985609af6319739e55d4563b53",
+   "label": "e4362e33d795be48422ec2bbf4ef9e092fc4b9fd28a97fbbbf465bbf3e1b20da"
+  },
+  {
+   "doc_id": "cord-train-376",
+   "picture": "e3bd0ba8472608718ee8a996e9567a3bf0b587af832363efb6aaa259758825a1",
+   "label": "b118470f5f466d6adeb642b6819fce0728b3d8a7658452a5b72775de107176d3"
+  },
+  {
+   "doc_id": "cord-train-784",
+   "picture": "ef299def28b13e9a6c28b0d7c482f1d8b8c326098e3ed1007e20eed4816e8a10",
+   "label": "7b5a7e1da4247cc4af0a7fa640834c1a3078ee4bf24e1e38489f6886950d88b8"
+  },
+  {
+   "doc_id": "cord-train-140",
+   "picture": "bc6cc8a2f7a8bc6bf937c89b216496d73c05ca28cbfec67427be35ae70d83649",
+   "label": "676e55c047e9f15b0c8f9de0c599de4dba2b8e2951013cb8d6ff907a597d39a0"
+  },
+  {
+   "doc_id": "cord-train-734",
+   "picture": "0e2a905eca42918696d96e0e91f8653763ff8365c1f287c4120e510cd8fc8d72",
+   "label": "066c77d33d22a7fca8ca55cd6666b78103e1d0077da0eb7b915cdbccb9503c34"
+  },
+  {
+   "doc_id": "cord-train-750",
+   "picture": "f3e2f7fe4cbc73d1580ae91e4cfce64e7688df4d37ac519b9bfbfd6458abec13",
+   "label": "fa42e4897b11bed7b6b31c05b64ca8c19a5b5f4a9e0e45de1b24df233ecdde0e"
+  },
+  {
+   "doc_id": "cord-train-411",
+   "picture": "ee48995fe224e047a532361ada8e3369503a28b9ea90468e38c173868c37f6cd",
+   "label": "bcd84d0cc4ca360e7d0901793c6240be5b07ec7d1dcd92e6214bf5538cf3f9d3"
+  },
+  {
+   "doc_id": "cord-train-305",
+   "picture": "3f3e8b71ab02d232adea1408aa6dccf82d6c9b6ab1616badb721025428c6a5f6",
+   "label": "55d93622eb3aa7c873bc4996fe045a1497ad5dc78eb5a5d2e3ce3f1a6e154b79"
+  },
+  {
+   "doc_id": "cord-train-030",
+   "picture": "b41e7422a0b56dc4ff35fe68826da3fde5e0cdbd396b3a726d47dc93eff01ffc",
+   "label": "5d227473b6eca1fea1972e2b14168fe978801bb258c228799a554a44724e8ee3"
+  },
+  {
+   "doc_id": "cord-train-657",
+   "picture": "0fd01ad900b546174c91ab8170edfeefdbfc8b54a3ed92b652519dd317ffc4bd",
+   "label": "e9ffcb653584a4f050ee98790c4ba1b107e633758b2494acebbdc145a87fd40b"
+  },
+  {
+   "doc_id": "cord-train-024",
+   "picture": "b75cb6c438cbf6d7d02ad9a194f2e4e4aa2f986f972d591afd70f3d55bc0b0d6",
+   "label": "86cbff4238d96737ea41ecc557386f9ae5b9279188f42948cd89b98e391468d9"
+  },
+  {
+   "doc_id": "cord-train-768",
+   "picture": "1c94608c25fb0a02eff30d12a633288ed459601d0384a5db6820a8ead2942852",
+   "label": "0563821b84b02fcfddea78ffd3024dbc5d9f26014f30926d78ac61bd7739b38a"
+  },
+  {
+   "doc_id": "cord-train-321",
+   "picture": "8f066ba8e09bf72a7325dbb0699103865ff3d95207205d51e2719d7f2ff45d66",
+   "label": "08d37eef6c35f2499e3c7076d077fcf93b8fe01212becc11d1e2db54b048669e"
+  },
+  {
+   "doc_id": "cord-train-600",
+   "picture": "d915d06c1b482931f5fd001d54e19209257134b067ab8c31abfb0835ca578573",
+   "label": "26068f7284252c8be4dcdaafe8a7aacac019c36f44c43ced8ea6f29c13710c06"
+  },
+  {
+   "doc_id": "cord-train-184",
+   "picture": "68fa0bdf5b9ea42fc0028101b0cda08fbb450c2a811e21fc95d8ef451130aa76",
+   "label": "5e6ffa126b35fa0926e8d59fe475b354fb6663e1c960f362574927dfd7f2bb89"
+  },
+  {
+   "doc_id": "cord-train-587",
+   "picture": "eb5cee2bddc7694ea6ec15b7d4c440fc9fbcbc3abb3e3e5b89e91ed47febe28b",
+   "label": "2eec831ed9158a431a140d68302f4c891289f0e3280474a3f5e3a4b0cf245dac"
+  },
+  {
+   "doc_id": "cord-train-689",
+   "picture": "551c1ee2433432d860a67072ef69a635ffdefd5c08635617c3f565daa68421c0",
+   "label": "16c72ecb1ce9605a54e88cc2e3f3dd03e2511e8b07a19e3fa1ead735d1ff9a89"
+  },
+  {
+   "doc_id": "cord-train-235",
+   "picture": "ab45309719d1759656d91dd2b1969fe2b344c8966730c0e8a5b320a971b9c294",
+   "label": "776a710a10ff33a26f31863361aed7188272a6a7399a70418f6c173b386c7c22"
+  },
+  {
+   "doc_id": "cord-train-595",
+   "picture": "825c888d0b2356517897c722273ad85c29b7c27ed80d293dfe98903267d67f8f",
+   "label": "aa8459dc85e121bce7153dd1da5344954f7aab2eca1ccfd57513e0c1dc2b073a"
+  },
+  {
+   "doc_id": "cord-train-161",
+   "picture": "2752233d8a252ede00abefbf0053908654e702572a4ef8d850315a1d2e9c0264",
+   "label": "e17a524f1bb777eee5a28773e7e76eadb6f73357983550bd4e05e01d510510e5"
+  },
+  {
+   "doc_id": "cord-train-287",
+   "picture": "7644916b7994bf573124131712cffa8ce259676c69e6ac81960281e217a96849",
+   "label": "0ce1f6f9041b48c24bff82483cddf4751e06658e0122999eb571233aaa6a8460"
+  },
+  {
+   "doc_id": "cord-train-260",
+   "picture": "2777c11d8da066df8a949c882b2977782ffec084baff56c8ef62e9e1ae0a3688",
+   "label": "8f70aa082738b44e2fbfa629068f32c6f84ee72b22526f57d7f236340c909fcf"
+  },
+  {
+   "doc_id": "cord-train-708",
+   "picture": "080bc18c7f6f3c19833a92fde9d03f5bdbfbb1830df253f84ff03d0a76bee034",
+   "label": "8d26c647c50f728b987f6ed09fd3b5e3cf2747e3d4e4856b609f5a853e20c959"
+  },
+  {
+   "doc_id": "cord-train-388",
+   "picture": "5329133c7970311ca39479e74e2379355f464b9e4d2ea5aeff75046f78f44747",
+   "label": "9080ad057fc8c2cd5c390d31bbfe9bc3ccb138e7c99ea8058726b9fa8b315be7"
+  },
+  {
+   "doc_id": "cord-train-604",
+   "picture": "380db6a2f3bdac1fbbdc6f9e6506d5b853d1143607212c76b28fadfa5395d025",
+   "label": "4a40474a8eab6e946cc322a4b2c27aaf840f640e4e135103381317197c28fe57"
+  },
+  {
+   "doc_id": "cord-train-496",
+   "picture": "67f0287a191c012a5bf4569ad516000280b487096a35e251c686324e8e1dac22",
+   "label": "e0508ca99e04cfef25dea897bde12cd65e02a24e2fa58f791bd7fe547d6ab73f"
+  },
+  {
+   "doc_id": "cord-train-639",
+   "picture": "050e958c3ec01b79cde0f2ed3a866e40d4985046851610a636a1228a0d2ddbc2",
+   "label": "fdb1b6fefa37a9d7c77a6267f1d7b17528c8bec7dacbd9d93bcc9dc26045bd82"
+  },
+  {
+   "doc_id": "cord-train-468",
+   "picture": "4cc26f4ac5daff7c79cdb7a9ae758d891cf8b411b226c2e49750ce5dfb87181a",
+   "label": "b2567a158d30fadc911874fde449dda929dad710cb34baf95649c19ea16af754"
+  },
+  {
+   "doc_id": "cord-train-237",
+   "picture": "36b4532f681fd6903c408d8ec263212915cdf8f8d0c4b302a564e3d9630d5691",
+   "label": "e4d80789b6d5b99a551fddf509b8980225947ef9e645acd7853c2c5b863b6b0a"
+  },
+  {
+   "doc_id": "cord-train-662",
+   "picture": "be5aca4fc635c1e484d29e0c033f1c579649ebf48a16ef9e9108757859d22e78",
+   "label": "09af4cabc803223881be9ed0b6514ca82b33e902a0f07ae54e990c35f1e227c4"
+  },
+  {
+   "doc_id": "cord-train-605",
+   "picture": "05a5a69425f55bdcb3c9971d407883e9dc22bf8e46ab212ae628e010cc5cf056",
+   "label": "93ef0d186d8ab1a0a26868ba3f16a1123c350236e33d662063c5bdfc01a94849"
+  },
+  {
+   "doc_id": "cord-train-475",
+   "picture": "883342affb466b3c585be897511fa64a56e01af4eba083d32ba1aac5dd498447",
+   "label": "161ef2d6889cde21851c74d308b5763c9d020c5055791541087f9b263fc807b0"
+  },
+  {
+   "doc_id": "cord-train-092",
+   "picture": "4f1e0d764b8cc9956b1f0201db50ec4e479adb6c888d8aff489c52e2e612f821",
+   "label": "466d9e49e58de08796ca844e0049981d4f4fd37ca2c2321efaa0e592157ad787"
+  },
+  {
+   "doc_id": "cord-train-043",
+   "picture": "69ac0b31d316a93593698a282b50baf6f4dffc14970ee11d88a9bce0fe215508",
+   "label": "c1e3a175e959af3721c0964251af9696cee02c02b542197b929768a10da17ac2"
+  },
+  {
+   "doc_id": "cord-train-789",
+   "picture": "2d1179ea50a54e55296ebd1643e50ce009a314b3437f99b0eed0d609d884f4c2",
+   "label": "149c9b75b9a4a20f6a440960205f9f19b934b4f188256b993f2a48c14394b99c"
+  },
+  {
+   "doc_id": "cord-train-696",
+   "picture": "d5ba1c488ca6c52d3f516ecff68c3f00e06a2fddea5dfe7538ad12bdaa79aef5",
+   "label": "629d0aa97d83557252f4a7561c1141e63fbcd5266f5870671d422e2f8ee8bca1"
+  },
+  {
+   "doc_id": "cord-train-543",
+   "picture": "66f3b7cf49f86db650be2454f4790f234ffc013c0ac0209786c13818c1cbeeec",
+   "label": "f3daffe9af31f119957f446f15d49d28ab2f8b4452058f18f85af56002b0d5f5"
+  },
+  {
+   "doc_id": "cord-train-069",
+   "picture": "65d702da496794e45d475084719934d75511e1431f4a4bd221286215f74cf6d7",
+   "label": "e6b86cf0d17fa67498100eac45f42e11da356b2512aebd5756bef32a6ece7586"
+  },
+  {
+   "doc_id": "cord-train-607",
+   "picture": "f11193eab7c558fbd949803aa40952a895817776d66e9003009c8961591653d2",
+   "label": "6e2c93cbe0884175ab0a5f1c132a93a713c4d6216ce7a7c7b94d8eeef92e7cde"
+  },
+  {
+   "doc_id": "cord-train-230",
+   "picture": "090040806c9843abc5c6aaf77e166fb943ecef16fbf04c5484e3de14b68b8d83",
+   "label": "8e72f496abdc8f6268b2e82178cf2f030f107a5c00b1039be9f80eeee7010558"
+  },
+  {
+   "doc_id": "cord-train-432",
+   "picture": "7375e0bb47889754982c5a01ee4d5016e952f638b69bc80d5f62d77b88ec57ed",
+   "label": "55dd4d35bda463a8ece1383e2279bd53f112831a7172387436565bcc8b08aadb"
+  },
+  {
+   "doc_id": "cord-train-417",
+   "picture": "c8d82c83769ddc5dd15803f6592c81e73dfa28cc91325f26bd98c06916d404bf",
+   "label": "3f00675a8f9b732e42ff1028497499d3830929be4251261e4b0ebe2f42ee3dd3"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "what": "What 8-bit weights cost in accuracy, on invented bills only: the same pages read with bf16 weights on an NVIDIA A30 (V1's recording) and with 8-bit weights on a processor. Rules: docs/v3/QUANT_PROTOCOL.md.",
+ "kind": "described, on pages of which one reading was seen before",
+ "pages": 56,
+ "not_read": [
+  "test-0276",
+  "test-0312",
+  "test-0231",
+  "test-0187"
+ ],
+ "pages_with_the_same_two_replies_letter_for_letter": 25,
+ "fields": {
+  "batch": {
+   "values": 674,
+   "right": {
+    "bf16, NVIDIA A30": 634,
+    "8 bit, processor": 638
+   },
+   "8 bit minus bf16": {
+    "first": 638.0,
+    "second": 634.0,
+    "difference_per_100": 0.59,
+    "low": -0.63,
+    "high": 2.58
+   }
+  },
+  "expiry": {
+   "values": 675,
+   "right": {
+    "bf16, NVIDIA A30": 674,
+    "8 bit, processor": 674
+   },
+   "8 bit minus bf16": {
+    "first": 674.0,
+    "second": 674.0,
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  },
+  "amount": {
+   "values": 553,
+   "right": {
+    "bf16, NVIDIA A30": 543,
+    "8 bit, processor": 543
+   },
+   "8 bit minus bf16": {
+    "first": 543.0,
+    "second": 543.0,
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  }
+ },
+ "slips": {
+  "Patram exact": {
+   "bf16, NVIDIA A30": 38.0,
+   "8 bit, processor": 35.0,
+   "8 bit minus bf16": {
+    "first": 35.0,
+    "second": 38.0,
+    "difference_per_100": -0.45,
+    "low": -2.44,
+    "high": 0.85
+   }
+  },
+  "Patram tolerant": {
+   "bf16, NVIDIA A30": 17.0,
+   "8 bit, processor": 14.0,
+   "8 bit minus bf16": {
+    "first": 14.0,
+    "second": 17.0,
+    "difference_per_100": -0.45,
+    "low": -2.79,
+    "high": 0.84
+   }
+  },
+  "Aushank": {
+   "bf16, NVIDIA A30": 3.0,
+   "8 bit, processor": 4.0,
+   "8 bit minus bf16": {
+    "first": 4.0,
+    "second": 3.0,
+    "difference_per_100": 0.15,
+    "low": -0.72,
+    "high": 0.89
+   }
+  }
+ },
+ "work": {
+  "Patram exact": {
+   "bf16, NVIDIA A30": 3,
+   "8 bit, processor": 2
+  },
+  "Patram tolerant": {
+   "bf16, NVIDIA A30": 8,
+   "8 bit, processor": 7
+  },
+  "Aushank": {
+   "bf16, NVIDIA A30": 7,
+   "8 bit, processor": 7
+  }
+ },
+ "recalls": 674,
+ "printed_rows": 675
+}

@@ -1,0 +1,59 @@
+{
+ "what": "How well does the app see that a picture holds two bills? The rule is product/guard.two_tables, on the words of plain OCR. Processor only, no model.",
+ "guard": "guard-4",
+ "definitions": "How well does the app see that a picture holds two bills? The rule is product/guard.two_tables, on the words of plain OCR. Processor only, no model.\n\n  python scripts/draw_development.py && python scripts/two_tables.py          writes product/two_tables.json. About 10 minutes on one processor\n\nPictures: the 60 development pages of V3, invented and seen before. Alone, the rule must stay silent. Then two of them in one picture: one above the other, side by side, and one above the other\nwith the headings of the second covered. The rule was written and mended while looking at the 15 first pairs, where it had missed 7 of 15 side by side. The 15 other pairs were put together\nafter that and the rule was not changed any more. They are made of the same 60 pages. None of this is a rate for photos that people take.\n",
+ "one bill in the picture": {
+  "pictures": 60,
+  "asked": 0,
+  "which": []
+ },
+ "no heading for batch numbers (guard.no_batch_column)": {
+  "bills that have one": 60,
+  "asked": 1,
+  "which": [
+   "v3d-034"
+  ],
+  "invoices without a batch column": 28,
+  "asked there": 22,
+  "not asked there": [
+   "syn_0_00333",
+   "syn_0_00533",
+   "syn_0_00796",
+   "syn_0_00832",
+   "syn_0_01419",
+   "syn_0_01503"
+  ]
+ },
+ "one above the other": {
+  "pictures": 15,
+  "asked": 15,
+  "missed": []
+ },
+ "side by side": {
+  "pictures": 15,
+  "asked": 15,
+  "missed": []
+ },
+ "one above the other, second headings covered": {
+  "pictures": 15,
+  "asked": 15,
+  "missed": []
+ },
+ "one above the other, other pairs": {
+  "pictures": 15,
+  "asked": 15,
+  "missed": []
+ },
+ "side by side, other pairs": {
+  "pictures": 15,
+  "asked": 15,
+  "missed": []
+ },
+ "one above the other, second headings covered, other pairs": {
+  "pictures": 15,
+  "asked": 14,
+  "missed": [
+   "v3d-003 + v3d-016"
+  ]
+ }
+}

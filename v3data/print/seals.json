@@ -1,0 +1,152 @@
+{
+ "what": "V3 sheets to print and photograph. Fingerprints only: the truth is not on this disk",
+ "pages": 24,
+ "seeds": "20272000 to 20272095",
+ "families": {
+  "faint_free": 2,
+  "faint_priced": 1,
+  "free_row": 3,
+  "hard_codes:lookalike": 3,
+  "hard_codes:short": 3,
+  "long bill": 3,
+  "maker_beside": 3,
+  "repeated": 3,
+  "thin": 3
+ },
+ "marks_read_by_program_from_the_pdf": 24,
+ "pdf_sha256": "ff787db697a5f3c8c87541693e0b2bcb5c9530e5eb38effab0a4410538161e0e",
+ "all": "f4395aa9bb813595c8ff7f4f7a09d1c7f71d8a7a9bdf2358428f2155b6ff9bf0",
+ "made_with": {
+  "version": 1,
+  "script": "7be451c18f15f01f83c777881c22e905c10c6c5a45ea1ac0c9a5935e4732b2fd",
+  "src/aushank/synth/bills.py": "265184569aee41f8ecc2541309337507c174de1d59d2070b2d0ef45b95272195",
+  "src/aushank/synth/damage.py": "95a6ea4a58698339f50f409d5f8b27a10c2bd26c37dc07dea7c1f256db70ee5d",
+  "src/aushank/synth/fonts.py": "d61d49ec4f4165ded538845d5350533b7d4cf802e1cfd2b8898e367487e35bdf",
+  "data/registry/shapes_of_invented_pages.json.gz": "f53d32bb6e4f6e0c76364143cbaa6324e5cbc98442b6d277019a8854869c36d2",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0"
+ },
+ "rows": [
+  {
+   "doc_id": "v3p-01",
+   "pixels": "e47bb8f02b56e6d9123c30ef10d6a7f987d17c5a9e8f8fca82acd0a414876861",
+   "truth_mark": "cf969f482b505e55b21ef0f8d2ff038d8f7a5ed8a1e048fe1f3e8e36426f2d21"
+  },
+  {
+   "doc_id": "v3p-02",
+   "pixels": "3719eca89a9128c037d01be5dc020780a47bd8d52e02be7a13531df9d6597149",
+   "truth_mark": "6706f581dfb7d32fbef1699e69366105bbe29839972a980722d63237655b296e"
+  },
+  {
+   "doc_id": "v3p-03",
+   "pixels": "dc9d8c9d002dbfda4e7d883e8a1e2b130bf0f0d06f4a85867d95d2c46170f975",
+   "truth_mark": "781e416694e382254dbc35251e5c69689410cac27b8defc60907485492109059"
+  },
+  {
+   "doc_id": "v3p-04",
+   "pixels": "6f0929413c5bf9fbba7dbdedab9c80dfb7b2a51226b9ee4f8a43e4779ad0be74",
+   "truth_mark": "8e86893d87945f2b9b2fd6445e316dbaaa4e4dcd50ddf713178cf4c4a0271bde"
+  },
+  {
+   "doc_id": "v3p-05",
+   "pixels": "ffb6d104f7ffeb0bf06eccdee805632f8b6e4d2f20b62eefd7c20d179888bf92",
+   "truth_mark": "5c631c90ab018675ad06f1c2d4b5fa4dac6bb2b77349604a29f364c83da4b847"
+  },
+  {
+   "doc_id": "v3p-06",
+   "pixels": "21192218f8c1bc3529754d1557894274d6b2a837316a28fbc60dfed658259611",
+   "truth_mark": "68eb1b756d48e2d9cb6078bb9fafd545258411a8743754028e745d6d334b2390"
+  },
+  {
+   "doc_id": "v3p-07",
+   "pixels": "2c4aa447ebfbde6e8d757a4f89336de9fbfd34408f372ccae55101e8f0866ce5",
+   "truth_mark": "418cfc184cb1a351c03af61458cf43f785d646eb85937b5c229feb3ffeede1fc"
+  },
+  {
+   "doc_id": "v3p-08",
+   "pixels": "ee9845d88089041838159b724a6d51b646035ea58d20e80fd2b8f838b4a837d2",
+   "truth_mark": "be6cac81ed46319be8ddcfc350abe189c4b111bc455006c133b5b13e5cd0e6a3"
+  },
+  {
+   "doc_id": "v3p-09",
+   "pixels": "9e18a74cabe914750813c4bb4235b73429e0ad66ed3c3d01ffc30ff0dee810ce",
+   "truth_mark": "bb489a99673e4a892cce7561332a01b443c1696dd335a60f782b80dd6a8316af"
+  },
+  {
+   "doc_id": "v3p-10",
+   "pixels": "f481541029dc39ffe7640ddc4cf092c42babd8532bfa21cda83a1654502131c1",
+   "truth_mark": "d38202b6869c570245fbd3cf26615a15a104634041c40b5b130d988a4292cd61"
+  },
+  {
+   "doc_id": "v3p-11",
+   "pixels": "cc8f05790dc4af20c50645c1b1924047ec0c334afa454672baf0499f9a3e8d79",
+   "truth_mark": "0f194d04dbed683468bbd250e7d92d27fc5c6b039ff999d1fde095c2b4e51ee0"
+  },
+  {
+   "doc_id": "v3p-12",
+   "pixels": "2c7c4eb600ea6072f52e2d6bedd524b59cb84de9c53296d74278fc5209a62d3c",
+   "truth_mark": "c15009370c2b18855382555194ef3074851ab9545a6b9f8b48b948336b4683ce"
+  },
+  {
+   "doc_id": "v3p-13",
+   "pixels": "59162afbfe083e6c6a8b005922fdf371c9e0e950f96af7930b8890ff0f95ce0b",
+   "truth_mark": "efdda1bcce8b45233ca976724187b1c39d38538814b9ba445ba18a4218576f93"
+  },
+  {
+   "doc_id": "v3p-14",
+   "pixels": "62273d1ac8f4dc0c2624681fcbd9cd146928dbb016d7c69c14a0bd7dcee6c7a6",
+   "truth_mark": "cfd71165c408cae3ace868a30c1855d1dccc25a35b4a1af1eb8110029fbb6651"
+  },
+  {
+   "doc_id": "v3p-15",
+   "pixels": "4998cf419197b50b25ff03ebe5ff58536c64d04bee27456975ced7af2eac5a00",
+   "truth_mark": "dc6fc2ecf4705668133da81a83cd123f0bceb7b8706b79995c46189ae4975319"
+  },
+  {
+   "doc_id": "v3p-16",
+   "pixels": "750fd23d698ae72350af4a81afbca8eb198fa615efe1a8c54bd9b64d55c69d6c",
+   "truth_mark": "f2ed9ae0f2db48d47dc1c5606841b70c4ec691f22538325ee2eb10eff162082b"
+  },
+  {
+   "doc_id": "v3p-17",
+   "pixels": "ed9a8b2e901cc75de2cf976880f8d617a2207d062afc26df803e11174e8c9198",
+   "truth_mark": "bd7b6a3c23e78bce91653c53d37f93e0bf70b7b7e3f54c25b936220277c3475d"
+  },
+  {
+   "doc_id": "v3p-18",
+   "pixels": "837e91e8f3466fd07cb0cced0a58208edbf1f69bc4bba24f4fd945ee04851dca",
+   "truth_mark": "3dd3fb5eff0d74d4513973ae0905f7c1e7e03aca5b75a002f076b9c30074435f"
+  },
+  {
+   "doc_id": "v3p-19",
+   "pixels": "e4300df849a9d6efc77a4cc072b3b7323a61777f7905d06f42ecc1ecddb15b01",
+   "truth_mark": "7acb1976fd51b381a762325cc8913a7a9f177959d84078a27eda7667491474bb"
+  },
+  {
+   "doc_id": "v3p-20",
+   "pixels": "bcc058b3293795cd43c8295488e19a3749504e153df640302ebc6d48a02ff389",
+   "truth_mark": "95e5f08e28437ea2bdb43bc4d561f913c8b0bdcaf22293e6991d471da90f50c8"
+  },
+  {
+   "doc_id": "v3p-21",
+   "pixels": "405a942952c5c486b7b99e850b42e3951a4f6a5b33deb9ae757d4b928fd5f51e",
+   "truth_mark": "72cb8bbb2c88e23df8cea9e4ad3a0808bcbcd8727e4add3ae27d4f8abe511c57"
+  },
+  {
+   "doc_id": "v3p-22",
+   "pixels": "b59ed7fe7b5c15334c862c77b443c0bbe02a999e18d811623504213bfa4100b4",
+   "truth_mark": "987d3bb7e5bee81d1dee3d7e31c68d9dcd5c1a31cf9d7fa5ae8da04e720b4f65"
+  },
+  {
+   "doc_id": "v3p-23",
+   "pixels": "c423d323566599383b32bd14c254f5dc92266c4910092de3fd1d8e1403d39b68",
+   "truth_mark": "c2c0da7b91734b9f15b850de0c960d6556f936991cb64f3144aa182f84c2a608"
+  },
+  {
+   "doc_id": "v3p-24",
+   "pixels": "7efc8d85d1fdaccee035a5bd6b05cc25b15036757a4bfe055781dadcf090f16c",
+   "truth_mark": "05e0dce49baa6b2f6edd8d36f96fab100c3428cca3e2bfeb7cfb3c06bbe2ad6e"
+  }
+ ]
+}

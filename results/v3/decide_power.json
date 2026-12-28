@@ -1,0 +1,423 @@
+{
+ "note": "Development on recordings of invented pages. The test pages had been seen before. No confirmation. No real bill was used for any number or choice in this file. The rule was chosen by one who knew these pages, so the chances are too good rather than too bad.",
+ "rule": "d_join",
+ "against": {
+  "fo_part": {
+   "missed": {
+    "lines": [
+     1,
+     6
+    ],
+    "difference_per_100": -0.45,
+    "low": -1.05,
+    "high": 0.0,
+    "bills_better": 5,
+    "bills_worse": 1,
+    "p": 0.2188,
+    "chance": {
+     "120": {
+      "as_seen": 0.28,
+      "with_doubt": 0.32
+     },
+     "220": {
+      "as_seen": 0.62,
+      "with_doubt": 0.53
+     }
+    }
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.0,
+     9.75
+    ],
+    "difference": -0.7,
+    "low": -1.27,
+    "high": -0.23,
+    "bills_better": 7,
+    "bills_worse": 1,
+    "p": 0.0703,
+    "chance": {
+     "120": {
+      "as_seen": 0.57,
+      "with_doubt": 0.5
+     },
+     "220": {
+      "as_seen": 0.89,
+      "with_doubt": 0.72
+     }
+    }
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     1.0,
+     4.88
+    ],
+    "difference": -0.35,
+    "low": -0.9,
+    "high": 0.09,
+    "bills_better": 4,
+    "bills_worse": 1,
+    "p": 0.375,
+    "chance": {
+     "120": {
+      "as_seen": 0.15,
+      "with_doubt": 0.22
+     },
+     "220": {
+      "as_seen": 0.41,
+      "with_doubt": 0.41
+     }
+    }
+   },
+   "eye_checks": {
+    "lines": [
+     19,
+     12
+    ],
+    "difference_per_100": 0.63,
+    "low": -0.26,
+    "high": 1.53,
+    "bills_better": 4,
+    "bills_worse": 12,
+    "p": 0.0768
+   }
+  },
+  "fo_linkage": {
+   "missed": {
+    "lines": [
+     1,
+     12
+    ],
+    "difference_per_100": -0.99,
+    "low": -2.25,
+    "high": -0.09,
+    "bills_better": 6,
+    "bills_worse": 1,
+    "p": 0.125,
+    "chance": {
+     "120": {
+      "as_seen": 0.43,
+      "with_doubt": 0.41
+     },
+     "220": {
+      "as_seen": 0.78,
+      "with_doubt": 0.63
+     }
+    }
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.0,
+     14.0
+    ],
+    "difference": -1.08,
+    "low": -2.16,
+    "high": -0.29,
+    "bills_better": 7,
+    "bills_worse": 0,
+    "p": 0.0156,
+    "chance": {
+     "120": {
+      "as_seen": 0.85,
+      "with_doubt": 0.68
+     },
+     "220": {
+      "as_seen": 1.0,
+      "with_doubt": 0.89
+     }
+    }
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     1.0,
+     11.82
+    ],
+    "difference": -0.97,
+    "low": -2.23,
+    "high": -0.09,
+    "bills_better": 6,
+    "bills_worse": 1,
+    "p": 0.125,
+    "chance": {
+     "120": {
+      "as_seen": 0.43,
+      "with_doubt": 0.41
+     },
+     "220": {
+      "as_seen": 0.78,
+      "with_doubt": 0.63
+     }
+    }
+   },
+   "eye_checks": {
+    "lines": [
+     19,
+     15
+    ],
+    "difference_per_100": 0.36,
+    "low": -0.62,
+    "high": 1.33,
+    "bills_better": 5,
+    "bills_worse": 11,
+    "p": 0.2101
+   }
+  },
+  "e_part_both": {
+   "missed": {
+    "lines": [
+     1,
+     5
+    ],
+    "difference_per_100": -0.36,
+    "low": -0.84,
+    "high": 0.0,
+    "bills_better": 5,
+    "bills_worse": 1,
+    "p": 0.2188,
+    "chance": {
+     "120": {
+      "as_seen": 0.28,
+      "with_doubt": 0.32
+     },
+     "220": {
+      "as_seen": 0.62,
+      "with_doubt": 0.53
+     }
+    }
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.0,
+     18.86
+    ],
+    "difference": -1.51,
+    "low": -2.44,
+    "high": -0.76,
+    "bills_better": 13,
+    "bills_worse": 0,
+    "p": 0.0002,
+    "chance": {
+     "120": {
+      "as_seen": 1.0,
+      "with_doubt": 0.95
+     },
+     "220": {
+      "as_seen": 1.0,
+      "with_doubt": 0.99
+     }
+    }
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     1.0,
+     3.0
+    ],
+    "difference": -0.18,
+    "low": -0.57,
+    "high": 0.17,
+    "bills_better": 3,
+    "bills_worse": 1,
+    "p": 0.625,
+    "chance": {
+     "120": {
+      "as_seen": 0.06,
+      "with_doubt": 0.13
+     },
+     "220": {
+      "as_seen": 0.2,
+      "with_doubt": 0.28
+     }
+    }
+   },
+   "eye_checks": {
+    "lines": [
+     19,
+     15
+    ],
+    "difference_per_100": 0.36,
+    "low": -0.52,
+    "high": 1.3,
+    "bills_better": 6,
+    "bills_worse": 11,
+    "p": 0.3323
+   }
+  },
+  "v3_border": {
+   "missed": {
+    "lines": [
+     1,
+     6
+    ],
+    "difference_per_100": -0.45,
+    "low": -0.9,
+    "high": -0.09,
+    "bills_better": 5,
+    "bills_worse": 0,
+    "p": 0.0625,
+    "chance": {
+     "120": {
+      "as_seen": 0.56,
+      "with_doubt": 0.46
+     },
+     "220": {
+      "as_seen": 0.97,
+      "with_doubt": 0.75
+     }
+    }
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.0,
+     6.0
+    ],
+    "difference": -0.36,
+    "low": -0.76,
+    "high": -0.08,
+    "bills_better": 4,
+    "bills_worse": 0,
+    "p": 0.125,
+    "chance": {
+     "120": {
+      "as_seen": 0.35,
+      "with_doubt": 0.33
+     },
+     "220": {
+      "as_seen": 0.88,
+      "with_doubt": 0.63
+     }
+    }
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     1.0,
+     2.99
+    ],
+    "difference": -0.18,
+    "low": -0.56,
+    "high": 0.17,
+    "bills_better": 3,
+    "bills_worse": 1,
+    "p": 0.625,
+    "chance": {
+     "120": {
+      "as_seen": 0.06,
+      "with_doubt": 0.13
+     },
+     "220": {
+      "as_seen": 0.2,
+      "with_doubt": 0.28
+     }
+    }
+   },
+   "eye_checks": {
+    "lines": [
+     19,
+     11
+    ],
+    "difference_per_100": 0.72,
+    "low": -0.09,
+    "high": 1.59,
+    "bills_better": 4,
+    "bills_worse": 12,
+    "p": 0.0768
+   }
+  },
+  "lean": {
+   "missed": {
+    "lines": [
+     1,
+     3
+    ],
+    "difference_per_100": -0.18,
+    "low": -0.46,
+    "high": 0.0,
+    "bills_better": 2,
+    "bills_worse": 0,
+    "p": 0.5,
+    "chance": {
+     "120": {
+      "as_seen": 0.04,
+      "with_doubt": 0.11
+     },
+     "220": {
+      "as_seen": 0.28,
+      "with_doubt": 0.3
+     }
+    }
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.0,
+     3.0
+    ],
+    "difference": -0.09,
+    "low": -0.29,
+    "high": 0.0,
+    "bills_better": 1,
+    "bills_worse": 0,
+    "p": 1.0,
+    "chance": {
+     "120": {
+      "as_seen": 0.0,
+      "with_doubt": 0.04
+     },
+     "220": {
+      "as_seen": 0.03,
+      "with_doubt": 0.14
+     }
+    }
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     1.0,
+     3.0
+    ],
+    "difference": -0.18,
+    "low": -0.46,
+    "high": 0.0,
+    "bills_better": 2,
+    "bills_worse": 0,
+    "p": 0.5,
+    "chance": {
+     "120": {
+      "as_seen": 0.04,
+      "with_doubt": 0.11
+     },
+     "220": {
+      "as_seen": 0.28,
+      "with_doubt": 0.3
+     }
+    }
+   },
+   "eye_checks": {
+    "lines": [
+     19,
+     20
+    ],
+    "difference_per_100": -0.09,
+    "low": -0.72,
+    "high": 0.56,
+    "bills_better": 4,
+    "bills_worse": 3,
+    "p": 1.0
+   }
+  }
+ },
+ "not_worse_than_the_app": {
+  "what": "misses at the frozen thresholds, difference per 100 lines. The chance that the upper end of the 95% interval stays below the margin, when the seen pages are drawn again",
+  "margins": {
+   "0.25": {
+    "120": 1.0,
+    "220": 1.0
+   },
+   "0.5": {
+    "120": 1.0,
+    "220": 1.0
+   },
+   "1.0": {
+    "120": 1.0,
+    "220": 1.0
+   }
+  }
+ }
+}

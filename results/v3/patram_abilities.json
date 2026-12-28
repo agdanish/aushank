@@ -1,0 +1,79 @@
+{
+ "what": "What three abilities of Patram 1.5 are worth on the same lines: its own marks of doubt, an enlarged strip, and a doubtful number spelled out sign by sign. EXPLORATORY, on pages that were seen before. Recorded replies only.",
+ "kind": "exploratory, on pages that were seen before",
+ "pages": 100,
+ "lines_with_a_batch_number": 1113,
+ "marks": {
+  "lines": 1107,
+  "right without the request for marks": {
+   "count": 1030,
+   "of": 1107,
+   "per_100": 93.0
+  },
+  "right with it": {
+   "count": 1021,
+   "of": 1107,
+   "per_100": 92.2
+  },
+  "same number in both looks": {
+   "count": 1086,
+   "of": 1107,
+   "per_100": 98.1
+  },
+  "wrong numbers that Patram marked": {
+   "count": 27,
+   "of": 86,
+   "per_100": 31.4
+  },
+  "right numbers that Patram marked": {
+   "count": 139,
+   "of": 1021,
+   "per_100": 13.6
+  }
+ },
+ "strip": {
+  "lines": 1108,
+  "first look right": 1033,
+  "this look right": 1042,
+  "mended": 30,
+  "spoiled": 21,
+  "other number than the first look": 65,
+  "other number, and the first look was wrong": 44
+ },
+ "spelled": {
+  "lines": 234,
+  "first look right": 165,
+  "this look right": 139,
+  "mended": 26,
+  "spoiled": 52,
+  "other number than the first look": 107,
+  "other number, and the first look was wrong": 55
+ },
+ "methods of the first evaluation, from results/summary.json": {
+  "plain": {
+   "label": "Patram, page straightened, exact match",
+   "missed_per_100": 6.47,
+   "eye_checks_per_100": 0.63
+  },
+  "abstains": {
+   "label": "Patram with its own abstention",
+   "missed_per_100": 5.39,
+   "eye_checks_per_100": 15.08
+  },
+  "near_expiry": {
+   "label": "Patram + fuzzy match + expiry",
+   "missed_per_100": 2.43,
+   "eye_checks_per_100": 1.44
+  },
+  "patram_only": {
+   "label": "Aushank without the OCR witness",
+   "missed_per_100": 0.45,
+   "eye_checks_per_100": 2.78
+  },
+  "aushank": {
+   "label": "Aushank, every bill read twice",
+   "missed_per_100": 0.27,
+   "eye_checks_per_100": 2.06
+  }
+ }
+}

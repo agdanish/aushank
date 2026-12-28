@@ -1,0 +1,280 @@
+{
+ "what": "The main result counted again by the second scorer (recompute.py), which shares no code with the first: the 340 new invented bills, Aushank, Patram alone and plain OCR alone.",
+ "pages": 340,
+ "recalls": 3354,
+ "printed_rows": 3354,
+ "total_second": {
+  "Patram exact": {
+   "slips": 259,
+   "looks": 9
+  },
+  "Patram tolerant": {
+   "slips": 101,
+   "looks": 25
+  },
+  "OCR exact": {
+   "slips": 335,
+   "looks": 32
+  },
+  "OCR tolerant": {
+   "slips": 86,
+   "looks": 52
+  },
+  "Aushank": {
+   "slips": 26,
+   "looks": 63
+  }
+ },
+ "total_first": {
+  "Patram exact": {
+   "slips": 257.0,
+   "looks": 9.0
+  },
+  "Patram tolerant": {
+   "slips": 100.0,
+   "looks": 25.0
+  },
+  "OCR exact": {
+   "slips": 342.0,
+   "looks": 31.0
+  },
+  "OCR tolerant": {
+   "slips": 93.0,
+   "looks": 51.0
+  },
+  "Aushank": {
+   "slips": 26.0,
+   "looks": 63.0
+  }
+ },
+ "pages_that_differ": {
+  "Patram exact": 1,
+  "Patram tolerant": 2,
+  "OCR exact": 7,
+  "OCR tolerant": 7,
+  "Aushank": 0
+ },
+ "differences": {
+  "Patram exact": {
+   "locked:v3l-021": {
+    "second": [
+     2,
+     2
+    ],
+    "first": [
+     0.0,
+     2
+    ]
+   }
+  },
+  "Patram tolerant": {
+   "locked:v3l-021": {
+    "second": [
+     2,
+     2
+    ],
+    "first": [
+     0.0,
+     2
+    ]
+   },
+   "locked:v3l-066": {
+    "second": [
+     0,
+     1
+    ],
+    "first": [
+     1.0,
+     1
+    ]
+   }
+  },
+  "OCR exact": {
+   "locked:v3l-101": {
+    "second": [
+     1,
+     1
+    ],
+    "first": [
+     0.0,
+     1
+    ]
+   },
+   "locked:v3l-110": {
+    "second": [
+     0,
+     1
+    ],
+    "first": [
+     1.0,
+     0
+    ]
+   },
+   "locked:v3l-112": {
+    "second": [
+     0,
+     0
+    ],
+    "first": [
+     2.0,
+     0
+    ]
+   },
+   "reserved:test-0024": {
+    "second": [
+     2,
+     0
+    ],
+    "first": [
+     3.0,
+     0
+    ]
+   },
+   "reserved:test-0058": {
+    "second": [
+     4,
+     0
+    ],
+    "first": [
+     5.0,
+     0
+    ]
+   },
+   "reserved:test-0292": {
+    "second": [
+     3,
+     1
+    ],
+    "first": [
+     4.0,
+     1
+    ]
+   },
+   "reserved:test-0051": {
+    "second": [
+     3,
+     0
+    ],
+    "first": [
+     5.0,
+     0
+    ]
+   }
+  },
+  "OCR tolerant": {
+   "locked:v3l-101": {
+    "second": [
+     1,
+     1
+    ],
+    "first": [
+     0.0,
+     1
+    ]
+   },
+   "locked:v3l-110": {
+    "second": [
+     0,
+     2
+    ],
+    "first": [
+     1.0,
+     1
+    ]
+   },
+   "locked:v3l-112": {
+    "second": [
+     0,
+     0
+    ],
+    "first": [
+     2.0,
+     0
+    ]
+   },
+   "reserved:test-0024": {
+    "second": [
+     1,
+     0
+    ],
+    "first": [
+     2.0,
+     0
+    ]
+   },
+   "reserved:test-0058": {
+    "second": [
+     0,
+     0
+    ],
+    "first": [
+     1.0,
+     0
+    ]
+   },
+   "reserved:test-0292": {
+    "second": [
+     2,
+     1
+    ],
+    "first": [
+     3.0,
+     1
+    ]
+   },
+   "reserved:test-0051": {
+    "second": [
+     2,
+     0
+    ],
+    "first": [
+     4.0,
+     0
+    ]
+   }
+  },
+  "Aushank": {}
+ },
+ "tests_second": {
+  "Aushank against Patram exact": {
+   "first": 26,
+   "second": 259,
+   "low": -8.85,
+   "high": -5.3,
+   "pages_less": 98,
+   "pages_more": 1,
+   "p": 0.0,
+   "verdict": "fewer"
+  },
+  "Aushank against OCR tolerant": {
+   "first": 26,
+   "second": 86,
+   "low": -2.44,
+   "high": -1.19,
+   "pages_less": 53,
+   "pages_more": 6,
+   "p": 0.0,
+   "verdict": "fewer"
+  },
+  "Aushank against Patram tolerant": {
+   "first": 26,
+   "second": 101,
+   "low": -3.48,
+   "high": -1.2,
+   "pages_less": 28,
+   "pages_more": 5,
+   "p": 7e-05,
+   "verdict": "fewer"
+  },
+  "Patram tolerant against OCR tolerant": {
+   "first": 101,
+   "second": 86,
+   "low": -0.78,
+   "high": 1.82,
+   "pages_less": 56,
+   "pages_more": 29,
+   "p": 0.00451,
+   "verdict": "not shown"
+  }
+ }
+}

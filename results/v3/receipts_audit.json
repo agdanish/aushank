@@ -1,0 +1,152 @@
+{
+ "what": "What the V1 audit left open on the 100 receipts: which rows were skipped, and what were the rows that are not on the receipts? From V1's recordings and the labels of CORD. No model.\n\n  .venv/bin/python scripts/v3/receipts_audit.py            writes results/v3/receipts_audit.json\nV1 counted a zero-price addition as a row and paired rows with its own code (evaluation.rows_check, scripts/fetch_receipts.item_rows). Both are repeated here, then the same looks are scored with v3/receipts.RULE.\n",
+ "definition": "A printed item row is one thing that the shop charged for: a name with its price, however many lines of print it takes up.\n  1. Every entry of the item list with a name and any price of its own (row price, unit price or subtotal of the row, also 0) is a row.\n  2. An addition printed under an item (\"add chicken box 909\") is a row of its own when its price is above zero, because the sum is wrong without it.\n  3. No row, and so neither missing when left out nor extra when read: an addition without a price or at price 0 (\"less ice\"), a remark or size on its own line, and an entry without any price.\n  4. A quantity line (\"2 x 4.000\"), a heading over an item, a second line of a long name and a discount on one item belong to that item.\n  5. Subtotals, tax, service, rounding, discounts on the whole receipt (also where CORD lists one as an item, with a price below zero), payment and change are never rows.\nName and price as the people of CORD typed them. Where they left a price out (a masked digit), the unit price or the quantity stands for it.",
+ "receipts_with_ocr": 100,
+ "looks": {
+  "one look": {
+   "v1_code": {
+    "rows": 268,
+    "found": 264,
+    "shown": 318,
+    "not_paired": 54
+   },
+   "v3_definition": {
+    "printed_item_rows": 252,
+    "missing": 3,
+    "merged": 0,
+    "repeated": 0,
+    "totals": 41,
+    "other": 3,
+    "nowhere": 0,
+    "wrong_price": 3
+   },
+   "receipts_that_v1_called_skipped": {
+    "cord-test-019": {
+     "v1_missing": 2,
+     "v3_missing": [
+      "AMBUSH DBL CHS [60000.0]",
+      "AMBUSH CHS BUR [100000.0]"
+     ],
+     "read": []
+    },
+    "cord-test-026": {
+     "v1_missing": 1,
+     "v3_missing": [],
+     "read": [
+      [
+       "Cap Cay",
+       "1",
+       "65000"
+      ],
+      [
+       "Minuman",
+       "2",
+       "0"
+      ],
+      [
+       "Lain-lain",
+       "1",
+       "65000"
+      ]
+     ]
+    },
+    "cord-test-054": {
+     "v1_missing": 1,
+     "v3_missing": [
+      "KACANG MERAH [10000.0]"
+     ],
+     "read": []
+    }
+   },
+   "nowhere": {}
+  },
+  "all looks": {
+   "v1_code": {
+    "rows": 268,
+    "found": 266,
+    "shown": 660,
+    "not_paired": 394
+   },
+   "v3_definition": {
+    "printed_item_rows": 252,
+    "missing": 2,
+    "merged": 0,
+    "repeated": 78,
+    "totals": 246,
+    "other": 33,
+    "nowhere": 26,
+    "wrong_price": 3
+   },
+   "receipts_that_v1_called_skipped": {
+    "cord-test-019": {
+     "v1_missing": 2,
+     "v3_missing": [
+      "AMBUSH DBL CHS [60000.0]",
+      "AMBUSH CHS BUR [100000.0]"
+     ],
+     "read": []
+    }
+   },
+   "nowhere": {
+    "cord-test-003": [
+     "None | ",
+     "None | "
+    ],
+    "cord-test-010": [
+     "Auntie Anne's | "
+    ],
+    "cord-test-015": [
+     "XXI café | ",
+     "COMFORT | ",
+     "VIRAGE | ",
+     "XXI | "
+    ],
+    "cord-test-017": [
+     "안전통 | "
+    ],
+    "cord-test-044": [
+     "XXI cafe | "
+    ],
+    "cord-test-045": [
+     "None | ",
+     "None | "
+    ],
+    "cord-test-046": [
+     "Koi | "
+    ],
+    "cord-test-053": [
+     "Soda | 18000"
+    ],
+    "cord-test-054": [
+     "Dynamite | "
+    ],
+    "cord-test-056": [
+     "CG | "
+    ],
+    "cord-test-060": [
+     "1x | 1250",
+     "2x | 25000"
+    ],
+    "cord-test-063": [
+     "None | ",
+     "None | ",
+     "None | 1000",
+     "None | 1000"
+    ],
+    "cord-test-066": [
+     "PBL 10% | "
+    ],
+    "cord-test-086": [
+     "Bread Life | ",
+     "Bread Life | "
+    ],
+    "cord-test-087": [
+     "PST | "
+    ],
+    "cord-test-091": [
+     "CG | 8000"
+    ]
+   }
+  }
+ }
+}

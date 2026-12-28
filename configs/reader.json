@@ -1,0 +1,12 @@
+{
+ "rows_per_strip": 5,
+ "max_zoom": 3.0,
+ "use_strips": true,
+ "use_spell": true,
+ "use_witness": true,
+ "spell_logprob": -0.35,
+ "max_spell": 12,
+ "max_tokens": 2600,
+ "layout": "json",
+ "max_crops": 0
+}

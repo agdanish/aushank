@@ -1,0 +1,592 @@
+{
+ "what": "What of the damage test was read before its time was over: every source bill against every kind and strength of damage, what counts by the protocol, and what the end of the time leaves out. No model.",
+ "by_damage": [
+  {
+   "kind": "clean",
+   "level": "as drawn",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    0.0,
+    2
+   ],
+   "simple": [
+    0.0,
+    0
+   ],
+   "careful": [
+    0.0,
+    6
+   ]
+  },
+  {
+   "kind": "hand",
+   "level": "strong",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    6.0,
+    177
+   ],
+   "simple": [
+    21.0,
+    116
+   ],
+   "careful": [
+    17.0,
+    150
+   ]
+  },
+  {
+   "kind": "screen",
+   "level": "strong",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    1.0,
+    132
+   ],
+   "simple": [
+    18.0,
+    42
+   ],
+   "careful": [
+    9.0,
+    147
+   ]
+  },
+  {
+   "kind": "dark",
+   "level": "strong",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    2.0,
+    19
+   ],
+   "simple": [
+    2.0,
+    10
+   ],
+   "careful": [
+    0.0,
+    60
+   ]
+  },
+  {
+   "kind": "blur",
+   "level": "strong",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    13.0,
+    242
+   ],
+   "simple": [
+    44.0,
+    127
+   ],
+   "careful": [
+    35.0,
+    171
+   ]
+  },
+  {
+   "kind": "sent",
+   "level": "strong",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    5.0,
+    155
+   ],
+   "simple": [
+    26.0,
+    19
+   ],
+   "careful": [
+    16.0,
+    148
+   ]
+  },
+  {
+   "kind": "hand",
+   "level": "mild",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    6.0,
+    146
+   ],
+   "simple": [
+    14.0,
+    59
+   ],
+   "careful": [
+    10.0,
+    128
+   ]
+  },
+  {
+   "kind": "screen",
+   "level": "mild",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    0.0,
+    8
+   ],
+   "simple": [
+    1.0,
+    13
+   ],
+   "careful": [
+    0.0,
+    63
+   ]
+  },
+  {
+   "kind": "dark",
+   "level": "mild",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    0.0,
+    3
+   ],
+   "simple": [
+    1.0,
+    1
+   ],
+   "careful": [
+    0.0,
+    31
+   ]
+  },
+  {
+   "kind": "blur",
+   "level": "mild",
+   "pictures": 24,
+   "read": 24,
+   "whole": true,
+   "sheets_not_read": [],
+   "recalls": 171,
+   "V3": [
+    0.0,
+    48
+   ],
+   "simple": [
+    0.0,
+    12
+   ],
+   "careful": [
+    0.0,
+    79
+   ]
+  },
+  {
+   "kind": "sent",
+   "level": "mild",
+   "pictures": 24,
+   "read": 17,
+   "whole": false,
+   "sheets_not_read": [
+    1,
+    5,
+    8,
+    12,
+    14,
+    17,
+    21
+   ],
+   "recalls": 95,
+   "V3": [
+    1.0,
+    2
+   ],
+   "simple": [
+    1.0,
+    1
+   ],
+   "careful": [
+    0.0,
+    13
+   ]
+  }
+ ],
+ "by_sheet": {
+  "1": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "2": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "3": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "4": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "5": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "6": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "7": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "8": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "9": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "10": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "11": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "12": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "13": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "14": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "15": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "16": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "17": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "18": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "19": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "20": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "21": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": false
+  },
+  "22": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "23": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  },
+  "24": {
+   "clean": true,
+   "hand strong": true,
+   "screen strong": true,
+   "dark strong": true,
+   "blur strong": true,
+   "sent strong": true,
+   "hand mild": true,
+   "screen mild": true,
+   "dark mild": true,
+   "blur mild": true,
+   "sent mild": true
+  }
+ },
+ "sheets_read_in_every_kind": 17,
+ "sentence": "**Coverage.** 257 of 264 simulated pictures of 24 invented bills were read before the end that had been fixed. By the protocol only kinds of damage count of which all 24 bills were read: 9 of 10. Read in part and not counted: sent through a messenger (mild), 17 of 24. The order was fixed before: undamaged, then the strong kinds, then the mild ones. So what is missing is the milder damage, and the total over the damaged pictures leans to the hard side. The bills themselves are hard cases on purpose.\n\nOn the 216 damaged pictures that count (1539 batch numbers, each bill several times) Aushank let 127 slip by and asked for 399 lines; undamaged the same bills gave 0 of 171 and 0 lines. V3 let 33 slip by and asked for 930, undamaged 0 and 2.\n\n**Registered, by bill.** V3 against Aushank, slips: 33 and 127, 95% interval -8.13 to -4.14 per 100, p < 0.0001: **fewer**. With as many lines to check for both: 33 and 70, p = 0.05737: **no difference shown**. So V3 gains on bad pictures mostly by asking more often.\n\n| Damage | Pictures read | Batch numbers | Aushank | V3 | Two readers, every sum checked |\n|---|---|---|---|---|---|\n| undamaged | 24 of 24 | 171 | 0 / 0 | 0 / 2 | 0 / 6 |\n| held by hand, askew (strong) | 24 of 24 | 171 | 21 / 116 | 6 / 177 | 17 / 150 |\n| photographed from a screen (strong) | 24 of 24 | 171 | 18 / 42 | 1 / 132 | 9 / 147 |\n| low light and shadow (strong) | 24 of 24 | 171 | 2 / 10 | 2 / 19 | 0 / 60 |\n| blur (strong) | 24 of 24 | 171 | 44 / 127 | 13 / 242 | 35 / 171 |\n| sent through a messenger (strong) | 24 of 24 | 171 | 26 / 19 | 5 / 155 | 16 / 148 |\n| held by hand, askew (mild) | 24 of 24 | 171 | 14 / 59 | 6 / 146 | 10 / 128 |\n| photographed from a screen (mild) | 24 of 24 | 171 | 1 / 13 | 0 / 8 | 0 / 63 |\n| low light and shadow (mild) | 24 of 24 | 171 | 1 / 1 | 0 / 3 | 0 / 31 |\n| blur (mild) | 24 of 24 | 171 | 0 / 12 | 0 / 48 | 0 / 79 |\n| sent through a messenger (mild), **not whole, not counted** | 17 of 24 | 95 | 1 / 1 | 1 / 2 | 0 / 13 |\n\nSlips / lines to check. The unit of the test is the bill, so there are 24 units, not hundreds.",
+ "damaged": {
+  "pictures": 216,
+  "recalls": 1539,
+  "slips": 127.0,
+  "work": 399,
+  "slips_per_100": 8.3
+ },
+ "undamaged": {
+  "slips": 0.0,
+  "recalls": 171
+ },
+ "worst": {
+  "kind": "blur",
+  "level": "strong",
+  "pictures": 24,
+  "read": 24,
+  "whole": true,
+  "sheets_not_read": [],
+  "recalls": 171,
+  "V3": [
+   13.0,
+   242
+  ],
+  "simple": [
+   44.0,
+   127
+  ],
+  "careful": [
+   35.0,
+   171
+  ]
+ }
+}

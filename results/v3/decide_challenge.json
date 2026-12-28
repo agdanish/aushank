@@ -1,0 +1,1112 @@
+{
+ "note": "Development on recordings of invented pages. The test pages had been seen before. No confirmation. No real bill was used for any number or choice in this file. Pages made for V3, each around one way of failing. Development part only; the truth of the locked part is not on this disk. Patram ran with 8 bits here, not with bf16 as on the other pages. A number that no careful person can read is taken out of the mock recall; its row stays a printed row. The app cannot be scored: its second looks were not asked. The first 19 pages in the order of reading led to one repair of decide.join (amount or month must agree); the pages after them did not, and are counted by themselves.",
+ "pages_read": 60,
+ "of": 60,
+ "legible_lines": 318,
+ "methods": {
+  "d_join": {
+   "threshold": -1.9678,
+   "lines": 318,
+   "missed": 0,
+   "missed_per_100": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "bills_with_a_miss": 0,
+   "eye_checks": 16,
+   "eye_checks_per_100": 4.92,
+   "eye_checks_on_rows_not_printed": 5,
+   "innocent_lines": 325,
+   "always_sent": 12,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 0.9,
+    "1": 0.86,
+    "2": 0.77,
+    "3": 0.69,
+    "5": 0.0
+   }
+  },
+  "fo_part": {
+   "threshold": -0.2449,
+   "lines": 318,
+   "missed": 0,
+   "missed_per_100": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "bills_with_a_miss": 0,
+   "eye_checks": 5,
+   "eye_checks_per_100": 1.54,
+   "eye_checks_on_rows_not_printed": 3,
+   "innocent_lines": 325,
+   "always_sent": 2,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 6.29,
+    "1": 0.35,
+    "2": 0.0,
+    "3": 0.0,
+    "5": 0.0
+   }
+  },
+  "fo_linkage": {
+   "threshold": 3.2542,
+   "lines": 318,
+   "missed": 3,
+   "missed_per_100": 0.94,
+   "low": 0.0,
+   "high": 2.45,
+   "bills_with_a_miss": 2,
+   "eye_checks": 3,
+   "eye_checks_per_100": 0.92,
+   "eye_checks_on_rows_not_printed": 2,
+   "innocent_lines": 325,
+   "always_sent": 2,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 6.29,
+    "1": 0.94,
+    "2": 0.94,
+    "3": 0.94,
+    "5": 0.94
+   }
+  },
+  "e_part_both": {
+   "threshold": -0.244,
+   "lines": 318,
+   "missed": 0,
+   "missed_per_100": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "bills_with_a_miss": 0,
+   "eye_checks": 6,
+   "eye_checks_per_100": 1.85,
+   "eye_checks_on_rows_not_printed": 3,
+   "innocent_lines": 325,
+   "always_sent": 2,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 6.6,
+    "1": 0.63,
+    "2": 0.0,
+    "3": 0.0,
+    "5": 0.0
+   }
+  },
+  "v3_border": {
+   "threshold": 4.2477,
+   "lines": 318,
+   "missed": 0,
+   "missed_per_100": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "bills_with_a_miss": 0,
+   "eye_checks": 3,
+   "eye_checks_per_100": 0.92,
+   "eye_checks_on_rows_not_printed": 2,
+   "innocent_lines": 325,
+   "always_sent": 2,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 0.94,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "5": 0.0
+   }
+  },
+  "near_expiry": {
+   "threshold": -0.9427,
+   "lines": 318,
+   "missed": 21,
+   "missed_per_100": 6.6,
+   "low": 2.41,
+   "high": 12.25,
+   "bills_with_a_miss": 9,
+   "eye_checks": 7,
+   "eye_checks_per_100": 2.15,
+   "eye_checks_on_rows_not_printed": 4,
+   "innocent_lines": 325,
+   "always_sent": 3,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 7.84,
+    "1": 6.6,
+    "2": 6.6,
+    "3": 6.6,
+    "5": 6.6
+   }
+  },
+  "plain": {
+   "threshold": 0.0,
+   "lines": 318,
+   "missed": 24,
+   "missed_per_100": 7.55,
+   "low": 3.24,
+   "high": 12.93,
+   "bills_with_a_miss": 12,
+   "eye_checks": 3,
+   "eye_checks_per_100": 0.92,
+   "eye_checks_on_rows_not_printed": 1,
+   "innocent_lines": 325,
+   "always_sent": 3,
+   "wrong_stops": 0,
+   "wrong_stops_on_look_alikes": 0,
+   "calls_a_page": 1.0,
+   "bills_to_count": null,
+   "lines_reported_as_not_printed": 0,
+   "asked_again_without_a_recording": 0,
+   "missed_per_100_at_checks": {
+    "0.5": 7.84,
+    "1": 7.55,
+    "2": 7.55,
+    "3": 7.55,
+    "5": 7.55
+   }
+  }
+ },
+ "by_family": {
+  "capture": {
+   "pages": 5,
+   "legible_lines": 26,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 2,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 5,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 5,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "clean": {
+   "pages": 5,
+   "legible_lines": 29,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "faint_free": {
+   "pages": 5,
+   "legible_lines": 26,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "faint_priced": {
+   "pages": 5,
+   "legible_lines": 27,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "free_row": {
+   "pages": 5,
+   "legible_lines": 25,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "hard_codes": {
+   "pages": 5,
+   "legible_lines": 28,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "plain": {
+    "missed": 2,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "hidden_fields": {
+   "pages": 5,
+   "legible_lines": 28,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "maker_beside": {
+   "pages": 5,
+   "legible_lines": 32,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 4,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 5,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "repeated": {
+   "pages": 5,
+   "legible_lines": 31,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "row_damage": {
+   "pages": 5,
+   "legible_lines": 31,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 1,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 1,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   },
+   "plain": {
+    "missed": 1,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 1
+   }
+  },
+  "shared_band": {
+   "pages": 5,
+   "legible_lines": 26,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "near_expiry": {
+    "missed": 3,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   },
+   "plain": {
+    "missed": 3,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 0
+   }
+  },
+  "thin": {
+   "pages": 5,
+   "legible_lines": 9,
+   "d_join": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 14
+   },
+   "fo_part": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 3
+   },
+   "fo_linkage": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 2
+   },
+   "e_part_both": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 3
+   },
+   "v3_border": {
+    "missed": 0,
+    "of_these_no_line_shown": 0,
+    "eye_checks": 2
+   },
+   "near_expiry": {
+    "missed": 8,
+    "of_these_no_line_shown": 8,
+    "eye_checks": 5
+   },
+   "plain": {
+    "missed": 8,
+    "of_these_no_line_shown": 8,
+    "eye_checks": 2
+   }
+  }
+ },
+ "missed_by_the_rule": [],
+ "pages_after_the_repair": {
+  "pages": 41,
+  "methods": {
+   "d_join": {
+    "threshold": -1.9678,
+    "lines": 211,
+    "missed": 0,
+    "missed_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_with_a_miss": 0,
+    "eye_checks": 9,
+    "eye_checks_per_100": 4.19,
+    "eye_checks_on_rows_not_printed": 2,
+    "innocent_lines": 215,
+    "always_sent": 6,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 1.34,
+     "1": 1.25,
+     "2": 1.08,
+     "3": 0.0,
+     "5": 0.0
+    }
+   },
+   "fo_part": {
+    "threshold": -0.2449,
+    "lines": 211,
+    "missed": 0,
+    "missed_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_with_a_miss": 0,
+    "eye_checks": 1,
+    "eye_checks_per_100": 0.47,
+    "eye_checks_on_rows_not_printed": 0,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0
+    }
+   },
+   "fo_linkage": {
+    "threshold": 3.2542,
+    "lines": 211,
+    "missed": 3,
+    "missed_per_100": 1.42,
+    "low": 0.0,
+    "high": 3.72,
+    "bills_with_a_miss": 2,
+    "eye_checks": 0,
+    "eye_checks_per_100": 0.0,
+    "eye_checks_on_rows_not_printed": 0,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 1.42,
+     "1": 1.42,
+     "2": 1.42,
+     "3": 1.42,
+     "5": 1.42
+    }
+   },
+   "e_part_both": {
+    "threshold": -0.244,
+    "lines": 211,
+    "missed": 0,
+    "missed_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_with_a_miss": 0,
+    "eye_checks": 2,
+    "eye_checks_per_100": 0.93,
+    "eye_checks_on_rows_not_printed": 0,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0
+    }
+   },
+   "v3_border": {
+    "threshold": 4.2477,
+    "lines": 211,
+    "missed": 0,
+    "missed_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_with_a_miss": 0,
+    "eye_checks": 1,
+    "eye_checks_per_100": 0.47,
+    "eye_checks_on_rows_not_printed": 0,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0
+    }
+   },
+   "near_expiry": {
+    "threshold": -0.9427,
+    "lines": 211,
+    "missed": 16,
+    "missed_per_100": 7.58,
+    "low": 1.79,
+    "high": 15.58,
+    "bills_with_a_miss": 6,
+    "eye_checks": 2,
+    "eye_checks_per_100": 0.93,
+    "eye_checks_on_rows_not_printed": 2,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 7.58,
+     "1": 7.58,
+     "2": 7.58,
+     "3": 7.58,
+     "5": 7.58
+    }
+   },
+   "plain": {
+    "threshold": 0.0,
+    "lines": 211,
+    "missed": 18,
+    "missed_per_100": 8.53,
+    "low": 2.65,
+    "high": 16.33,
+    "bills_with_a_miss": 8,
+    "eye_checks": 0,
+    "eye_checks_per_100": 0.0,
+    "eye_checks_on_rows_not_printed": 0,
+    "innocent_lines": 215,
+    "always_sent": 0,
+    "wrong_stops": 0,
+    "wrong_stops_on_look_alikes": 0,
+    "calls_a_page": 1.0,
+    "bills_to_count": null,
+    "lines_reported_as_not_printed": 0,
+    "asked_again_without_a_recording": 0,
+    "missed_per_100_at_checks": {
+     "0.5": 8.53,
+     "1": 8.53,
+     "2": 8.53,
+     "3": 8.53,
+     "5": 8.53
+    }
+   }
+  }
+ },
+ "paired": {
+  "fo_part": {
+   "missed": {
+    "lines": [
+     0,
+     0
+    ],
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_better": 0,
+    "bills_worse": 0,
+    "p": 1.0
+   },
+   "eye_checks": {
+    "lines": [
+     16,
+     5
+    ],
+    "difference_per_100": 3.38,
+    "low": 0.59,
+    "high": 7.19,
+    "bills_better": 1,
+    "bills_worse": 6,
+    "p": 0.125
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.73,
+     1.12
+    ],
+    "difference": 0.5,
+    "low": 0.0,
+    "high": 1.36,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     2.46,
+     0.0
+    ],
+    "difference": 0.77,
+    "low": 0.0,
+    "high": 2.07,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   },
+   "missed_at_3_checks_per_100": {
+    "lines": [
+     2.19,
+     0.0
+    ],
+    "difference": 0.69,
+    "low": 0.0,
+    "high": 1.8,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   }
+  },
+  "fo_linkage": {
+   "missed": {
+    "lines": [
+     0,
+     3
+    ],
+    "difference_per_100": -0.94,
+    "low": -2.61,
+    "high": 0.0,
+    "bills_better": 2,
+    "bills_worse": 0,
+    "p": 0.5
+   },
+   "eye_checks": {
+    "lines": [
+     16,
+     3
+    ],
+    "difference_per_100": 4.0,
+    "low": 0.93,
+    "high": 8.03,
+    "bills_better": 1,
+    "bills_worse": 7,
+    "p": 0.0703
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.73,
+     3.0
+    ],
+    "difference": -0.09,
+    "low": -0.27,
+    "high": 0.0,
+    "bills_better": 0,
+    "bills_worse": 0,
+    "p": 1.0
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     2.46,
+     3.0
+    ],
+    "difference": -0.17,
+    "low": -0.54,
+    "high": 0.0,
+    "bills_better": 1,
+    "bills_worse": 0,
+    "p": 1.0
+   },
+   "missed_at_3_checks_per_100": {
+    "lines": [
+     2.19,
+     3.0
+    ],
+    "difference": -0.26,
+    "low": -0.81,
+    "high": 0.0,
+    "bills_better": 1,
+    "bills_worse": 0,
+    "p": 1.0
+   }
+  },
+  "e_part_both": {
+   "missed": {
+    "lines": [
+     0,
+     0
+    ],
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_better": 0,
+    "bills_worse": 0,
+    "p": 1.0
+   },
+   "eye_checks": {
+    "lines": [
+     16,
+     6
+    ],
+    "difference_per_100": 3.08,
+    "low": 0.29,
+    "high": 6.94,
+    "bills_better": 2,
+    "bills_worse": 6,
+    "p": 0.2891
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.73,
+     2.0
+    ],
+    "difference": 0.23,
+    "low": -0.71,
+    "high": 1.24,
+    "bills_better": 1,
+    "bills_worse": 2,
+    "p": 1.0
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     2.46,
+     0.0
+    ],
+    "difference": 0.77,
+    "low": 0.0,
+    "high": 2.07,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   },
+   "missed_at_3_checks_per_100": {
+    "lines": [
+     2.19,
+     0.0
+    ],
+    "difference": 0.69,
+    "low": 0.0,
+    "high": 1.8,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   }
+  },
+  "v3_border": {
+   "missed": {
+    "lines": [
+     0,
+     0
+    ],
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "bills_better": 0,
+    "bills_worse": 0,
+    "p": 1.0
+   },
+   "eye_checks": {
+    "lines": [
+     16,
+     3
+    ],
+    "difference_per_100": 4.0,
+    "low": 1.17,
+    "high": 8.01,
+    "bills_better": 0,
+    "bills_worse": 6,
+    "p": 0.0312
+   },
+   "missed_at_1_checks_per_100": {
+    "lines": [
+     2.73,
+     0.0
+    ],
+    "difference": 0.86,
+    "low": 0.0,
+    "high": 2.33,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   },
+   "missed_at_2_checks_per_100": {
+    "lines": [
+     2.46,
+     0.0
+    ],
+    "difference": 0.77,
+    "low": 0.0,
+    "high": 2.07,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   },
+   "missed_at_3_checks_per_100": {
+    "lines": [
+     2.19,
+     0.0
+    ],
+    "difference": 0.69,
+    "low": 0.0,
+    "high": 1.8,
+    "bills_better": 0,
+    "bills_worse": 2,
+    "p": 0.5
+   }
+  }
+ }
+}

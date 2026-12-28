@@ -1,0 +1,31 @@
+{
+ "what": "what stands at each place that V3 asked a person to look at, on the seen real bills that passed the privacy gate. Sorted by eye (Claude), exploratory",
+ "places": 31,
+ "by_kind": {
+  "empty space below the last row": 15,
+  "totals, tax summary or a printed footer taken for a row": 5,
+  "delivery note heading, second line of the headings, dashed line or gap above a row": 7,
+  "a printed row that was read and shown, but its place was not found or was cut in two": 3,
+  "a pale page whose only line V3 itself had hidden": 1
+ },
+ "places_that_led_to_a_printed_line_that_no_reader_had": 0,
+ "places_on_bills_with_one_printed_line": 16,
+ "printed_lines_a_bill": {
+  "real test bills": {
+   "mean": 2.4,
+   "median": 2,
+   "share_with_one_line": 0.41
+  },
+  "invented test pages": {
+   "mean": 11.9,
+   "median": 10,
+   "share_with_one_line": 0.05
+  },
+  "challenge pages for development": {
+   "mean": 5.4,
+   "median": 5,
+   "share_with_one_line": 0.03
+  }
+ },
+ "list": []
+}

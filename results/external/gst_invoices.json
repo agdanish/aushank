@@ -1,0 +1,2303 @@
+{
+ "what": "Patram 1.5 and plain OCR on synthetic GST invoices made by somebody else. A supplementary check: no evidence about batch numbers, never added to the main test",
+ "protocol": "docs/EXTERNAL_PROTOCOL.md",
+ "planned_pages": 28,
+ "read_pages": 28,
+ "not_read": [],
+ "pages_with_a_failed_or_cut_reply": 0,
+ "english": {
+  "pages": 24,
+  "rows": 88,
+  "patram": {
+   "found": 11,
+   "product": 11,
+   "qty": 6,
+   "amount": 11,
+   "whole": 6,
+   "extra": 62,
+   "batch_cell_filled": 5,
+   "batch_cell_is_the_tax_code": 0
+  },
+  "ocr": {
+   "found": 0,
+   "product": 0,
+   "qty": 0,
+   "amount": 0,
+   "whole": 0,
+   "extra": 61
+  },
+  "ocr_anywhere": {
+   "product": 82,
+   "amount": 83
+  },
+  "amount": {
+   "both": 0,
+   "only_patram": 11,
+   "only_ocr": 0,
+   "neither": 77
+  },
+  "added_afterwards_paired_by_name": {
+   "patram": {
+    "name": 72,
+    "qty": 54,
+    "taxable_value": 11,
+    "another_amount_of_the_row": 59,
+    "wrong_amount": 2,
+    "extra": 1
+   },
+   "ocr": {
+    "name": 59,
+    "qty": 48,
+    "taxable_value": 0,
+    "another_amount_of_the_row": 54,
+    "wrong_amount": 5,
+    "extra": 2
+   }
+  },
+  "app": {
+   "lines": 73,
+   "NO MATCH": 45,
+   "STOP SALE": 0,
+   "asks_for_a_count": 6
+  }
+ },
+ "english_interval_percent": {
+  "patram": {
+   "product": [
+    0.0,
+    29.5
+   ],
+   "qty": [
+    0.0,
+    20.3
+   ],
+   "amount": [
+    0.0,
+    29.5
+   ],
+   "whole": [
+    0.0,
+    20.3
+   ]
+  },
+  "ocr": {
+   "product": [
+    0.0,
+    0.0
+   ],
+   "qty": [
+    0.0,
+    0.0
+   ],
+   "amount": [
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "whole_row_pages": {
+  "patram_better": 2,
+  "ocr_better": 0,
+  "same": 22,
+  "p": 0.5
+ },
+ "by_level": {
+  "clean": {
+   "pages": 8,
+   "rows": 24,
+   "patram": {
+    "found": 5,
+    "product": 5,
+    "qty": 0,
+    "amount": 5,
+    "whole": 0,
+    "extra": 11,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 11
+   },
+   "ocr_anywhere": {
+    "product": 23,
+    "amount": 24
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 5,
+    "only_ocr": 0,
+    "neither": 19
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 16,
+     "qty": 11,
+     "taxable_value": 5,
+     "another_amount_of_the_row": 11,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 10,
+     "qty": 9,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 10,
+     "wrong_amount": 0,
+     "extra": 1
+    }
+   },
+   "app": {
+    "lines": 16,
+    "NO MATCH": 8,
+    "STOP SALE": 0,
+    "asks_for_a_count": 2
+   }
+  },
+  "scan": {
+   "pages": 8,
+   "rows": 25,
+   "patram": {
+    "found": 1,
+    "product": 1,
+    "qty": 1,
+    "amount": 1,
+    "whole": 1,
+    "extra": 22,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 21
+   },
+   "ocr_anywhere": {
+    "product": 24,
+    "amount": 25
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 1,
+    "only_ocr": 0,
+    "neither": 24
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 22,
+     "qty": 17,
+     "taxable_value": 1,
+     "another_amount_of_the_row": 21,
+     "wrong_amount": 0,
+     "extra": 1
+    },
+    "ocr": {
+     "name": 21,
+     "qty": 15,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 21,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "app": {
+    "lines": 23,
+    "NO MATCH": 11,
+    "STOP SALE": 0,
+    "asks_for_a_count": 2
+   }
+  },
+  "photo": {
+   "pages": 8,
+   "rows": 39,
+   "patram": {
+    "found": 5,
+    "product": 5,
+    "qty": 5,
+    "amount": 5,
+    "whole": 5,
+    "extra": 29,
+    "batch_cell_filled": 5,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 29
+   },
+   "ocr_anywhere": {
+    "product": 35,
+    "amount": 34
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 5,
+    "only_ocr": 0,
+    "neither": 34
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 34,
+     "qty": 26,
+     "taxable_value": 5,
+     "another_amount_of_the_row": 27,
+     "wrong_amount": 2,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 28,
+     "qty": 24,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 23,
+     "wrong_amount": 5,
+     "extra": 1
+    }
+   },
+   "app": {
+    "lines": 34,
+    "NO MATCH": 26,
+    "STOP SALE": 0,
+    "asks_for_a_count": 2
+   }
+  }
+ },
+ "by_layout": {
+  "classic": {
+   "pages": 6,
+   "rows": 22,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 22,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 22
+   },
+   "ocr_anywhere": {
+    "product": 21,
+    "amount": 20
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 22
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 22,
+     "qty": 17,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 22,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 21,
+     "qty": 18,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 20,
+     "wrong_amount": 1,
+     "extra": 1
+    }
+   },
+   "app": {
+    "lines": 22,
+    "NO MATCH": 14,
+    "STOP SALE": 0,
+    "asks_for_a_count": 0
+   }
+  },
+  "minimal": {
+   "pages": 6,
+   "rows": 16,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 16,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 16
+   },
+   "ocr_anywhere": {
+    "product": 16,
+    "amount": 14
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 16
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 16,
+     "qty": 16,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 16,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 16,
+     "qty": 10,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 15,
+     "wrong_amount": 1,
+     "extra": 0
+    }
+   },
+   "app": {
+    "lines": 16,
+    "NO MATCH": 16,
+    "STOP SALE": 0,
+    "asks_for_a_count": 0
+   }
+  },
+  "handwritten": {
+   "pages": 6,
+   "rows": 23,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 23,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 23
+   },
+   "ocr_anywhere": {
+    "product": 20,
+    "amount": 22
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 23
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 23,
+     "qty": 15,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 21,
+     "wrong_amount": 2,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 22,
+     "qty": 20,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 19,
+     "wrong_amount": 3,
+     "extra": 1
+    }
+   },
+   "app": {
+    "lines": 23,
+    "NO MATCH": 9,
+    "STOP SALE": 0,
+    "asks_for_a_count": 0
+   }
+  },
+  "thermal": {
+   "pages": 6,
+   "rows": 27,
+   "patram": {
+    "found": 11,
+    "product": 11,
+    "qty": 6,
+    "amount": 11,
+    "whole": 6,
+    "extra": 1,
+    "batch_cell_filled": 5,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "ocr_anywhere": {
+    "product": 25,
+    "amount": 27
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 11,
+    "only_ocr": 0,
+    "neither": 16
+   },
+   "added_afterwards_paired_by_name": {
+    "patram": {
+     "name": 11,
+     "qty": 6,
+     "taxable_value": 11,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 1
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "app": {
+    "lines": 12,
+    "NO MATCH": 6,
+    "STOP SALE": 0,
+    "asks_for_a_count": 6
+   }
+  }
+ },
+ "hindi": {
+  "pages": 4,
+  "rows": 15,
+  "patram": {
+   "found": 0,
+   "product": 0,
+   "qty": 0,
+   "amount": 0,
+   "whole": 0,
+   "extra": 15,
+   "batch_cell_filled": 0,
+   "batch_cell_is_the_tax_code": 0
+  },
+  "ocr": {
+   "found": 0,
+   "product": 0,
+   "qty": 0,
+   "amount": 0,
+   "whole": 0,
+   "extra": 15
+  },
+  "ocr_anywhere": {
+   "product": 6,
+   "amount": 13
+  },
+  "amount": {
+   "both": 0,
+   "only_patram": 0,
+   "only_ocr": 0,
+   "neither": 15
+  },
+  "added_afterwards_paired_by_name": {
+   "patram": {
+    "name": 12,
+    "qty": 12,
+    "taxable_value": 0,
+    "another_amount_of_the_row": 11,
+    "wrong_amount": 1,
+    "extra": 3
+   },
+   "ocr": {
+    "name": 6,
+    "qty": 6,
+    "taxable_value": 0,
+    "another_amount_of_the_row": 5,
+    "wrong_amount": 1,
+    "extra": 9
+   }
+  },
+  "app": {
+   "lines": 17,
+   "NO MATCH": 17,
+   "STOP SALE": 0,
+   "asks_for_a_count": 0
+  }
+ },
+ "seconds": {
+  "patram_median": 83.8,
+  "patram_max": 126.9,
+  "ocr_median": 4.7
+ },
+ "each_page": [
+  {
+   "doc_id": "syn_0_00102",
+   "part": "english",
+   "layout": "classic",
+   "level": "clean",
+   "rows": 2,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 2,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 2
+   },
+   "by_name": {
+    "patram": {
+     "name": 2,
+     "qty": 2,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 2,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 1
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 2
+   },
+   "app": {
+    "lines": 2,
+    "NO MATCH": 2,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 2
+   },
+   "seconds_patram": 87.4,
+   "seconds_ocr": 6.1,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01808",
+   "part": "english",
+   "layout": "classic",
+   "level": "scan",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 3,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 101.4,
+   "seconds_ocr": 6.68,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01719",
+   "part": "english",
+   "layout": "classic",
+   "level": "photo",
+   "rows": 6,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6
+   },
+   "by_name": {
+    "patram": {
+     "name": 6,
+     "qty": 6,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 6,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 6,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 5,
+     "wrong_amount": 1,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 6,
+    "amount": 4
+   },
+   "app": {
+    "lines": 6,
+    "NO MATCH": 6,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 6
+   },
+   "seconds_patram": 126.9,
+   "seconds_ocr": 5.64,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00812",
+   "part": "english",
+   "layout": "minimal",
+   "level": "clean",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 3,
+     "qty": 2,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 3,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 94.9,
+   "seconds_ocr": 5.01,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01903",
+   "part": "english",
+   "layout": "minimal",
+   "level": "scan",
+   "rows": 5,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 5,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 5
+   },
+   "by_name": {
+    "patram": {
+     "name": 5,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 5,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 5,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 5,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 5,
+    "amount": 5
+   },
+   "app": {
+    "lines": 5,
+    "NO MATCH": 5,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 5
+   },
+   "seconds_patram": 107.7,
+   "seconds_ocr": 5.8,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01618",
+   "part": "english",
+   "layout": "minimal",
+   "level": "photo",
+   "rows": 2,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 2,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 2
+   },
+   "by_name": {
+    "patram": {
+     "name": 2,
+     "qty": 2,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 2,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 2,
+     "qty": 2,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 1,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 2,
+    "amount": 0
+   },
+   "app": {
+    "lines": 2,
+    "NO MATCH": 2,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 2
+   },
+   "seconds_patram": 86.7,
+   "seconds_ocr": 3.68,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01734",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "clean",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 78.1,
+   "seconds_ocr": 5.11,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01116",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "scan",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 83.7,
+   "seconds_ocr": 3.74,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00301",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": 6,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6
+   },
+   "by_name": {
+    "patram": {
+     "name": 6,
+     "qty": 6,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 4,
+     "wrong_amount": 2,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 5,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 2,
+     "wrong_amount": 3,
+     "extra": 1
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 5
+   },
+   "app": {
+    "lines": 6,
+    "NO MATCH": 6,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 6
+   },
+   "seconds_patram": 109.9,
+   "seconds_ocr": 4.58,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00796",
+   "part": "english",
+   "layout": "thermal",
+   "level": "clean",
+   "rows": 8,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 8,
+    "amount": 8
+   },
+   "app": {
+    "lines": 0,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 8
+   },
+   "seconds_patram": 40.3,
+   "seconds_ocr": 3.23,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01419",
+   "part": "english",
+   "layout": "thermal",
+   "level": "scan",
+   "rows": 1,
+   "patram": {
+    "found": 1,
+    "product": 1,
+    "qty": 1,
+    "amount": 1,
+    "whole": 1,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 1,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 1
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 0,
+    "amount": 1
+   },
+   "app": {
+    "lines": 2,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 1,
+    "only_ocr": 0,
+    "neither": 0
+   },
+   "seconds_patram": 56.3,
+   "seconds_ocr": 1.5,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00333",
+   "part": "english",
+   "layout": "thermal",
+   "level": "photo",
+   "rows": 5,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 5,
+    "amount": 5
+   },
+   "app": {
+    "lines": 0,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 5
+   },
+   "seconds_patram": 41.1,
+   "seconds_ocr": 2.09,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01985",
+   "part": "english",
+   "layout": "classic",
+   "level": "clean",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 95.6,
+   "seconds_ocr": 5.44,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01711",
+   "part": "english",
+   "layout": "classic",
+   "level": "scan",
+   "rows": 5,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 5,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 5
+   },
+   "by_name": {
+    "patram": {
+     "name": 5,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 5,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 5,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 5,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 5,
+    "amount": 5
+   },
+   "app": {
+    "lines": 5,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 5
+   },
+   "seconds_patram": 109.4,
+   "seconds_ocr": 5.91,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01337",
+   "part": "english",
+   "layout": "classic",
+   "level": "photo",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 3,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 3,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 87.4,
+   "seconds_ocr": 4.33,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00782",
+   "part": "english",
+   "layout": "minimal",
+   "level": "clean",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 75.2,
+   "seconds_ocr": 4.81,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01837",
+   "part": "english",
+   "layout": "minimal",
+   "level": "scan",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 77.0,
+   "seconds_ocr": 4.08,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00085",
+   "part": "english",
+   "layout": "minimal",
+   "level": "photo",
+   "rows": 4,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 4,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 4
+   },
+   "by_name": {
+    "patram": {
+     "name": 4,
+     "qty": 4,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 4,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 4,
+     "qty": 4,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 4,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 4,
+    "amount": 4
+   },
+   "app": {
+    "lines": 4,
+    "NO MATCH": 4,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 4
+   },
+   "seconds_patram": 75.3,
+   "seconds_ocr": 3.92,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00581",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "clean",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 79.5,
+   "seconds_ocr": 4.3,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00147",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "scan",
+   "rows": 6,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 6
+   },
+   "by_name": {
+    "patram": {
+     "name": 6,
+     "qty": 6,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 6,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 6,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 6,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 6,
+    "amount": 6
+   },
+   "app": {
+    "lines": 6,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 6
+   },
+   "seconds_patram": 110.7,
+   "seconds_ocr": 5.85,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01529",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": 8,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 8,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 8
+   },
+   "by_name": {
+    "patram": {
+     "name": 8,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 8,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 8,
+     "qty": 7,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 8,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 8,
+    "amount": 8
+   },
+   "app": {
+    "lines": 8,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 8
+   },
+   "seconds_patram": 100.8,
+   "seconds_ocr": 5.85,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00832",
+   "part": "english",
+   "layout": "thermal",
+   "level": "clean",
+   "rows": 5,
+   "patram": {
+    "found": 5,
+    "product": 5,
+    "qty": 0,
+    "amount": 5,
+    "whole": 0,
+    "extra": 0,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 5,
+     "qty": 0,
+     "taxable_value": 5,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 5,
+    "amount": 5
+   },
+   "app": {
+    "lines": 5,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 5,
+    "only_ocr": 0,
+    "neither": 0
+   },
+   "seconds_patram": 57.6,
+   "seconds_ocr": 2.68,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_01503",
+   "part": "english",
+   "layout": "thermal",
+   "level": "scan",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 0,
+    "NO MATCH": 0,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 30.4,
+   "seconds_ocr": 1.99,
+   "failed": false
+  },
+  {
+   "doc_id": "syn_0_00533",
+   "part": "english",
+   "layout": "thermal",
+   "level": "photo",
+   "rows": 5,
+   "patram": {
+    "found": 5,
+    "product": 5,
+    "qty": 5,
+    "amount": 5,
+    "whole": 5,
+    "extra": 0,
+    "batch_cell_filled": 5,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 0
+   },
+   "by_name": {
+    "patram": {
+     "name": 5,
+     "qty": 5,
+     "taxable_value": 5,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 0,
+     "qty": 0,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 4,
+    "amount": 5
+   },
+   "app": {
+    "lines": 5,
+    "NO MATCH": 5,
+    "STOP SALE": 0,
+    "asks_for_a_count": true
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 5,
+    "only_ocr": 0,
+    "neither": 0
+   },
+   "seconds_patram": 50.1,
+   "seconds_ocr": 2.71,
+   "failed": false
+  },
+  {
+   "doc_id": "reg_002",
+   "part": "hindi",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 2
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 3,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 70.9,
+   "seconds_ocr": 4.28,
+   "failed": false
+  },
+  {
+   "doc_id": "reg_004",
+   "part": "hindi",
+   "layout": "classic",
+   "level": "photo",
+   "rows": 3,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 3
+   },
+   "by_name": {
+    "patram": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 3,
+     "qty": 3,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 3,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 3,
+    "amount": 3
+   },
+   "app": {
+    "lines": 3,
+    "NO MATCH": 3,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 3
+   },
+   "seconds_patram": 83.9,
+   "seconds_ocr": 5.12,
+   "failed": false
+  },
+  {
+   "doc_id": "reg_008",
+   "part": "hindi",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": 8,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 8,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 8
+   },
+   "by_name": {
+    "patram": {
+     "name": 5,
+     "qty": 5,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 4,
+     "wrong_amount": 1,
+     "extra": 3
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 0,
+     "wrong_amount": 1,
+     "extra": 7
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 6
+   },
+   "app": {
+    "lines": 10,
+    "NO MATCH": 10,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 8
+   },
+   "seconds_patram": 125.5,
+   "seconds_ocr": 4.86,
+   "failed": false
+  },
+  {
+   "doc_id": "reg_038",
+   "part": "hindi",
+   "layout": "classic",
+   "level": "scan",
+   "rows": 1,
+   "patram": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1,
+    "batch_cell_filled": 0,
+    "batch_cell_is_the_tax_code": 0
+   },
+   "ocr": {
+    "found": 0,
+    "product": 0,
+    "qty": 0,
+    "amount": 0,
+    "whole": 0,
+    "extra": 1
+   },
+   "by_name": {
+    "patram": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    },
+    "ocr": {
+     "name": 1,
+     "qty": 1,
+     "taxable_value": 0,
+     "another_amount_of_the_row": 1,
+     "wrong_amount": 0,
+     "extra": 0
+    }
+   },
+   "ocr_anywhere": {
+    "product": 1,
+    "amount": 1
+   },
+   "app": {
+    "lines": 1,
+    "NO MATCH": 1,
+    "STOP SALE": 0,
+    "asks_for_a_count": false
+   },
+   "amount": {
+    "both": 0,
+    "only_patram": 0,
+    "only_ocr": 0,
+    "neither": 1
+   },
+   "seconds_patram": 73.1,
+   "seconds_ocr": 5.71,
+   "failed": false
+  }
+ ]
+}

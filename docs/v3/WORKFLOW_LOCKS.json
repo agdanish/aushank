@@ -1,0 +1,8 @@
+{
+ "what": "freeze of the workflow test, before a person saw one of its bills",
+ "files": {
+  "docs/v3/WORKFLOW_PROTOCOL.md": "125c5e5a00814a26cdbbcd52d9dc8f3ba7e7057d1aa91da39f8e36239316e08e",
+  "docs/v3/V3_LOCKS.json": "2250466af048b8fe483eca094d5fc4b0fd0b9d91338aa7ce0c8385dbf41ee32f",
+  "scripts/v3/workflow.py": "4ab1f911e307bb86e886d35050a7457c13aaf271527542d089b43b49f01b6c1a"
+ }
+}

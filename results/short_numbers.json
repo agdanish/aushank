@@ -1,0 +1,86 @@
+{
+ "what": "SIMULATION: listed batches with one invented slip. Not a reading of Patram",
+ "eye_checks_per_100": 3,
+ "batches_with_expiry": 2921,
+ "short_numbers_per_100": 14.1,
+ "missed_per_100": {
+  "3 to 5 characters": {
+   "look-alike, doubt 0.0005": {
+    "missed": 77.2,
+    "of": 250
+   },
+   "look-alike, doubt 0.02": {
+    "missed": 49.0,
+    "of": 249
+   },
+   "look-alike, doubt 0.1": {
+    "missed": 26.1,
+    "of": 245
+   },
+   "lost, doubt 0.0005": {
+    "missed": 98.0,
+    "of": 247
+   },
+   "lost, doubt 0.02": {
+    "missed": 89.0,
+    "of": 245
+   },
+   "lost, doubt 0.1": {
+    "missed": 68.6,
+    "of": 245
+   }
+  },
+  "6 to 7 characters": {
+   "look-alike, doubt 0.0005": {
+    "missed": 24.5,
+    "of": 249
+   },
+   "look-alike, doubt 0.02": {
+    "missed": 11.2,
+    "of": 249
+   },
+   "look-alike, doubt 0.1": {
+    "missed": 6.0,
+    "of": 249
+   },
+   "lost, doubt 0.0005": {
+    "missed": 27.3,
+    "of": 249
+   },
+   "lost, doubt 0.02": {
+    "missed": 10.4,
+    "of": 250
+   },
+   "lost, doubt 0.1": {
+    "missed": 0.8,
+    "of": 249
+   }
+  },
+  "8 to 20 characters": {
+   "look-alike, doubt 0.0005": {
+    "missed": 25.6,
+    "of": 250
+   },
+   "look-alike, doubt 0.02": {
+    "missed": 6.4,
+    "of": 250
+   },
+   "look-alike, doubt 0.1": {
+    "missed": 2.0,
+    "of": 248
+   },
+   "lost, doubt 0.0005": {
+    "missed": 0.0,
+    "of": 250
+   },
+   "lost, doubt 0.02": {
+    "missed": 0.0,
+    "of": 250
+   },
+   "lost, doubt 0.1": {
+    "missed": 0.0,
+    "of": 250
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "what": "Speed and price of the two questions that Aushank asks, on the 100 invented test pages, from the times recorded on a rented NVIDIA A30 (bf16, four requests at a time). No model.",
+ "definitions": "Speed and price of the two questions that Aushank asks, on the 100 invented test pages, from the times recorded on a rented NVIDIA A30 (bf16, four requests at a time). No model.\n\n  .venv/bin/python scripts/v3/cost_invented.py          results/v3/cost_invented.json\npages_per_minute = 60 x 4 / mean seconds of the two answers of a page. The price is that of the card for this time: before tax, without start-up, idle time, plain OCR and people.\n",
+ "gpu": "NVIDIA A30",
+ "precision": "bf16",
+ "requests_at_a_time": 4,
+ "priced_for_pages": 1000,
+ "inr_per_hour": 38.88,
+ "pages": 100,
+ "response_median_s": 20.9,
+ "response_p95_s": 54.0,
+ "pages_per_minute": 9.0,
+ "inr_per_1000_pages": 72,
+ "tokens_out_per_page": 728
+}

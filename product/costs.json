@@ -1,0 +1,269 @@
+{
+ "what": "Figures for the affordability calculator. Made by scripts/cost_facts.py. Measured values come from result files; assumptions and scenarios are examples and no findings.",
+ "measured": [
+  {
+   "id": "card_price",
+   "label": "Rental price of the graphics card, before tax",
+   "value": 38.88,
+   "unit": "rupees an hour",
+   "source": "results/v3/cost_invented.json"
+  },
+  {
+   "id": "card_pages",
+   "label": "Pages the card reads, never idle, four requests at a time",
+   "value": 9.0,
+   "unit": "pages a minute",
+   "source": "results/v3/cost_invented.json"
+  },
+  {
+   "id": "card_median",
+   "label": "Time for one bill on the card, median",
+   "value": 20.9,
+   "unit": "seconds",
+   "source": "results/v3/cost_invented.json"
+  },
+  {
+   "id": "cpu_median",
+   "label": "Time for one bill on 4 processor cores, median",
+   "value": 118.3,
+   "unit": "seconds",
+   "source": "results/v3/cost_processor.json"
+  },
+  {
+   "id": "cpu_mean",
+   "label": "Time for one bill on 4 processor cores, mean",
+   "value": 138.0,
+   "unit": "seconds",
+   "source": "results/v3/cost_processor.json"
+  },
+  {
+   "id": "cpu_day",
+   "label": "Bills in 24 hours on 4 processor cores, never idle",
+   "value": 626,
+   "unit": "bills",
+   "source": "results/v3/cost_processor.json"
+  },
+  {
+   "id": "lines_per_bill",
+   "label": "Printed lines on a bill of the main test, mean",
+   "value": 9.9,
+   "unit": "lines",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "id": "flagged",
+   "label": "Lines a person must check, invented bills of the main test",
+   "value": 1.88,
+   "unit": "of 100 lines",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "id": "flagged_bad",
+   "label": "Lines a person must check, simulated bad pictures",
+   "value": 25.9,
+   "unit": "of 100 lines",
+   "source": "results/v3/robust.json"
+  },
+  {
+   "id": "count_pages",
+   "label": "Bills of the main test whose lines had to be counted. Their lines are in the figure above",
+   "value": 5,
+   "unit": "of 340 bills",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "id": "false_stops",
+   "label": "STOP SALE on a line that did not hold the listed batch, main test",
+   "value": 1,
+   "unit": "in 3354 lines",
+   "source": "results/v3/eligible.json"
+  }
+ ],
+ "assumptions": [
+  {
+   "id": "minutes",
+   "label": "Minutes of a person for one flagged line",
+   "value": 3,
+   "unit": "minutes",
+   "why": "a round number that we chose. No source: put in your own. We have not timed it"
+  },
+  {
+   "id": "wage",
+   "label": "What an hour of that person costs",
+   "value": 150,
+   "unit": "rupees",
+   "why": "a round number that we chose. No source: put in your own"
+  },
+  {
+   "id": "start",
+   "label": "Minutes from switching the card on until it reads",
+   "value": 15,
+   "unit": "minutes",
+   "why": "a round number that we chose. No source: put in your own. 15.5 GB of weights are loaded, and we have not timed it"
+  },
+  {
+   "id": "hosting",
+   "label": "Machine, storage, updates and support for a month",
+   "value": 0,
+   "unit": "rupees",
+   "why": "left at 0 because we have no figure. On your own processor machine this field has to hold its cost"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pharmacy",
+   "label": "Independent pharmacy",
+   "input": {
+    "bills": 10,
+    "lines": 10,
+    "days": 26,
+    "reader": "cpu",
+    "hours": 2,
+    "price": 38.88,
+    "flagged": 1.88,
+    "minutes": 3,
+    "wage": 150,
+    "start": 15,
+    "hosting": 0
+   },
+   "output": {
+    "pages": 260,
+    "need": 0.38,
+    "fits": true,
+    "most": 52,
+    "reading": 0.0,
+    "idle": 0,
+    "flagged_lines": 48.88,
+    "review_hours": 2.44,
+    "people": 366.6,
+    "hosting": 0,
+    "total": 366.6,
+    "per_bill": 1.41
+   }
+  },
+  {
+   "id": "distributor",
+   "label": "Distributor",
+   "input": {
+    "bills": 200,
+    "lines": 15,
+    "days": 26,
+    "reader": "gpu",
+    "hours": 1,
+    "price": 38.88,
+    "flagged": 1.88,
+    "minutes": 3,
+    "wage": 150,
+    "start": 15,
+    "hosting": 0
+   },
+   "output": {
+    "pages": 5200,
+    "need": 0.37,
+    "fits": true,
+    "most": 540,
+    "reading": 374.4,
+    "idle": 889.2,
+    "flagged_lines": 1466.4,
+    "review_hours": 73.32,
+    "people": 10998.0,
+    "hosting": 0,
+    "total": 12261.6,
+    "per_bill": 2.36
+   }
+  },
+  {
+   "id": "branches",
+   "label": "Multi-branch business",
+   "input": {
+    "bills": 800,
+    "lines": 10,
+    "days": 30,
+    "reader": "gpu",
+    "hours": 2,
+    "price": 38.88,
+    "flagged": 1.88,
+    "minutes": 3,
+    "wage": 150,
+    "start": 15,
+    "hosting": 0
+   },
+   "output": {
+    "pages": 24000,
+    "need": 1.48,
+    "fits": true,
+    "most": 1080,
+    "reading": 1728.0,
+    "idle": 896.4,
+    "flagged_lines": 4512.0,
+    "review_hours": 225.6,
+    "people": 33840.0,
+    "hosting": 0,
+    "total": 36464.4,
+    "per_bill": 1.52
+   }
+  },
+  {
+   "id": "processor",
+   "label": "A processor you already have",
+   "input": {
+    "bills": 60,
+    "lines": 10,
+    "days": 26,
+    "reader": "cpu",
+    "hours": 8,
+    "price": 38.88,
+    "flagged": 1.88,
+    "minutes": 3,
+    "wage": 150,
+    "start": 15,
+    "hosting": 0
+   },
+   "output": {
+    "pages": 1560,
+    "need": 2.3,
+    "fits": true,
+    "most": 208,
+    "reading": 0.0,
+    "idle": 0,
+    "flagged_lines": 293.28,
+    "review_hours": 14.66,
+    "people": 2199.6,
+    "hosting": 0,
+    "total": 2199.6,
+    "per_bill": 1.41
+   }
+  },
+  {
+   "id": "ondemand",
+   "label": "A card on demand, one pile a day",
+   "input": {
+    "bills": 100,
+    "lines": 10,
+    "days": 26,
+    "reader": "gpu",
+    "hours": 1,
+    "price": 38.88,
+    "flagged": 1.88,
+    "minutes": 3,
+    "wage": 150,
+    "start": 15,
+    "hosting": 0
+   },
+   "output": {
+    "pages": 2600,
+    "need": 0.19,
+    "fits": true,
+    "most": 540,
+    "reading": 187.2,
+    "idle": 1076.4,
+    "flagged_lines": 488.8,
+    "review_hours": 24.44,
+    "people": 3666.0,
+    "hosting": 0,
+    "total": 4929.6,
+    "per_bill": 1.9
+   }
+  }
+ ]
+}

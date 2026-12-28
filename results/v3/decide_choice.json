@@ -1,0 +1,113 @@
+{
+ "note": "Development on recordings of invented pages. The test pages had been seen before. No confirmation. No real bill was used for any number or choice in this file.",
+ "how": "Written down before the rules of decide.py were scored on the test pages; what the frozen rules do there was known. Of the rules of decide.py the one with the fewest misses within the budget; of several, the fewest calls of Patram, then the fewest eye checks, then the fewest switches. The frozen rules are not candidates: their rows were put together with the help of the strips.",
+ "rule": "d_join",
+ "threshold": -1.9677803697521268,
+ "switches": {
+  "model": "doubt",
+  "part": "no",
+  "who": "fo",
+  "sure": "both",
+  "alone": "look",
+  "glue": false,
+  "probabilities": true,
+  "short": 0,
+  "join": true,
+  "paper": false,
+  "again": "never",
+  "use": "union"
+ },
+ "as_few_misses": {
+  "v3_s_differ_union": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.4
+  },
+  "v3_s_differ_vote": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.4
+  },
+  "v3_s_near_union": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.22
+  },
+  "v3_s_near_vote": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.22
+  },
+  "v3_s_differ_or_near_union": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.6
+  },
+  "v3_s_differ_or_near_vote": {
+   "missed": 1,
+   "eye_checks": 14,
+   "calls_a_page": 2.6
+  },
+  "v3_s_always_union": {
+   "missed": 1,
+   "eye_checks": 15,
+   "calls_a_page": 4.23
+  },
+  "v3_s_always_vote": {
+   "missed": 1,
+   "eye_checks": 13,
+   "calls_a_page": 4.23
+  },
+  "d_first": {
+   "missed": 1,
+   "eye_checks": 12,
+   "calls_a_page": 1.0
+  },
+  "d_join": {
+   "missed": 1,
+   "eye_checks": 8,
+   "calls_a_page": 1.0
+  },
+  "d_paper": {
+   "missed": 1,
+   "eye_checks": 8,
+   "calls_a_page": 1.0
+  },
+  "d_p_differ": {
+   "missed": 1,
+   "eye_checks": 15,
+   "calls_a_page": 2.32
+  },
+  "d_p_near": {
+   "missed": 1,
+   "eye_checks": 10,
+   "calls_a_page": 1.28
+  },
+  "d_p_differ_or_near": {
+   "missed": 1,
+   "eye_checks": 10,
+   "calls_a_page": 2.35
+  },
+  "d_s_differ": {
+   "missed": 1,
+   "eye_checks": 7,
+   "calls_a_page": 2.4
+  },
+  "d_s_near": {
+   "missed": 1,
+   "eye_checks": 7,
+   "calls_a_page": 1.48
+  },
+  "d_s_differ_or_near": {
+   "missed": 1,
+   "eye_checks": 8,
+   "calls_a_page": 2.43
+  },
+  "d_s_always": {
+   "missed": 1,
+   "eye_checks": 7,
+   "calls_a_page": 4.23
+  }
+ },
+ "is_what_decide_py_ships": true
+}

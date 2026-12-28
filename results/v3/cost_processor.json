@@ -1,0 +1,39 @@
+{
+ "what": "Time of the two questions that Aushank asks on a processor without a graphics card, from the times recorded with the 340 invented bills of the main test (8-bit weights, 4 processor cores, one request at a time). No model.",
+ "definitions": "Time of the two questions that Aushank asks on a processor without a graphics card, from the times recorded with the 340 invented bills of the main test (8-bit weights, 4 processor cores, one request at a time). No model.\n\n  .venv/bin/python scripts/v3/cost_processor.py          results/v3/cost_processor.json\nbills_per_day = 86,400 / mean seconds of the two answers of a bill: the machine never idle, no other work on it. No price is in it: we rented no processor machine and have no figure for one.\n",
+ "machine and precision": [
+  [
+   "none, 4 processor cores",
+   "8bit-cpu"
+  ]
+ ],
+ "bills": 340,
+ "bills_without_both_answers": 0,
+ "printed_rows": 3354,
+ "both_questions": {
+  "median_s": 118.3,
+  "mean_s": 138.0,
+  "p95_s": 273.0,
+  "longest_s": 417.7
+ },
+ "table_question": {
+  "median_s": 101.3,
+  "mean_s": 117.6,
+  "p95_s": 238.5,
+  "longest_s": 381.6
+ },
+ "totals_question": {
+  "median_s": 19.2,
+  "mean_s": 20.4,
+  "p95_s": 36.1,
+  "longest_s": 90.5
+ },
+ "plain_ocr": {
+  "median_s": 4.5,
+  "mean_s": 5.4,
+  "p95_s": 10.9,
+  "longest_s": 15.8
+ },
+ "bills_within_3_minutes_per_100": 75.9,
+ "bills_per_day_never_idle": 626
+}

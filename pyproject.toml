@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aushank"
+version = "0.1.0"
+description = "Reads medicine purchase bills with Patram 1.5 and finds lines that could be a failed batch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pillow>=10", "opencv-python-headless>=4.9", "rapidocr>=3.4", "onnxruntime>=1.17"]
+
+[project.optional-dependencies]
+data = ["pdfplumber>=0.11", "pyarrow>=15"]
+dev = ["pytest>=8", "pdfplumber>=0.11", "pyarrow>=15"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"aushank.synth" = ["_fonts/*.ttf", "_fonts/OFL.txt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tools", "scripts", "."]
+testpaths = ["tests"]

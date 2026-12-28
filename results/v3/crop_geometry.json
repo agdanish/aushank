@@ -1,0 +1,478 @@
+{
+ "what": "EXPLORATORY. Height of a band of print (about a capital letter) in pixels of Patram's input: 10th, 50th and 90th of 100. letter_by_height uses the scale of the height, letter_by_width that of the width: where the two differ, letters are stretched. No model is run. Invented pages of V1 only.",
+ "rule": {
+  "1402 x 72": {
+   "tiles": [
+    1,
+    1
+   ],
+   "drawn_at": [
+    378,
+    378
+   ],
+   "scale_x": 0.27,
+   "scale_y": 5.25,
+   "visual_tokens": 392
+  },
+  "1400 x 111": {
+   "tiles": [
+    1,
+    1
+   ],
+   "drawn_at": [
+    378,
+    378
+   ],
+   "scale_x": 0.27,
+   "scale_y": 3.405,
+   "visual_tokens": 392
+  },
+  "1400 x 112": {
+   "tiles": [
+    1,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    378
+   ],
+   "scale_x": 1.03,
+   "scale_y": 3.375,
+   "visual_tokens": 924
+  },
+  "1400 x 113": {
+   "tiles": [
+    1,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    378
+   ],
+   "scale_x": 1.03,
+   "scale_y": 3.345,
+   "visual_tokens": 924
+  },
+  "1400 x 300": {
+   "tiles": [
+    1,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    378
+   ],
+   "scale_x": 1.03,
+   "scale_y": 1.26,
+   "visual_tokens": 924
+  },
+  "1400 x 378": {
+   "tiles": [
+    1,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    378
+   ],
+   "scale_x": 1.03,
+   "scale_y": 1.0,
+   "visual_tokens": 924
+  },
+  "1442 x 378": {
+   "tiles": [
+    1,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    378
+   ],
+   "scale_x": 1.0,
+   "scale_y": 1.0,
+   "visual_tokens": 924
+  },
+  "1400 x 700": {
+   "tiles": [
+    3,
+    5
+   ],
+   "drawn_at": [
+    1442,
+    910
+   ],
+   "scale_x": 1.03,
+   "scale_y": 1.3,
+   "visual_tokens": 1912
+  },
+  "1450 x 2050": {
+   "tiles": [
+    6,
+    4
+   ],
+   "drawn_at": [
+    1176,
+    1708
+   ],
+   "scale_x": 0.811,
+   "scale_y": 0.833,
+   "visual_tokens": 2758
+  },
+  "1700 x 2400": {
+   "tiles": [
+    6,
+    4
+   ],
+   "drawn_at": [
+    1176,
+    1708
+   ],
+   "scale_x": 0.692,
+   "scale_y": 0.712,
+   "visual_tokens": 2758
+  },
+  "500 x 100": {
+   "tiles": [
+    1,
+    1
+   ],
+   "drawn_at": [
+    378,
+    378
+   ],
+   "scale_x": 0.756,
+   "scale_y": 3.78,
+   "visual_tokens": 392
+  },
+  "300 x 90": {
+   "tiles": [
+    1,
+    1
+   ],
+   "drawn_at": [
+    378,
+    378
+   ],
+   "scale_x": 1.26,
+   "scale_y": 4.2,
+   "visual_tokens": 392
+  },
+  "5600 x 360": {
+   "tiles": [
+    1,
+    21
+   ],
+   "drawn_at": [
+    5698,
+    378
+   ],
+   "scale_x": 1.018,
+   "scale_y": 1.05,
+   "visual_tokens": 3052
+  }
+ },
+ "sets": {
+  "invented calibration": {
+   "page": {
+    "pictures": 60,
+    "collapsed": 0,
+    "letter_by_height": [
+     13.6,
+     15.8,
+     19.5
+    ],
+    "letter_by_width": [
+     13.8,
+     15.4,
+     18.0
+    ],
+    "visual_tokens": [
+     1392.0,
+     2380.0,
+     2758.0
+    ]
+   },
+   "strip": {
+    "pictures": 134,
+    "collapsed": 0,
+    "letter_by_height": [
+     34.4,
+     43.4,
+     52.5
+    ],
+    "letter_by_width": [
+     29.9,
+     32.6,
+     43.0
+    ],
+    "visual_tokens": [
+     2114.0,
+     2910.0,
+     2910.0
+    ]
+   },
+   "row_v1": {
+    "pictures": 549,
+    "collapsed": 0,
+    "letter_by_height": [
+     83.3,
+     89.7,
+     98.3
+    ],
+    "letter_by_width": [
+     53.7,
+     59.1,
+     63.6
+    ],
+    "visual_tokens": [
+     3052.0,
+     3178.0,
+     3444.0
+    ]
+   },
+   "row_unzoomed": {
+    "pictures": 549,
+    "collapsed": 391,
+    "letter_by_height": [
+     83.3,
+     89.7,
+     98.3
+    ],
+    "letter_by_width": [
+     3.4,
+     3.7,
+     28.3
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     1722.0
+    ]
+   },
+   "row_prepared": {
+    "pictures": 549,
+    "collapsed": 0,
+    "letter_by_height": [
+     20.1,
+     21.7,
+     28.8
+    ],
+    "letter_by_width": [
+     20.1,
+     21.7,
+     28.8
+    ],
+    "visual_tokens": [
+     1190.0,
+     1316.0,
+     1722.0
+    ]
+   },
+   "batch_cell_unzoomed": {
+    "pictures": 549,
+    "collapsed": 42,
+    "letter_by_height": [
+     83.3,
+     89.7,
+     98.3
+    ],
+    "letter_by_width": [
+     26.3,
+     28.6,
+     46.1
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     518.0
+    ]
+   },
+   "batch_cell_prepared": {
+    "pictures": 549,
+    "collapsed": 0,
+    "letter_by_height": [
+     25.2,
+     28.9,
+     46.2
+    ],
+    "letter_by_width": [
+     25.2,
+     28.9,
+     46.2
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     518.0
+    ]
+   },
+   "page_look_exact_by_letter": {
+    "12 to 14": [
+     172,
+     181
+    ],
+    "14 to 17": [
+     311,
+     342
+    ],
+    "17 to 999": [
+     23,
+     26
+    ]
+   }
+  },
+  "invented test": {
+   "page": {
+    "pictures": 100,
+    "collapsed": 0,
+    "letter_by_height": [
+     12.8,
+     16.2,
+     20.6
+    ],
+    "letter_by_width": [
+     13.2,
+     15.2,
+     19.2
+    ],
+    "visual_tokens": [
+     1392.0,
+     2209.0,
+     2758.0
+    ]
+   },
+   "strip": {
+    "pictures": 263,
+    "collapsed": 0,
+    "letter_by_height": [
+     33.1,
+     43.7,
+     54.3
+    ],
+    "letter_by_width": [
+     29.6,
+     34.5,
+     42.4
+    ],
+    "visual_tokens": [
+     1988.0,
+     2520.0,
+     2910.0
+    ]
+   },
+   "row_v1": {
+    "pictures": 1114,
+    "collapsed": 0,
+    "letter_by_height": [
+     85.1,
+     90.2,
+     99.5
+    ],
+    "letter_by_width": [
+     49.2,
+     57.5,
+     65.8
+    ],
+    "visual_tokens": [
+     2786.0,
+     3178.0,
+     3444.0
+    ]
+   },
+   "row_unzoomed": {
+    "pictures": 1114,
+    "collapsed": 932,
+    "letter_by_height": [
+     85.1,
+     90.2,
+     99.5
+    ],
+    "letter_by_width": [
+     3.3,
+     3.6,
+     28.0
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     1722.0
+    ]
+   },
+   "row_prepared": {
+    "pictures": 1114,
+    "collapsed": 0,
+    "letter_by_height": [
+     20.3,
+     21.7,
+     27.9
+    ],
+    "letter_by_width": [
+     20.3,
+     21.7,
+     27.9
+    ],
+    "visual_tokens": [
+     1190.0,
+     1316.0,
+     1722.0
+    ]
+   },
+   "batch_cell_unzoomed": {
+    "pictures": 1114,
+    "collapsed": 123,
+    "letter_by_height": [
+     85.1,
+     90.2,
+     99.5
+    ],
+    "letter_by_width": [
+     25.2,
+     28.1,
+     44.9
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     518.0
+    ]
+   },
+   "batch_cell_prepared": {
+    "pictures": 1114,
+    "collapsed": 0,
+    "letter_by_height": [
+     25.0,
+     29.2,
+     44.6
+    ],
+    "letter_by_width": [
+     25.0,
+     29.2,
+     44.6
+    ],
+    "visual_tokens": [
+     392.0,
+     392.0,
+     518.0
+    ]
+   },
+   "page_look_exact_by_letter": {
+    "10 to 12": [
+     94,
+     98
+    ],
+    "12 to 14": [
+     434,
+     465
+    ],
+    "14 to 17": [
+     386,
+     419
+    ],
+    "17 to 999": [
+     121,
+     131
+    ]
+   }
+  }
+ }
+}

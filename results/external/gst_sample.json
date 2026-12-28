@@ -1,0 +1,910 @@
+{
+ "source": "https://huggingface.co/datasets/Divya52/indian-gst-invoices",
+ "licence": "CC BY 4.0",
+ "revision": "fece40b9a96ac3949934fc05c714853a5283d730",
+ "word": "aushank external, 28 December 2026|",
+ "available": {
+  "english test pages": 197,
+  "hindi pages": 20
+ },
+ "pages": [
+  {
+   "doc_id": "syn_0_00102",
+   "file": "synthetic/images/syn_0_00102.png",
+   "sha256": "df4b126059bc8e457fe516ae4d50b0f5b85b54674087a9648621f88145c72fab",
+   "part": "english",
+   "layout": "classic",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Annual Maintenance Contract",
+     "qty": 3.0,
+     "amount": 27318.0,
+     "hsn": "998713"
+    },
+    {
+     "product": "Plastic Chair",
+     "qty": 3.0,
+     "amount": 1833.0,
+     "hsn": "9401"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01808",
+   "file": "synthetic/images/syn_0_01808.jpg",
+   "sha256": "e06a98674dc98192788f47a2bcc160ce0b1f505bfb4162183af06670ff10283c",
+   "part": "english",
+   "layout": "classic",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 20.0,
+     "amount": 4100.0,
+     "hsn": "3808"
+    },
+    {
+     "product": "TMT Steel Bar 12mm",
+     "qty": 100.0,
+     "amount": 7200.0,
+     "hsn": "7214"
+    },
+    {
+     "product": "PVC Pipe 4 inch 6m",
+     "qty": 12.0,
+     "amount": 8087.28,
+     "hsn": "3917"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01719",
+   "file": "synthetic/images/syn_0_01719.jpg",
+   "sha256": "33628195744b4d77cf16a1001b1587dc65ab0713ad916869d5537b788e1c9c89",
+   "part": "english",
+   "layout": "classic",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Ball Pen (Box of 50)",
+     "qty": 4.0,
+     "amount": 1764.0,
+     "hsn": "9608"
+    },
+    {
+     "product": "Toor Dal",
+     "qty": 5.0,
+     "amount": 770.0,
+     "hsn": "0713"
+    },
+    {
+     "product": "A4 Copier Paper 75 GSM",
+     "qty": 100.0,
+     "amount": 30010.0,
+     "hsn": "4802"
+    },
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 100.0,
+     "amount": 66523.0,
+     "hsn": "0902"
+    },
+    {
+     "product": "Plastic Chair",
+     "qty": 20.0,
+     "amount": 14332.6,
+     "hsn": "9401"
+    },
+    {
+     "product": "Cotton Shirt",
+     "qty": 6.0,
+     "amount": 3054.0,
+     "hsn": "6205"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00812",
+   "file": "synthetic/images/syn_0_00812.png",
+   "sha256": "ba7eea35d5db93c77f0b7008beddd6fb880335cd804ccfdcd9ee6cddbeef5755",
+   "part": "english",
+   "layout": "minimal",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 6.0,
+     "amount": 2405.04,
+     "hsn": "0902"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 20.0,
+     "amount": 2975.4,
+     "hsn": "3808"
+    },
+    {
+     "product": "Laptop 14 inch i5",
+     "qty": 1.0,
+     "amount": 48795.82,
+     "hsn": "8471"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01903",
+   "file": "synthetic/images/syn_0_01903.jpg",
+   "sha256": "1aec1be5c3c7ce985ee823190fee9a5296c89e005aa409bb9d333c87e4553907",
+   "part": "english",
+   "layout": "minimal",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Annual Maintenance Contract",
+     "qty": 1.0,
+     "amount": 28408.56,
+     "hsn": "998713"
+    },
+    {
+     "product": "Toor Dal",
+     "qty": 20.0,
+     "amount": 3140.0,
+     "hsn": "0713"
+    },
+    {
+     "product": "Cotton Shirt",
+     "qty": 50.0,
+     "amount": 44600.0,
+     "hsn": "6205"
+    },
+    {
+     "product": "Split AC 1.5 Ton",
+     "qty": 1.0,
+     "amount": 35912.75,
+     "hsn": "8415"
+    },
+    {
+     "product": "Paracetamol 500mg Strip",
+     "qty": 2.0,
+     "amount": 39.48,
+     "hsn": "3004"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01618",
+   "file": "synthetic/images/syn_0_01618.jpg",
+   "sha256": "99e55046260be84f54fb8834d592f0106c228912523f4e0ac6816c63a6a775e4",
+   "part": "english",
+   "layout": "minimal",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Cement OPC 53 Grade 50kg",
+     "qty": 5.0,
+     "amount": 2180.0,
+     "hsn": "2523"
+    },
+    {
+     "product": "Leather Shoes",
+     "qty": 25.0,
+     "amount": 51375.0,
+     "hsn": "6403"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01734",
+   "file": "synthetic/images/syn_0_01734.png",
+   "sha256": "618efa6fc292136ed2ad76b0335330831c51ccadd46780985f24d033406a97a1",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 1.0,
+     "amount": 678.0,
+     "hsn": "0902"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01116",
+   "file": "synthetic/images/syn_0_01116.jpg",
+   "sha256": "9bee31c4a845473f04ea39863ef85b872c43da17cbeca8216237c9a9b4cfac03",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "A4 Copier Paper 75 GSM",
+     "qty": 3.0,
+     "amount": 795.0,
+     "hsn": "4802"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00301",
+   "file": "synthetic/images/syn_0_00301.jpg",
+   "sha256": "43fed14ddadd0119dbf9f34bd21f2edfbf1f9ea7d987fd41e82bed953aefa87d",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Basmati Rice 25kg Bag",
+     "qty": 100.0,
+     "amount": 193900.0,
+     "hsn": "1006"
+    },
+    {
+     "product": "Consulting Services",
+     "qty": 12.0,
+     "amount": 26842.44,
+     "hsn": "998311"
+    },
+    {
+     "product": "Wireless Mouse",
+     "qty": 1.0,
+     "amount": 890.88,
+     "hsn": "8471"
+    },
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 100.0,
+     "amount": 61100.0,
+     "hsn": "0902"
+    },
+    {
+     "product": "Laptop 14 inch i5",
+     "qty": 1.0,
+     "amount": 44588.0,
+     "hsn": "8471"
+    },
+    {
+     "product": "Annual Maintenance Contract",
+     "qty": 1.0,
+     "amount": 5294.88,
+     "hsn": "998713"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00796",
+   "file": "synthetic/images/syn_0_00796.png",
+   "sha256": "57c3d1dee4de65924e07262a330a012fb368b2f5115ea7acbcc2fa370573ced2",
+   "part": "english",
+   "layout": "thermal",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Corrugated Carton Box",
+     "qty": 10.0,
+     "amount": 370.0,
+     "hsn": "4819"
+    },
+    {
+     "product": "Annual Maintenance Contract",
+     "qty": 1.0,
+     "amount": 31763.0,
+     "hsn": "998713"
+    },
+    {
+     "product": "Toor Dal",
+     "qty": 5.0,
+     "amount": 889.2,
+     "hsn": "0713"
+    },
+    {
+     "product": "Plastic Chair",
+     "qty": 10.0,
+     "amount": 7080.0,
+     "hsn": "9401"
+    },
+    {
+     "product": "Leather Shoes",
+     "qty": 4.0,
+     "amount": 11184.0,
+     "hsn": "6403"
+    },
+    {
+     "product": "Ball Pen (Box of 50)",
+     "qty": 10.0,
+     "amount": 3966.5,
+     "hsn": "9608"
+    },
+    {
+     "product": "Ceiling Fan 1200mm",
+     "qty": 6.0,
+     "amount": 16296.0,
+     "hsn": "8414"
+    },
+    {
+     "product": "Refined Sunflower Oil 15L",
+     "qty": 3.0,
+     "amount": 6654.0,
+     "hsn": "1512"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01419",
+   "file": "synthetic/images/syn_0_01419.jpg",
+   "sha256": "10f44c42f4d87b92dc62aee0318844f8798a2f5aecdc2ac029393131d3090e87",
+   "part": "english",
+   "layout": "thermal",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 3.0,
+     "amount": 1167.0,
+     "hsn": "0902"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00333",
+   "file": "synthetic/images/syn_0_00333.jpg",
+   "sha256": "d4075c3886289a53a234c5cc94c17a02acdb9a5b178d7dff8639a57c354b3974",
+   "part": "english",
+   "layout": "thermal",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Copper Wire 1.5 sq mm 90m",
+     "qty": 6.0,
+     "amount": 9336.0,
+     "hsn": "8544"
+    },
+    {
+     "product": "Basmati Rice 25kg Bag",
+     "qty": 10.0,
+     "amount": 23420.0,
+     "hsn": "1006"
+    },
+    {
+     "product": "TMT Steel Bar 12mm",
+     "qty": 50.0,
+     "amount": 3000.0,
+     "hsn": "7214"
+    },
+    {
+     "product": "Housekeeping Services",
+     "qty": 1.0,
+     "amount": 29208.88,
+     "hsn": "998533"
+    },
+    {
+     "product": "A4 Copier Paper 75 GSM",
+     "qty": 3.0,
+     "amount": 911.04,
+     "hsn": "4802"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01985",
+   "file": "synthetic/images/syn_0_01985.png",
+   "sha256": "01d6db9f9ac4f8b07ffe8a27f2b15d783882b7e9094dd7d5bcf41e60564b9d21",
+   "part": "english",
+   "layout": "classic",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 100.0,
+     "amount": 42776.0,
+     "hsn": "0902"
+    },
+    {
+     "product": "Cement OPC 53 Grade 50kg",
+     "qty": 3.0,
+     "amount": 1206.0,
+     "hsn": "2523"
+    },
+    {
+     "product": "Ceiling Fan 1200mm",
+     "qty": 10.0,
+     "amount": 18250.0,
+     "hsn": "8414"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01711",
+   "file": "synthetic/images/syn_0_01711.jpg",
+   "sha256": "b65ea560d66bca9824f5401e785212850e4d7d3b761db7b6b90cadf5aa072c26",
+   "part": "english",
+   "layout": "classic",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Freight Charges (GTA)",
+     "qty": 1.0,
+     "amount": 14864.0,
+     "hsn": "996511"
+    },
+    {
+     "product": "Wireless Mouse",
+     "qty": 25.0,
+     "amount": 21650.0,
+     "hsn": "8471"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 5.0,
+     "amount": 973.25,
+     "hsn": "3808"
+    },
+    {
+     "product": "Office Table",
+     "qty": 5.0,
+     "amount": 51360.0,
+     "hsn": "9403"
+    },
+    {
+     "product": "TMT Steel Bar 12mm",
+     "qty": 20.0,
+     "amount": 1260.0,
+     "hsn": "7214"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01337",
+   "file": "synthetic/images/syn_0_01337.jpg",
+   "sha256": "1e1f76366bbd6c6b5aa93bc3101145b2b28642f9201bd4c21a717dc15a50e02a",
+   "part": "english",
+   "layout": "classic",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Freight Charges (GTA)",
+     "qty": 1.0,
+     "amount": 17200.0,
+     "hsn": "996511"
+    },
+    {
+     "product": "Split AC 1.5 Ton",
+     "qty": 1.0,
+     "amount": 34923.52,
+     "hsn": "8415"
+    },
+    {
+     "product": "Corrugated Carton Box",
+     "qty": 10.0,
+     "amount": 200.0,
+     "hsn": "4819"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00782",
+   "file": "synthetic/images/syn_0_00782.png",
+   "sha256": "eb8b29a1c0043b716cceec982402782fbd1025cb269ef191d1596d2e06f79dc9",
+   "part": "english",
+   "layout": "minimal",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Housekeeping Services",
+     "qty": 1.0,
+     "amount": 43654.0,
+     "hsn": "998533"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01837",
+   "file": "synthetic/images/syn_0_01837.jpg",
+   "sha256": "48d7f6eb5a0ec2b754fdfb1c8a35cf3b17a9451bf3a6bd62a614895aeb43b962",
+   "part": "english",
+   "layout": "minimal",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 5.0,
+     "amount": 1870.0,
+     "hsn": "0902"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00085",
+   "file": "synthetic/images/syn_0_00085.jpg",
+   "sha256": "76ca9bdfffeac1dea6335860a1e707c0a4ae9a11893e819432884ad3d4ec38f1",
+   "part": "english",
+   "layout": "minimal",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Refined Sunflower Oil 15L",
+     "qty": 3.0,
+     "amount": 6759.0,
+     "hsn": "1512"
+    },
+    {
+     "product": "A4 Copier Paper 75 GSM",
+     "qty": 6.0,
+     "amount": 1596.0,
+     "hsn": "4802"
+    },
+    {
+     "product": "Basmati Rice 25kg Bag",
+     "qty": 3.0,
+     "amount": 5222.55,
+     "hsn": "1006"
+    },
+    {
+     "product": "TMT Steel Bar 12mm",
+     "qty": 12.0,
+     "amount": 900.0,
+     "hsn": "7214"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00581",
+   "file": "synthetic/images/syn_0_00581.png",
+   "sha256": "b293fd595e2423776195f24c39b51df2f9fc1cf3de61331f9408452b367371b4",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Refined Sunflower Oil 15L",
+     "qty": 20.0,
+     "amount": 41060.0,
+     "hsn": "1512"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00147",
+   "file": "synthetic/images/syn_0_00147.jpg",
+   "sha256": "363b54f410e15912ddcc1b814dff83d974fbb60f23cfd92792be57fa1925d3f7",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Cotton Shirt",
+     "qty": 3.0,
+     "amount": 2514.0,
+     "hsn": "6205"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 25.0,
+     "amount": 3725.0,
+     "hsn": "3808"
+    },
+    {
+     "product": "Toor Dal",
+     "qty": 20.0,
+     "amount": 2744.0,
+     "hsn": "0713"
+    },
+    {
+     "product": "Freight Charges (GTA)",
+     "qty": 2.0,
+     "amount": 14692.0,
+     "hsn": "996511"
+    },
+    {
+     "product": "Refined Sunflower Oil 15L",
+     "qty": 12.0,
+     "amount": 23544.0,
+     "hsn": "1512"
+    },
+    {
+     "product": "Consulting Services",
+     "qty": 1.0,
+     "amount": 2239.16,
+     "hsn": "998311"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01529",
+   "file": "synthetic/images/syn_0_01529.jpg",
+   "sha256": "5875d6db7ba5ad7d7e776646ac8b0ae2252df09f12af97e350128f83c19b9d0f",
+   "part": "english",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Housekeeping Services",
+     "qty": 1.0,
+     "amount": 43420.0,
+     "hsn": "998533"
+    },
+    {
+     "product": "PVC Pipe 4 inch 6m",
+     "qty": 50.0,
+     "amount": 36491.0,
+     "hsn": "3917"
+    },
+    {
+     "product": "Paracetamol 500mg Strip",
+     "qty": 6.0,
+     "amount": 186.0,
+     "hsn": "3004"
+    },
+    {
+     "product": "Plastic Chair",
+     "qty": 20.0,
+     "amount": 16366.0,
+     "hsn": "9401"
+    },
+    {
+     "product": "Office Table",
+     "qty": 3.0,
+     "amount": 33219.0,
+     "hsn": "9403"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 2.0,
+     "amount": 246.0,
+     "hsn": "3808"
+    },
+    {
+     "product": "Ball Pen (Box of 50)",
+     "qty": 6.0,
+     "amount": 1644.0,
+     "hsn": "9608"
+    },
+    {
+     "product": "Leather Shoes",
+     "qty": 12.0,
+     "amount": 38020.56,
+     "hsn": "6403"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00832",
+   "file": "synthetic/images/syn_0_00832.png",
+   "sha256": "c252dcd90e1431a97d8a4b0524e424843d9f8593f3dab5dd379d054a2eea8563",
+   "part": "english",
+   "layout": "thermal",
+   "level": "clean",
+   "rows": [
+    {
+     "product": "Plastic Chair",
+     "qty": 20.0,
+     "amount": 10636.2,
+     "hsn": "9401"
+    },
+    {
+     "product": "Freight Charges (GTA)",
+     "qty": 1.0,
+     "amount": 4942.0,
+     "hsn": "996511"
+    },
+    {
+     "product": "Cotton Shirt",
+     "qty": 1.0,
+     "amount": 954.96,
+     "hsn": "6205"
+    },
+    {
+     "product": "Office Table",
+     "qty": 10.0,
+     "amount": 81120.0,
+     "hsn": "9403"
+    },
+    {
+     "product": "Paracetamol 500mg Strip",
+     "qty": 4.0,
+     "amount": 127.6,
+     "hsn": "3004"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_01503",
+   "file": "synthetic/images/syn_0_01503.jpg",
+   "sha256": "5a9c904e91d3001f85ecd8416244e3bf7608833858b48179b5fb9c927498372d",
+   "part": "english",
+   "layout": "thermal",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Plastic Chair",
+     "qty": 2.0,
+     "amount": 1146.0,
+     "hsn": "9401"
+    },
+    {
+     "product": "Ceiling Fan 1200mm",
+     "qty": 25.0,
+     "amount": 71300.0,
+     "hsn": "8414"
+    },
+    {
+     "product": "Split AC 1.5 Ton",
+     "qty": 2.0,
+     "amount": 85258.0,
+     "hsn": "8415"
+    }
+   ]
+  },
+  {
+   "doc_id": "syn_0_00533",
+   "file": "synthetic/images/syn_0_00533.jpg",
+   "sha256": "ee4997bcba83763bf68428aa680a5c735efa497688b7110f1cf4ed9832b65e9d",
+   "part": "english",
+   "layout": "thermal",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Basmati Rice 25kg Bag",
+     "qty": 25.0,
+     "amount": 55100.0,
+     "hsn": "1006"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 3.0,
+     "amount": 527.13,
+     "hsn": "3808"
+    },
+    {
+     "product": "Masala Tea 1kg",
+     "qty": 25.0,
+     "amount": 11031.0,
+     "hsn": "0902"
+    },
+    {
+     "product": "Toor Dal",
+     "qty": 5.0,
+     "amount": 861.0,
+     "hsn": "0713"
+    },
+    {
+     "product": "A4 Copier Paper 75 GSM",
+     "qty": 3.0,
+     "amount": 834.0,
+     "hsn": "4802"
+    }
+   ]
+  },
+  {
+   "doc_id": "reg_002",
+   "file": "regional/images/reg_002.jpg",
+   "sha256": "7de7bfde779b8df328b2a8747e07c07d3b4cfd05255ee3c3fc4f6b137c2e63c6",
+   "part": "hindi",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 25.0,
+     "amount": 6300.0,
+     "hsn": "3808"
+    },
+    {
+     "product": "बासमती चावल 25 किलो बोरी",
+     "qty": 3.0,
+     "amount": 5290.74,
+     "hsn": "1006"
+    },
+    {
+     "product": "तूर दाल",
+     "qty": 6.0,
+     "amount": 990.0,
+     "hsn": "0713"
+    }
+   ]
+  },
+  {
+   "doc_id": "reg_004",
+   "file": "regional/images/reg_004.jpg",
+   "sha256": "4ea70e3eaa1d236fa813362b2873e00fa1ee78189c0a1d1b463388586657116c",
+   "part": "hindi",
+   "layout": "classic",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "Laptop 14 inch i5",
+     "qty": 3.0,
+     "amount": 166353.0,
+     "hsn": "8471"
+    },
+    {
+     "product": "Copper Wire 1.5 sq mm 90m",
+     "qty": 25.0,
+     "amount": 35425.0,
+     "hsn": "8544"
+    },
+    {
+     "product": "Corrugated Carton Box",
+     "qty": 12.0,
+     "amount": 624.0,
+     "hsn": "4819"
+    }
+   ]
+  },
+  {
+   "doc_id": "reg_008",
+   "file": "regional/images/reg_008.jpg",
+   "sha256": "220ca7a2cfbf4b8410f721dfa40ab42e7bf723d453161cc57ac9873b3fb064de",
+   "part": "hindi",
+   "layout": "handwritten",
+   "level": "photo",
+   "rows": [
+    {
+     "product": "तूर दाल",
+     "qty": 10.0,
+     "amount": 1132.3,
+     "hsn": "0713"
+    },
+    {
+     "product": "छत का पंखा 1200mm",
+     "qty": 10.0,
+     "amount": 21601.4,
+     "hsn": "8414"
+    },
+    {
+     "product": "Hand Sanitizer 500ml",
+     "qty": 1.0,
+     "amount": 226.13,
+     "hsn": "3808"
+    },
+    {
+     "product": "बॉल पेन (50 का डिब्बा)",
+     "qty": 100.0,
+     "amount": 28601.0,
+     "hsn": "9608"
+    },
+    {
+     "product": "प्लास्टिक कुर्सी",
+     "qty": 1.0,
+     "amount": 604.0,
+     "hsn": "9401"
+    },
+    {
+     "product": "चमड़े के जूते",
+     "qty": 1.0,
+     "amount": 2218.0,
+     "hsn": "6403"
+    },
+    {
+     "product": "भाड़ा शुल्क (GTA)",
+     "qty": 2.0,
+     "amount": 8048.0,
+     "hsn": "996511"
+    },
+    {
+     "product": "बासमती चावल 25 किलो बोरी",
+     "qty": 4.0,
+     "amount": 10108.0,
+     "hsn": "1006"
+    }
+   ]
+  },
+  {
+   "doc_id": "reg_038",
+   "file": "regional/images/reg_038.jpg",
+   "sha256": "574958c608c5e44be90bec813f7c632b64d66b3e0a48e9de00edff6bc0522e19",
+   "part": "hindi",
+   "layout": "classic",
+   "level": "scan",
+   "rows": [
+    {
+     "product": "Laptop 14 inch i5",
+     "qty": 1.0,
+     "amount": 48981.0,
+     "hsn": "8471"
+    }
+   ]
+  }
+ ]
+}

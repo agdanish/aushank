@@ -1,0 +1,32 @@
+{
+ "what": "V3 challenge pages, locked part. Fingerprints only: the truth is not on this disk",
+ "pages": 120,
+ "seeds": "20271000 to 20271959",
+ "families": {
+  "capture": 10,
+  "clean": 10,
+  "faint_free": 10,
+  "faint_priced": 10,
+  "free_row": 10,
+  "hard_codes": 10,
+  "hidden_fields": 10,
+  "maker_beside": 10,
+  "repeated": 10,
+  "row_damage": 10,
+  "shared_band": 10,
+  "thin": 10
+ },
+ "order": "blocks of twelve, one page of each family in each; inside a block by SHA-256",
+ "all": "a85d01fb2a68fb3f3db6cddbf85614584be8a2688c7b95af5cf687889d8643d6",
+ "made_with": {
+  "version": 1,
+  "script": "7be451c18f15f01f83c777881c22e905c10c6c5a45ea1ac0c9a5935e4732b2fd",
+  "src/aushank/synth/bills.py": "265184569aee41f8ecc2541309337507c174de1d59d2070b2d0ef45b95272195",
+  "src/aushank/synth/damage.py": "95a6ea4a58698339f50f409d5f8b27a10c2bd26c37dc07dea7c1f256db70ee5d",
+  "src/aushank/synth/fonts.py": "d61d49ec4f4165ded538845d5350533b7d4cf802e1cfd2b8898e367487e35bdf",
+  "data/registry/shapes_of_invented_pages.json.gz": "f53d32bb6e4f6e0c76364143cbaa6324e5cbc98442b6d277019a8854869c36d2",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0"
+ }
+}

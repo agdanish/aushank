@@ -1,0 +1,172 @@
+{
+ "what": "No real bill is in this copy: no name, no line, no label, no reply. The entry does not rest on them. The rule: tools/public_filter.py, docs/ELIGIBILITY.md.",
+ "totals": "Totals over all bills stand in the result files as they were published. Where bills are held back they cannot be recomputed here.",
+ "V1": {
+  "bills_with_a_masked_picture": 132,
+  "released": 0,
+  "held_back": 132,
+  "could_not_be_masked": 2,
+  "held_back_by_reason": {
+   "passed our privacy check, but the contest's rule on data does not settle that it may be used": 89,
+   "not proven to be a bill between two firms": 32,
+   "a word that points to a patient or doctor": 9,
+   "seen: handwriting": 3,
+   "a statement or ledger, no invoice": 3,
+   "could not be masked": 2,
+   "seen: name, address or letterhead": 1
+  },
+  "test_bills": {
+   "all": 68,
+   "released": 0,
+   "held_back": 68
+  }
+ },
+ "V2": {
+  "bills_with_a_masked_picture": 174,
+  "released": 0,
+  "held_back": 174,
+  "could_not_be_masked": 6,
+  "held_back_by_reason": {
+   "passed our privacy check, but the contest's rule on data does not settle that it may be used": 127,
+   "not proven to be a bill between two firms": 28,
+   "a word that points to a patient or doctor": 9,
+   "seen: name, address or letterhead": 8,
+   "could not be masked": 6,
+   "a statement or ledger, no invoice": 4,
+   "an identity word is left": 2,
+   "an identity word is left, sideways": 2,
+   "a word for an identity followed by a number, sideways": 1,
+   "a long number that the original prints outside the table": 1,
+   "seen: stamp or signature with a name": 1,
+   "seen: handwriting": 1
+  }
+ },
+ "note": "A bill can have more than one reason.",
+ "bills_held_back_of_result": {},
+ "not_in_this_copy": [
+  "data/bills/manifest.jsonl",
+  "data/labels/checked/blind.csv",
+  "docs/rigour/V2_ADJUDICATION.md",
+  "results/rigour/v2_gate.json",
+  "results/rigour/v2_source.json",
+  "scripts/rigour/adjudicate.py",
+  "scripts/rigour/v2_pages.py",
+  "scripts/rigour/v2_read.py",
+  "scripts/rigour/v2_source.py"
+ ],
+ "files": {
+  "configs/more_masks.json": {
+   "original_sha256": "53c8deee7aaf9dec276b6a70dbdc76681d8ff5829f8b298fd73a07ace7710f13",
+   "original_sha256_plain_line_ends": "53c8deee7aaf9dec276b6a70dbdc76681d8ff5829f8b298fd73a07ace7710f13",
+   "copy_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "changed": {
+    "entries": 42
+   }
+  },
+  "data/ocr_readings/tuning.readings.json.gz": {
+   "original_sha256": "f9acf6f17fb88b055887a601d4ff2ab995e77110fa45f7ce5e0a798db85672d1",
+   "original_sha256_plain_line_ends": "f9acf6f17fb88b055887a601d4ff2ab995e77110fa45f7ce5e0a798db85672d1",
+   "copy_sha256": "1c11f6440931f44db77a48668642128b9d5be052369cc4df71ad466026ec3504",
+   "changed": {
+    "entries": 64
+   }
+  },
+  "docs/ERRATA.md": {
+   "original_sha256": "c490e70dc428da6b39403efea1ecaa53444821241d894725503ed0ee45899879",
+   "original_sha256_plain_line_ends": "c490e70dc428da6b39403efea1ecaa53444821241d894725503ed0ee45899879",
+   "copy_sha256": "3ba95e9f1a4206d49dde67bbafa2af6d96943926e4babbe4f5ceaf072bc45537",
+   "changed": {
+    "words": 1
+   }
+  },
+  "docs/FREEZES.md": {
+   "original_sha256": "2643ed91a0b3f60d91e9e52a6689de54cf8e7e91217ef2dd2195ac5dee8d9f54",
+   "original_sha256_plain_line_ends": "2643ed91a0b3f60d91e9e52a6689de54cf8e7e91217ef2dd2195ac5dee8d9f54",
+   "copy_sha256": "0e02d576594b45532faac53c9cee504d30e22cad0ddeb67e0790d4a059a6cec9",
+   "changed": {
+    "private notes": 1
+   }
+  },
+  "docs/TEST_PLAN.md": {
+   "original_sha256": "bb462d4db4670113557b2b88bca9af65cba3b00725336ab8e107ba23bd39adbd",
+   "original_sha256_plain_line_ends": "bb462d4db4670113557b2b88bca9af65cba3b00725336ab8e107ba23bd39adbd",
+   "copy_sha256": "c087c365dafeb8ecdd4294a5896ed7f645d292d47904c54539545c6a45212e2a",
+   "changed": {
+    "private notes": 1,
+    "words": 1
+   }
+  },
+  "docs/rigour/V2_CONFIRMATION_PROTOCOL.md": {
+   "original_sha256": "2fc84535b5e00d18151f19724b878f031b359137e96b861e5d386f7df37f9261",
+   "original_sha256_plain_line_ends": "2fc84535b5e00d18151f19724b878f031b359137e96b861e5d386f7df37f9261",
+   "copy_sha256": "3cf40a0b4e1c39c59afa1a98dc8a66b9de991271ae20b7e6ae5fddfbb32fed1b",
+   "changed": {
+    "private notes": 1
+   }
+  },
+  "docs/v3/DATASET_PROVENANCE.md": {
+   "original_sha256": "14fde713598f976b9c4a30f0899c33df7b5ea6252203a436da01154c8e40b249",
+   "original_sha256_plain_line_ends": "14fde713598f976b9c4a30f0899c33df7b5ea6252203a436da01154c8e40b249",
+   "copy_sha256": "cd2fb9db62b9c99df76fb2914f1577ca87ae5bf4f43e736df223c3f5ef5ad96a",
+   "changed": {
+    "private notes": 1
+   }
+  },
+  "docs/v3/WORKFLOW_AND_IMPACT.md": {
+   "original_sha256": "d34f8d53ce7caae3a3fecef40e7f70c9017e759eadb5eb9094fae76ae667737f",
+   "original_sha256_plain_line_ends": "d34f8d53ce7caae3a3fecef40e7f70c9017e759eadb5eb9094fae76ae667737f",
+   "copy_sha256": "8ce5360fc857309fe9d328a1284729aac898562cec5c0aa8669cd4023e5e4379",
+   "changed": {
+    "private notes": 1
+   }
+  },
+  "product/guard_cost.json": {
+   "original_sha256": "d726ff017465765dde821f5ce3cfae80dba80bae1281b18afe9b96e50543fa34",
+   "original_sha256_plain_line_ends": "d726ff017465765dde821f5ce3cfae80dba80bae1281b18afe9b96e50543fa34",
+   "copy_sha256": "6c85b0266fd45d0dbcc09ead66f817a625ba41a78b6a17bd98dc1bb9b297158e",
+   "changed": {
+    "entries": 33
+   }
+  },
+  "results/summary.json": {
+   "original_sha256": "e95dd9d8c9f9a498a4ba6e9f9069f19e4265648e739429deb756704044d70191",
+   "original_sha256_plain_line_ends": "e95dd9d8c9f9a498a4ba6e9f9069f19e4265648e739429deb756704044d70191",
+   "copy_sha256": "42c76839b3368e5e849a897a13f3373d877402025ee3f955222349a9a75b1e2b",
+   "changed": {
+    "entries": 10
+   }
+  },
+  "results/v3/why_structure_failed.json": {
+   "original_sha256": "a8b318e5926a20cebf54a9a807fcea69f4655744263ac7547928cf3780d267eb",
+   "original_sha256_plain_line_ends": "a8b318e5926a20cebf54a9a807fcea69f4655744263ac7547928cf3780d267eb",
+   "copy_sha256": "0dc9f5ee836eb85f9ce744eaae25e57b93cf83be42eec27f574408aae432d0d6",
+   "changed": {
+    "entries": 31
+   }
+  },
+  "results/v4/dev.json": {
+   "original_sha256": "ebec00546b12e19624921877cd1f0d59f964b50f501547d0410b64bf2c276d38",
+   "original_sha256_plain_line_ends": "ebec00546b12e19624921877cd1f0d59f964b50f501547d0410b64bf2c276d38",
+   "copy_sha256": "9556754de50c3f56bd8593462dbf6fc02eecffe36114f7634f56267d0e1ce6aa",
+   "changed": {
+    "entries": 16
+   }
+  },
+  "serve/colab.ipynb": {
+   "original_sha256": "9a9efd33955c3c7ac4ec520f08a741a743ad536ee2260bc298fe46160946f03b",
+   "original_sha256_plain_line_ends": "9a9efd33955c3c7ac4ec520f08a741a743ad536ee2260bc298fe46160946f03b",
+   "copy_sha256": "47484d0c46d1d6540781c27227938c632168915d7392849641a00e0c19fe4689",
+   "changed": {
+    "rewritten for the copy": 1
+   }
+  },
+  "v3data/.gitignore": {
+   "original_sha256": "afc5458640768758e963720b5256efc26d6d097b9e908e77423c6c75a8deced2",
+   "original_sha256_plain_line_ends": "afc5458640768758e963720b5256efc26d6d097b9e908e77423c6c75a8deced2",
+   "copy_sha256": "0079c1be9b4b48fae6d77209682d0179f2023b929e1ed23b4136fa7ecf5ead67",
+   "changed": {
+    "rewritten for the copy": 1
+   }
+  }
+ }
+}

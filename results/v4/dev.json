@@ -1,0 +1,1901 @@
+{
+ "what": "V4 is chosen here: which places need a second witness. Exploratory, on pages that were all seen before.",
+ "kind": "exploratory, all pages seen before",
+ "rule_of_choice": "written before any variant was scored: among the variants\n  1. whose slips are not above V3's on each of tuning, calibration, development (the lower of V3's two counts, see below),\n  2. that still notice on each of the three sets at least as many injected priced double skips as \"sums or same count\",\ntake the one with the fewest looks over the three sets together; at a tie the fewest on tuning, then the one that notices more injected skips, then the one with fewer switches.",
+ "code": {
+  "v4/ledger.py": "275b017acec0daa5b9e7c1d2f4ba73ad3e3e23b889d17df9e9b0db0bdd402830",
+  "v4/pipeline.py": "954c83c2be5c640bdcf44356b4ead922d2b6f62565b495b7592d0a55756181ef",
+  "scripts/v4/v4_dev.py": "d7d36df3b2463020fb3b6ae0e289c8371d9875830b645300bf88ed2aab01617f"
+ },
+ "variants": {
+  "witness": {
+   "room": "witness",
+   "own_step": false,
+   "settled": false,
+   "row_like": false,
+   "ocr_batch": false,
+   "unplaced": "shown"
+  },
+  "own_step": {
+   "room": "always",
+   "own_step": true,
+   "settled": false,
+   "row_like": false,
+   "ocr_batch": false,
+   "unplaced": "shown"
+  },
+  "settled": {
+   "room": "always",
+   "own_step": false,
+   "settled": true,
+   "row_like": false,
+   "ocr_batch": false,
+   "unplaced": "shown"
+  },
+  "batch": {
+   "room": "always",
+   "own_step": false,
+   "settled": false,
+   "row_like": false,
+   "ocr_batch": true,
+   "unplaced": "shown"
+  },
+  "witness+batch": {
+   "room": "witness",
+   "own_step": false,
+   "settled": false,
+   "row_like": false,
+   "ocr_batch": true,
+   "unplaced": "shown"
+  },
+  "witness+batch+settled": {
+   "room": "witness",
+   "own_step": false,
+   "settled": true,
+   "row_like": false,
+   "ocr_batch": true,
+   "unplaced": "shown"
+  },
+  "witness+batch+settled+row_like": {
+   "room": "witness",
+   "own_step": false,
+   "settled": true,
+   "row_like": true,
+   "ocr_batch": true,
+   "unplaced": "shown"
+  },
+  "print+batch+row_like": {
+   "room": "print",
+   "own_step": false,
+   "settled": false,
+   "row_like": true,
+   "ocr_batch": true,
+   "unplaced": "shown"
+  },
+  "witness, asked": {
+   "room": "witness",
+   "own_step": false,
+   "settled": false,
+   "row_like": false,
+   "ocr_batch": false,
+   "unplaced": "asked"
+  }
+ },
+ "sets": {
+  "tuning": {
+   "pages": 50,
+   "left_out": [],
+   "printed_rows": 128,
+   "systems": {
+    "simple": {
+     "slips": 1,
+     "looks": 4,
+     "looks_per_100_rows": 3.1,
+     "lines_to_a_person": 3,
+     "places": {},
+     "pages_to_count": 1,
+     "pages_without_any_work": 47,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 1,
+       "new": 1,
+       "on_a_page_that_was_complete": 108
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 70
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 107
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 70
+      }
+     }
+    },
+    "V3, as its scorer counts": {
+     "slips": 1,
+     "looks": 18,
+     "looks_per_100_rows": 14.1,
+     "lines_to_a_person": 4,
+     "places": {
+      "room": 10,
+      "row": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 35,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {}
+    },
+    "V3": {
+     "slips": 1,
+     "looks": 19,
+     "looks_per_100_rows": 14.8,
+     "lines_to_a_person": 5,
+     "places": {
+      "room": 10,
+      "row": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 35,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 1,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 88,
+       "on_a_page_that_was_complete": 88
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 63,
+       "on_a_page_that_was_complete": 63
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 106,
+       "new": 87,
+       "on_a_page_that_was_complete": 88
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 55,
+       "new": 49,
+       "on_a_page_that_was_complete": 63
+      }
+     }
+    },
+    "witness": {
+     "slips": 1,
+     "looks": 10,
+     "looks_per_100_rows": 7.8,
+     "lines_to_a_person": 4,
+     "places": {
+      "row": 2,
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 42,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 104,
+       "on_a_page_that_was_complete": 104
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 75,
+       "new": 72,
+       "on_a_page_that_was_complete": 104
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 21,
+       "new": 19,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    },
+    "own_step": {
+     "slips": 1,
+     "looks": 15,
+     "looks_per_100_rows": 11.7,
+     "lines_to_a_person": 4,
+     "places": {
+      "room": 7,
+      "row": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 37,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 93,
+       "on_a_page_that_was_complete": 93
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 67,
+       "new": 58,
+       "on_a_page_that_was_complete": 93
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 28,
+       "new": 26,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    },
+    "settled": {
+     "slips": 1,
+     "looks": 16,
+     "looks_per_100_rows": 12.5,
+     "lines_to_a_person": 4,
+     "places": {
+      "room": 8,
+      "row": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 37,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 93,
+       "on_a_page_that_was_complete": 93
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 106,
+       "new": 92,
+       "on_a_page_that_was_complete": 93
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 46,
+       "new": 44,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    },
+    "batch": {
+     "slips": 1,
+     "looks": 17,
+     "looks_per_100_rows": 13.3,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 10,
+      "row": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 35,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 88,
+       "on_a_page_that_was_complete": 88
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 63,
+       "on_a_page_that_was_complete": 63
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 106,
+       "new": 87,
+       "on_a_page_that_was_complete": 88
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 55,
+       "new": 49,
+       "on_a_page_that_was_complete": 63
+      }
+     }
+    },
+    "witness+batch": {
+     "slips": 1,
+     "looks": 9,
+     "looks_per_100_rows": 7.0,
+     "lines_to_a_person": 3,
+     "places": {
+      "row": 2,
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 42,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 104,
+       "on_a_page_that_was_complete": 104
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 75,
+       "new": 72,
+       "on_a_page_that_was_complete": 104
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 21,
+       "new": 19,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    },
+    "witness+batch+settled": {
+     "slips": 1,
+     "looks": 9,
+     "looks_per_100_rows": 7.0,
+     "lines_to_a_person": 3,
+     "places": {
+      "row": 2,
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 42,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 104,
+       "on_a_page_that_was_complete": 104
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 75,
+       "new": 72,
+       "on_a_page_that_was_complete": 104
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 21,
+       "new": 19,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    },
+    "witness+batch+settled+row_like": {
+     "slips": 1,
+     "looks": 7,
+     "looks_per_100_rows": 5.5,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 44,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 106,
+       "new": 105,
+       "on_a_page_that_was_complete": 106
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 69,
+       "new": 69,
+       "on_a_page_that_was_complete": 70
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 74,
+       "new": 73,
+       "on_a_page_that_was_complete": 106
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 19,
+       "new": 19,
+       "on_a_page_that_was_complete": 70
+      }
+     }
+    },
+    "print+batch+row_like": {
+     "slips": 1,
+     "looks": 7,
+     "looks_per_100_rows": 5.5,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 44,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 106,
+       "new": 105,
+       "on_a_page_that_was_complete": 106
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 69,
+       "new": 69,
+       "on_a_page_that_was_complete": 70
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 22,
+       "new": 21,
+       "on_a_page_that_was_complete": 106
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 19,
+       "new": 19,
+       "on_a_page_that_was_complete": 70
+      }
+     }
+    },
+    "witness, asked": {
+     "slips": 1,
+     "looks": 11,
+     "looks_per_100_rows": 8.6,
+     "lines_to_a_person": 5,
+     "places": {
+      "row": 2,
+      "room": 2,
+      "page": 1,
+      "line": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 42,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 108,
+       "noticed": 107,
+       "new": 104,
+       "on_a_page_that_was_complete": 104
+      },
+      "free": {
+       "cases": 70,
+       "noticed": 70,
+       "new": 68,
+       "on_a_page_that_was_complete": 68
+      },
+      "priced, ink lost too": {
+       "cases": 107,
+       "noticed": 75,
+       "new": 72,
+       "on_a_page_that_was_complete": 104
+      },
+      "free, ink lost too": {
+       "cases": 70,
+       "noticed": 21,
+       "new": 19,
+       "on_a_page_that_was_complete": 68
+      }
+     }
+    }
+   }
+  },
+  "calibration": {
+   "pages": 60,
+   "left_out": [],
+   "printed_rows": 549,
+   "systems": {
+    "simple": {
+     "slips": 9,
+     "looks": 2,
+     "looks_per_100_rows": 0.4,
+     "lines_to_a_person": 2,
+     "places": {},
+     "pages_to_count": 0,
+     "pages_without_any_work": 58,
+     "lines_shown_that_nobody_printed": 5,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0010",
+      "calibration-0022",
+      "calibration-0024",
+      "calibration-0037",
+      "calibration-0089",
+      "calibration-0109",
+      "calibration-0159",
+      "calibration-0166"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 4,
+       "new": 4,
+       "on_a_page_that_was_complete": 536
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 500
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 4,
+       "new": 4,
+       "on_a_page_that_was_complete": 531
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 500
+      }
+     }
+    },
+    "V3, as its scorer counts": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {}
+    },
+    "V3": {
+     "slips": 1,
+     "looks": 16,
+     "looks_per_100_rows": 2.9,
+     "lines_to_a_person": 13,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 47,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 531,
+       "new": 512,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 476,
+       "new": 467,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "witness": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 507,
+       "new": 489,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 239,
+       "new": 239,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "own_step": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 504,
+       "new": 486,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 448,
+       "new": 440,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "settled": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 531,
+       "new": 512,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 467,
+       "new": 458,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "batch": {
+     "slips": 2,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0089",
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 531,
+       "new": 512,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 476,
+       "new": 467,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "witness+batch": {
+     "slips": 2,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0089",
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 507,
+       "new": 489,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 239,
+       "new": 239,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "witness+batch+settled": {
+     "slips": 2,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0089",
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 507,
+       "new": 489,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 235,
+       "new": 235,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "witness+batch+settled+row_like": {
+     "slips": 2,
+     "looks": 11,
+     "looks_per_100_rows": 2.0,
+     "lines_to_a_person": 9,
+     "places": {
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0089",
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 507,
+       "new": 489,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 235,
+       "new": 235,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "print+batch+row_like": {
+     "slips": 2,
+     "looks": 11,
+     "looks_per_100_rows": 2.0,
+     "lines_to_a_person": 9,
+     "places": {
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0089",
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 274,
+       "new": 265,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 235,
+       "new": 235,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    },
+    "witness, asked": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 2.2,
+     "lines_to_a_person": 9,
+     "places": {
+      "row": 1,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "calibration-0109"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 536,
+       "noticed": 532,
+       "new": 512,
+       "on_a_page_that_was_complete": 516
+      },
+      "free": {
+       "cases": 500,
+       "noticed": 500,
+       "new": 490,
+       "on_a_page_that_was_complete": 490
+      },
+      "priced, ink lost too": {
+       "cases": 531,
+       "noticed": 507,
+       "new": 489,
+       "on_a_page_that_was_complete": 512
+      },
+      "free, ink lost too": {
+       "cases": 500,
+       "noticed": 239,
+       "new": 239,
+       "on_a_page_that_was_complete": 490
+      }
+     }
+    }
+   }
+  },
+  "development": {
+   "pages": 60,
+   "left_out": [],
+   "printed_rows": 324,
+   "systems": {
+    "simple": {
+     "slips": 2,
+     "looks": 10,
+     "looks_per_100_rows": 3.1,
+     "lines_to_a_person": 5,
+     "places": {},
+     "pages_to_count": 1,
+     "pages_without_any_work": 55,
+     "lines_shown_that_nobody_printed": 11,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "v3d-010",
+      "v3d-032"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 22,
+       "new": 20,
+       "on_a_page_that_was_complete": 304
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 19,
+       "new": 19,
+       "on_a_page_that_was_complete": 298
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 18,
+       "new": 16,
+       "on_a_page_that_was_complete": 293
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 16,
+       "new": 16,
+       "on_a_page_that_was_complete": 284
+      }
+     }
+    },
+    "V3, as its scorer counts": {
+     "slips": 0,
+     "looks": 11,
+     "looks_per_100_rows": 3.4,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 3,
+      "line": 5
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {}
+    },
+    "V3": {
+     "slips": 4,
+     "looks": 12,
+     "looks_per_100_rows": 3.7,
+     "lines_to_a_person": 4,
+     "places": {
+      "room": 3,
+      "line": 5
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 7,
+     "pages_with_a_slip": [
+      "v3d-034"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 309,
+       "new": 272,
+       "on_a_page_that_was_complete": 272
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 296,
+       "new": 273,
+       "on_a_page_that_was_complete": 274
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 294,
+       "new": 260,
+       "on_a_page_that_was_complete": 263
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 253,
+       "new": 233,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "witness": {
+     "slips": 0,
+     "looks": 14,
+     "looks_per_100_rows": 4.3,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 2,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 276,
+       "on_a_page_that_was_complete": 276
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 261,
+       "new": 235,
+       "on_a_page_that_was_complete": 270
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "own_step": {
+     "slips": 1,
+     "looks": 14,
+     "looks_per_100_rows": 4.3,
+     "lines_to_a_person": 3,
+     "places": {
+      "line": 5,
+      "room": 2,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "v3d-010"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 309,
+       "new": 271,
+       "on_a_page_that_was_complete": 271
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 249,
+       "new": 219,
+       "on_a_page_that_was_complete": 266
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 213,
+       "new": 194,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "settled": {
+     "slips": 0,
+     "looks": 15,
+     "looks_per_100_rows": 4.6,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 3,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 49,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 309,
+       "new": 268,
+       "on_a_page_that_was_complete": 268
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 294,
+       "new": 260,
+       "on_a_page_that_was_complete": 263
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 218,
+       "new": 198,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "batch": {
+     "slips": 0,
+     "looks": 14,
+     "looks_per_100_rows": 4.3,
+     "lines_to_a_person": 2,
+     "places": {
+      "room": 3,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 309,
+       "new": 268,
+       "on_a_page_that_was_complete": 268
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 294,
+       "new": 260,
+       "on_a_page_that_was_complete": 263
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 253,
+       "new": 233,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "witness+batch": {
+     "slips": 0,
+     "looks": 13,
+     "looks_per_100_rows": 4.0,
+     "lines_to_a_person": 2,
+     "places": {
+      "room": 2,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 51,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 276,
+       "on_a_page_that_was_complete": 276
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 261,
+       "new": 235,
+       "on_a_page_that_was_complete": 270
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "witness+batch+settled": {
+     "slips": 0,
+     "looks": 13,
+     "looks_per_100_rows": 4.0,
+     "lines_to_a_person": 2,
+     "places": {
+      "room": 2,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 51,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 276,
+       "on_a_page_that_was_complete": 276
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 261,
+       "new": 235,
+       "on_a_page_that_was_complete": 270
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "witness+batch+settled+row_like": {
+     "slips": 0,
+     "looks": 13,
+     "looks_per_100_rows": 4.0,
+     "lines_to_a_person": 2,
+     "places": {
+      "room": 2,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 51,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 276,
+       "on_a_page_that_was_complete": 276
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 261,
+       "new": 235,
+       "on_a_page_that_was_complete": 270
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "print+batch+row_like": {
+     "slips": 1,
+     "looks": 12,
+     "looks_per_100_rows": 3.7,
+     "lines_to_a_person": 2,
+     "places": {
+      "line": 5,
+      "page": 1,
+      "room": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 52,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "v3d-010"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 279,
+       "on_a_page_that_was_complete": 279
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 135,
+       "new": 115,
+       "on_a_page_that_was_complete": 273
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    },
+    "witness, asked": {
+     "slips": 0,
+     "looks": 14,
+     "looks_per_100_rows": 4.3,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 2,
+      "line": 5,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 50,
+     "lines_shown_that_nobody_printed": 1,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 309,
+       "noticed": 308,
+       "new": 276,
+       "on_a_page_that_was_complete": 276
+      },
+      "free": {
+       "cases": 298,
+       "noticed": 297,
+       "new": 270,
+       "on_a_page_that_was_complete": 270
+      },
+      "priced, ink lost too": {
+       "cases": 297,
+       "noticed": 261,
+       "new": 235,
+       "on_a_page_that_was_complete": 270
+      },
+      "free, ink lost too": {
+       "cases": 284,
+       "noticed": 130,
+       "new": 114,
+       "on_a_page_that_was_complete": 263
+      }
+     }
+    }
+   }
+  }
+ },
+ "chosen": "witness",
+ "order": [
+  [
+   36,
+   10,
+   -3047,
+   2,
+   "witness"
+  ],
+  [
+   37,
+   11,
+   -3047,
+   2,
+   "witness, asked"
+  ],
+  [
+   43,
+   16,
+   -3477,
+   2,
+   "settled"
+  ]
+ ],
+ "report": {
+  "code": {
+   "v4/ledger.py": "275b017acec0daa5b9e7c1d2f4ba73ad3e3e23b889d17df9e9b0db0bdd402830",
+   "v4/pipeline.py": "954c83c2be5c640bdcf44356b4ead922d2b6f62565b495b7592d0a55756181ef",
+   "scripts/v4/v4_dev.py": "d7d36df3b2463020fb3b6ae0e289c8371d9875830b645300bf88ed2aab01617f"
+  },
+  "blind": {
+   "pages": 38,
+   "left_out": [],
+   "printed_rows": 89,
+   "systems": {
+    "simple": {
+     "slips": 1,
+     "looks": 0,
+     "looks_per_100_rows": 0.0,
+     "lines_to_a_person": 0,
+     "places": {},
+     "pages_to_count": 0,
+     "pages_without_any_work": 38,
+     "lines_shown_that_nobody_printed": 3,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 74,
+       "noticed": 2,
+       "new": 2,
+       "on_a_page_that_was_complete": 74
+      },
+      "free": {
+       "cases": 50,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 50
+      },
+      "priced, ink lost too": {
+       "cases": 74,
+       "noticed": 2,
+       "new": 2,
+       "on_a_page_that_was_complete": 74
+      },
+      "free, ink lost too": {
+       "cases": 50,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 50
+      }
+     }
+    },
+    "V3, as its scorer counts": {
+     "slips": 0,
+     "looks": 20,
+     "looks_per_100_rows": 22.5,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 14,
+      "row": 2,
+      "line": 1
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 25,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 2,
+     "pages_with_a_slip": [],
+     "injected": {}
+    },
+    "V3": {
+     "slips": 1,
+     "looks": 22,
+     "looks_per_100_rows": 24.7,
+     "lines_to_a_person": 5,
+     "places": {
+      "room": 14,
+      "row": 2,
+      "line": 1
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 25,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 1,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 74,
+       "noticed": 74,
+       "new": 55,
+       "on_a_page_that_was_complete": 55
+      },
+      "free": {
+       "cases": 50,
+       "noticed": 50,
+       "new": 48,
+       "on_a_page_that_was_complete": 48
+      },
+      "priced, ink lost too": {
+       "cases": 74,
+       "noticed": 74,
+       "new": 55,
+       "on_a_page_that_was_complete": 55
+      },
+      "free, ink lost too": {
+       "cases": 50,
+       "noticed": 35,
+       "new": 34,
+       "on_a_page_that_was_complete": 48
+      }
+     }
+    },
+    "V4": {
+     "slips": 2,
+     "looks": 13,
+     "looks_per_100_rows": 14.6,
+     "lines_to_a_person": 3,
+     "places": {
+      "room": 6,
+      "row": 2,
+      "line": 1,
+      "page": 1
+     },
+     "pages_to_count": 1,
+     "pages_without_any_work": 30,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 2,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 74,
+       "noticed": 73,
+       "new": 71,
+       "on_a_page_that_was_complete": 72
+      },
+      "free": {
+       "cases": 50,
+       "noticed": 50,
+       "new": 48,
+       "on_a_page_that_was_complete": 48
+      },
+      "priced, ink lost too": {
+       "cases": 74,
+       "noticed": 54,
+       "new": 53,
+       "on_a_page_that_was_complete": 72
+      },
+      "free, ink lost too": {
+       "cases": 50,
+       "noticed": 7,
+       "new": 7,
+       "on_a_page_that_was_complete": 48
+      }
+     }
+    }
+   }
+  },
+  "seen": {
+   "pages": 100,
+   "left_out": [],
+   "printed_rows": 1114,
+   "systems": {
+    "simple": {
+     "slips": 6,
+     "looks": 27,
+     "looks_per_100_rows": 2.4,
+     "lines_to_a_person": 12,
+     "places": {},
+     "pages_to_count": 2,
+     "pages_without_any_work": 92,
+     "lines_shown_that_nobody_printed": 10,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [
+      "test-0017",
+      "test-0096",
+      "test-0107",
+      "test-0231",
+      "test-0312"
+     ],
+     "injected": {
+      "priced": {
+       "cases": 1097,
+       "noticed": 24,
+       "new": 12,
+       "on_a_page_that_was_complete": 1082
+      },
+      "priced, ink lost too": {
+       "cases": 1088,
+       "noticed": 20,
+       "new": 9,
+       "on_a_page_that_was_complete": 1076
+      },
+      "free": {
+       "cases": 854,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 854
+      },
+      "free, ink lost too": {
+       "cases": 854,
+       "noticed": 0,
+       "new": 0,
+       "on_a_page_that_was_complete": 854
+      }
+     }
+    },
+    "V3, as its scorer counts": {
+     "slips": 0,
+     "looks": 43,
+     "looks_per_100_rows": 3.9,
+     "lines_to_a_person": 26,
+     "places": {
+      "row": 2,
+      "room": 5,
+      "line": 10
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 75,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {}
+    },
+    "V3": {
+     "slips": 0,
+     "looks": 50,
+     "looks_per_100_rows": 4.5,
+     "lines_to_a_person": 33,
+     "places": {
+      "row": 2,
+      "room": 5,
+      "line": 10
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 72,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 1097,
+       "noticed": 1091,
+       "new": 1008,
+       "on_a_page_that_was_complete": 1012
+      },
+      "priced, ink lost too": {
+       "cases": 1088,
+       "noticed": 1084,
+       "new": 1004,
+       "on_a_page_that_was_complete": 1008
+      },
+      "free": {
+       "cases": 854,
+       "noticed": 854,
+       "new": 831,
+       "on_a_page_that_was_complete": 831
+      },
+      "free, ink lost too": {
+       "cases": 854,
+       "noticed": 835,
+       "new": 814,
+       "on_a_page_that_was_complete": 831
+      }
+     }
+    },
+    "V4": {
+     "slips": 0,
+     "looks": 40,
+     "looks_per_100_rows": 3.6,
+     "lines_to_a_person": 26,
+     "places": {
+      "row": 2,
+      "line": 10,
+      "room": 2
+     },
+     "pages_to_count": 0,
+     "pages_without_any_work": 75,
+     "lines_shown_that_nobody_printed": 0,
+     "printed_lines_read_but_not_shown": 0,
+     "pages_with_a_slip": [],
+     "injected": {
+      "priced": {
+       "cases": 1097,
+       "noticed": 1091,
+       "new": 1018,
+       "on_a_page_that_was_complete": 1022
+      },
+      "priced, ink lost too": {
+       "cases": 1088,
+       "noticed": 1018,
+       "new": 950,
+       "on_a_page_that_was_complete": 1018
+      },
+      "free": {
+       "cases": 854,
+       "noticed": 854,
+       "new": 831,
+       "on_a_page_that_was_complete": 831
+      },
+      "free, ink lost too": {
+       "cases": 854,
+       "noticed": 585,
+       "new": 585,
+       "on_a_page_that_was_complete": 831
+      }
+     }
+    }
+   }
+  }
+ }
+}

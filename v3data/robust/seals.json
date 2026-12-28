@@ -1,0 +1,2118 @@
+{
+ "what": "simulated pictures of the 24 sealed sheets. Fingerprints of the files",
+ "seed": 20274000,
+ "rows": [
+  {
+   "doc_id": "r01-clean",
+   "sheet": 1,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r01-clean.jpg",
+   "file": "293be623fe1289b7f87dc61fbe0dd5a7144d0ae21e413bb3f62c4153c93db5ea"
+  },
+  {
+   "doc_id": "r01-hand-strong",
+   "sheet": 1,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r01-hand-strong.jpg",
+   "file": "8548c993a3b17e403a937acba426b0bf6fcb124c6f596c8a1e2ea18a63208728"
+  },
+  {
+   "doc_id": "r01-screen-strong",
+   "sheet": 1,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r01-screen-strong.jpg",
+   "file": "75eea9102a192376646da1140ac079f73a17d4db8a55aed7df897d0d2aa71792"
+  },
+  {
+   "doc_id": "r01-dark-strong",
+   "sheet": 1,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r01-dark-strong.jpg",
+   "file": "0f50134a4417d1c096bfb1bb6340dabfbb81c678f65072a2a3cba06d5e147a78"
+  },
+  {
+   "doc_id": "r01-blur-strong",
+   "sheet": 1,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r01-blur-strong.jpg",
+   "file": "48ef76e37335d6c2dee4dcc2bf93c829754a94a4c76fe2214bf920d4764c2d2e"
+  },
+  {
+   "doc_id": "r01-sent-strong",
+   "sheet": 1,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r01-sent-strong.jpg",
+   "file": "7be1dd9bbe0226cf282eb6baf32397cd41562029da9e85687ed993db9bf40d38"
+  },
+  {
+   "doc_id": "r01-hand-mild",
+   "sheet": 1,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r01-hand-mild.jpg",
+   "file": "1def7d1e17aff1c7ba7004bc2c74a096a1547e0977e717e7ebe7ab099e54aa4a"
+  },
+  {
+   "doc_id": "r01-screen-mild",
+   "sheet": 1,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r01-screen-mild.jpg",
+   "file": "c902ff2dde38559c4273ec5aa8398f07eeea09138022674062d352c031add52b"
+  },
+  {
+   "doc_id": "r01-dark-mild",
+   "sheet": 1,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r01-dark-mild.jpg",
+   "file": "cfefb7fa53806da2c5a20fdad7f0aa71e3a8dec5e4322d9d14dc480a5d594b34"
+  },
+  {
+   "doc_id": "r01-blur-mild",
+   "sheet": 1,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r01-blur-mild.jpg",
+   "file": "8e808df62df8122a5676548d71e1f73a8b8f94b6f0c721359eee155267a11440"
+  },
+  {
+   "doc_id": "r01-sent-mild",
+   "sheet": 1,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r01-sent-mild.jpg",
+   "file": "cb6f6cfa731b6c3c01b891df75607f25ccd1c82161bf5de9069957ec8b521897"
+  },
+  {
+   "doc_id": "r02-clean",
+   "sheet": 2,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r02-clean.jpg",
+   "file": "8b8a58034fa04de5bf01d177778f65e163c3cc0e9cb9e868b474b905931f51f9"
+  },
+  {
+   "doc_id": "r02-hand-strong",
+   "sheet": 2,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r02-hand-strong.jpg",
+   "file": "e895a16145f4b9b201d578bcc3c6d05b78eea1d3186488f82bd8b848403704af"
+  },
+  {
+   "doc_id": "r02-screen-strong",
+   "sheet": 2,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r02-screen-strong.jpg",
+   "file": "5a31e9fd5920519483539cf18970bf4ef14dc9246d2ae9682ec4d9f3b112b851"
+  },
+  {
+   "doc_id": "r02-dark-strong",
+   "sheet": 2,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r02-dark-strong.jpg",
+   "file": "8942e06d0c9179c35865386d3f8a2d62c6f8699efc38812edf4ee9309c179303"
+  },
+  {
+   "doc_id": "r02-blur-strong",
+   "sheet": 2,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r02-blur-strong.jpg",
+   "file": "0fc62a4da2453963d25530821002c76ae289ed1ae67f36d91623b282006a18bd"
+  },
+  {
+   "doc_id": "r02-sent-strong",
+   "sheet": 2,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r02-sent-strong.jpg",
+   "file": "0cca18e5f7a43a08a3d049f40e8c4eea0b4afcb1dbf6b1bf8b0846fa97f8f248"
+  },
+  {
+   "doc_id": "r02-hand-mild",
+   "sheet": 2,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r02-hand-mild.jpg",
+   "file": "caae4fc270fb1fd641fed175d4c2eca61c665ce6bfdf15339769d5ef970071f0"
+  },
+  {
+   "doc_id": "r02-screen-mild",
+   "sheet": 2,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r02-screen-mild.jpg",
+   "file": "237debe95c09339bf2a6af2bdd13d4aeac58d4d65515f697bf9d57a9c65271c3"
+  },
+  {
+   "doc_id": "r02-dark-mild",
+   "sheet": 2,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r02-dark-mild.jpg",
+   "file": "bca9811b93c6f2d289f97149af97be3a744d3ca3888a01fb42b7321b0997535d"
+  },
+  {
+   "doc_id": "r02-blur-mild",
+   "sheet": 2,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r02-blur-mild.jpg",
+   "file": "471e2b9ad2834f4c482a58378c496bb6e226cc821075f56fc9ed33061d2196ac"
+  },
+  {
+   "doc_id": "r02-sent-mild",
+   "sheet": 2,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r02-sent-mild.jpg",
+   "file": "8974c7edb9f7a96b4221f8f4663bca2567560e9972c0290be883be9a6d2a3fbe"
+  },
+  {
+   "doc_id": "r03-clean",
+   "sheet": 3,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r03-clean.jpg",
+   "file": "85a0f359b7536de7b363bfb5b8892e18ef00faad8a8d6fd6c4a07be36af3ea9e"
+  },
+  {
+   "doc_id": "r03-hand-strong",
+   "sheet": 3,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r03-hand-strong.jpg",
+   "file": "0dda64c0f81e7387495723b5296c6d973f51e3ecce3610e220bd96ecb92dff97"
+  },
+  {
+   "doc_id": "r03-screen-strong",
+   "sheet": 3,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r03-screen-strong.jpg",
+   "file": "ced994d58777843bbf25ed8d24bf05e176417aad99f6638c1143ad407fed818c"
+  },
+  {
+   "doc_id": "r03-dark-strong",
+   "sheet": 3,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r03-dark-strong.jpg",
+   "file": "ed12ed9d93f27f8a17ea750862fec9529142543311757607902ec3de6ddac3c6"
+  },
+  {
+   "doc_id": "r03-blur-strong",
+   "sheet": 3,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r03-blur-strong.jpg",
+   "file": "12b8bab056f5eb60f8ac2cb70a7dc998aa245553315a3def405ffb12aafc9cf4"
+  },
+  {
+   "doc_id": "r03-sent-strong",
+   "sheet": 3,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r03-sent-strong.jpg",
+   "file": "9dff152aac47931b51f8a05896f93d9099cdeb95614836724a10bd1e35698bfb"
+  },
+  {
+   "doc_id": "r03-hand-mild",
+   "sheet": 3,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r03-hand-mild.jpg",
+   "file": "9dc8784357cd7e81acbb86b4242909a47f9236a7e87218e43ddfad5ede31b939"
+  },
+  {
+   "doc_id": "r03-screen-mild",
+   "sheet": 3,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r03-screen-mild.jpg",
+   "file": "e44c8ae434a9666be4a60a20648fd94ce59ea472970fa0f38d52e59defefa93c"
+  },
+  {
+   "doc_id": "r03-dark-mild",
+   "sheet": 3,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r03-dark-mild.jpg",
+   "file": "d12d8c1c74146c92da8374d25e09ae0b2c650bbe2e0a8afaf20a0d0052b10618"
+  },
+  {
+   "doc_id": "r03-blur-mild",
+   "sheet": 3,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r03-blur-mild.jpg",
+   "file": "7e311d3a2d50c5bdb36ff72744f3b52913e8b9aa3746921a7acb59638c4834f6"
+  },
+  {
+   "doc_id": "r03-sent-mild",
+   "sheet": 3,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r03-sent-mild.jpg",
+   "file": "10ffe05a7e18e2e87504e846245fe0957efffa6174e959616da0f13a886f6b7a"
+  },
+  {
+   "doc_id": "r04-clean",
+   "sheet": 4,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r04-clean.jpg",
+   "file": "49429629f26f580156c4e9881095b790d0366f21bab2df3d5ba62b94069218a2"
+  },
+  {
+   "doc_id": "r04-hand-strong",
+   "sheet": 4,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r04-hand-strong.jpg",
+   "file": "c627201825e6ba3d60debf038a61951012e66cf5626c7fbcce47e81c8921c166"
+  },
+  {
+   "doc_id": "r04-screen-strong",
+   "sheet": 4,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r04-screen-strong.jpg",
+   "file": "c7ff76f25a57a5eb83635d6790b9243a43074cc3e7aa2f82bc865e9e075e4861"
+  },
+  {
+   "doc_id": "r04-dark-strong",
+   "sheet": 4,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r04-dark-strong.jpg",
+   "file": "b6d003b80441b880688795f720f5cff47384872506e292cfe9a90dc136145406"
+  },
+  {
+   "doc_id": "r04-blur-strong",
+   "sheet": 4,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r04-blur-strong.jpg",
+   "file": "eccd63d4e163c7eb3d2e5591f521046ba900f1638611267286c6c2cb1e023dc7"
+  },
+  {
+   "doc_id": "r04-sent-strong",
+   "sheet": 4,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r04-sent-strong.jpg",
+   "file": "7462a27aacdbd659ab01caa2cf4bf589cbd43ca42edb23db0587d6ccafec0467"
+  },
+  {
+   "doc_id": "r04-hand-mild",
+   "sheet": 4,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r04-hand-mild.jpg",
+   "file": "aa9414d264fe68ddc1099c135971632a06a9d656a27592573acbf5ab75193caa"
+  },
+  {
+   "doc_id": "r04-screen-mild",
+   "sheet": 4,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r04-screen-mild.jpg",
+   "file": "c2dd42f7b141c47728f60195dd184ffc6c42abaeeb58e260a486129f0f968e03"
+  },
+  {
+   "doc_id": "r04-dark-mild",
+   "sheet": 4,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r04-dark-mild.jpg",
+   "file": "6a16b4bf390bee4ec780ec3332e2e206b18ad826e43c6dac41d7fda2deabbcf2"
+  },
+  {
+   "doc_id": "r04-blur-mild",
+   "sheet": 4,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r04-blur-mild.jpg",
+   "file": "49dac7e77b075cf7bbaa76cf3aa61c2bebb66d3884908661261c7ae58232c276"
+  },
+  {
+   "doc_id": "r04-sent-mild",
+   "sheet": 4,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r04-sent-mild.jpg",
+   "file": "1893dd40a1ec5b6b8e69ace80fd2b01173ca89a67df1291b761e2ac3466e02ad"
+  },
+  {
+   "doc_id": "r05-clean",
+   "sheet": 5,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r05-clean.jpg",
+   "file": "777aca7c00eb034e3d084b9385ebec0224c0bafccce46ffb607253c45da046f9"
+  },
+  {
+   "doc_id": "r05-hand-strong",
+   "sheet": 5,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r05-hand-strong.jpg",
+   "file": "8498cdb08fb4d3859771e133d79a42d1c566b0c91645c6addf1514a7ae1a00a9"
+  },
+  {
+   "doc_id": "r05-screen-strong",
+   "sheet": 5,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r05-screen-strong.jpg",
+   "file": "15cd00f99a430f63cb0386482e96194538cc82aa2bc5a5885dbf182004f8897d"
+  },
+  {
+   "doc_id": "r05-dark-strong",
+   "sheet": 5,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r05-dark-strong.jpg",
+   "file": "c85d63b00d4efdfdf92203fb9e984a673699cb1f5042c2cc1eec7ad8a4f175f1"
+  },
+  {
+   "doc_id": "r05-blur-strong",
+   "sheet": 5,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r05-blur-strong.jpg",
+   "file": "3369274a0e849dc1c1add5d6283fe09cbe7fb7af083552eecee285abc56d871f"
+  },
+  {
+   "doc_id": "r05-sent-strong",
+   "sheet": 5,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r05-sent-strong.jpg",
+   "file": "00926e4f5598aaf043028aaefa85d58ee880b235871ad6ca07b7c5978d791daf"
+  },
+  {
+   "doc_id": "r05-hand-mild",
+   "sheet": 5,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r05-hand-mild.jpg",
+   "file": "c504884089c6d1f07cda6ae0da8474db7bcafb146ad5faa476596850a73bbdd2"
+  },
+  {
+   "doc_id": "r05-screen-mild",
+   "sheet": 5,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r05-screen-mild.jpg",
+   "file": "e20de464db34a87b0fe691aa330ec68917cc09371e48010b26dda88ed2e681ef"
+  },
+  {
+   "doc_id": "r05-dark-mild",
+   "sheet": 5,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r05-dark-mild.jpg",
+   "file": "25f311672df2e01ba86b8976254ee0120210ee237545f94be2c26456306894e6"
+  },
+  {
+   "doc_id": "r05-blur-mild",
+   "sheet": 5,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r05-blur-mild.jpg",
+   "file": "fdcf4ad01381780ef53c3ae688b0142cc36e1340e743f5789394bc652af7a51a"
+  },
+  {
+   "doc_id": "r05-sent-mild",
+   "sheet": 5,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r05-sent-mild.jpg",
+   "file": "d037996c5cfc951d7fa91bc47694c8ae409aff5c6b15bfcd37c20d7cdf93db3e"
+  },
+  {
+   "doc_id": "r06-clean",
+   "sheet": 6,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r06-clean.jpg",
+   "file": "e9a865bad3c9582c14d4391de8d24c30666cc8f12e9e866687192deccdba0ca2"
+  },
+  {
+   "doc_id": "r06-hand-strong",
+   "sheet": 6,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r06-hand-strong.jpg",
+   "file": "3e43eb7e8b089b3bd0005d10fc52b78cef6d739b1cd352988170a21490fb3654"
+  },
+  {
+   "doc_id": "r06-screen-strong",
+   "sheet": 6,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r06-screen-strong.jpg",
+   "file": "cbacb74ef8a35dc97913269a2155e8c2aabd132ae9adb2ebdbb22fa30ea4039f"
+  },
+  {
+   "doc_id": "r06-dark-strong",
+   "sheet": 6,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r06-dark-strong.jpg",
+   "file": "85392e5fbfa607539d40762c5cf2ab0a53c1079b910459dda394c7b446de054a"
+  },
+  {
+   "doc_id": "r06-blur-strong",
+   "sheet": 6,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r06-blur-strong.jpg",
+   "file": "0edde3c65c4be9b6a30a9fb2c539fd22acf183e1215ec4f25a088044c8dda16b"
+  },
+  {
+   "doc_id": "r06-sent-strong",
+   "sheet": 6,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r06-sent-strong.jpg",
+   "file": "da7078110e6cb6778d123dcd98ea04f96b45d9146eb2c728a64cd233ce322b6d"
+  },
+  {
+   "doc_id": "r06-hand-mild",
+   "sheet": 6,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r06-hand-mild.jpg",
+   "file": "096613f204d0c05bb7edae4e6c93763381c45d45442e18af57642be88458d1da"
+  },
+  {
+   "doc_id": "r06-screen-mild",
+   "sheet": 6,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r06-screen-mild.jpg",
+   "file": "8f2fb7ed64c48fab3a412f34a702ea972dab97afded4fa03a839c55648906bf9"
+  },
+  {
+   "doc_id": "r06-dark-mild",
+   "sheet": 6,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r06-dark-mild.jpg",
+   "file": "94ed5af6ba06c5d644bb141982b550b068e471a68ca00552070687abe1bf2ee3"
+  },
+  {
+   "doc_id": "r06-blur-mild",
+   "sheet": 6,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r06-blur-mild.jpg",
+   "file": "bc3414ec7fd57fed61b06f1340adb41f76eebc3aa89542b87d314314f10b91d3"
+  },
+  {
+   "doc_id": "r06-sent-mild",
+   "sheet": 6,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r06-sent-mild.jpg",
+   "file": "78d7fb56bb428bfe1352b41c6fc0faf6813bb6caf81d44b50c6cb83c5d85311b"
+  },
+  {
+   "doc_id": "r07-clean",
+   "sheet": 7,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r07-clean.jpg",
+   "file": "0400af116ca3bc6df76505a5d10bf9b2a7785d1e6716fbff7b8fcc7f6ca13257"
+  },
+  {
+   "doc_id": "r07-hand-strong",
+   "sheet": 7,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r07-hand-strong.jpg",
+   "file": "9bcc2583fd32d6973524c28a88b1bc88804dbbdd713f25f6440e2e004e0ccb92"
+  },
+  {
+   "doc_id": "r07-screen-strong",
+   "sheet": 7,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r07-screen-strong.jpg",
+   "file": "0605b3f0e2a02f3d7c19b9ca525ea415a91e872d95aa48939e120060a75d3cc8"
+  },
+  {
+   "doc_id": "r07-dark-strong",
+   "sheet": 7,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r07-dark-strong.jpg",
+   "file": "ac371e9d9131ae112fd4095e286497e74f83feb967c820952fbaf371d30a8307"
+  },
+  {
+   "doc_id": "r07-blur-strong",
+   "sheet": 7,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r07-blur-strong.jpg",
+   "file": "24e5bed1c5a159c12cd5c7b051cbed334c71597a77bd2726042e79b56909cb26"
+  },
+  {
+   "doc_id": "r07-sent-strong",
+   "sheet": 7,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r07-sent-strong.jpg",
+   "file": "4263acd17ca55fc94f0b997e6bba634fb0df09d1140fa659ad1901fd563b84c1"
+  },
+  {
+   "doc_id": "r07-hand-mild",
+   "sheet": 7,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r07-hand-mild.jpg",
+   "file": "50a29f9cbd6d1e6f20da053c2ff74adad8fe22676153f671e9526cfa0be6bb90"
+  },
+  {
+   "doc_id": "r07-screen-mild",
+   "sheet": 7,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r07-screen-mild.jpg",
+   "file": "ab5ccd52feec3c7ab83ec560c1168fa4861163f1a448af1aa8a14284ee04f0e1"
+  },
+  {
+   "doc_id": "r07-dark-mild",
+   "sheet": 7,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r07-dark-mild.jpg",
+   "file": "d002a0ff785afbc642b8ae3f1f2589d54948b7e4a01209e50268a025db2ea7af"
+  },
+  {
+   "doc_id": "r07-blur-mild",
+   "sheet": 7,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r07-blur-mild.jpg",
+   "file": "7519fcd7dd7779ba299ead40c1fa6bbc1234e8b8cd74d76a362ff8510169b1f7"
+  },
+  {
+   "doc_id": "r07-sent-mild",
+   "sheet": 7,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r07-sent-mild.jpg",
+   "file": "a7c424eb224590578bb88fd1283fa76b1fe116e6240d2eefcb828902fb314d65"
+  },
+  {
+   "doc_id": "r08-clean",
+   "sheet": 8,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r08-clean.jpg",
+   "file": "d56551b3baf59761133e5a960e66b8489e340345296d18c5a85dc5cd987da118"
+  },
+  {
+   "doc_id": "r08-hand-strong",
+   "sheet": 8,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r08-hand-strong.jpg",
+   "file": "0faf919dc59dd778cd239c892db8a61391e3ab416cf553a6b378ec79a0930cd5"
+  },
+  {
+   "doc_id": "r08-screen-strong",
+   "sheet": 8,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r08-screen-strong.jpg",
+   "file": "f42eacc836ac10e9b9d1d2032ccf71d7635d360036199e943efba073352662b0"
+  },
+  {
+   "doc_id": "r08-dark-strong",
+   "sheet": 8,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r08-dark-strong.jpg",
+   "file": "7c68ba2a2ec54fa45c6e5378d54672819b222afcdde417ee3baffb65beb53435"
+  },
+  {
+   "doc_id": "r08-blur-strong",
+   "sheet": 8,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r08-blur-strong.jpg",
+   "file": "e812fd049ccef2d243a4bc6d7a560bdee2300021bbdd2d274e2a68910414a7fd"
+  },
+  {
+   "doc_id": "r08-sent-strong",
+   "sheet": 8,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r08-sent-strong.jpg",
+   "file": "57ca8880b011edc9b4a3bb6c9bd551ee99570ae564f976ea987a2f5e85a3905b"
+  },
+  {
+   "doc_id": "r08-hand-mild",
+   "sheet": 8,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r08-hand-mild.jpg",
+   "file": "82813fbb4f0132e12a428a4470e8cd4fa6db5b4724c6bb53b2568e848519d6f9"
+  },
+  {
+   "doc_id": "r08-screen-mild",
+   "sheet": 8,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r08-screen-mild.jpg",
+   "file": "7d90124867038fd6513895d7e4385be3492796bc31205a8e074c0542e1e41b99"
+  },
+  {
+   "doc_id": "r08-dark-mild",
+   "sheet": 8,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r08-dark-mild.jpg",
+   "file": "299aeb85e6de54a06e86a008bb508489bc62648b221bb33c0bd0720d24e03346"
+  },
+  {
+   "doc_id": "r08-blur-mild",
+   "sheet": 8,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r08-blur-mild.jpg",
+   "file": "13978d66f253fc0c7c4115f54aedc042fa0311249f4501f09554b62bf2519bdb"
+  },
+  {
+   "doc_id": "r08-sent-mild",
+   "sheet": 8,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r08-sent-mild.jpg",
+   "file": "f09c0f15b1c557f56d5dc42d6931195dd045e338eb3f0d7a952ff4f1a5e96bbd"
+  },
+  {
+   "doc_id": "r09-clean",
+   "sheet": 9,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r09-clean.jpg",
+   "file": "21bff5d8c5a75586d2408fc9cde977e1485c1ff9a59caa07f2198b34258fb0f2"
+  },
+  {
+   "doc_id": "r09-hand-strong",
+   "sheet": 9,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r09-hand-strong.jpg",
+   "file": "6918e79d8d29a2f3c21cf2d6cbd5f7732f45c66ea21dad4d82f81de2b80ce141"
+  },
+  {
+   "doc_id": "r09-screen-strong",
+   "sheet": 9,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r09-screen-strong.jpg",
+   "file": "3a739f9ed78661ca941611706ca3c79624e574a61fd4151111caef88b24cdb85"
+  },
+  {
+   "doc_id": "r09-dark-strong",
+   "sheet": 9,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r09-dark-strong.jpg",
+   "file": "47d6c7fe3b10caf09bf97649f5346f9ed0da44943c0fb26b97116f8ac6652697"
+  },
+  {
+   "doc_id": "r09-blur-strong",
+   "sheet": 9,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r09-blur-strong.jpg",
+   "file": "799aa3ed490a89e360cd6842091e99972ebbc78fba509626251a25d7408fe38f"
+  },
+  {
+   "doc_id": "r09-sent-strong",
+   "sheet": 9,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r09-sent-strong.jpg",
+   "file": "3f13180de6ecaf336acbd4cd8c8f3a0c293edfc0231e84b654e1ac1e8f34e9d9"
+  },
+  {
+   "doc_id": "r09-hand-mild",
+   "sheet": 9,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r09-hand-mild.jpg",
+   "file": "91079d59c062348df4d2e54cc0ee79a2b626b5a6241dcb0dabbdb70136f23821"
+  },
+  {
+   "doc_id": "r09-screen-mild",
+   "sheet": 9,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r09-screen-mild.jpg",
+   "file": "cd73243954508127cce6eaf8323dac107fb54e9a94256808dde04c77d5b672ca"
+  },
+  {
+   "doc_id": "r09-dark-mild",
+   "sheet": 9,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r09-dark-mild.jpg",
+   "file": "ef6ad5c40bf20f05ade9117f307329bbec3a851b1363a5d5242ad54565cfd4b5"
+  },
+  {
+   "doc_id": "r09-blur-mild",
+   "sheet": 9,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r09-blur-mild.jpg",
+   "file": "ddee63ac7e0c45d7c2a7eb68912ee8df83b3f23994bd946900547c6c3321322f"
+  },
+  {
+   "doc_id": "r09-sent-mild",
+   "sheet": 9,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r09-sent-mild.jpg",
+   "file": "233cb4312ef4960d882c201fa57141047bb3e563be58c73a4ded65a469562372"
+  },
+  {
+   "doc_id": "r10-clean",
+   "sheet": 10,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r10-clean.jpg",
+   "file": "208635c9d15fc4d0fde3ef06cfcc0af3b719a59f31f4c2fbbb8367f8dfc6b5fe"
+  },
+  {
+   "doc_id": "r10-hand-strong",
+   "sheet": 10,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r10-hand-strong.jpg",
+   "file": "d7ce5cc5c82a4b68241d600fd2e12bcd4edbd8f777c6453131c69e6c08f3a9c0"
+  },
+  {
+   "doc_id": "r10-screen-strong",
+   "sheet": 10,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r10-screen-strong.jpg",
+   "file": "b3785375aac995cbe73ceff5769982862fa4c41d62578de6d6df9b35d1666506"
+  },
+  {
+   "doc_id": "r10-dark-strong",
+   "sheet": 10,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r10-dark-strong.jpg",
+   "file": "73b20f2a4a5a16a251b71bf9e63e83f5893d2aec8df9dbd84b09613efcc3789e"
+  },
+  {
+   "doc_id": "r10-blur-strong",
+   "sheet": 10,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r10-blur-strong.jpg",
+   "file": "8bd21cf52936978a209fbcadccd9061f7dd0c4117973a3980939d813ed9c179c"
+  },
+  {
+   "doc_id": "r10-sent-strong",
+   "sheet": 10,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r10-sent-strong.jpg",
+   "file": "e803f78cf2a5a5c65b120ad8ff48e8a01f8e1f0b7164e577b570e73da0fdb96b"
+  },
+  {
+   "doc_id": "r10-hand-mild",
+   "sheet": 10,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r10-hand-mild.jpg",
+   "file": "8b22a14f925b37de3402a920e51e896e3fb385356b36706f47044de0e81b3134"
+  },
+  {
+   "doc_id": "r10-screen-mild",
+   "sheet": 10,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r10-screen-mild.jpg",
+   "file": "2dcd303a2ba4549de370bebc4833c515ca5a6fba33ba645cdbdf1f8b47a58d5f"
+  },
+  {
+   "doc_id": "r10-dark-mild",
+   "sheet": 10,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r10-dark-mild.jpg",
+   "file": "2ceb8cef2c82acabfb09120d564e8b4bbbaaaf461688c4d6684437828d9c1d1e"
+  },
+  {
+   "doc_id": "r10-blur-mild",
+   "sheet": 10,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r10-blur-mild.jpg",
+   "file": "426b583e2c1585f09f969f94c952acf82535ce0a238f0de5c5c362037c5c4d21"
+  },
+  {
+   "doc_id": "r10-sent-mild",
+   "sheet": 10,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r10-sent-mild.jpg",
+   "file": "116c6c2976d5cfc71de360e6751de6af81de88bd58bd1d6207434212d10c30b6"
+  },
+  {
+   "doc_id": "r11-clean",
+   "sheet": 11,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r11-clean.jpg",
+   "file": "5c188556300fffb2f051a5c0f6e44e3c8356f09c3a53d5aa1250dbed272de135"
+  },
+  {
+   "doc_id": "r11-hand-strong",
+   "sheet": 11,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r11-hand-strong.jpg",
+   "file": "7d6860a400cfff95acb31eb32419f085fc6f7f91d1096a60d8739723abdba988"
+  },
+  {
+   "doc_id": "r11-screen-strong",
+   "sheet": 11,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r11-screen-strong.jpg",
+   "file": "58ff92f04a745249f1c82aaf5de78e603e79875f0b87d16d4ce6f41e5b918288"
+  },
+  {
+   "doc_id": "r11-dark-strong",
+   "sheet": 11,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r11-dark-strong.jpg",
+   "file": "a7dfcfb7d30bc0737c8857cd21de38b135ce6b7ab1b839a1e12eefc5e9b6161f"
+  },
+  {
+   "doc_id": "r11-blur-strong",
+   "sheet": 11,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r11-blur-strong.jpg",
+   "file": "112d78dfedd207394f371077cdb5f232bbc96f3c1c10d994af7f57766a1a5d4a"
+  },
+  {
+   "doc_id": "r11-sent-strong",
+   "sheet": 11,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r11-sent-strong.jpg",
+   "file": "e2e08fac1bfa97fc1a23fd8040c1ecab7d64199bcc689369b9156d191f4f4aab"
+  },
+  {
+   "doc_id": "r11-hand-mild",
+   "sheet": 11,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r11-hand-mild.jpg",
+   "file": "fc1e209c9f5d43cc5dac2762c0b8ae6db0b4966f5f8f2b460814434cfa7219a8"
+  },
+  {
+   "doc_id": "r11-screen-mild",
+   "sheet": 11,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r11-screen-mild.jpg",
+   "file": "1d4fc8e5bf278f26c32080873df5f1cab6b8b7dd100540404f10803e452a905a"
+  },
+  {
+   "doc_id": "r11-dark-mild",
+   "sheet": 11,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r11-dark-mild.jpg",
+   "file": "d052979c7a595ab93769a33c3931a54c204f758384be24f5c863b937c67b6fde"
+  },
+  {
+   "doc_id": "r11-blur-mild",
+   "sheet": 11,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r11-blur-mild.jpg",
+   "file": "710117e6079124007a38bc0961efb84cd5da707c99960342b2d8f2c68e9c365f"
+  },
+  {
+   "doc_id": "r11-sent-mild",
+   "sheet": 11,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r11-sent-mild.jpg",
+   "file": "4d16862716a0b2012b8b43c6777e8b29a61f8a6e7bedeced972e3f8a565a7115"
+  },
+  {
+   "doc_id": "r12-clean",
+   "sheet": 12,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r12-clean.jpg",
+   "file": "b1967c74a216c2736db088500087800396ab915f320ffdda0621a8c592045fe1"
+  },
+  {
+   "doc_id": "r12-hand-strong",
+   "sheet": 12,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r12-hand-strong.jpg",
+   "file": "08af0055b4463e397e92c3e0012bd580a7d2a4bd33723e9b9fcf57660f449003"
+  },
+  {
+   "doc_id": "r12-screen-strong",
+   "sheet": 12,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r12-screen-strong.jpg",
+   "file": "54588912090d6a52edad4fed91790cbe1b1620ae23435bd4eb77c716bcac5f7d"
+  },
+  {
+   "doc_id": "r12-dark-strong",
+   "sheet": 12,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r12-dark-strong.jpg",
+   "file": "41dc01744f2df0cf105e978f40d5c4d5b787176537eea23eb7a80a52dde2488c"
+  },
+  {
+   "doc_id": "r12-blur-strong",
+   "sheet": 12,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r12-blur-strong.jpg",
+   "file": "a2acf79850ddaaf2457a79b62ce2877bb0d0a171eae7f81d24ce6ec33cf6fc9c"
+  },
+  {
+   "doc_id": "r12-sent-strong",
+   "sheet": 12,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r12-sent-strong.jpg",
+   "file": "6c75ede4b09944e26566671ca1a2cdd7823964c1c582a51ac5fdd25dbbd3f4c0"
+  },
+  {
+   "doc_id": "r12-hand-mild",
+   "sheet": 12,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r12-hand-mild.jpg",
+   "file": "c163c3b9bd57fe36e18e5c4e15d9a999df2e0a08420b5aa55dc6037748d08ac5"
+  },
+  {
+   "doc_id": "r12-screen-mild",
+   "sheet": 12,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r12-screen-mild.jpg",
+   "file": "95f89de1274dcc955fa7b2dca4895737da23eae9217581c1817321a3813af538"
+  },
+  {
+   "doc_id": "r12-dark-mild",
+   "sheet": 12,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r12-dark-mild.jpg",
+   "file": "ee6f323390f192a86cb81062e0ae776384c8220ec68f332d402271751d664ab5"
+  },
+  {
+   "doc_id": "r12-blur-mild",
+   "sheet": 12,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r12-blur-mild.jpg",
+   "file": "04bb309d05ee1e7e3e3f823ad3a7268f256f8c044f4c64b494b560cea681ff2e"
+  },
+  {
+   "doc_id": "r12-sent-mild",
+   "sheet": 12,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r12-sent-mild.jpg",
+   "file": "d3c06e1fb74e9e21cfed15ef781dd68ab32994dc05259545ef71313d27b35434"
+  },
+  {
+   "doc_id": "r13-clean",
+   "sheet": 13,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r13-clean.jpg",
+   "file": "3f0b433968a878256ee9d473daa3ec2e5c380e9c0cc8309234ba0ff723c86feb"
+  },
+  {
+   "doc_id": "r13-hand-strong",
+   "sheet": 13,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r13-hand-strong.jpg",
+   "file": "6d3885889094449063f46dac399d4b9a8a5721dee46b91938a658040a3229bde"
+  },
+  {
+   "doc_id": "r13-screen-strong",
+   "sheet": 13,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r13-screen-strong.jpg",
+   "file": "cede7c3076ee25a9f403ea9ba63c1aa60e2332c8c0e2da70c846fab0bbbb376c"
+  },
+  {
+   "doc_id": "r13-dark-strong",
+   "sheet": 13,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r13-dark-strong.jpg",
+   "file": "bf0dd03116eb9d9ec89db1178a872a5955a99dc3c3edc1f2a38d4a044a43dc36"
+  },
+  {
+   "doc_id": "r13-blur-strong",
+   "sheet": 13,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r13-blur-strong.jpg",
+   "file": "5f1a615258b84ab116fa57884468f0e3cdfe0048fb3f7f2d8292a31bbb6da9b4"
+  },
+  {
+   "doc_id": "r13-sent-strong",
+   "sheet": 13,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r13-sent-strong.jpg",
+   "file": "38d8b5f5f60bf3f9b1c4187b1ae4dde63ccb6fbffcc5d6bf0c1b11ef9e2dcdf9"
+  },
+  {
+   "doc_id": "r13-hand-mild",
+   "sheet": 13,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r13-hand-mild.jpg",
+   "file": "8109c71c48b6ac12f6197b52af9804af1c6949a401d0e3628c7235803efbacd4"
+  },
+  {
+   "doc_id": "r13-screen-mild",
+   "sheet": 13,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r13-screen-mild.jpg",
+   "file": "22fd1eee12d63257c57073fbc5ab6284ea5a68cb0b866587d3e28251c2a2551d"
+  },
+  {
+   "doc_id": "r13-dark-mild",
+   "sheet": 13,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r13-dark-mild.jpg",
+   "file": "1ddef8780a86b47cda96efc203e89cc08add56bd12bee2966a824cbb72705249"
+  },
+  {
+   "doc_id": "r13-blur-mild",
+   "sheet": 13,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r13-blur-mild.jpg",
+   "file": "1f41b65338546e4208e73e719ab963254ebd4c73a125a5c82b0c56c2d87d422f"
+  },
+  {
+   "doc_id": "r13-sent-mild",
+   "sheet": 13,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r13-sent-mild.jpg",
+   "file": "473a020fd260e8b0225aefea73840b662b4f1d8594025fc3571d55f23a148d02"
+  },
+  {
+   "doc_id": "r14-clean",
+   "sheet": 14,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r14-clean.jpg",
+   "file": "c2ff01d9580558164ecbaef237b180d24044b15f4e4346a3e88f597678e24c3e"
+  },
+  {
+   "doc_id": "r14-hand-strong",
+   "sheet": 14,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r14-hand-strong.jpg",
+   "file": "0f31bed229cf54b31bc8fce58666846ba0fbe02c41820eab3b5801c7e953f37c"
+  },
+  {
+   "doc_id": "r14-screen-strong",
+   "sheet": 14,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r14-screen-strong.jpg",
+   "file": "2b4334d7eaca2dbabc64306905615b8f6a09f6fd5255a2d914e1ffc611a0f53f"
+  },
+  {
+   "doc_id": "r14-dark-strong",
+   "sheet": 14,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r14-dark-strong.jpg",
+   "file": "2df235bd47241b5a56401dfc24b1b46d325458b5a20b1585fe0c00eb7f771b05"
+  },
+  {
+   "doc_id": "r14-blur-strong",
+   "sheet": 14,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r14-blur-strong.jpg",
+   "file": "c89f05b68e0f0c60a9d361fcc5d16bfc9c2c3487b91b2d5e4a17beec6d1adec5"
+  },
+  {
+   "doc_id": "r14-sent-strong",
+   "sheet": 14,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r14-sent-strong.jpg",
+   "file": "523690529b0c8277aa53fcf7f699bff3fafb45787ba9318b49565027daca9345"
+  },
+  {
+   "doc_id": "r14-hand-mild",
+   "sheet": 14,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r14-hand-mild.jpg",
+   "file": "ab5af48ed8b7d4e61830a3690db3cf99fdbfa8c8d90cc88156bd9cb6df6fa1ef"
+  },
+  {
+   "doc_id": "r14-screen-mild",
+   "sheet": 14,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r14-screen-mild.jpg",
+   "file": "1cc5a12998be194153f53ef8f6f81cf47edd5b4489046b0eb0691768043f51e0"
+  },
+  {
+   "doc_id": "r14-dark-mild",
+   "sheet": 14,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r14-dark-mild.jpg",
+   "file": "9e804b6e1213f7fc1af3794c917b11f5a4d1c16f057f49c625f5ae69bf53f25c"
+  },
+  {
+   "doc_id": "r14-blur-mild",
+   "sheet": 14,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r14-blur-mild.jpg",
+   "file": "91d2abace09c5daf3696c21ee69fb1a62b112466d57bc9e7bcb81bee82079544"
+  },
+  {
+   "doc_id": "r14-sent-mild",
+   "sheet": 14,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r14-sent-mild.jpg",
+   "file": "558af213cd95c3e92d756b6d5aa0849d88cf7a3cf5effb6f1e332892f4b232d6"
+  },
+  {
+   "doc_id": "r15-clean",
+   "sheet": 15,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r15-clean.jpg",
+   "file": "2e40e7505889f9cc91a9b71a66966e889eb29ad8bbf8822a530273b4ad727165"
+  },
+  {
+   "doc_id": "r15-hand-strong",
+   "sheet": 15,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r15-hand-strong.jpg",
+   "file": "0f773c171fa25e2ac643ea5554d1157eb83533c58b0768078bc4f0c2dc04be8d"
+  },
+  {
+   "doc_id": "r15-screen-strong",
+   "sheet": 15,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r15-screen-strong.jpg",
+   "file": "a39298e40c35e675f8cbe4933972bf010db9c86a3a063b8d84cc9ecb1b292da3"
+  },
+  {
+   "doc_id": "r15-dark-strong",
+   "sheet": 15,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r15-dark-strong.jpg",
+   "file": "14ace0ce15936fe8354739e6088496a810be69190b6b6b7cd05dea0ccc45e081"
+  },
+  {
+   "doc_id": "r15-blur-strong",
+   "sheet": 15,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r15-blur-strong.jpg",
+   "file": "d098b2db6c5d49e9483122e7798215e5a53d7426d3725a265ce2b8ee9c045914"
+  },
+  {
+   "doc_id": "r15-sent-strong",
+   "sheet": 15,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r15-sent-strong.jpg",
+   "file": "cd591779f2280f83e5fa5f7fd4bec9456e25e0f8faadcc510e82d88f0b8cc574"
+  },
+  {
+   "doc_id": "r15-hand-mild",
+   "sheet": 15,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r15-hand-mild.jpg",
+   "file": "3f9c24093f37bb6380e536f85994b3f527fd08acf21bc36a3c1cc8a0e5428d83"
+  },
+  {
+   "doc_id": "r15-screen-mild",
+   "sheet": 15,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r15-screen-mild.jpg",
+   "file": "ae05064569a4e382d5ece429db910c8354ba196842bcfde42875eead11bcbb18"
+  },
+  {
+   "doc_id": "r15-dark-mild",
+   "sheet": 15,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r15-dark-mild.jpg",
+   "file": "cb7d14f280a3a93fa4ce23c55128907daeafc8debd62e0bc32826e7afe4cac1a"
+  },
+  {
+   "doc_id": "r15-blur-mild",
+   "sheet": 15,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r15-blur-mild.jpg",
+   "file": "6ae7e933f9da1349725821da3eb3566ca19322c88e4823d78404f6e87e4d2813"
+  },
+  {
+   "doc_id": "r15-sent-mild",
+   "sheet": 15,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r15-sent-mild.jpg",
+   "file": "c7171199e1c63294075f55849a591f676e2e9785ad1bb1f81ee3550700d655e4"
+  },
+  {
+   "doc_id": "r16-clean",
+   "sheet": 16,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r16-clean.jpg",
+   "file": "3cd88668838bde963f4390118b637f7d78bae0725bb7608e58eb35972bad4337"
+  },
+  {
+   "doc_id": "r16-hand-strong",
+   "sheet": 16,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r16-hand-strong.jpg",
+   "file": "9cae70e5dae167ef00c7886d6de2339cb6c9609b0dd758a20608eba1ee7674b2"
+  },
+  {
+   "doc_id": "r16-screen-strong",
+   "sheet": 16,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r16-screen-strong.jpg",
+   "file": "856d6455b099d0918e61067611e3a5b066dd665378e7d7a572aaa837ca9e9c77"
+  },
+  {
+   "doc_id": "r16-dark-strong",
+   "sheet": 16,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r16-dark-strong.jpg",
+   "file": "8f6f87d70b56b203a014cc8a62d14ad1633b47b3b529865592dd28778fb84d07"
+  },
+  {
+   "doc_id": "r16-blur-strong",
+   "sheet": 16,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r16-blur-strong.jpg",
+   "file": "cdbd9025d3350bca8b0f8ec37793c308634ed56a9f7e381a6405722d88611edb"
+  },
+  {
+   "doc_id": "r16-sent-strong",
+   "sheet": 16,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r16-sent-strong.jpg",
+   "file": "8c9ba707f629c85a9c9eb8576537180e8de38857c0a30f9d66606d3b76406d99"
+  },
+  {
+   "doc_id": "r16-hand-mild",
+   "sheet": 16,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r16-hand-mild.jpg",
+   "file": "cc4bf0c21e8453b864ca59118ade6b9f12506cbc20b8b08a3b6afe73cd37ed38"
+  },
+  {
+   "doc_id": "r16-screen-mild",
+   "sheet": 16,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r16-screen-mild.jpg",
+   "file": "163f8eb4768e3372e5e71cb5e9d9a92af13705fc1283f68545241881373f7a18"
+  },
+  {
+   "doc_id": "r16-dark-mild",
+   "sheet": 16,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r16-dark-mild.jpg",
+   "file": "38dc85d67c25404d9d79fc7f59025b1516a92d27580f5c8f629c9d8c90613fef"
+  },
+  {
+   "doc_id": "r16-blur-mild",
+   "sheet": 16,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r16-blur-mild.jpg",
+   "file": "f5eeb39ed4f91b77115d5e28e766231b385b550bbfa51655626ed7d13df2f6b2"
+  },
+  {
+   "doc_id": "r16-sent-mild",
+   "sheet": 16,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r16-sent-mild.jpg",
+   "file": "798ad55ee14bfdb9e9ec757e385e5afe7385f4a8aa11bc487f1a7ddfcdfc7e4c"
+  },
+  {
+   "doc_id": "r17-clean",
+   "sheet": 17,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r17-clean.jpg",
+   "file": "043e5ec7f13edc6bf8190ce3980214c4cef2b9d13a2a1062814ed8a0539136bd"
+  },
+  {
+   "doc_id": "r17-hand-strong",
+   "sheet": 17,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r17-hand-strong.jpg",
+   "file": "80ec10a92de762d41e7a5d7d95413b99633ba8c36de6c61ce3074d404dbf6f28"
+  },
+  {
+   "doc_id": "r17-screen-strong",
+   "sheet": 17,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r17-screen-strong.jpg",
+   "file": "7dd6b6bb446b0cd8b6a6bccfa70f6957e70ac6279d7cb390c27d46aa93f4f8eb"
+  },
+  {
+   "doc_id": "r17-dark-strong",
+   "sheet": 17,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r17-dark-strong.jpg",
+   "file": "170c15b677efd4ad5001a87b5462e79f994c0ef3bba09d60e22e2971512b8ee4"
+  },
+  {
+   "doc_id": "r17-blur-strong",
+   "sheet": 17,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r17-blur-strong.jpg",
+   "file": "b9ae80be79802c4d785a555d63b0c29d35fe7fd3a380e7f8f45146f7c2fb42e2"
+  },
+  {
+   "doc_id": "r17-sent-strong",
+   "sheet": 17,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r17-sent-strong.jpg",
+   "file": "1953b7600ad8f80833a7dd7f5a56e05a01988f8610bf334d9a4a94a116f1b68a"
+  },
+  {
+   "doc_id": "r17-hand-mild",
+   "sheet": 17,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r17-hand-mild.jpg",
+   "file": "c590a299a7e84caff977bb94aceba1640c0b41d3f5735f8fed4bdc914fb98500"
+  },
+  {
+   "doc_id": "r17-screen-mild",
+   "sheet": 17,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r17-screen-mild.jpg",
+   "file": "a3b5acfc866a13159ee9c37e1300521f801b99d65b373e491d94bf93bbea59e8"
+  },
+  {
+   "doc_id": "r17-dark-mild",
+   "sheet": 17,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r17-dark-mild.jpg",
+   "file": "9351eaba21e23520cd1c5839c4f3a5e74bda9b0401addab7ed44eae4136b2b68"
+  },
+  {
+   "doc_id": "r17-blur-mild",
+   "sheet": 17,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r17-blur-mild.jpg",
+   "file": "8285ac7c46e1d7518afcfb473d8d5823ea1ea658ca71073663049bd67bc6550d"
+  },
+  {
+   "doc_id": "r17-sent-mild",
+   "sheet": 17,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r17-sent-mild.jpg",
+   "file": "ada183e0e9d9baf9413b9db5131731ea3e731c607cb5a897dd109c2459c3818a"
+  },
+  {
+   "doc_id": "r18-clean",
+   "sheet": 18,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r18-clean.jpg",
+   "file": "9bad5f37e5adb62c2d5ae9323f654e9f2b4cd8961353ce794155a4e1a91dd45d"
+  },
+  {
+   "doc_id": "r18-hand-strong",
+   "sheet": 18,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r18-hand-strong.jpg",
+   "file": "06f88afc9d6aa36b1ccc6563ef62513dcc6c98e0002a32242b4115e930e79144"
+  },
+  {
+   "doc_id": "r18-screen-strong",
+   "sheet": 18,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r18-screen-strong.jpg",
+   "file": "d87e57493a29dee1e2d70f65353e5133160c54730ad623ba1a4e2225d08962e2"
+  },
+  {
+   "doc_id": "r18-dark-strong",
+   "sheet": 18,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r18-dark-strong.jpg",
+   "file": "7d56a04bf430a43b927cfcfb8086013d8941a0ad4458899a32d41998038f84c0"
+  },
+  {
+   "doc_id": "r18-blur-strong",
+   "sheet": 18,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r18-blur-strong.jpg",
+   "file": "a4577278118a6d6ef14131df77fd8f91d0a0f719c9d70769a92181ae71af1470"
+  },
+  {
+   "doc_id": "r18-sent-strong",
+   "sheet": 18,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r18-sent-strong.jpg",
+   "file": "6b886bd439f4336f9f26e6ba1dd31eaec118b07320cc2a98c1b23eb596625297"
+  },
+  {
+   "doc_id": "r18-hand-mild",
+   "sheet": 18,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r18-hand-mild.jpg",
+   "file": "5f3d0770fff1a5621b13c6ba26a55b8385bce6be4624ae662713a039ea771a2f"
+  },
+  {
+   "doc_id": "r18-screen-mild",
+   "sheet": 18,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r18-screen-mild.jpg",
+   "file": "ba0527ba9a1264dc4dcac6ad58fec5f1ce5de65044c8fd6b46ca3db233641f1c"
+  },
+  {
+   "doc_id": "r18-dark-mild",
+   "sheet": 18,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r18-dark-mild.jpg",
+   "file": "7919c1edd7aa90b0b0c46c83c4ea72551e27b9715b67c10f282464d55b4aa5c2"
+  },
+  {
+   "doc_id": "r18-blur-mild",
+   "sheet": 18,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r18-blur-mild.jpg",
+   "file": "092bd48c3656fbce3663bc2d974c9cf877e769b955e2114b1f46badc5377777c"
+  },
+  {
+   "doc_id": "r18-sent-mild",
+   "sheet": 18,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r18-sent-mild.jpg",
+   "file": "ef28ec41943f0825d58c4fa8746e08fbbac4c71bf26e14ba5993e8ca5ab243bc"
+  },
+  {
+   "doc_id": "r19-clean",
+   "sheet": 19,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r19-clean.jpg",
+   "file": "c2038dbb0c21307562231e5f63dfc8edebf37a665adb0957068e91169632cda0"
+  },
+  {
+   "doc_id": "r19-hand-strong",
+   "sheet": 19,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r19-hand-strong.jpg",
+   "file": "89cc91a46bf53583193ffe8f446dfc0803ce1b1f91d95e7d474cd38058759aab"
+  },
+  {
+   "doc_id": "r19-screen-strong",
+   "sheet": 19,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r19-screen-strong.jpg",
+   "file": "ff322ace46d1b3fcbd896b3652c37a61cf88f6826832b648588faa64a41ea0e8"
+  },
+  {
+   "doc_id": "r19-dark-strong",
+   "sheet": 19,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r19-dark-strong.jpg",
+   "file": "c6def885223faaba3185839ae72e78450324672e50c87615865edb75dc11bc8b"
+  },
+  {
+   "doc_id": "r19-blur-strong",
+   "sheet": 19,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r19-blur-strong.jpg",
+   "file": "d890daa1ab08a7bc1c852d5eaf7a1e649ca62eda449a02fa8b3690b0ae3829eb"
+  },
+  {
+   "doc_id": "r19-sent-strong",
+   "sheet": 19,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r19-sent-strong.jpg",
+   "file": "392ac7b85b6c7dccb3520c0ebc58b036184496e9eccc5cc3a255e896308ad4a5"
+  },
+  {
+   "doc_id": "r19-hand-mild",
+   "sheet": 19,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r19-hand-mild.jpg",
+   "file": "9a8ee31c878aae4f56c52f77e8dcbce5623d4e3e756896c581ebbf7dd74345a8"
+  },
+  {
+   "doc_id": "r19-screen-mild",
+   "sheet": 19,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r19-screen-mild.jpg",
+   "file": "8de99aa7de7e8faf4e322434f171eb45cc7377a45d5e90a3040518dd90d2a5ce"
+  },
+  {
+   "doc_id": "r19-dark-mild",
+   "sheet": 19,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r19-dark-mild.jpg",
+   "file": "cf2e6cb3aeae132bc43c8373fc962719fa5cf469660536deb41dcca61830ca29"
+  },
+  {
+   "doc_id": "r19-blur-mild",
+   "sheet": 19,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r19-blur-mild.jpg",
+   "file": "e38d9900a794f89851b2f0ab428595634819e1f9dc4a78f579b3e8f7b25ad809"
+  },
+  {
+   "doc_id": "r19-sent-mild",
+   "sheet": 19,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r19-sent-mild.jpg",
+   "file": "582de6ed90e49662b6ea9492f2d6ad05fa20af4749b9b22645edbbc854903853"
+  },
+  {
+   "doc_id": "r20-clean",
+   "sheet": 20,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r20-clean.jpg",
+   "file": "1c096ad685361bfd4e3af555963b2d0188a6eb0df0d16474dcd8931a75ea14ae"
+  },
+  {
+   "doc_id": "r20-hand-strong",
+   "sheet": 20,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r20-hand-strong.jpg",
+   "file": "1deb706e3d2f3c2f0313f0c295176b91361a0fc55ae30b29f36b0691b86d689d"
+  },
+  {
+   "doc_id": "r20-screen-strong",
+   "sheet": 20,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r20-screen-strong.jpg",
+   "file": "fa648b61e929b729617e9cd26e4977e01b6f45a80c6d899b74fb933b6c804f33"
+  },
+  {
+   "doc_id": "r20-dark-strong",
+   "sheet": 20,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r20-dark-strong.jpg",
+   "file": "29f8b4e7f12dba30f56625aa26c235fb0d3735e5930aa1338484e79cd5666bcc"
+  },
+  {
+   "doc_id": "r20-blur-strong",
+   "sheet": 20,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r20-blur-strong.jpg",
+   "file": "04743010959529a2677082eb2a79c3e649c10bc4369971acd4de708043b5bbd7"
+  },
+  {
+   "doc_id": "r20-sent-strong",
+   "sheet": 20,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r20-sent-strong.jpg",
+   "file": "62ba94aa6ed31cea2bbb16c0f08d4c57f2511d216bd6efc100d4c96d72b5b8b4"
+  },
+  {
+   "doc_id": "r20-hand-mild",
+   "sheet": 20,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r20-hand-mild.jpg",
+   "file": "bf4bf52235ce6ed9b1de23b8927ceebf587a949b17187a5fa6e5f62878b24794"
+  },
+  {
+   "doc_id": "r20-screen-mild",
+   "sheet": 20,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r20-screen-mild.jpg",
+   "file": "cebb08818b3e2c0be3443070740cce062eec0534146340e23e1628a4485b44bf"
+  },
+  {
+   "doc_id": "r20-dark-mild",
+   "sheet": 20,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r20-dark-mild.jpg",
+   "file": "8a200a318a8efb7212279f1344b944adf78cf51c7a0ad6471e2a538a5e41d3fe"
+  },
+  {
+   "doc_id": "r20-blur-mild",
+   "sheet": 20,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r20-blur-mild.jpg",
+   "file": "de907c753676a622728f4d326c52020cec28001abc583b565907295d5e638f3a"
+  },
+  {
+   "doc_id": "r20-sent-mild",
+   "sheet": 20,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r20-sent-mild.jpg",
+   "file": "a5c31872c8184ec708a4a2ff7a7a0de8d5239efdf0b2954e4252fbb8017230ad"
+  },
+  {
+   "doc_id": "r21-clean",
+   "sheet": 21,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r21-clean.jpg",
+   "file": "3aaf9bba9b49c36d551823aec6d1f1a9960478018ca998695e9e9fbc5ccec56c"
+  },
+  {
+   "doc_id": "r21-hand-strong",
+   "sheet": 21,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r21-hand-strong.jpg",
+   "file": "66806d3b21dd7ae075212ee50d4b3094e444c47c214f5a0f39a25b3dc9b79d8f"
+  },
+  {
+   "doc_id": "r21-screen-strong",
+   "sheet": 21,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r21-screen-strong.jpg",
+   "file": "c00be80b97a7fd01a5dc6d2ec859413dc5fbe441885befd10b8fcb0585b69446"
+  },
+  {
+   "doc_id": "r21-dark-strong",
+   "sheet": 21,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r21-dark-strong.jpg",
+   "file": "af7cfc7adeb1a9d49ca28068140f6f266357eb57e90851c68feb6da49fa16999"
+  },
+  {
+   "doc_id": "r21-blur-strong",
+   "sheet": 21,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r21-blur-strong.jpg",
+   "file": "e0e4d60b96368d5c068bdb7a92b37cb681732e0ff07a02edac36a4e59abea850"
+  },
+  {
+   "doc_id": "r21-sent-strong",
+   "sheet": 21,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r21-sent-strong.jpg",
+   "file": "5bca037dc4263f946b5c6066f648e607ec643c8f10a73f02eac7fda2ab2ab367"
+  },
+  {
+   "doc_id": "r21-hand-mild",
+   "sheet": 21,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r21-hand-mild.jpg",
+   "file": "071cf2cded3685425d7cea8ed51a1cb530a0be6901fd85fcdba21a6e58044937"
+  },
+  {
+   "doc_id": "r21-screen-mild",
+   "sheet": 21,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r21-screen-mild.jpg",
+   "file": "8d2d675422a2412ee1a670819f58b98fb2fa314aa1c65f85635f11cc631ecd8c"
+  },
+  {
+   "doc_id": "r21-dark-mild",
+   "sheet": 21,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r21-dark-mild.jpg",
+   "file": "f754b7bcbbc65ac0370c4ac1f2d4c696cb94310b5f27096ee6b28d587cf2a3bc"
+  },
+  {
+   "doc_id": "r21-blur-mild",
+   "sheet": 21,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r21-blur-mild.jpg",
+   "file": "4a0acfa7bec978f52c6257c613f82443c652fcc3bc0863d47c2708406e4d7c40"
+  },
+  {
+   "doc_id": "r21-sent-mild",
+   "sheet": 21,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r21-sent-mild.jpg",
+   "file": "096b3353bc47edf60907cc251c57f699d5208cbcab695fd33cafd790dbff67e1"
+  },
+  {
+   "doc_id": "r22-clean",
+   "sheet": 22,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r22-clean.jpg",
+   "file": "38646465799b88ce8767e1d996c376336c0dcea3a0c9ac0c402e07c46793ab26"
+  },
+  {
+   "doc_id": "r22-hand-strong",
+   "sheet": 22,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r22-hand-strong.jpg",
+   "file": "ea4e3d560ab5f44acb6003a81abaa1b6c78069425541a03a5442e0c57dfe9e51"
+  },
+  {
+   "doc_id": "r22-screen-strong",
+   "sheet": 22,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r22-screen-strong.jpg",
+   "file": "023009f030daca32a5f8ddf6a200cecc7a4606b04924a4179b83bb4e02d513ff"
+  },
+  {
+   "doc_id": "r22-dark-strong",
+   "sheet": 22,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r22-dark-strong.jpg",
+   "file": "a703e233ef3843525ada27ff9fa7923a45d49f8952162edf2396b1c003c0becc"
+  },
+  {
+   "doc_id": "r22-blur-strong",
+   "sheet": 22,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r22-blur-strong.jpg",
+   "file": "b25ed62366a0c4a0da64bc435bdce1451d425ace40d483781b2c9bb9bb0f4176"
+  },
+  {
+   "doc_id": "r22-sent-strong",
+   "sheet": 22,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r22-sent-strong.jpg",
+   "file": "7ded5a7b3777a8eef7dc8c2d8deeff0dff00cf8746c5306e03fb3c96a61d40f9"
+  },
+  {
+   "doc_id": "r22-hand-mild",
+   "sheet": 22,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r22-hand-mild.jpg",
+   "file": "5e366ef571ce15df205007c23be3b60e83892864b5bc12a86cf6292318333fc6"
+  },
+  {
+   "doc_id": "r22-screen-mild",
+   "sheet": 22,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r22-screen-mild.jpg",
+   "file": "452978a54d892cc66f2cec2d59dc4494b090b804042c95ebada19d63b074da24"
+  },
+  {
+   "doc_id": "r22-dark-mild",
+   "sheet": 22,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r22-dark-mild.jpg",
+   "file": "884a1f0865a4538fb8bdfe8f85f3d9fa906c2cff3bd1feef249a1c9dd6bb32fa"
+  },
+  {
+   "doc_id": "r22-blur-mild",
+   "sheet": 22,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r22-blur-mild.jpg",
+   "file": "4b619b889815c17fcf73ac01ce76c697d9d7872e6d0e589a1495a2005c284d34"
+  },
+  {
+   "doc_id": "r22-sent-mild",
+   "sheet": 22,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r22-sent-mild.jpg",
+   "file": "a542444ee3dc4807710478dc9a0a5249223fcf204878eb68873209b416303d4f"
+  },
+  {
+   "doc_id": "r23-clean",
+   "sheet": 23,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r23-clean.jpg",
+   "file": "d21b47f2249c09bb9cb3619eac8fb6f45b9570c2e1854375d0b66f6193d9b48d"
+  },
+  {
+   "doc_id": "r23-hand-strong",
+   "sheet": 23,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r23-hand-strong.jpg",
+   "file": "40114f20f448049e3a27e2ef25d18b307427c050e3e11f0843210aa422f77466"
+  },
+  {
+   "doc_id": "r23-screen-strong",
+   "sheet": 23,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r23-screen-strong.jpg",
+   "file": "ea44415e072ecfe9c6c5d8fcc389ff032f8b5969de603af43c734cabae226a89"
+  },
+  {
+   "doc_id": "r23-dark-strong",
+   "sheet": 23,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r23-dark-strong.jpg",
+   "file": "2c66e21393d0137c4ec28782fe7d6c4f64acff2af95b23595da5f9bf5c088645"
+  },
+  {
+   "doc_id": "r23-blur-strong",
+   "sheet": 23,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r23-blur-strong.jpg",
+   "file": "f9d9d58ea63ee15124135566c6db0c4f302a867a57bf4e63a3e0c82756e8f145"
+  },
+  {
+   "doc_id": "r23-sent-strong",
+   "sheet": 23,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r23-sent-strong.jpg",
+   "file": "95163c04d3190c8158f28e2b789cc4016aafd868bc9d430ed893f427c1e35f6e"
+  },
+  {
+   "doc_id": "r23-hand-mild",
+   "sheet": 23,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r23-hand-mild.jpg",
+   "file": "8cce199ad268cd751e76a871e44b7170a719710607090dbd5643e24cb63b631b"
+  },
+  {
+   "doc_id": "r23-screen-mild",
+   "sheet": 23,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r23-screen-mild.jpg",
+   "file": "94a010867d634c062d08ce78a2485bd316b52cc20adfc156ac8c8e144d2d7965"
+  },
+  {
+   "doc_id": "r23-dark-mild",
+   "sheet": 23,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r23-dark-mild.jpg",
+   "file": "94ea73dbfbe366c2d36b6087b9032559b209b1641893e6627ec0bb2b554477ac"
+  },
+  {
+   "doc_id": "r23-blur-mild",
+   "sheet": 23,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r23-blur-mild.jpg",
+   "file": "a37b5f2c69e0822309922a8964e2cfa8a19dd80477e6e68096c396e494c7c6bc"
+  },
+  {
+   "doc_id": "r23-sent-mild",
+   "sheet": 23,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r23-sent-mild.jpg",
+   "file": "80fe8fca6cc7f4ce868c6252eedfe790c8bd17bf8efd5b70f016fc56ed3626fd"
+  },
+  {
+   "doc_id": "r24-clean",
+   "sheet": 24,
+   "kind": "clean",
+   "level": "",
+   "image": "images/r24-clean.jpg",
+   "file": "c1da2792eae8203fd77f6e2fde058c8b4cb2ded818d0269b6d19a1c54b24ee0d"
+  },
+  {
+   "doc_id": "r24-hand-strong",
+   "sheet": 24,
+   "kind": "hand",
+   "level": "strong",
+   "image": "images/r24-hand-strong.jpg",
+   "file": "50033292cdadeec982f5425ec6f06d05224da572a8f6d73b046d0e10f3fd2450"
+  },
+  {
+   "doc_id": "r24-screen-strong",
+   "sheet": 24,
+   "kind": "screen",
+   "level": "strong",
+   "image": "images/r24-screen-strong.jpg",
+   "file": "4cb40775acbd52db79333e21e6e8e9ebb9139e6a1dd13d0fdb894ef0b0706f64"
+  },
+  {
+   "doc_id": "r24-dark-strong",
+   "sheet": 24,
+   "kind": "dark",
+   "level": "strong",
+   "image": "images/r24-dark-strong.jpg",
+   "file": "481bc8810867bc006ba2e152246fa1de92655a6c811dafc1ed597a4c0a578223"
+  },
+  {
+   "doc_id": "r24-blur-strong",
+   "sheet": 24,
+   "kind": "blur",
+   "level": "strong",
+   "image": "images/r24-blur-strong.jpg",
+   "file": "4d038c322f4bb319dda0071d741663688f77b26463d20a2e2a0613038fa747ab"
+  },
+  {
+   "doc_id": "r24-sent-strong",
+   "sheet": 24,
+   "kind": "sent",
+   "level": "strong",
+   "image": "images/r24-sent-strong.jpg",
+   "file": "5e3b3b060bca19e4d80fd875b1a963bc882e324da4d76ffde404aaf37e94b427"
+  },
+  {
+   "doc_id": "r24-hand-mild",
+   "sheet": 24,
+   "kind": "hand",
+   "level": "mild",
+   "image": "images/r24-hand-mild.jpg",
+   "file": "7470843fd7640cd96cb2227090257af6310548bf03f1c6f306e5b632f66742b6"
+  },
+  {
+   "doc_id": "r24-screen-mild",
+   "sheet": 24,
+   "kind": "screen",
+   "level": "mild",
+   "image": "images/r24-screen-mild.jpg",
+   "file": "4291fc951444a35e5a9a7c60f9f5c128ce2361d5b87826193754c9fd03891b16"
+  },
+  {
+   "doc_id": "r24-dark-mild",
+   "sheet": 24,
+   "kind": "dark",
+   "level": "mild",
+   "image": "images/r24-dark-mild.jpg",
+   "file": "5ba8b2c08370a7662309186da6ba79432f15dd0e32ff74b1d495a67fdc527a99"
+  },
+  {
+   "doc_id": "r24-blur-mild",
+   "sheet": 24,
+   "kind": "blur",
+   "level": "mild",
+   "image": "images/r24-blur-mild.jpg",
+   "file": "cc3ac220969b92ee4671f56450bee9551164bb186f5b0d4626cf892625f0489c"
+  },
+  {
+   "doc_id": "r24-sent-mild",
+   "sheet": 24,
+   "kind": "sent",
+   "level": "mild",
+   "image": "images/r24-sent-mild.jpg",
+   "file": "0fd2269b689e552e5a9d8d42a9335c92a53100a7db9d2dc094ddb1fccf3fcf7a"
+  }
+ ]
+}

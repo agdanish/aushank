@@ -1,0 +1,60 @@
+{
+ "what": "Decide alone, the part rule alone, or a person looks when either of them asks. Development pages only. The choice is made on the 60 calibration pages, by the plan's rule: at most 3 of 100 innocent lines.",
+ "calibration": {
+  "lines": 549,
+  "innocent": 549,
+  "decide": {
+   "missed": 1,
+   "looks": 8,
+   "looks_per_100": 1.46
+  },
+  "part": {
+   "missed": 9,
+   "looks": 2,
+   "looks_per_100": 0.36
+  },
+  "either": {
+   "missed": 1,
+   "looks": 9,
+   "looks_per_100": 1.64
+  }
+ },
+ "seen": {
+  "lines": 1113,
+  "innocent": 1114,
+  "decide": {
+   "missed": 1,
+   "looks": 19,
+   "looks_per_100": 1.71
+  },
+  "part": {
+   "missed": 6,
+   "looks": 13,
+   "looks_per_100": 1.17
+  },
+  "either": {
+   "missed": 0,
+   "looks": 26,
+   "looks_per_100": 2.33
+  }
+ },
+ "challenge": {
+  "lines": 315,
+  "innocent": 315,
+  "decide": {
+   "missed": 1,
+   "looks": 2,
+   "looks_per_100": 0.63
+  },
+  "part": {
+   "missed": 2,
+   "looks": 2,
+   "looks_per_100": 0.63
+  },
+  "either": {
+   "missed": 1,
+   "looks": 3,
+   "looks_per_100": 0.95
+  }
+ }
+}

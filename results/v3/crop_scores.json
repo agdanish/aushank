@@ -1,0 +1,1276 @@
+{
+ "what": "EXPLORATORY, V3 development, invented pages of V1 (tune and calibration), exact labels. ",
+ "model": [
+  "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu"
+ ],
+ "asked": 60,
+ "of": 212,
+ "not_of_this_plan": 0,
+ "primary": {
+  "what": "part A, raw against prep, clean pages of 20, exact two-sided sign test",
+  "finished": true,
+  "pages": 20,
+  "clean only with prep": 18,
+  "clean only with raw": 0,
+  "p_exact_two_sided": 8e-06
+ },
+ "A": {
+  "raw": {
+   "pages": 20,
+   "clean": 0,
+   "rows_printed": 33,
+   "batch_numbers_exact": 0,
+   "rows_invented": 35,
+   "replies_cut": 0,
+   "no_json": 0,
+   "tokens_in_median": 584.0,
+   "seconds_median": 36.1
+  },
+  "sheet": {
+   "pages": 20,
+   "clean": 20,
+   "rows_printed": 33,
+   "batch_numbers_exact": 33,
+   "rows_invented": 0,
+   "replies_cut": 0,
+   "no_json": 0,
+   "tokens_in_median": 1116.0,
+   "seconds_median": 40.3
+  },
+  "prep": {
+   "pages": 20,
+   "clean": 18,
+   "rows_printed": 33,
+   "batch_numbers_exact": 30,
+   "rows_invented": 0,
+   "replies_cut": 0,
+   "no_json": 0,
+   "tokens_in_median": 1382.0,
+   "seconds_median": 36.6
+  },
+  "raw_against_sheet": {
+   "pages": 20,
+   "clean only with sheet": 20,
+   "clean only with raw": 0,
+   "p_exact_two_sided": 2e-06
+  },
+  "sheet_against_prep": {
+   "pages": 20,
+   "clean only with prep": 0,
+   "clean only with sheet": 2,
+   "p_exact_two_sided": 0.5
+  }
+ },
+ "B": {
+  "raw": {
+   "pages": 0
+  },
+  "v1": {
+   "pages": 0
+  },
+  "prep": {
+   "pages": 0
+  },
+  "v1_against_prep": {
+   "pages": 0,
+   "clean only with prep": 0,
+   "clean only with v1": 0,
+   "p_exact_two_sided": 1.0
+  },
+  "raw_against_prep": {
+   "pages": 0,
+   "clean only with prep": 0,
+   "clean only with raw": 0,
+   "p_exact_two_sided": 1.0
+  }
+ },
+ "C": {
+  "v1": {
+   "readable": 0,
+   "unreadable": 0,
+   "no_medicine_row": 0,
+   "numbers_given_where_none_is_legible": 0
+  },
+  "kind": {
+   "readable": 0,
+   "unreadable": 0,
+   "no_medicine_row": 0,
+   "numbers_given_where_none_is_legible": 0
+  },
+  "empty": {
+   "readable": 0,
+   "unreadable": 0,
+   "no_medicine_row": 0,
+   "numbers_given_where_none_is_legible": 0
+  }
+ },
+ "rules": {
+  "1 thin pictures": "sheet",
+  "2 single row": null,
+  "3 question": null
+ },
+ "replies": [
+  {
+   "item": "A-tune-0021",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "A9B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6",
+    "A9B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6"
+   ],
+   "truth": [
+    "SAC6734"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CIPROFLOXACIN 500MG\", \"batch\": \"A9B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6\", \"expiry\": \"2025-04-30\", \"qty\": \"100\", \"amount\": \"100.00\"}, {\"sno\": \"2\", \"product\": \"AMOXICILLIN 500MG\", \"batch\": \"A9B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6\", \"expiry\": \"2025-04-30\", \"qty\": \"100\", \"amount\": \"100.00\"}]}"
+  },
+  {
+   "item": "A-tune-0021",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "SAC6734"
+   ],
+   "truth": [
+    "SAC6734"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"ASPIRIN 75 TAB\", \"batch\": \"SAC-6734\", \"expiry\": \"09/29\", \"qty\": 50, \"amount\": 12309.54}]}"
+  },
+  {
+   "item": "A-tune-0021",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "SAC6734"
+   ],
+   "truth": [
+    "SAC6734"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"ASPIRIN 75 TAB\", \"batch\": \"SAC-6734\", \"expiry\": \"09/29\", \"qty\": 50, \"amount\": 12309.54}]}"
+  },
+  {
+   "item": "A-tune-0055",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "73MJ5494",
+    "73MJ5497"
+   ],
+   "truth": [
+    "73MJ5494",
+    "73MJ5497"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"CLOTRIMAZOLE CREAM 15GM\", \"batch\": \"73MJ5494\", \"expiry\": \"Dec-28\", \"qty\": 100, \"amount\": 4564.56}, {\"sno\": 2, \"product\": \"METFORMIN 500 SR TAB\", \"batch\": \"73MJ5497\", \"expiry\": \"Feb-28\", \"qty\": 5, \"amount\": 652.89}]}"
+  },
+  {
+   "item": "A-tune-0055",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "73MJ5494",
+    "73MJ5497"
+   ],
+   "truth": [
+    "73MJ5494",
+    "73MJ5497"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"CLOTRIMAZOLE CREAM 15GM\", \"batch\": \"73MJ5494\", \"expiry\": \"Dec-28\", \"qty\": 100, \"amount\": 4564.56}, {\"sno\": 2, \"product\": \"METFORMIN 500 SR TAB\", \"batch\": \"73MJ5497\", \"expiry\": \"Feb-28\", \"qty\": 5, \"amount\": 652.89}]}"
+  },
+  {
+   "item": "A-tune-0055",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 3,
+   "right": 0,
+   "invented_rows": 3,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "7304554A",
+    "7304554A",
+    "7304554A"
+   ],
+   "truth": [
+    "73MJ5494",
+    "73MJ5497"
+   ],
+   "text": "```json\n{\n  \"lines\": [\n    {\n      \"sno\": \"1\",\n      \"product\": \"CLOPIDOGREL 50MG\",\n      \"batch\": \"7304554A\",\n      \"expiry\": \"Dec-28\",\n      \"qty\": \"100\",\n      \"amount\": \"453.00\"\n    },\n    {\n      \"sno\": \"2\",\n      \"product\": \"CLOPIDOGREL 50MG\",\n      \"batch\": \"7304554A\",\n      \"expiry\": \"Dec-28\",\n      \"qty\": \"5\",\n      \"amount\": \"32.00\"\n    },\n    {\n      \"sno\": \"3\",\n      \"product\": \"CLOPIDOGREL 50MG\",\n      \"batch\": \"7304554A\",\n      \"expiry\": \"Dec-28\",\n      \"qty\": \"5\",\n      \"amount\": \"32.00\"\n    }\n  ]\n}\n```"
+  },
+  {
+   "item": "A-tune-0054",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "HS79079",
+    "R261340"
+   ],
+   "truth": [
+    "HS79079",
+    "R261340"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"ALBENDAZOLE 400 TAB\", \"batch\": \"HS-79079\", \"expiry\": \"07/29\", \"qty\": 12, \"amount\": 236.44}, {\"sno\": null, \"product\": \"AMBROXOL SYRUP 100ML\", \"batch\": \"R26/1340\", \"expiry\": \"07/28\", \"qty\": 12, \"amount\": 581.63}]}"
+  },
+  {
+   "item": "A-tune-0054",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "022",
+    "047"
+   ],
+   "truth": [
+    "HS79079",
+    "R261340"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"12\", \"product\": \"2-4-AB-50-40-2-400-7-3\", \"batch\": \"0-22\", \"expiry\": \"07/29\", \"qty\": \"30.35\", \"amount\": \"225.16\"}, {\"sno\": \"12\", \"product\": \"2-4-AB-50-40-2-400-7-3\", \"batch\": \"0-47\", \"expiry\": \"07/29\", \"qty\": \"30.35\", \"amount\": \"225.16\"}]}"
+  },
+  {
+   "item": "A-tune-0054",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "HS79079",
+    "R261340"
+   ],
+   "truth": [
+    "HS79079",
+    "R261340"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"ALBENDAZOLE 400 TAB\", \"batch\": \"HS-79079\", \"expiry\": \"07/29\", \"qty\": 12, \"amount\": 236.44}, {\"sno\": null, \"product\": \"AMBROXOL SYRUP 100ML\", \"batch\": \"R26/1340\", \"expiry\": \"07/28\", \"qty\": 12, \"amount\": 581.63}]}"
+  },
+  {
+   "item": "A-calibration-0101",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "3348943"
+   ],
+   "truth": [
+    "3348943"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"GABAPENTIN 300 CAP\", \"batch\": \"3348943\", \"expiry\": \"02/28\", \"qty\": 100, \"amount\": 16841.7}]}"
+  },
+  {
+   "item": "A-calibration-0101",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "3348943"
+   ],
+   "truth": [
+    "3348943"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"GABAPENTIN 300 CAP\", \"batch\": \"3348943\", \"expiry\": \"02/28\", \"qty\": 100, \"amount\": 16841.7}]}"
+  },
+  {
+   "item": "A-calibration-0101",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "20488443"
+   ],
+   "truth": [
+    "3348943"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"BUTAMOXICILLIN 500MG CAPSULES\", \"batch\": \"20488443\", \"expiry\": \"02/28\", \"qty\": \"100\", \"amount\": \"6809.71\"}]}"
+  },
+  {
+   "item": "A-tune-0048",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "4669205",
+    "WE5ED450"
+   ],
+   "truth": [
+    "4669205",
+    "WE5ED450"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"ONDANSETRON 4 TAB\", \"batch\": \"466-9205\", \"expiry\": \"09/29\", \"qty\": \"15\", \"amount\": \"9056.99\"}, {\"sno\": \"2\", \"product\": \"IRON FOLIC ACID TAB\", \"batch\": \"WE5ED450\", \"expiry\": \"08/29\", \"qty\": \"5\", \"amount\": \"1230.45\"}]}"
+  },
+  {
+   "item": "A-tune-0048",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "15SAFTI4563625",
+    "15SAFTI4563625"
+   ],
+   "truth": [
+    "4669205",
+    "WE5ED450"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CORTICOSTEROID 4 730\", \"batch\": \"15 S AFTI 456-3625\", \"expiry\": \"03/03\", \"qty\": \"15\", \"amount\": \"3055.59\"}, {\"sno\": \"2\", \"product\": \"TRON FOLIC ACID 12E\", \"batch\": \"15 S AFTI 456-3625\", \"expiry\": \"03/03\", \"qty\": \"5\", \"amount\": \"1230.45\"}]}"
+  },
+  {
+   "item": "A-tune-0048",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "4669205",
+    "WE5ED450"
+   ],
+   "truth": [
+    "4669205",
+    "WE5ED450"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"ONDANSETRON 4 TAB\",\n      \"batch\": \"466-9205\",\n      \"expiry\": \"09/29\",\n      \"qty\": 15,\n      \"amount\": 9056.99\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"IRON FOLIC ACID TAB\",\n      \"batch\": \"WE5ED450\",\n      \"expiry\": \"08/29\",\n      \"qty\": 5,\n      \"amount\": 1230.45\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-calibration-0192",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "PVI59221",
+    "HL50509"
+   ],
+   "truth": [
+    "PVI59221",
+    "HL50509"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"TELMISARTAN 40 TAB\",\n      \"batch\": \"PVI59221\",\n      \"expiry\": \"09/2028\",\n      \"qty\": 6,\n      \"amount\": 1210.06\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"ONDANSETRON 4 TAB\",\n      \"batch\": \"HL50509\",\n      \"expiry\": \"06/2028\",\n      \"qty\": 50,\n      \"amount\": 3547.89\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-calibration-0192",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "F179421",
+    "HLE5539"
+   ],
+   "truth": [
+    "PVI59221",
+    "HL50509"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"TELEMEDICINE TAB\", \"batch\": \"F179421\", \"expiry\": \"02/2026\", \"qty\": \"75\", \"amount\": \"112.44\"}, {\"sno\": \"2\", \"product\": \"COPRABETAMIN TAB\", \"batch\": \"HLE5539\", \"expiry\": \"02/2026\", \"qty\": \"75\", \"amount\": \"225.89\"}]}"
+  },
+  {
+   "item": "A-calibration-0192",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "PVI59221",
+    "HL50509"
+   ],
+   "truth": [
+    "PVI59221",
+    "HL50509"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"TELMISARTAN 40 TAB\",\n      \"batch\": \"PVI59221\",\n      \"expiry\": \"09/2028\",\n      \"qty\": 6,\n      \"amount\": 1210.06\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"ONDANSETRON 4 TAB\",\n      \"batch\": \"HL50509\",\n      \"expiry\": \"06/2028\",\n      \"qty\": 50,\n      \"amount\": 3547.89\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-calibration-0112",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "101250155100000400",
+    "101250155100000400"
+   ],
+   "truth": [
+    "MA450"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"121\", \"product\": \"CEZINAM 500MG\", \"batch\": \"10125 0155 1000 004/00\", \"expiry\": \"Sep-09\", \"qty\": \"100\", \"amount\": \"140.00\"}, {\"sno\": \"122\", \"product\": \"CEZINAM 500MG\", \"batch\": \"10125 0155 1000 004/00\", \"expiry\": \"Sep-09\", \"qty\": \"100\", \"amount\": \"140.00\"}]}"
+  },
+  {
+   "item": "A-calibration-0112",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "MA450"
+   ],
+   "truth": [
+    "MA450"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"CEFIXIME 200 TAB\", \"batch\": \"MA450\", \"expiry\": \"Sep-29\", \"qty\": 100, \"amount\": 14781.9}]}"
+  },
+  {
+   "item": "A-calibration-0112",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "MA450"
+   ],
+   "truth": [
+    "MA450"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"CÉFIXIME 200 TAB\", \"batch\": \"MA450\", \"expiry\": \"Sep-29\", \"qty\": 100, \"amount\": 14781.9}]}"
+  },
+  {
+   "item": "A-calibration-0137",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "ZJ917011"
+   ],
+   "truth": [
+    "ZJ917011"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"INSULIN REGULAR 40IU\", \"batch\": \"ZJ917011\", \"expiry\": \"05/28\", \"qty\": 12, \"amount\": 13811.89}]}"
+  },
+  {
+   "item": "A-calibration-0137",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "10001"
+   ],
+   "truth": [
+    "ZJ917011"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"PRAZOLE 100MG\", \"batch\": \"100/01\", \"expiry\": \"12/2020\", \"qty\": \"100\", \"amount\": \"100.00\"}]}"
+  },
+  {
+   "item": "A-calibration-0137",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "ZJ917011"
+   ],
+   "truth": [
+    "ZJ917011"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"INSULIN REGULAR 40IU\", \"batch\": \"ZJ917011\", \"expiry\": \"05/28\", \"qty\": 12, \"amount\": 13811.89}]}"
+  },
+  {
+   "item": "A-calibration-0107",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 3,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "80GP323",
+    "DR823",
+    "AG8884"
+   ],
+   "truth": [
+    "80GP323",
+    "DR823",
+    "AG8884"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"PREGABALIN 75 CAP\", \"batch\": \"80GP323\", \"expiry\": \"Sep-28\", \"qty\": 10, \"amount\": 162.26}, {\"sno\": null, \"product\": \"ONDANSETRON 4 TAB\", \"batch\": \"DR823\", \"expiry\": \"Aug-29\", \"qty\": 50, \"amount\": 1659.84}, {\"sno\": null, \"product\": \"OFLOXACIN 200 TAB\", \"batch\": \"AG88/84\", \"expiry\": \"Mar-29\", \"qty\": 10, \"amount\": 693.33}]}"
+  },
+  {
+   "item": "A-calibration-0107",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 3,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "80GP323",
+    "DR823",
+    "AG8884"
+   ],
+   "truth": [
+    "80GP323",
+    "DR823",
+    "AG8884"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"PREGABALIN 75 CAP\", \"batch\": \"80GP323\", \"expiry\": \"Sep-28\", \"qty\": 10, \"amount\": 162.26}, {\"sno\": null, \"product\": \"ONDANSETRON 4 TAB\", \"batch\": \"DR823\", \"expiry\": \"Aug-29\", \"qty\": 50, \"amount\": 1659.84}, {\"sno\": null, \"product\": \"OFLOXACIN 200 TAB\", \"batch\": \"AG88/84\", \"expiry\": \"Mar-29\", \"qty\": 10, \"amount\": 693.33}]}"
+  },
+  {
+   "item": "A-calibration-0107",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 0,
+   "invented_rows": 3,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "B52",
+    "B65",
+    "B65"
+   ],
+   "truth": [
+    "80GP323",
+    "DR823",
+    "AG8884"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"10\", \"product\": \"PRGABALIN 75C/OP\", \"batch\": \"B-52\", \"expiry\": \"Sep-28 2020\", \"qty\": \"10\", \"amount\": \"162.36\"}, {\"sno\": \"50\", \"product\": \"OMNABESTRON 4+TDS\", \"batch\": \"B-65\", \"expiry\": \"Aug-28 2023\", \"qty\": \"50\", \"amount\": \"163.84\"}, {\"sno\": \"10\", \"product\": \"ORF 204ACR 200TAB\", \"batch\": \"B-65\", \"expiry\": \"Mar-29 2025\", \"qty\": \"10\", \"amount\": \"163.33\"}]}"
+  },
+  {
+   "item": "A-calibration-0191",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "PTC5049"
+   ],
+   "truth": [
+    "PTC5049"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"DEXTROSE 5% INJ 500ML\", \"batch\": \"PTC5049\", \"expiry\": \"08/27\", \"qty\": 100, \"amount\": 37811.06}]}"
+  },
+  {
+   "item": "A-calibration-0191",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "ABCD1234",
+    "ABCD5678"
+   ],
+   "truth": [
+    "PTC5049"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CETIRIZINE 10MG TAB\", \"batch\": \"ABCD-1234\", \"expiry\": \"2024-12\", \"qty\": \"100\", \"amount\": \"500.00\"}, {\"sno\": \"2\", \"product\": \"AMLODIPINE 5MG TAB\", \"batch\": \"ABCD-5678\", \"expiry\": \"2025-01\", \"qty\": \"50\", \"amount\": \"250.00\"}]}"
+  },
+  {
+   "item": "A-calibration-0191",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "PTC5049"
+   ],
+   "truth": [
+    "PTC5049"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"DEXTROSE 5% INJ 500M\", \"batch\": \"PTC5049\", \"expiry\": \"08/27\", \"qty\": 100, \"amount\": 37811.06}]}"
+  },
+  {
+   "item": "A-calibration-0003",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "E42909",
+    "BDI4327"
+   ],
+   "truth": [
+    "E42909",
+    "BDI4327"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"OFLOXACIN 200 TAB\", \"batch\": \"E42909\", \"expiry\": \"01-29\", \"qty\": 1, \"amount\": 5.67}, {\"sno\": 2, \"product\": \"VITAMIN D3 60K CAP\", \"batch\": \"BDI4327\", \"expiry\": \"06-28\", \"qty\": 20, \"amount\": 157.01}]}"
+  },
+  {
+   "item": "A-calibration-0003",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "E42909",
+    "BDI4327"
+   ],
+   "truth": [
+    "E42909",
+    "BDI4327"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"OFLOXACIN 200 TAB\", \"batch\": \"E42909\", \"expiry\": \"01-29\", \"qty\": 1, \"amount\": 5.67}, {\"sno\": 2, \"product\": \"VITAMIN D3 60K CAP\", \"batch\": \"BDI4327\", \"expiry\": \"06-28\", \"qty\": 20, \"amount\": 157.01}]}"
+  },
+  {
+   "item": "A-calibration-0003",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "CIPROFLOXACIN500MGTAB",
+    "CIPROFLOXACIN500MGTAB"
+   ],
+   "truth": [
+    "E42909",
+    "BDI4327"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"2/01/01\", \"product\": \"CIPROFLOXACIN 500MG TAB\", \"batch\": \"CIPROFLOXACIN 500MG TAB\", \"expiry\": \"5-2025\", \"qty\": \"1\", \"amount\": \"0.00\"}, {\"sno\": \"2/01/02\", \"product\": \"CIPROFLOXACIN 500MG TAB\", \"batch\": \"CIPROFLOXACIN 500MG TAB\", \"expiry\": \"5-2025\", \"qty\": \"30\", \"amount\": \"0.00\"}]}"
+  },
+  {
+   "item": "A-calibration-0170",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 3,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "48897058",
+    "JGY05D517",
+    "NZD853"
+   ],
+   "truth": [
+    "48897058",
+    "JGY05D517",
+    "NZD853"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"AZITHROMYCIN 500 TAB\",\n      \"batch\": \"48897058\",\n      \"expiry\": \"10-29\",\n      \"qty\": 1,\n      \"amount\": 1161.8\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"DEXTROSE 5% INJ 500ML\",\n      \"batch\": \"JGY05D517\",\n      \"expiry\": \"04-29\",\n      \"qty\": 2,\n      \"amount\": 117.2\n    },\n    {\n      \"sno\": 3,\n      \"product\": \"POVIDONE IODINE 5% 100ML\",\n      \"batch\": \"NZ/D/85 3\",\n      \"expiry\": \"11-27\",\n      \"qty\": 12,\n      \"amount\": 1712.4\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-calibration-0170",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 0,
+   "invented_rows": 3,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "A0B7B0B0",
+    "A0B7B0B0",
+    "A0B7B0B0"
+   ],
+   "truth": [
+    "48897058",
+    "JGY05D517",
+    "NZD853"
+   ],
+   "text": "```json\n{\n  \"lines\": [\n    {\n      \"sno\": \"1\",\n      \"product\": \"SOFAROTIF KETOPAM 500 TAB\",\n      \"batch\": \"A0B7B0B0\",\n      \"expiry\": \"02-27\",\n      \"qty\": \"1\",\n      \"amount\": \"100.00\"\n    },\n    {\n      \"sno\": \"2\",\n      \"product\": \"SOFAROTIF DECTROSE 500ML\",\n      \"batch\": \"A0B7B0B0\",\n      \"expiry\": \"04-27\",\n      \"qty\": \"2\",\n      \"amount\": \"100.00\"\n    },\n    {\n      \"sno\": \"3\",\n      \"product\": \"SOFAROTIF PONIDONE 500ML\",\n      \"batch\": \"A0B7B0B0\",\n      \"expiry\": \"05-27\",\n      \"qty\": \"12\",\n      \"amount\": \"100.00\"\n    }\n  ]\n}\n```"
+  },
+  {
+   "item": "A-calibration-0170",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 3,
+   "rows": 3,
+   "right": 3,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "48897058",
+    "JGY05D517",
+    "NZD853"
+   ],
+   "truth": [
+    "48897058",
+    "JGY05D517",
+    "NZD853"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"AZITHROMYCIN 500 TAB\",\n      \"batch\": \"48897058\",\n      \"expiry\": \"10-29\",\n      \"qty\": 1,\n      \"amount\": 1161.8\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"DEXTROSE 5% INJ 500ML\",\n      \"batch\": \"JGY05D517\",\n      \"expiry\": \"04-29\",\n      \"qty\": 2,\n      \"amount\": 117.2\n    },\n    {\n      \"sno\": 3,\n      \"product\": \"POVIDONE IODINE 5% 100ML\",\n      \"batch\": \"NZ/D/85 3\",\n      \"expiry\": \"11-27\",\n      \"qty\": 12,\n      \"amount\": 1712.4\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-tune-0038",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 0,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "19870"
+   ],
+   "truth": [
+    "9890"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"AMOXICILLIN 500 CAP\", \"batch\": \"19870\", \"expiry\": \"04-72\", \"qty\": \"890.00\", \"amount\": \"1,756.00\"}]}"
+  },
+  {
+   "item": "A-tune-0038",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "9890"
+   ],
+   "truth": [
+    "9890"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"AMOXYCILLIN 500 CAP\", \"batch\": \"9890\", \"expiry\": \"04-27\", \"qty\": 5, \"amount\": 1790.33}]}"
+  },
+  {
+   "item": "A-tune-0038",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "9890"
+   ],
+   "truth": [
+    "9890"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"AMOXYCILLIN 500 CAP\", \"batch\": \"9890\", \"expiry\": \"04-27\", \"qty\": 3, \"amount\": 1790.33}]}"
+  },
+  {
+   "item": "A-calibration-0139",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "SPUM31256703463",
+    "SNEL10230687"
+   ],
+   "truth": [
+    "8128576T485",
+    "TD526087"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"VITAMIN D 500 IU\", \"batch\": \"S PUM - 31256703463\", \"expiry\": \"06/03\", \"qty\": \"15\", \"amount\": \"1 17.89 13.73 5 2705.56\"}, {\"sno\": \"2\", \"product\": \"OCLODORHINE 10MG\", \"batch\": \"S NEL - 10230687\", \"expiry\": \"05/03\", \"qty\": \"30\", \"amount\": \"2 1741.19 1524.63 5 5940.21\"}]}"
+  },
+  {
+   "item": "A-calibration-0139",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "8128576T485",
+    "TD526087"
+   ],
+   "truth": [
+    "8128576T485",
+    "TD526087"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"VITAMIN D3 60K CAP\", \"batch\": \"8128576T485\", \"expiry\": \"06/27\", \"qty\": \"15\", \"amount\": \"1715.66\"}, {\"sno\": \"2\", \"product\": \"DICLOFENAC GEL 30GM\", \"batch\": \"TD526087\", \"expiry\": \"05/29\", \"qty\": \"30\", \"amount\": \"39340.31\"}]}"
+  },
+  {
+   "item": "A-calibration-0139",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "8128576T485",
+    "TD526087"
+   ],
+   "truth": [
+    "8128576T485",
+    "TD526087"
+   ],
+   "text": "[{\"sno\": \"1\", \"product\": \"VITAMIN D3 60K CAP\", \"batch\": \"8128576T485\", \"expiry\": \"06/27\", \"qty\": \"15\", \"amount\": \"1715.66\"}, {\"sno\": \"2\", \"product\": \"DICLOFENAC GEL 30GM\", \"batch\": \"TD526087\", \"expiry\": \"05/29\", \"qty\": \"30\", \"amount\": \"39340.31\"}]"
+  },
+  {
+   "item": "A-tune-0020",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "FFEM7519",
+    "BGE5587"
+   ],
+   "truth": [
+    "FFEM7519",
+    "BGE5587"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"GENTAMICIN 80MG INJ\", \"batch\": \"FFEM - 7519\", \"expiry\": \"May-27\", \"qty\": 1, \"amount\": 607.53}, {\"sno\": 2, \"product\": \"ZINC SULPHATE 20 TAB\", \"batch\": \"BGE-5587\", \"expiry\": \"Feb-29\", \"qty\": 6, \"amount\": 251.75}]}"
+  },
+  {
+   "item": "A-tune-0020",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "PFEH7529",
+    "PDE5587"
+   ],
+   "truth": [
+    "FFEM7519",
+    "BGE5587"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CETAMOXICIN 500MG TAB\", \"batch\": \"PFEH-7529\", \"expiry\": \"Nov-27\", \"qty\": \"1\", \"amount\": \"407.50\"}, {\"sno\": \"2\", \"product\": \"ZINC SULPHATE 20 TAB\", \"batch\": \"PDE-5587\", \"expiry\": \"Feb-29\", \"qty\": \"6\", \"amount\": \"151.25\"}]}"
+  },
+  {
+   "item": "A-tune-0020",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "FFEM7519",
+    "BGE5587"
+   ],
+   "truth": [
+    "FFEM7519",
+    "BGE5587"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"GENTAMICIN 80MG INJ\", \"batch\": \"FFEM - 7519\", \"expiry\": \"May-27\", \"qty\": 1, \"amount\": 607.53}, {\"sno\": 2, \"product\": \"ZINC SULPHATE 20 TAB\", \"batch\": \"BGE-5587\", \"expiry\": \"Feb-29\", \"qty\": 6, \"amount\": 251.75}]}"
+  },
+  {
+   "item": "A-calibration-0064",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "2115300W1024604"
+   ],
+   "truth": [
+    "DDA4864"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CLOZETIN 01 28B\", \"batch\": \"2115 300W 1024/604\", \"expiry\": \"Dec-20\", \"qty\": \"10\", \"amount\": \"5 61.84 50.98 5 431.76\"}]}"
+  },
+  {
+   "item": "A-calibration-0064",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "DDA4864"
+   ],
+   "truth": [
+    "DDA4864"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CALCIUM D3 TAB\", \"batch\": \"DDA4864\", \"expiry\": \"Dec-28\", \"qty\": \"10\", \"amount\": \"481.76\"}]}"
+  },
+  {
+   "item": "A-calibration-0064",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "DDA4864"
+   ],
+   "truth": [
+    "DDA4864"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CALCIUM D3 TAB\", \"batch\": \"DDA4864\", \"expiry\": \"Dec-28\", \"qty\": \"10\", \"amount\": \"481.76\"}]}"
+  },
+  {
+   "item": "A-calibration-0103",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "CMECC5410"
+   ],
+   "truth": [
+    "749172"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"CETIRIZINE 10MG CL 40 TABS\", \"batch\": \"CMEC C-54 - 10\", \"expiry\": \"02/13\", \"qty\": \"30\", \"amount\": \"745.72\"}]}"
+  },
+  {
+   "item": "A-calibration-0103",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "749172"
+   ],
+   "truth": [
+    "749172"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"AMOXY CLAV 625 TAB\", \"batch\": \"749172\", \"expiry\": \"09/28\", \"qty\": 10, \"amount\": 2694.99}]}"
+  },
+  {
+   "item": "A-calibration-0103",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "749172"
+   ],
+   "truth": [
+    "749172"
+   ],
+   "text": "{\"lines\": [{\"sno\": 1, \"product\": \"AMOXY CLAV 625 TAB\", \"batch\": \"749172\", \"expiry\": \"09/28\", \"qty\": 10, \"amount\": 2694.99}]}"
+  },
+  {
+   "item": "A-calibration-0001",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "BDJ8033",
+    "BDJ8031"
+   ],
+   "truth": [
+    "BDJ8033",
+    "BDJ8031"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"DOMPERIDONE 10 TAB\", \"batch\": \"BDJ-8033\", \"expiry\": \"06/29\", \"qty\": 10, \"amount\": 2847.46}, {\"sno\": null, \"product\": \"HYDROCHLOROTHIAZIDE 1\", \"batch\": \"BDJ-8031\", \"expiry\": \"11/28\", \"qty\": 1, \"amount\": 25.05}]}"
+  },
+  {
+   "item": "A-calibration-0001",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 0,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "KUVABDJ8033",
+    "VEDABDJ8031"
+   ],
+   "truth": [
+    "BDJ8033",
+    "BDJ8031"
+   ],
+   "text": "{\"lines\": [{\"sno\": null, \"product\": \"DOMPERIDONE 10 TAB\", \"batch\": \"KUVA BDJ- 8033\", \"expiry\": \"06/29\", \"qty\": 10, \"amount\": 2847.46}, {\"sno\": null, \"product\": \"HYDROCHLOROTHIAZIDE 1 B-55\", \"batch\": \"VEDA BDJ- 8031\", \"expiry\": \"11/28\", \"qty\": 1, \"amount\": 25.05}]}"
+  },
+  {
+   "item": "A-calibration-0001",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "20231035",
+    "20231035"
+   ],
+   "truth": [
+    "BDJ8033",
+    "BDJ8031"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"0\", \"product\": \"DOXYCICLOXICIN TAB\", \"batch\": \"2023-1035\", \"expiry\": \"04/23\", \"qty\": \"400\", \"amount\": \"24.27\"}, {\"sno\": \"1\", \"product\": \"HYDROCHLOROTHIAZIDE TAB\", \"batch\": \"2023-1035\", \"expiry\": \"10/23\", \"qty\": \"200\", \"amount\": \"12.35\"}]}"
+  },
+  {
+   "item": "A-calibration-0058",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 1,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "F3DV69"
+   ],
+   "truth": [
+    "F3DV69"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"ASPIRIN 75 TAB\", \"batch\": \"F3DV69\", \"expiry\": \"Jan-29\", \"qty\": \"100\", \"amount\": \"658.35\"}]}"
+  },
+  {
+   "item": "A-calibration-0058",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 0,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "NIROF3DV69"
+   ],
+   "truth": [
+    "F3DV69"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"ASPIRIN 75 TAB.\", \"batch\": \"NIRO F3DV69\", \"expiry\": \"Jan-29\", \"qty\": \"100\", \"amount\": \"658.35\"}]}"
+  },
+  {
+   "item": "A-calibration-0058",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 1,
+   "rows": 1,
+   "right": 0,
+   "invented_rows": 1,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "H2D0PHN59"
+   ],
+   "truth": [
+    "F3DV69"
+   ],
+   "text": "{\"lines\": [{\"sno\": \"1\", \"product\": \"ASPIRIN 75 MG\", \"batch\": \"H2D0 PHN59\", \"expiry\": \"Dec-03\", \"qty\": \"100\", \"amount\": \"5.75\"}, {\"sno\": null, \"product\": null, \"batch\": null, \"expiry\": null, \"qty\": null, \"amount\": \"6.25\"}, {\"sno\": null, \"product\": null, \"batch\": null, \"expiry\": null, \"qty\": null, \"amount\": \"5.450.35\"}]}"
+  },
+  {
+   "item": "A-calibration-0029",
+   "arm": "raw",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 0,
+   "invented_rows": 2,
+   "clean": false,
+   "kind": null,
+   "gives": [
+    "100M100MC03",
+    "100M100MC04"
+   ],
+   "truth": [
+    "TSV46143",
+    "TSV46149"
+   ],
+   "text": "```json\n{\n  \"lines\": [\n    {\n      \"sno\": \"1\",\n      \"product\": \"LOXARATAN 50 TAB\",\n      \"batch\": \"100M/100M/C-03\",\n      \"expiry\": \"08-07\",\n      \"qty\": \"20\",\n      \"amount\": \"912.65\"\n    },\n    {\n      \"sno\": \"2\",\n      \"product\": \"BISOPROLOL HCL COMPLEX TAB\",\n      \"batch\": \"100M/100M/C-04\",\n      \"expiry\": \"08-08\",\n      \"qty\": \"5\",\n      \"amount\": \"100.00\"\n    }\n  ]\n}\n```"
+  },
+  {
+   "item": "A-calibration-0029",
+   "arm": "sheet",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "TSV46143",
+    "TSV46149"
+   ],
+   "truth": [
+    "TSV46143",
+    "TSV46149"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"LOSARTAN 50 TAB\",\n      \"batch\": \"TSV46143\",\n      \"expiry\": \"08-29\",\n      \"qty\": 20,\n      \"amount\": 21514.94\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"VITAMIN B COMPLEX CAP\",\n      \"batch\": \"TSV46149\",\n      \"expiry\": \"02-28\",\n      \"qty\": 10,\n      \"amount\": 1228.59\n    }\n  ]\n}"
+  },
+  {
+   "item": "A-calibration-0029",
+   "arm": "prep",
+   "ask": "page",
+   "printed": 2,
+   "rows": 2,
+   "right": 2,
+   "invented_rows": 0,
+   "clean": true,
+   "kind": null,
+   "gives": [
+    "TSV46143",
+    "TSV46149"
+   ],
+   "truth": [
+    "TSV46143",
+    "TSV46149"
+   ],
+   "text": "{\n  \"lines\": [\n    {\n      \"sno\": 1,\n      \"product\": \"LOSARTAN 50 TAB\",\n      \"batch\": \"TSV46143\",\n      \"expiry\": \"08-29\",\n      \"qty\": 20,\n      \"amount\": 21514.94\n    },\n    {\n      \"sno\": 2,\n      \"product\": \"VITAMIN B COMPLEX CAP\",\n      \"batch\": \"TSV46149\",\n      \"expiry\": \"02-28\",\n      \"qty\": 10,\n      \"amount\": 1228.59\n    }\n  ]\n}"
+  }
+ ]
+}

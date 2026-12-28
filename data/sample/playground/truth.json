@@ -1,0 +1,1247 @@
+{
+ "seed": 515000,
+ "list_batches": 3005,
+ "bills": {
+  "kit-01": {
+   "doc_id": "kit-01",
+   "layout": "ruled",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "TELMISARTAN AM TAB",
+     "batch": "EE13L825",
+     "expiry": "2027-12",
+     "qty": 5,
+     "amount": 503.46
+    },
+    {
+     "sno": 2,
+     "product": "TELMISARTAN AND METOPROLOL",
+     "batch": "GLB26001",
+     "expiry": "2028-01",
+     "qty": 10,
+     "amount": 573.84
+    },
+    {
+     "sno": 3,
+     "product": "ASPIRIN 75 TAB",
+     "batch": "957787",
+     "expiry": "2029-02",
+     "qty": 50,
+     "amount": 12011.52
+    },
+    {
+     "sno": 4,
+     "product": "PREDNISOLONE 10 TAB",
+     "batch": "ADX62239",
+     "expiry": "2027-09",
+     "qty": 2,
+     "amount": 29.48
+    },
+    {
+     "sno": 5,
+     "product": "NORFLOXACIN TZ TAB",
+     "batch": "RLPT-645",
+     "expiry": "2027-09",
+     "qty": 100,
+     "amount": 18966.46
+    }
+   ],
+   "amount_total": 32084.76,
+   "item_count": null,
+   "seed": 515000,
+   "planted": [
+    1
+   ],
+   "recipe": "clean_scan"
+  },
+  "kit-02": {
+   "doc_id": "kit-02",
+   "layout": "boxed",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "PARACETAMOL, PHENYLEPHRINE",
+     "batch": "DHPLT/030725",
+     "expiry": "2027-06",
+     "qty": 20,
+     "amount": 6474.66
+    },
+    {
+     "sno": 2,
+     "product": "AMLODIPINE 5 TAB",
+     "batch": "LCT- 389",
+     "expiry": "2029-08",
+     "qty": 30,
+     "amount": 3909.91
+    },
+    {
+     "sno": 3,
+     "product": "AMBROXOL SYRUP 100ML",
+     "batch": "A72-2635",
+     "expiry": "2029-09",
+     "qty": 12,
+     "amount": 596.86
+    },
+    {
+     "sno": 4,
+     "product": "AMLODIPINE 5 TAB",
+     "batch": "B12485757",
+     "expiry": "2027-07",
+     "qty": 30,
+     "amount": 41673.97
+    },
+    {
+     "sno": 5,
+     "product": "FLUCONAZOLE 150 TAB",
+     "batch": "LGNC02886",
+     "expiry": "2027-10",
+     "qty": 6,
+     "amount": 366.52
+    },
+    {
+     "sno": 6,
+     "product": "ORS POWDER 21GM",
+     "batch": "LGNC02881",
+     "expiry": "2027-10",
+     "qty": 5,
+     "amount": 3622.56
+    },
+    {
+     "sno": 7,
+     "product": "CETIRIZINE 10 TAB",
+     "batch": "DUP908486",
+     "expiry": "2028-12",
+     "qty": 3,
+     "amount": 753.86
+    },
+    {
+     "sno": 8,
+     "product": "ASPIRIN 75 TAB",
+     "batch": "DUP908482",
+     "expiry": "2029-02",
+     "qty": 2,
+     "amount": 1070.38
+    }
+   ],
+   "amount_total": 58468.72,
+   "item_count": null,
+   "seed": 515001,
+   "planted": [
+    0
+   ],
+   "recipe": "worn_scan"
+  },
+  "kit-03": {
+   "doc_id": "kit-03",
+   "layout": "open",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "C-1419",
+     "expiry": "2027-05",
+     "qty": 20,
+     "amount": 10964.92
+    },
+    {
+     "sno": 2,
+     "product": "IRON FOLIC ACID TAB",
+     "batch": "A-4137790",
+     "expiry": "2027-08",
+     "qty": 6,
+     "amount": 3504.86
+    },
+    {
+     "sno": 3,
+     "product": "DICLOFENAC GEL 30GM",
+     "batch": "PWKXS734",
+     "expiry": "2027-05",
+     "qty": 6,
+     "amount": 135.57
+    },
+    {
+     "sno": 4,
+     "product": "ALBENDAZOLE 400 TAB",
+     "batch": "DCB0971",
+     "expiry": "2028-03",
+     "qty": 30,
+     "amount": 30539.74
+    },
+    {
+     "sno": 5,
+     "product": "PARACETAMOL 650 TAB",
+     "batch": "BRL3700",
+     "expiry": "2028-12",
+     "qty": 100,
+     "amount": 1251.9
+    },
+    {
+     "sno": 6,
+     "product": "INSULIN REGULAR 40IU",
+     "batch": "BRL3702",
+     "expiry": "2027-11",
+     "qty": 2,
+     "amount": 515.61
+    }
+   ],
+   "amount_total": 46912.6,
+   "item_count": 6,
+   "seed": 515002,
+   "planted": [],
+   "recipe": "faded_scan"
+  },
+  "kit-04": {
+   "doc_id": "kit-04",
+   "layout": "dotmatrix",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "RINGER LACTATE 500ML",
+     "batch": "781127074",
+     "expiry": "2027-12",
+     "qty": 100,
+     "amount": 26790.75
+    },
+    {
+     "sno": 2,
+     "product": "RANITIDINE 150 TAB",
+     "batch": "M-LZ-661",
+     "expiry": "2028-02",
+     "qty": 100,
+     "amount": 1150.5
+    },
+    {
+     "sno": 3,
+     "product": "TELMISARTAN AM TAB",
+     "batch": "NW564797",
+     "expiry": "2027-06",
+     "qty": 1,
+     "amount": 698.73
+    },
+    {
+     "sno": 4,
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "A79/9343M",
+     "expiry": "2027-06",
+     "qty": 5,
+     "amount": 71.16
+    },
+    {
+     "sno": 5,
+     "product": "IRON FOLIC ACID TAB",
+     "batch": "BLF97706",
+     "expiry": "2028-01",
+     "qty": 100,
+     "amount": 28807.8
+    },
+    {
+     "sno": 6,
+     "product": "NORFLOXACIN TZ TAB",
+     "batch": "LXD-728/49",
+     "expiry": "2028-09",
+     "qty": 1,
+     "amount": 1451.95
+    },
+    {
+     "sno": 7,
+     "product": "SODIUM CHLORIDE 0.9% INJ",
+     "batch": "NO8TE915",
+     "expiry": "2028-03",
+     "qty": 1,
+     "amount": 1032.93
+    },
+    {
+     "sno": 8,
+     "product": "IRON FOLIC ACID TAB",
+     "batch": "NO8TE913",
+     "expiry": "2029-08",
+     "qty": 3,
+     "amount": 1412.07
+    },
+    {
+     "sno": 9,
+     "product": "AMOXYCILLIN POTASSIUM CLAV",
+     "batch": "ABT25838",
+     "expiry": "2027-08",
+     "qty": 10,
+     "amount": 208.37
+    }
+   ],
+   "amount_total": 61624.26,
+   "item_count": null,
+   "seed": 515003,
+   "planted": [
+    8
+   ],
+   "recipe": "phone"
+  },
+  "kit-05": {
+   "doc_id": "kit-05",
+   "layout": "dense",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "PREGABALIN 75 CAP",
+     "batch": "HDZ-6711",
+     "expiry": "2028-09",
+     "qty": 15,
+     "amount": 1245.77
+    },
+    {
+     "sno": 2,
+     "product": "VITAMIN B COMPLEX CAP",
+     "batch": "NEXK43211T",
+     "expiry": "2029-03",
+     "qty": 6,
+     "amount": 3745.83
+    },
+    {
+     "sno": 3,
+     "product": "RABEPRAZOLE SODIUM GASTRO ",
+     "batch": "2604209",
+     "expiry": "2028-03",
+     "qty": 30,
+     "amount": 1983.16
+    },
+    {
+     "sno": 4,
+     "product": "ZINC SULPHATE 20 TAB",
+     "batch": "TR-3717",
+     "expiry": "2028-05",
+     "qty": 10,
+     "amount": 226.05
+    },
+    {
+     "sno": 5,
+     "product": "SODIUM CHLORIDE 0.9% INJ",
+     "batch": "DP633",
+     "expiry": "2028-10",
+     "qty": 10,
+     "amount": 1979.64
+    },
+    {
+     "sno": 6,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "N6533763",
+     "expiry": "2028-06",
+     "qty": 100,
+     "amount": 28975.38
+    },
+    {
+     "sno": 7,
+     "product": "FLUCONAZOLE 150 TAB",
+     "batch": "TAHT9001",
+     "expiry": "2028-11",
+     "qty": 15,
+     "amount": 3794.34
+    },
+    {
+     "sno": 8,
+     "product": "ONDANSETRON 4 TAB",
+     "batch": "CZ403329G",
+     "expiry": "2028-01",
+     "qty": 10,
+     "amount": 2310.32
+    },
+    {
+     "sno": 9,
+     "product": "CEFIXIME 200 TAB",
+     "batch": "WV-298",
+     "expiry": "2029-05",
+     "qty": 10,
+     "amount": 2515.63
+    },
+    {
+     "sno": 10,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "GT-49781",
+     "expiry": "2028-02",
+     "qty": 3,
+     "amount": 105.16
+    },
+    {
+     "sno": 11,
+     "product": "MONTELUKAST LC TAB",
+     "batch": "AC98T218",
+     "expiry": "2029-02",
+     "qty": 2,
+     "amount": 95.7
+    },
+    {
+     "sno": 12,
+     "product": "AMBROXOL SYRUP 100ML",
+     "batch": "TDZC-056",
+     "expiry": "2028-03",
+     "qty": 2,
+     "amount": 104.87
+    },
+    {
+     "sno": 13,
+     "product": "NORFLOXACIN TZ TAB",
+     "batch": "HV-ET/5493-57/0965",
+     "expiry": "2028-12",
+     "qty": 15,
+     "amount": 970.65
+    },
+    {
+     "sno": 14,
+     "product": "SALBUTAMOL INHALER",
+     "batch": "X-79253",
+     "expiry": "2029-03",
+     "qty": 6,
+     "amount": 1515.32
+    },
+    {
+     "sno": 15,
+     "product": "ORS POWDER 21GM",
+     "batch": "SF-53",
+     "expiry": "2028-06",
+     "qty": 50,
+     "amount": 22988.38
+    },
+    {
+     "sno": 16,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "SF-55",
+     "expiry": "2028-06",
+     "qty": 30,
+     "amount": 1881.17
+    }
+   ],
+   "amount_total": 74437.37,
+   "item_count": null,
+   "seed": 515004,
+   "planted": [
+    2
+   ],
+   "recipe": "carbon_scan"
+  },
+  "kit-06": {
+   "doc_id": "kit-06",
+   "layout": "ruled",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "FLUCONAZOLE 150 TAB",
+     "batch": "G888749",
+     "expiry": "2028-06",
+     "qty": 15,
+     "amount": 3879.48
+    },
+    {
+     "sno": 2,
+     "product": "TELMISARTAN AM TAB",
+     "batch": "G888746",
+     "expiry": "2028-01",
+     "qty": 10,
+     "amount": 6521.35
+    },
+    {
+     "sno": 3,
+     "product": "HYDROCHLOROTHIAZIDE 12.5",
+     "batch": "HFH-948",
+     "expiry": "2029-02",
+     "qty": 12,
+     "amount": 246.33
+    },
+    {
+     "sno": 4,
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "NT61217",
+     "expiry": "2029-09",
+     "qty": 10,
+     "amount": 3373.02
+    },
+    {
+     "sno": 5,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "3476",
+     "expiry": "2028-02",
+     "qty": 10,
+     "amount": 541.96
+    }
+   ],
+   "amount_total": 14562.14,
+   "item_count": null,
+   "seed": 515005,
+   "planted": [],
+   "recipe": "worn_scan"
+  },
+  "kit-07": {
+   "doc_id": "kit-07",
+   "layout": "boxed",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "AZITHROMYCIN 500 TAB",
+     "batch": "BGL325714",
+     "expiry": "2028-01",
+     "qty": 100,
+     "amount": 1253.0
+    },
+    {
+     "sno": 2,
+     "product": "MONTELUKAST LC TAB",
+     "batch": "KNGS42V90",
+     "expiry": "2028-07",
+     "qty": 10,
+     "amount": 2459.1
+    },
+    {
+     "sno": 3,
+     "product": "PARACETAMOL 650 TAB",
+     "batch": "KNGS42V91",
+     "expiry": "2029-01",
+     "qty": 6,
+     "amount": 190.49
+    },
+    {
+     "sno": 4,
+     "product": "VITAMIN D3 60K CAP",
+     "batch": "R4564/72- 61",
+     "expiry": "2028-08",
+     "qty": 2,
+     "amount": 141.41
+    },
+    {
+     "sno": 5,
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "HXV21856",
+     "expiry": "2029-09",
+     "qty": 10,
+     "amount": 4472.19
+    },
+    {
+     "sno": 6,
+     "product": "GENTAMICIN 80MG INJ",
+     "batch": "36F66599",
+     "expiry": "2028-03",
+     "qty": 1,
+     "amount": 234.17
+    },
+    {
+     "sno": 7,
+     "product": "TELMISARTAN TABLETS IP 40 ",
+     "batch": "493TTF004",
+     "expiry": "2027-06",
+     "qty": 10,
+     "amount": 6482.4
+    },
+    {
+     "sno": 8,
+     "product": "RINGER LACTATE 500ML",
+     "batch": "AL4724",
+     "expiry": "2028-12",
+     "qty": 5,
+     "amount": 641.2
+    }
+   ],
+   "amount_total": 15873.96,
+   "item_count": 8,
+   "seed": 515006,
+   "planted": [
+    6
+   ],
+   "recipe": "faded_scan"
+  },
+  "kit-08": {
+   "doc_id": "kit-08",
+   "layout": "open",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "PANTOPRAZOLE TABLETS IP",
+     "batch": "PEP5001",
+     "expiry": "2027-01",
+     "qty": 15,
+     "amount": 701.61
+    },
+    {
+     "sno": 2,
+     "product": "SODIUM CHLORIDE 0.9% INJ",
+     "batch": "EF-30655",
+     "expiry": "2028-02",
+     "qty": 50,
+     "amount": 4494.23
+    },
+    {
+     "sno": 3,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "ACP- 680",
+     "expiry": "2027-09",
+     "qty": 50,
+     "amount": 332.41
+    },
+    {
+     "sno": 4,
+     "product": "PANTOPRAZOLE DSR CAP",
+     "batch": "349",
+     "expiry": "2029-06",
+     "qty": 50,
+     "amount": 4649.68
+    },
+    {
+     "sno": 5,
+     "product": "TELMISARTAN 40 TAB",
+     "batch": "Z11BI417K",
+     "expiry": "2027-06",
+     "qty": 30,
+     "amount": 25044.38
+    },
+    {
+     "sno": 6,
+     "product": "ASPIRIN 75 TAB",
+     "batch": "PLG64-6318G",
+     "expiry": "2029-10",
+     "qty": 12,
+     "amount": 2325.06
+    }
+   ],
+   "amount_total": 37547.37,
+   "item_count": null,
+   "seed": 515007,
+   "planted": [
+    0
+   ],
+   "recipe": "phone"
+  },
+  "kit-09": {
+   "doc_id": "kit-09",
+   "layout": "dotmatrix",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "DICLOFENAC GEL 30GM",
+     "batch": "304",
+     "expiry": "2028-12",
+     "qty": 6,
+     "amount": 6606.79
+    },
+    {
+     "sno": 2,
+     "product": "LOSARTAN 50 TAB",
+     "batch": "89158",
+     "expiry": "2027-06",
+     "qty": 20,
+     "amount": 7114.13
+    },
+    {
+     "sno": 3,
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "89159",
+     "expiry": "2028-09",
+     "qty": 3,
+     "amount": 152.71
+    },
+    {
+     "sno": 4,
+     "product": "POVIDONE IODINE 5% 100ML",
+     "batch": "RE942437",
+     "expiry": "2027-08",
+     "qty": 2,
+     "amount": 1788.57
+    },
+    {
+     "sno": 5,
+     "product": "SALBUTAMOL INHALER",
+     "batch": "ST09855",
+     "expiry": "2028-11",
+     "qty": 6,
+     "amount": 1816.54
+    },
+    {
+     "sno": 6,
+     "product": "ONDANSETRON 4 TAB",
+     "batch": "ARC-19423",
+     "expiry": "2029-10",
+     "qty": 5,
+     "amount": 1101.62
+    },
+    {
+     "sno": 7,
+     "product": "LEVOCETIRIZINE 5 TAB",
+     "batch": "BYGD-252",
+     "expiry": "2028-06",
+     "qty": 30,
+     "amount": 4237.47
+    },
+    {
+     "sno": 8,
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "GYG064586",
+     "expiry": "2028-10",
+     "qty": 1,
+     "amount": 276.09
+    },
+    {
+     "sno": 9,
+     "product": "NORFLOXACIN TZ TAB",
+     "batch": "JXM6169521",
+     "expiry": "2027-04",
+     "qty": 15,
+     "amount": 436.9
+    }
+   ],
+   "amount_total": 23530.82,
+   "item_count": null,
+   "seed": 515008,
+   "planted": [],
+   "recipe": "carbon_scan"
+  },
+  "kit-10": {
+   "doc_id": "kit-10",
+   "layout": "dense",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "TELMISARTAN AM TAB",
+     "batch": "RPV084",
+     "expiry": "2027-10",
+     "qty": 3,
+     "amount": 3032.67
+    },
+    {
+     "sno": 2,
+     "product": "DEXAMETHASONE INJ 2ML",
+     "batch": "P7452939DN",
+     "expiry": "2028-03",
+     "qty": 30,
+     "amount": 12516.3
+    },
+    {
+     "sno": 3,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "PO8CL598",
+     "expiry": "2028-03",
+     "qty": 50,
+     "amount": 1355.5
+    },
+    {
+     "sno": 4,
+     "product": "DEXAMETHASONE INJ 2ML",
+     "batch": "PO8CL599",
+     "expiry": "2029-09",
+     "qty": 10,
+     "amount": 7897.11
+    },
+    {
+     "sno": 5,
+     "product": "RANITIDINE 150 TAB",
+     "batch": "51568942",
+     "expiry": "2027-10",
+     "qty": 3,
+     "amount": 1411.05
+    },
+    {
+     "sno": 6,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "51568949",
+     "expiry": "2028-02",
+     "qty": 2,
+     "amount": 366.28
+    },
+    {
+     "sno": 7,
+     "product": "LEVOCETIRIZINE 5 TAB",
+     "batch": "CNT-70911",
+     "expiry": "2029-03",
+     "qty": 20,
+     "amount": 1133.27
+    },
+    {
+     "sno": 8,
+     "product": "CETIRIZINE 10 TAB",
+     "batch": "SC/F/1776/77",
+     "expiry": "2029-07",
+     "qty": 10,
+     "amount": 580.94
+    },
+    {
+     "sno": 9,
+     "product": "CETIRIZINE 10 TAB",
+     "batch": "RB27386",
+     "expiry": "2027-05",
+     "qty": 100,
+     "amount": 28907.55
+    },
+    {
+     "sno": 10,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "V018772",
+     "expiry": "2027-06",
+     "qty": 6,
+     "amount": 224.35
+    },
+    {
+     "sno": 11,
+     "product": "PREGABALIN 75 CAP",
+     "batch": "EGF97-470",
+     "expiry": "2027-04",
+     "qty": 1,
+     "amount": 5.57
+    },
+    {
+     "sno": 12,
+     "product": "AMOXYCILLIN & POTASSIUM CL",
+     "batch": "MWDC-5421G",
+     "expiry": "2027-12",
+     "qty": 30,
+     "amount": 1295.09
+    },
+    {
+     "sno": 13,
+     "product": "TELMISARTAN AM TAB",
+     "batch": "SSV12504",
+     "expiry": "2029-04",
+     "qty": 30,
+     "amount": 21136.06
+    },
+    {
+     "sno": 14,
+     "product": "NORFLOXACIN TZ TAB",
+     "batch": "SSV12508",
+     "expiry": "2027-04",
+     "qty": 100,
+     "amount": 7882.35
+    },
+    {
+     "sno": 15,
+     "product": "ASPIRIN 75 TAB",
+     "batch": "FB1TY124",
+     "expiry": "2029-04",
+     "qty": 20,
+     "amount": 266.68
+    },
+    {
+     "sno": 16,
+     "product": "DOMPERIDONE 10 TAB",
+     "batch": "FB1TY129",
+     "expiry": "2028-05",
+     "qty": 6,
+     "amount": 49.05
+    }
+   ],
+   "amount_total": 88059.82,
+   "item_count": 16,
+   "seed": 515009,
+   "planted": [
+    11
+   ],
+   "recipe": "clean_scan"
+  },
+  "kit-11": {
+   "doc_id": "kit-11",
+   "layout": "ruled",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "GENTAMICIN 80MG INJ",
+     "batch": "DT-67D16",
+     "expiry": "2028-03",
+     "qty": 10,
+     "amount": 1457.62
+    },
+    {
+     "sno": 2,
+     "product": "RINGER LACTATE 500ML",
+     "batch": "DT-67D13",
+     "expiry": "2029-07",
+     "qty": 6,
+     "amount": 333.84
+    },
+    {
+     "sno": 3,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "HTE-392",
+     "expiry": "2028-03",
+     "qty": 2,
+     "amount": 1519.24
+    },
+    {
+     "sno": 4,
+     "product": "TELMISARTAN TABLETS IP 40 ",
+     "batch": "SPE250642",
+     "expiry": "2027-04",
+     "qty": 1,
+     "amount": 1186.8
+    },
+    {
+     "sno": 5,
+     "product": "PANTOPRAZOLE DSR CAP",
+     "batch": "K515953",
+     "expiry": "2028-12",
+     "qty": 3,
+     "amount": 199.9
+    }
+   ],
+   "amount_total": 4697.4,
+   "item_count": 5,
+   "seed": 515010,
+   "planted": [
+    3
+   ],
+   "recipe": "faded_scan"
+  },
+  "kit-12": {
+   "doc_id": "kit-12",
+   "layout": "boxed",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "SNS-205",
+     "expiry": "2027-10",
+     "qty": 1,
+     "amount": 234.15
+    },
+    {
+     "sno": 2,
+     "product": "AMOXY CLAV 625 TAB",
+     "batch": "YRZ-85",
+     "expiry": "2027-08",
+     "qty": 20,
+     "amount": 717.4
+    },
+    {
+     "sno": 3,
+     "product": "CALCIUM D3 TAB",
+     "batch": "TKLA58910",
+     "expiry": "2029-04",
+     "qty": 6,
+     "amount": 1467.04
+    },
+    {
+     "sno": 4,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "LTQ63/482C66",
+     "expiry": "2029-06",
+     "qty": 10,
+     "amount": 360.88
+    },
+    {
+     "sno": 5,
+     "product": "CLOTRIMAZOLE CREAM 15GM",
+     "batch": "BX-816",
+     "expiry": "2028-11",
+     "qty": 15,
+     "amount": 2276.51
+    },
+    {
+     "sno": 6,
+     "product": "CEFTRIAXONE 1GM INJ",
+     "batch": "YPBA53K",
+     "expiry": "2029-05",
+     "qty": 30,
+     "amount": 31820.67
+    },
+    {
+     "sno": 7,
+     "product": "PANTOPRAZOLE DSR CAP",
+     "batch": "DT50-7472",
+     "expiry": "2029-03",
+     "qty": 1,
+     "amount": 220.18
+    },
+    {
+     "sno": 8,
+     "product": "MONTELUKAST LC TAB",
+     "batch": "FTY-579/97",
+     "expiry": "2027-11",
+     "qty": 6,
+     "amount": 1000.32
+    }
+   ],
+   "amount_total": 38097.15,
+   "item_count": 8,
+   "seed": 515011,
+   "planted": [],
+   "recipe": "phone"
+  },
+  "kit-13": {
+   "doc_id": "kit-13",
+   "layout": "open",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "DEXTROSE 5% INJ 500ML",
+     "batch": "V33131",
+     "expiry": "2029-10",
+     "qty": 15,
+     "amount": 421.05
+    },
+    {
+     "sno": 2,
+     "product": "SALBUTAMOL INHALER",
+     "batch": "MTX-2666",
+     "expiry": "2029-03",
+     "qty": 12,
+     "amount": 856.0
+    },
+    {
+     "sno": 3,
+     "product": "SALBUTAMOL INHALER",
+     "batch": "MTX-2663",
+     "expiry": "2029-08",
+     "qty": 12,
+     "amount": 298.87
+    },
+    {
+     "sno": 4,
+     "product": "RABEPRAZOLE SODIUM IP 40MG",
+     "batch": "JKFP25002",
+     "expiry": "2027-09",
+     "qty": 12,
+     "amount": 978.52
+    },
+    {
+     "sno": 5,
+     "product": "DEXAMETHASONE INJ 2ML",
+     "batch": "XRL32507A",
+     "expiry": "2027-10",
+     "qty": 6,
+     "amount": 61.35
+    },
+    {
+     "sno": 6,
+     "product": "PREDNISOLONE 10 TAB",
+     "batch": "SFD01990",
+     "expiry": "2028-11",
+     "qty": 100,
+     "amount": 20262.0
+    }
+   ],
+   "amount_total": 22877.79,
+   "item_count": 6,
+   "seed": 515012,
+   "planted": [
+    3
+   ],
+   "recipe": "carbon_scan"
+  },
+  "kit-14": {
+   "doc_id": "kit-14",
+   "layout": "dotmatrix",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "CLOTRIMAZOLE CREAM 15GM",
+     "batch": "K623001",
+     "expiry": "2029-02",
+     "qty": 10,
+     "amount": 2561.54
+    },
+    {
+     "sno": 2,
+     "product": "OFLOXACIN 200 TAB",
+     "batch": "K623009",
+     "expiry": "2029-05",
+     "qty": 10,
+     "amount": 1503.1
+    },
+    {
+     "sno": 3,
+     "product": "PANTOPRAZOLE 40 TAB",
+     "batch": "M-2866",
+     "expiry": "2029-09",
+     "qty": 50,
+     "amount": 913.5
+    },
+    {
+     "sno": 4,
+     "product": "FLUCONAZOLE 150 TAB",
+     "batch": "M-2868",
+     "expiry": "2029-01",
+     "qty": 5,
+     "amount": 5164.41
+    },
+    {
+     "sno": 5,
+     "product": "AMOXYCILLIN AND POTASSIUM ",
+     "batch": "TB250485K",
+     "expiry": "2027-01",
+     "qty": 15,
+     "amount": 134.02
+    },
+    {
+     "sno": 6,
+     "product": "GABAPENTIN 300 CAP",
+     "batch": "XJ579",
+     "expiry": "2027-08",
+     "qty": 12,
+     "amount": 9531.4
+    },
+    {
+     "sno": 7,
+     "product": "CEFIXIME 200 TAB",
+     "batch": "XJ576",
+     "expiry": "2028-08",
+     "qty": 20,
+     "amount": 1022.68
+    },
+    {
+     "sno": 8,
+     "product": "HYDROCHLOROTHIAZIDE 12.5",
+     "batch": "HZ-12771",
+     "expiry": "2028-01",
+     "qty": 3,
+     "amount": 662.73
+    },
+    {
+     "sno": 9,
+     "product": "GENTAMICIN 80MG INJ",
+     "batch": "EAH-776",
+     "expiry": "2028-05",
+     "qty": 100,
+     "amount": 88792.2
+    }
+   ],
+   "amount_total": 110285.58,
+   "item_count": null,
+   "seed": 515013,
+   "planted": [
+    4
+   ],
+   "recipe": "clean_scan"
+  },
+  "kit-15": {
+   "doc_id": "kit-15",
+   "layout": "dense",
+   "lines": [
+    {
+     "sno": 1,
+     "product": "ORS POWDER 21GM",
+     "batch": "DX 2316",
+     "expiry": "2027-11",
+     "qty": 1,
+     "amount": 266.25
+    },
+    {
+     "sno": 2,
+     "product": "PARACETAMOL 650 TAB",
+     "batch": "DX 2318",
+     "expiry": "2029-04",
+     "qty": 2,
+     "amount": 83.07
+    },
+    {
+     "sno": 3,
+     "product": "GLIMEPIRIDE 2 TAB",
+     "batch": "36RD5585",
+     "expiry": "2028-02",
+     "qty": 10,
+     "amount": 508.3
+    },
+    {
+     "sno": 4,
+     "product": "GENTAMICIN 80MG INJ",
+     "batch": "YS-312",
+     "expiry": "2027-10",
+     "qty": 1,
+     "amount": 78.94
+    },
+    {
+     "sno": 5,
+     "product": "AMOXYCILLIN 500 CAP",
+     "batch": "PTE0861",
+     "expiry": "2028-06",
+     "qty": 3,
+     "amount": 798.87
+    },
+    {
+     "sno": 6,
+     "product": "AMLODIPINE 5 TAB",
+     "batch": "GKXM9431",
+     "expiry": "2027-12",
+     "qty": 50,
+     "amount": 30042.2
+    },
+    {
+     "sno": 7,
+     "product": "VITAMIN B COMPLEX CAP",
+     "batch": "DA-2309",
+     "expiry": "2027-06",
+     "qty": 1,
+     "amount": 706.23
+    },
+    {
+     "sno": 8,
+     "product": "PANTOPRAZOLE DSR CAP",
+     "batch": "SD71A511",
+     "expiry": "2029-04",
+     "qty": 12,
+     "amount": 235.92
+    },
+    {
+     "sno": 9,
+     "product": "DEXAMETHASONE INJ 2ML",
+     "batch": "B1XVJ729A",
+     "expiry": "2027-09",
+     "qty": 10,
+     "amount": 1926.28
+    },
+    {
+     "sno": 10,
+     "product": "CEFIXIME 200 TAB",
+     "batch": "PXXME5206",
+     "expiry": "2028-11",
+     "qty": 50,
+     "amount": 33697.65
+    },
+    {
+     "sno": 11,
+     "product": "SALBUTAMOL INHALER",
+     "batch": "CC76269875A",
+     "expiry": "2028-02",
+     "qty": 5,
+     "amount": 4330.25
+    },
+    {
+     "sno": 12,
+     "product": "TELMISARTAN 40 TAB",
+     "batch": "SE242020",
+     "expiry": "2028-12",
+     "qty": 20,
+     "amount": 25707.47
+    },
+    {
+     "sno": 13,
+     "product": "VITAMIN B COMPLEX CAP",
+     "batch": "NA41186",
+     "expiry": "2028-05",
+     "qty": 6,
+     "amount": 1452.27
+    },
+    {
+     "sno": 14,
+     "product": "LEVOCETIRIZINE 5 TAB",
+     "batch": "RM471",
+     "expiry": "2027-10",
+     "qty": 6,
+     "amount": 147.47
+    },
+    {
+     "sno": 15,
+     "product": "ALBENDAZOLE 400 TAB",
+     "batch": "DCTM82298",
+     "expiry": "2027-12",
+     "qty": 30,
+     "amount": 8493.91
+    },
+    {
+     "sno": 16,
+     "product": "CEFTRIAXONE 1GM INJ",
+     "batch": "DCTM82293",
+     "expiry": "2028-09",
+     "qty": 6,
+     "amount": 189.89
+    }
+   ],
+   "amount_total": 108664.97,
+   "item_count": 16,
+   "seed": 515014,
+   "planted": [],
+   "recipe": "worn_scan"
+  }
+ }
+}

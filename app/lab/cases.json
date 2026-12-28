@@ -1,0 +1,1887 @@
+{
+ "what": "The cases of the Evidence Lab (app/lab): which bills are shown is decided by written rules, not by hand.",
+ "about": "The cases of the Evidence Lab (app/lab): which bills are shown is decided by written rules, not by hand.\n\n  python scripts/draw_development.py && python scripts/make_lab.py            writes app/lab/{cases,readings}.json and app/samples/lab/*.jpg. No model is called\n  python scripts/make_lab.py --check                                          chooses again and compares. Nothing is written\n  python scripts/make_lab.py --read-two                                       with a Patram server: reads the picture with two bills again, one page\n\nPictures: the 60 invented development pages of V3, which had been seen before; one sheet of the robustness test with a drawn blur; the invented cash memo of the app; and two development pages in one\npicture. Readings: what Patram 1.5 and plain OCR answered for the picture, from the recordings of those runs. A picture is kept here as JPG to save room, so a recording that knows its picture by its\npoints cannot answer for it any more: app/lab/readings.json therefore keeps the reading in the form of the app's own store, and cases.json keeps the SHA-256 of the picture that was read.\nThe list is invented too: the batches of every other development page, and the batch of the case. \"matching\" says how many development lines or pages fit the rule, so that a case is not taken for a rate.\n",
+ "guard": "guard-4",
+ "list_name": "Invented list of failed batches",
+ "cases": [
+  {
+   "id": "patram-right",
+   "part": "examples",
+   "group": "What the readers missed",
+   "title": "Patram is right, plain OCR is wrong",
+   "question": "Look at the batch number: which reader joined it with the word beside it?",
+   "image": "/lab/patram-right.jpg",
+   "rule": "The first line on which both readers gave a number and only that of Patram is the printed one.",
+   "matching": "4 of 324 printed lines on the 60 development pages",
+   "expected": "The line is pointed at, because one reader gives the listed number.",
+   "want": [
+    "stop",
+    "check"
+   ],
+   "limitation": "With plain OCR alone, a search for the exact number finds nothing here.",
+   "listed": [
+    [
+     "TZ70-15",
+     "2028-03",
+     "GENTAMICIN 80MG INJ"
+    ]
+   ],
+   "printed": {
+    "product": "GENTAMICIN 80MG INJ",
+    "batch": "TZ70-15",
+    "expiry": "2028-03"
+   },
+   "line": 1,
+   "crop": [
+    24,
+    255,
+    1430,
+    309
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-26",
+   "lines_printed": 5,
+   "source": {
+    "page": "v3d-009",
+    "kind": "shared_band:wrapped",
+    "pixels_sha256": "0c178770d2b698e86b7b4dbc97685c7e0d88d49b940e48f43edfbfb163f63efb",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "ocr-right",
+   "part": "examples",
+   "group": "What the readers missed",
+   "title": "Plain OCR is right, Patram is wrong",
+   "question": "Compare the characters one by one: 0 and O, 1 and I.",
+   "image": "/lab/ocr-right.jpg",
+   "rule": "The first line on a page not used above on which both readers gave a number and only that of plain OCR is the printed one.",
+   "matching": "13 of 324 printed lines on the 60 development pages",
+   "expected": "The line is pointed at, because one reader gives the listed number.",
+   "want": [
+    "stop",
+    "check"
+   ],
+   "limitation": "With Patram alone, a search for the exact number finds nothing here.",
+   "listed": [
+    [
+     "1WK0P-944",
+     "2029-07",
+     "ASPIRIN 75 TAB"
+    ]
+   ],
+   "printed": {
+    "product": "ASPIRIN 75 TAB",
+    "batch": "1WK0P-944",
+    "expiry": "2029-07"
+   },
+   "line": 3,
+   "crop": [
+    30,
+    362,
+    1627,
+    408
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-26",
+   "lines_printed": 8,
+   "source": {
+    "page": "v3d-019",
+    "kind": "maker_beside:digits",
+    "pixels_sha256": "ee895e10b7836fb799286a11656283da372408e1715e657567f004d382d9a13c",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "both-wrong",
+   "part": "examples",
+   "group": "What the readers missed",
+   "title": "Both readers are wrong, and the line is still pointed at",
+   "question": "Neither number is the printed one. What makes the app ask?",
+   "image": "/lab/both-wrong.jpg",
+   "rule": "The first line that a person can read, on a page not used above, on which both readers gave a number and neither is the printed one.",
+   "matching": "3 of 324 printed lines on the 60 development pages",
+   "expected": "The line is pointed at: a listed number is close to what was read.",
+   "want": [
+    "stop",
+    "check"
+   ],
+   "limitation": "Both exact searches miss this batch. The rule finds it only because the numbers are close and the month agrees.",
+   "listed": [
+    [
+     "C-448",
+     "2027-11",
+     "CLOPIDOGREL 75 TAB"
+    ]
+   ],
+   "printed": {
+    "product": "CLOPIDOGREL 75 TAB",
+    "batch": "C-448",
+    "expiry": "2027-11"
+   },
+   "line": 0,
+   "crop": [
+    9,
+    130,
+    813,
+    162
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-27",
+   "lines_printed": 5,
+   "source": {
+    "page": "v3d-048",
+    "kind": "capture:small",
+    "pixels_sha256": "e3ef068c450d41478c640b2d5a8548b4beb99599bd6d187074e3b72264be4e5e",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "line-lost",
+   "part": "examples",
+   "group": "What the readers missed",
+   "title": "Neither reader has the line",
+   "question": "One printed line is on no list of what was read. How does the app notice?",
+   "image": "/lab/line-lost.jpg",
+   "rule": "The first printed line that neither reader gave, on a page not used above.",
+   "matching": "1 of 324 printed lines on the 60 development pages",
+   "expected": "The page asks a person to count the printed lines.",
+   "want": [
+    "line_missing_asked"
+   ],
+   "limitation": "The app does not know which line is missing, nor what stands in it. It knows only that rows and sums do not agree.",
+   "listed": [
+    [
+     "475341679",
+     "2029-01",
+     "INSULIN REGULAR 40IU"
+    ]
+   ],
+   "printed": {
+    "product": "INSULIN REGULAR 40IU",
+    "batch": "475341679",
+    "expiry": "2029-01"
+   },
+   "line": null,
+   "crop": [
+    21,
+    249,
+    1370,
+    287
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-26",
+   "lines_printed": 4,
+   "source": {
+    "page": "v3d-010",
+    "kind": "faint_priced:priced",
+    "pixels_sha256": "d0ca2b9f0104d301ca96ae55338451be69ec22910dba6583bb628614187d2099",
+    "legible": "no"
+   }
+  },
+  {
+   "id": "missed",
+   "part": "examples",
+   "group": "What the readers missed",
+   "title": "A miss of Aushank",
+   "question": "The printed batch is on the list, and the app does not point at the line.",
+   "image": "/lab/missed.jpg",
+   "rule": "The first line whose printed batch is on the invented list and that the app answers with NO MATCH.",
+   "matching": "1 of 324 printed lines on the 60 development pages",
+   "expected": "The line is pointed at.",
+   "want": [
+    "stop",
+    "check"
+   ],
+   "limitation": "Here the app fails. A fold hides part of the number, both readers gave a wrong one, and nothing on the list is near enough. In the registered main test 26 of 3,354 listed batches were missed (results/v3/eligible.json).",
+   "listed": [
+    [
+     "T8033",
+     "2029-05",
+     "SALBUTAMOL INHALER"
+    ]
+   ],
+   "printed": {
+    "product": "SALBUTAMOL INHALER",
+    "batch": "T8033",
+    "expiry": "2029-05"
+   },
+   "line": 1,
+   "crop": [
+    24,
+    372,
+    1430,
+    416
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-27",
+   "lines_printed": 8,
+   "source": {
+    "page": "v3d-032",
+    "kind": "row_damage:fold",
+    "pixels_sha256": "7a2f0240a6ce7a6bc7afb4d01f6b55819b8d19fc21fc988cd8f6b3582924bd8e",
+    "legible": "no"
+   },
+   "known_miss": true
+  },
+  {
+   "id": "clean",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "A clean bill",
+   "question": "Nothing disturbs the print.",
+   "image": "/lab/clean.jpg",
+   "rule": "The first line of the first development page of the kind \"clean\".",
+   "matching": "5 of 60 development pages are of this kind",
+   "expected": "STOP SALE.",
+   "want": [
+    "stop"
+   ],
+   "limitation": "A clean drawn page is the easiest case. It says nothing about photos from a shop.",
+   "listed": [
+    [
+     "RK648",
+     "2028-02",
+     "VITAMIN B COMPLEX CAP"
+    ]
+   ],
+   "printed": {
+    "product": "VITAMIN B COMPLEX CAP",
+    "batch": "RK648",
+    "expiry": "2028-02"
+   },
+   "line": 0,
+   "crop": [
+    26,
+    310,
+    1623,
+    349
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-26",
+   "lines_printed": 8,
+   "source": {
+    "page": "v3d-005",
+    "kind": "clean:clean",
+    "pixels_sha256": "3810276cf3eddac430d9fef48a3a46c1a5b4aec42d66da9963f37682e8372bab",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "look-alike",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "Characters that look alike",
+   "question": "O or 0, I or 1: the readers do not agree.",
+   "image": "/lab/look-alike.jpg",
+   "rule": "The first line of the kind \"look-alike characters\" on which the two readers gave different numbers.",
+   "matching": "2 of 10 lines of this kind",
+   "expected": "CHECK BY EYE.",
+   "want": [
+    "check"
+   ],
+   "limitation": "When both readers make the same mistake, nothing tells the app that a character is doubtful.",
+   "listed": [
+    [
+     "O1GS4S82",
+     "2029-07",
+     "FLUCONAZOLE 150 TAB"
+    ]
+   ],
+   "printed": {
+    "product": "FLUCONAZOLE 150 TAB",
+    "batch": "O1GS4S82",
+    "expiry": "2029-07"
+   },
+   "line": 4,
+   "crop": [
+    23,
+    405,
+    1372,
+    450
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-27",
+   "lines_printed": 5,
+   "source": {
+    "page": "v3d-020",
+    "kind": "hard_codes:lookalike",
+    "pixels_sha256": "8f3c97c2ccf628bdf4e4ac0fc3d4059590349743acd279d48ccdfc93ea0ec8c3",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "no-row",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "Patram gives no number for a printed line",
+   "question": "One reader is silent on a line that can be read.",
+   "image": "/lab/no-row.jpg",
+   "rule": "The first line that a page has, plain OCR gave with a number, and Patram without one, on a page not used above.",
+   "matching": "10 of 324 printed lines on the 60 development pages",
+   "expected": "The line is pointed at from the second reading.",
+   "want": [
+    "stop",
+    "check"
+   ],
+   "limitation": "Had plain OCR failed as well, only the count of lines could have shown it.",
+   "listed": [
+    [
+     "BG/85/515",
+     "2029-08",
+     "DEXAMETHASONE INJ 2ML"
+    ]
+   ],
+   "printed": {
+    "product": "DEXAMETHASONE INJ 2ML",
+    "batch": "BG/85/515",
+    "expiry": "2029-08"
+   },
+   "line": 1,
+   "crop": [
+    22,
+    214,
+    1371,
+    263
+   ],
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-26",
+   "lines_printed": 1,
+   "source": {
+    "page": "v3d-007",
+    "kind": "thin:1",
+    "pixels_sha256": "c00d28b9f4eeba815cff43564a12960019bc8846ad595d32e1f491e90d0d162d",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "blurred",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "A badly blurred photo",
+   "question": "Can the numbers still be read? Can you read them?",
+   "image": "/lab/blurred.jpg",
+   "rule": "The first sheet of the robustness test with at least four lines, at the strongest drawn blur; its first line.",
+   "matching": "24 of 264 drawn pictures of that test have this blur",
+   "expected": "The line is pointed at, or the page asks for a count.",
+   "want": [
+    "stop",
+    "check",
+    "line_missing_asked"
+   ],
+   "limitation": "This is a second miss of Aushank: both readers gave wrong numbers, and neither is near enough to the listed one. On bad pictures the app misses far more: 127 of 1,539 listed batches in that test (results/v3/robust.json). The place of the line on the bent picture is not known, so none is shown.",
+   "listed": [
+    [
+     "14I8CS66O",
+     "2027-06",
+     "CLOTRIMAZOLE CREAM 15G"
+    ]
+   ],
+   "printed": {
+    "product": "CLOTRIMAZOLE CREAM 15G",
+    "batch": "14I8CS66O",
+    "expiry": "2027-06"
+   },
+   "line": 0,
+   "crop": null,
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-28",
+   "lines_printed": 4,
+   "source": {
+    "page": "r02-blur-strong",
+    "kind": "blur, strong",
+    "file_sha256": "0fc62a4da2453963d25530821002c76ae289ed1ae67f36d91623b282006a18bd",
+    "legible": "yes"
+   }
+  },
+  {
+   "id": "no-batch-column",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "A bill without batch numbers",
+   "question": "The bill prints no batch. What must the app not say?",
+   "image": "/lab/no-batch-column.jpg",
+   "rule": "The sample bill of the app that prints no batch numbers.",
+   "matching": "one sample bill",
+   "expected": "No line is cleared: the page cannot be checked, or asks.",
+   "want": [
+    "cannot_check",
+    "asks",
+    "check"
+   ],
+   "limitation": "Here the app asks because plain OCR saw no line of the table. Without a printed batch only the pack can tell. Among 28 invoices without that column the heading rule asked on 22 (product/two_tables.json).",
+   "listed": [],
+   "printed": null,
+   "line": null,
+   "crop": null,
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:bf16",
+   "read_on": "2026-12-26",
+   "source": {
+    "page": "app/samples/memo.jpg",
+    "kind": "cash memo",
+    "file_sha256": "9ba76097bb36296b8d45a0251289fe217c7b321c41cb74bb6d50e5b9f6c5dc32"
+   }
+  },
+  {
+   "id": "two-bills",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "Two bills in one photo",
+   "question": "Two bills lie side by side. Does the app take them for one?",
+   "image": "/lab/two_bills.jpg",
+   "rule": "The first two development pages of the kind \"clean\", side by side in one picture.",
+   "matching": "15 first and 15 other pairs were tried for the rule (product/two_tables.json)",
+   "expected": "The page asks a person to look or to count.",
+   "want": [
+    "asks",
+    "cannot_check"
+   ],
+   "limitation": "The readers are asked for one table. This time 13 lines came back for 13 printed ones; when the same two pages were read before, 5 did (results/external/two_bills_live.json). On the first bill the name of the maker stands in front of all 8 batch numbers. So the app asks when it sees two headings (44 of 45 new pairs, product/two_tables.json), and cannot say which lines are missing.",
+   "listed": [],
+   "printed": null,
+   "line": null,
+   "crop": null,
+   "model": "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:8bit-cpu",
+   "read_on": "2026-12-28",
+   "lines_printed": 13,
+   "source": {
+    "page": "v3d-005 + v3d-023",
+    "kind": "side by side",
+    "file_sha256": "31e48876444aa7093e48b9669900de91b7ac62cf784584f99f536d3ae1f53838"
+   }
+  },
+  {
+   "id": "new-list",
+   "part": "challenge",
+   "group": "Challenge",
+   "title": "A new list arrives",
+   "question": "Which bill of the past holds a batch that failed today?",
+   "image": "/samples/carbon.jpg",
+   "rule": "The three sample bills carbon, photo and folded. The added batch is the first on the first bill that both readers gave alike and that is on no official list.",
+   "matching": "one played sequence",
+   "expected": "The stored bill is found without reading it again. The bill with an open question stays open.",
+   "want": [],
+   "limitation": "A stored reading that is wrong stays wrong. The new list is compared with what was read, not with the paper.",
+   "go": "newlist"
+  }
+ ],
+ "others": [
+  [
+   "V26633B",
+   "2027-11",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "PMD8202-26",
+   "2027-08",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "29A64",
+   "2028-04",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "29A60",
+   "2029-02",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "Z-7280058",
+   "",
+   "PREGABALIN 75 CAP"
+  ],
+  [
+   "CLP-M0524H",
+   "2028-05",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "P89GP9591L",
+   "2027-12",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "MKL-111643",
+   "2027-06",
+   "NORFLOXACIN TZ TAB"
+  ],
+  [
+   "4KB6J806",
+   "2027-12",
+   "CLOTRIMAZOLE CREAM 15G"
+  ],
+  [
+   "GZJ-4465",
+   "2029-07",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "GZP2066N",
+   "2028-12",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "X10B196A",
+   "2027-04",
+   "ORS POWDER 21GM"
+  ],
+  [
+   "96536550",
+   "2029-03",
+   "POVIDONE IODINE 5% 100M"
+  ],
+  [
+   "KDZR-685",
+   "2028-12",
+   "PANTOPRAZOLE DSR CAP"
+  ],
+  [
+   "HVLT43-6470",
+   "2027-06",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "HVLT43-6472",
+   "2029-01",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "MDY-3860",
+   "2027-08",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "MDY-3861",
+   "2027-04",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "D170598S",
+   "2029-03",
+   "CLOTRIMAZOLE CREAM 15G"
+  ],
+  [
+   "8570316",
+   "2027-09",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "JZY/76947R",
+   "2029-10",
+   "PREGABALIN 75 CAP"
+  ],
+  [
+   "R2459",
+   "2028-08",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "9407",
+   "2028-10",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "A11",
+   "2028-10",
+   "LEVOCETIRIZINE 5 TAB"
+  ],
+  [
+   "74160",
+   "2027-09",
+   "ZINC SULPHATE 20 TAB"
+  ],
+  [
+   "AM735",
+   "2027-04",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "4021",
+   "2029-04",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "2926",
+   "2028-05",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "4300",
+   "2027-06",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "JF-399",
+   "2029-10",
+   "ASPIRIN 75 TAB"
+  ],
+  [
+   "CDT-314429",
+   "2027-10",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "BS09901",
+   "2027-06",
+   "HYDROCHLOROTHIAZIDE 12."
+  ],
+  [
+   "SPLZ74618H",
+   "2029-03",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "JZE777996",
+   "2029-04",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "Y363F979",
+   "2027-09",
+   "DICLOFENAC GEL 30GM"
+  ],
+  [
+   "SVG73-9026K",
+   "2028-04",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "X-7374",
+   "2028-08",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "ALL-860",
+   "2027-12",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "59611940",
+   "2028-09",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "59611945",
+   "2029-02",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "FP9649",
+   "2027-07",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "7948934",
+   "2028-09",
+   "AMOXYCILLIN 500 CAP"
+  ],
+  [
+   "OK03989",
+   "2027-07",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "M67518",
+   "2027-10",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "D8286126N",
+   "2029-02",
+   "GABAPENTIN 300 CAP"
+  ],
+  [
+   "NY3536017B",
+   "2028-02",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "FBR-3156",
+   "2027-11",
+   "ZINC SULPHATE 20 TAB"
+  ],
+  [
+   "HKJ558382",
+   "2028-04",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "8140949",
+   "2028-08",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "95487",
+   "2027-12",
+   "AMOXYCILLIN 500 CAP"
+  ],
+  [
+   "95481",
+   "2029-07",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "LN-9320",
+   "2029-05",
+   "CEFIXIME 200 TAB"
+  ],
+  [
+   "JK19L239",
+   "2028-05",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "WG40J168",
+   "2029-08",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "MFW-801",
+   "2029-01",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "YXVT84481",
+   "2027-11",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "TPZ64800",
+   "2028-11",
+   "HYDROCHLOROTHIAZIDE 12."
+  ],
+  [
+   "L20793B",
+   "2028-03",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "PF8GK882",
+   "2027-06",
+   "OFLOXACIN 200 TAB"
+  ],
+  [
+   "PF8GK885",
+   "2027-04",
+   "SALBUTAMOL INHALER"
+  ],
+  [
+   "BS16-310A",
+   "2027-10",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "XMN-9121",
+   "2029-03",
+   "AMOXY CLAV 625 TAB"
+  ],
+  [
+   "SA81636A",
+   "2028-09",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "5861",
+   "2029-01",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "1782",
+   "2028-03",
+   "IRON FOLIC ACID TAB"
+  ],
+  [
+   "S755448",
+   "2027-12",
+   "CLOTRIMAZOLE CREAM 15GM"
+  ],
+  [
+   "S755446",
+   "2028-12",
+   "SALBUTAMOL INHALER"
+  ],
+  [
+   "FHM-924",
+   "2027-12",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "954454210",
+   "2028-05",
+   "OFLOXACIN 200 TAB"
+  ],
+  [
+   "24477527L",
+   "2029-07",
+   "LEVOCETIRIZINE 5 TAB"
+  ],
+  [
+   "113SCV329",
+   "2029-10",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "W75/5985",
+   "2029-07",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "W75/5985",
+   "2029-07",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "BZ77709",
+   "2027-09",
+   "PANTOPRAZOLE 40 TAB"
+  ],
+  [
+   "DYF-90",
+   "2027-08",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "XZSL17748",
+   "2028-01",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "F-32408",
+   "2028-06",
+   "TELMISARTAN AM TAB"
+  ],
+  [
+   "27523",
+   "2029-06",
+   "DICLOFENAC GEL 30GM"
+  ],
+  [
+   "LXY0509122",
+   "2028-01",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "ML-170998T",
+   "2029-02",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "EKM28527",
+   "2027-11",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "89Z28W39",
+   "2029-01",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "RGJZ90504",
+   "2029-08",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "RGJZ90501",
+   "2028-08",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "LM356740",
+   "2027-05",
+   "PANTOPRAZOLE 40 TAB"
+  ],
+  [
+   "LM356746",
+   "2027-06",
+   "ONDANSETRON 4 TAB"
+  ],
+  [
+   "PVLK380",
+   "2027-04",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "PVLK387",
+   "2028-05",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "58518350",
+   "2028-01",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "H52395",
+   "2027-12",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "FAY-960",
+   "2028-11",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "8579573174",
+   "2027-10",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "ANBJ82183",
+   "2029-04",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "T-9727926",
+   "2027-05",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "T-9727927",
+   "2027-11",
+   "PREGABALIN 75 CAP"
+  ],
+  [
+   "HHAS0",
+   "2029-07",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "SCGT64602",
+   "2028-03",
+   "PARACETAMOL 650 TAB"
+  ],
+  [
+   "UTC-72503",
+   "2029-05",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "3A08609",
+   "2027-08",
+   "SALBUTAMOL INHALER"
+  ],
+  [
+   "27FG732",
+   "2027-05",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "PCS4422",
+   "2029-08",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "BN64-721A",
+   "2028-01",
+   "CLOTRIMAZOLE CREAM 15GM"
+  ],
+  [
+   "TFI-06039",
+   "2027-10",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "TSJ05569",
+   "2028-04",
+   "CLOTRIMAZOLE CREAM 15GM"
+  ],
+  [
+   "LH92B254",
+   "2029-01",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "ME-01W97",
+   "2029-05",
+   "ALBENDAZOLE 400 TAB"
+  ],
+  [
+   "ME-01W92",
+   "2027-12",
+   "TELMISARTAN AM TAB"
+  ],
+  [
+   "MBN-221",
+   "2029-04",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "830360",
+   "2028-10",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "830361",
+   "2027-06",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "34CY2541",
+   "2029-01",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "50088066R",
+   "2028-06",
+   "HYDROCHLOROTHIAZIDE 12."
+  ],
+  [
+   "FK3TE581",
+   "2029-01",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "XPG386145",
+   "2028-01",
+   "POVIDONE IODINE 5% 100ML"
+  ],
+  [
+   "JM7833",
+   "2027-10",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "NAT-626N",
+   "2028-03",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "CZPLT5252",
+   "2028-08",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "YE-689",
+   "2028-10",
+   "PARACETAMOL AND TRAMADOL TAB"
+  ],
+  [
+   "66LZ2852",
+   "2027-06",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "66LZ2854",
+   "2028-01",
+   "CEFIXIME 200 TAB"
+  ],
+  [
+   "6145445",
+   "2028-03",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "DT675702",
+   "2029-09",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "FLFS-018",
+   "2027-08",
+   "ORS POWDER 21GM"
+  ],
+  [
+   "FLFS-010",
+   "2029-10",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "R48003343X",
+   "2027-11",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "CL-91714",
+   "2028-04",
+   "AZITHROMYCIN 500 TAB"
+  ],
+  [
+   "G12513",
+   "2028-11",
+   "OFLOXACIN 200 TAB"
+  ],
+  [
+   "DH470968",
+   "2029-05",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "T-7014271",
+   "2028-12",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "Y-6514814",
+   "2028-11",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "CSV097360",
+   "2028-11",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "JDSMX850",
+   "2028-01",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "JDSMX857",
+   "2028-04",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "VR4501922",
+   "2029-10",
+   "GABAPENTIN 300 CAP"
+  ],
+  [
+   "MZXV-C4546",
+   "2027-10",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "AH705754",
+   "2028-03",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "A06785",
+   "2028-05",
+   "GABAPENTIN 300 CAP"
+  ],
+  [
+   "FP1RJ055",
+   "2029-06",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "TTET24969",
+   "2027-06",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "TTET24962",
+   "2028-01",
+   "ALBENDAZOLE 400 TAB"
+  ],
+  [
+   "TTET24968",
+   "2028-06",
+   "PANTOPRAZOLE 40 TAB"
+  ],
+  [
+   "B73",
+   "2029-10",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "A20",
+   "2028-07",
+   "ORS POWDER 21GM"
+  ],
+  [
+   "748",
+   "2027-04",
+   "ASPIRIN 75 TAB"
+  ],
+  [
+   "A658",
+   "2028-08",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "AJ097",
+   "2029-07",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "H97",
+   "2027-08",
+   "HYDROCHLOROTHIAZIDE 12.5"
+  ],
+  [
+   "TGLM-461",
+   "2027-09",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "TGLM-467",
+   "2028-12",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "TGLM-463",
+   "2027-04",
+   "NORFLOXACIN TZ TAB"
+  ],
+  [
+   "AT-415",
+   "2027-10",
+   "DICLOFENAC GEL 30GM"
+  ],
+  [
+   "AT-418",
+   "2027-04",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "89870",
+   "2027-04",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "89875",
+   "2027-08",
+   "CETIRIZINE 10 TAB"
+  ],
+  [
+   "DFS-3361",
+   "2029-08",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "DFS-3361",
+   "2029-10",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "FJ7DE236",
+   "2028-03",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "EH-59548",
+   "2028-08",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "WAV-DM919",
+   "2029-10",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "FR4WE029",
+   "2027-12",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "YPC38791",
+   "2029-02",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "S-880806",
+   "2028-08",
+   "PANTOPRAZOLE DSR CAP"
+  ],
+  [
+   "NE-771138",
+   "2028-06",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "CXA-9020",
+   "2027-04",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "WB900755A",
+   "2029-05",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "YRP-466425",
+   "2029-10",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "36204440",
+   "2027-05",
+   "AMOXY CLAV 625 TAB"
+  ],
+  [
+   "36204445",
+   "2029-03",
+   "PREGABALIN 75 CAP"
+  ],
+  [
+   "FG955423A",
+   "2029-06",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "ALAT-261",
+   "2029-07",
+   "AMOXYCILLIN 500 CAP"
+  ],
+  [
+   "ALAT-261",
+   "2029-07",
+   "AMOXYCILLIN 500 CAP"
+  ],
+  [
+   "60SAA6I",
+   "2028-03",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "612HCT",
+   "2029-08",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "4638I",
+   "2029-07",
+   "DICLOFENAC GEL 30GM"
+  ],
+  [
+   "463BI",
+   "2029-05",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "CS1OI",
+   "2029-07",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "592665GC49",
+   "2028-06",
+   "POVIDONE IODINE 5% 100M"
+  ],
+  [
+   "CJ/76/983",
+   "2027-12",
+   "RANITIDINE 150 TAB"
+  ],
+  [
+   "CJ/76/985",
+   "2029-02",
+   "AMBROXOL SYRUP 100ML"
+  ],
+  [
+   "KPM19-1689",
+   "2028-08",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "ACML-7901",
+   "2027-11",
+   "AZITHROMYCIN 500 TAB"
+  ],
+  [
+   "60335395",
+   "2029-02",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "DLNW6051",
+   "2029-01",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "DLNW6058",
+   "2029-02",
+   "NORFLOXACIN TZ TAB"
+  ],
+  [
+   "JG-266",
+   "2027-08",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "BNA-14102",
+   "2028-08",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "DKPS8820",
+   "2029-02",
+   "LEVOCETIRIZINE 5 TAB"
+  ],
+  [
+   "KLC-244",
+   "2027-09",
+   "AMOXYCILLIN 500 CAP"
+  ],
+  [
+   "BPLT41486",
+   "2027-12",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "BPLT41489",
+   "2028-09",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "ZZP62987AW",
+   "2028-08",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "5369",
+   "2028-09",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "5360",
+   "2028-07",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "SPX905269",
+   "2027-05",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "SSL-794",
+   "2028-07",
+   "HYDROCHLOROTHIAZIDE 12."
+  ],
+  [
+   "SSL-795",
+   "2028-08",
+   "POVIDONE IODINE 5% 100ML"
+  ],
+  [
+   "KHM04872Z",
+   "2029-04",
+   "AZITHROMYCIN 500 TAB"
+  ],
+  [
+   "PXEZ28653",
+   "2027-08",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "PXEZ28657",
+   "2027-06",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "UWT-05892",
+   "2027-05",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "UWT-05894",
+   "2027-05",
+   "ATORVASTATIN 10 TAB"
+  ],
+  [
+   "UWT-05898",
+   "2027-08",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "HC77Z40",
+   "2029-08",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "HC77Z47",
+   "2028-05",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "IE2599",
+   "2029-10",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "AZG11692",
+   "2028-08",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "ZRG-552236",
+   "2028-10",
+   "FLUCONAZOLE 150 TAB"
+  ],
+  [
+   "TA33225",
+   "2027-08",
+   "VITAMIN D3 60K CAP"
+  ],
+  [
+   "3341496570",
+   "2027-04",
+   "RABEPRAZOLE 20 TAB"
+  ],
+  [
+   "3-807",
+   "2029-07",
+   "HYDROCHLOROTHIAZIDE 12."
+  ],
+  [
+   "6-25636",
+   "2029-08",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "6VZZ2233A",
+   "2027-07",
+   "ZINC SULPHATE 20 TAB"
+  ],
+  [
+   "4N2224X",
+   "2028-09",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "1W06346J",
+   "2028-12",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "6T209970P",
+   "2028-03",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "ZAG517375",
+   "2029-05",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "PZ-05W30",
+   "2029-02",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "H8707966",
+   "2028-11",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "PLK-213",
+   "2027-09",
+   "ORS POWDER 21GM"
+  ],
+  [
+   "RS-226031",
+   "2028-10",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "NAT-26099",
+   "2028-08",
+   "SALBUTAMOL INHALER"
+  ],
+  [
+   "GT06750",
+   "2029-07",
+   "PARACETAMOL 650 TAB"
+  ],
+  [
+   "GES-2030",
+   "2028-01",
+   "PANTOPRAZOLE DSR CAP"
+  ],
+  [
+   "HT06C617",
+   "2029-05",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "2542621",
+   "2029-09",
+   "SODIUM CHLORIDE 0.9% INJ"
+  ],
+  [
+   "NC26-37",
+   "2028-08",
+   "OFLOXACIN 200 TAB"
+  ],
+  [
+   "WRVZ-2542W",
+   "2028-06",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "T910851D",
+   "2027-10",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "GP80719",
+   "2029-05",
+   "PREGABALIN 75 CAP"
+  ],
+  [
+   "BP-16930",
+   "2027-04",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "T-0428",
+   "2028-09",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "BBW2289",
+   "2027-07",
+   "POVIDONE IODINE 5% 100ML"
+  ],
+  [
+   "CNT621",
+   "2027-07",
+   "ATORVASTATIN 10 TAB"
+  ],
+  [
+   "CNT628",
+   "2029-08",
+   "ATORVASTATIN 10 TAB"
+  ],
+  [
+   "KR0PE823",
+   "2028-12",
+   "PARACETAMOL AND TRAMADOL TAB"
+  ],
+  [
+   "KR0PE821",
+   "2028-08",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "77387266D",
+   "2028-06",
+   "DEXTROSE 5% INJ 500ML"
+  ],
+  [
+   "APL-357409",
+   "2027-06",
+   "ORS POWDER 21GM"
+  ],
+  [
+   "ZRAI95165",
+   "2028-02",
+   "HYDROCHLOROTHIAZIDE 1"
+  ],
+  [
+   "ZRAI95161",
+   "2027-04",
+   "GENTAMICIN 80MG INJ"
+  ],
+  [
+   "564LTF849",
+   "2029-05",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "B100636",
+   "2028-10",
+   "ONDANSETRON 4 TAB"
+  ],
+  [
+   "LBX93165",
+   "2028-10",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "CGK2707P",
+   "2028-11",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "TWR-968",
+   "",
+   "PANTOPRAZOLE 40 TAB"
+  ],
+  [
+   "A429255",
+   "2029-06",
+   "MONTELUKAST LC TAB"
+  ],
+  [
+   "34241F",
+   "2029-05",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "JD871993",
+   "",
+   "OFLOXACIN 200 TAB"
+  ],
+  [
+   "JGR-45341S",
+   "2027-10",
+   "DOMPERIDONE 10 TAB"
+  ],
+  [
+   "CH69818C",
+   "2028-10",
+   "NORFLOXACIN TZ TAB"
+  ],
+  [
+   "428/78",
+   "2028-06",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "49634",
+   "2028-09",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "SP898264",
+   "2028-01",
+   "CLOTRIMAZOLE CREAM 15GM"
+  ],
+  [
+   "ND792976",
+   "2028-05",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "8K13",
+   "2027-07",
+   "METRONIDAZOLE 400 TAB"
+  ],
+  [
+   "AX-003",
+   "2027-12",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "AX-006",
+   "2029-03",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "EBT03-2806D",
+   "2029-07",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "73247",
+   "2027-10",
+   "GLIMEPIRIDE 2 TAB"
+  ],
+  [
+   "8335",
+   "2028-01",
+   "CLOTRIMAZOLE CREAM 15G"
+  ],
+  [
+   "72432",
+   "2028-03",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "BB64",
+   "2028-05",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "SJ34F515A",
+   "2028-03",
+   "CEFTRIAXONE 1GM INJ"
+  ],
+  [
+   "CSD-22373A",
+   "2028-03",
+   "INSULIN REGULAR 40IU"
+  ],
+  [
+   "CE5267",
+   "2028-07",
+   "TELMISARTAN 40 TAB"
+  ],
+  [
+   "DB51T363",
+   "2027-06",
+   "VITAMIN B COMPLEX CAP"
+  ],
+  [
+   "AJ132794",
+   "2028-11",
+   "IRON FOLIC ACID TAB"
+  ],
+  [
+   "AJ132799",
+   "2028-07",
+   "METFORMIN 500 SR TAB"
+  ],
+  [
+   "G-493",
+   "2027-06",
+   "CLOTRIMAZOLE CREAM 15"
+  ],
+  [
+   "X556097T061",
+   "2028-11",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "H84TFF921",
+   "2027-07",
+   "HYDROCHLOROTHIAZIDE 1"
+  ],
+  [
+   "YHL35068",
+   "2029-02",
+   "CALCIUM D3 TAB"
+  ],
+  [
+   "NZPN-407",
+   "2029-07",
+   "PREDNISOLONE 10 TAB"
+  ],
+  [
+   "MSP5152",
+   "2029-09",
+   "POVIDONE IODINE 5% 100ML"
+  ],
+  [
+   "MSP5158",
+   "2028-09",
+   "DEXAMETHASONE INJ 2ML"
+  ],
+  [
+   "48041893",
+   "2027-07",
+   "PANTOPRAZOLE DSR CAP"
+  ],
+  [
+   "V22DZ2363",
+   "2027-10",
+   "CLOPIDOGREL 75 TAB"
+  ],
+  [
+   "M21704982",
+   "2029-03",
+   "AMLODIPINE 5 TAB"
+  ],
+  [
+   "WC-237",
+   "2027-10",
+   "RINGER LACTATE 500ML"
+  ],
+  [
+   "BMM-2390",
+   "2028-10",
+   "LOSARTAN 50 TAB"
+  ],
+  [
+   "EBT-2265",
+   "2028-06",
+   "ONDANSETRON 4 TAB"
+  ]
+ ],
+ "new_list": {
+  "bills": [
+   "carbon",
+   "photo",
+   "folded"
+  ],
+  "added": [
+   "WDH-007291",
+   "2029-04",
+   "SALBUTAMOL INHALER"
+  ]
+ }
+}

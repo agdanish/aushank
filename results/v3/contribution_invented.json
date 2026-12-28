@@ -1,0 +1,4370 @@
+{
+ "what": "EXPLORATORY. What does Patram 1.5 contribute, and what does each other part add? Recorded replies only, no model is called.",
+ "kind": "exploratory, on pages that were seen before",
+ "definitions": "EXPLORATORY. What does Patram 1.5 contribute, and what does each other part add? Recorded replies only, no model is called.\n\n  .venv/bin/python scripts/v3/contribution.py blind      V1's 68 real test bills, each printed line once (seen before)          results/v3/contribution_blind.json\n  .venv/bin/python scripts/v3/contribution.py tuning     V1's 64 real tuning bills (thresholds come from them)                  results/v3/contribution_tuning.json\n  .venv/bin/python scripts/v3/contribution.py invented   the 100 invented test pages of V1 (seen before)                        results/v3/contribution_invented.json\n  .venv/bin/python scripts/v3/contribution.py v2         once, only after results/rigour/v2_comparison.json is written          results/v3/contribution_v2.json\n\nThe unit is the page. Brackets: 95% from drawing whole pages again, 4,000 times, seed 1. Each step is also tested by the exact two-sided sign test over pages. Many figures, no correction for their number.\nCounting is that of the frozen scripts/v3/v3_on_bills.py: rungs 3, 4, 6 and 7 are its own output (function ``one``), the others go through the same steps with its ``pairs`` and ``pointed_beside``.\n\nLADDER   slips: a printed line whose true batch is on the list is let through or not shown, and nothing points a person to it. work: rows a person has to look at; a page to be counted costs all its printed rows\n  1 OCR exact           plain OCR, the number letter for letter on the list. A line without a number goes to a person, in every rung\n  2 OCR fuzzy           plain OCR, one edit and the expiry, a part of the number counts\n  3 Patram exact        one look at the page            4 Patram fuzzy     the same look, one edit and the expiry\n  5 both, no page rule  the numbers of Patram and OCR, one edit and the expiry, a part of the OCR number counts\n  6 simple              rung 5, and the page is counted when neither the sums nor the numbers of rows of the two readers agree\n  7 V1 app              more looks where V1 asks for them, V1's doubt rule, the page is counted when V1's arithmetic does not prove it\n  8 OCR + sums          rung 2, and the page is counted when the sums do not agree. NOT OCR alone: the totals below the table were read by Patram, and what OCR read below the table was not recorded. So a rung\n                        \"OCR as the only reader, with a page rule\" cannot be computed fairly. This one is the nearest: OCR reads the table, Patram the totals. V1's arithmetic (complete.assess) refuses a page\n                        without a table from Patram, so OCR's rows are handed to it in Patram's place\n  OCR alone is taken from the recorded OCR reply itself, as the reader treats it when Patram gave nothing. In V1's own tables the OCR rows had been laid beside Patram's before they were counted.\n  Thresholds: real bills as in v3_on_bills.py, OCR fuzzy from V1's tuning bills (results/summary.json); invented pages from the 60 invented calibration pages. The rungs do not contain one another: 3 does not\n  contain 2, and 7 does not contain 6. ``same_budget``: thresholds moved after the fact as low as the work allows (v3_on_bills.at_budget). None: counting pages alone costs more\nREADING  by printed line. A row that is not shown is wrong. Not counted: a field without a label, and amounts on V1's invented vouchers and handwritten registers, which print none\n  either        at least one reader has it right. An upper limit, no system: nobody tells which of the two is right. line: every labelled one of batch, expiry, amount; either_reader_whole_line: one reader has all\n                three right; either: each of the three is right in one of the two\n  together      batch numbers, Patram right or wrong against OCR right or wrong. phi above 0 and an odds ratio above 1: the errors go together. Below: they avoid each other. rescued: of the lines that one reader\n                has wrong, the share that the other has right\nKINDS    of a wrong batch number, the first that fits: row missing; another cell (a tax code of 4, 6 or 8 digits from a chapter of medicines, cosmetics or devices, the expiry, quantity or amount of the row, or a\n         value that the code takes for no batch number); number of another row; blank; stuck on (the true number whole, two or more characters beside it); look-alike (only characters of the frozen table);\n         lost or added (nothing else happened); other character (only changed, at most two); other text\nExamples come from invented pages, or from bills that passed results/rigour/v1_gate.json, one for a page. For V2 there are none.\n",
+ "thresholds": {
+  "ocr_exact": 0.0,
+  "ocr_part": -0.4855,
+  "fo_part": -0.2449,
+  "near_expiry": -0.9427,
+  "lean": -2.8468
+ },
+ "left_out": {},
+ "pages": 100,
+ "printed_rows": 1114,
+ "recalls": 1113,
+ "ladder": {
+  "1 OCR exact": {
+   "slips": {
+    "count": 112.0,
+    "of": 1113.0,
+    "per_100": 10.06,
+    "low": 6.79,
+    "high": 13.73
+   },
+   "work": {
+    "count": 12.0,
+    "of": 1114.0,
+    "per_100": 1.08,
+    "low": 0.42,
+    "high": 1.88
+   },
+   "pages_with_a_slip": 41,
+   "slips_because_the_row_is_not_shown": 8,
+   "pages_to_count": 0
+  },
+  "2 OCR fuzzy": {
+   "slips": {
+    "count": 20.0,
+    "of": 1113.0,
+    "per_100": 1.8,
+    "low": 0.8,
+    "high": 3.2
+   },
+   "work": {
+    "count": 24.0,
+    "of": 1114.0,
+    "per_100": 2.15,
+    "low": 1.19,
+    "high": 3.3
+   },
+   "pages_with_a_slip": 14,
+   "slips_because_the_row_is_not_shown": 8,
+   "pages_to_count": 0
+  },
+  "3 Patram exact": {
+   "slips": {
+    "count": 72.0,
+    "of": 1113.0,
+    "per_100": 6.47,
+    "low": 4.15,
+    "high": 9.23
+   },
+   "work": {
+    "count": 7.0,
+    "of": 1114.0,
+    "per_100": 0.63,
+    "low": 0.18,
+    "high": 1.21
+   },
+   "pages_with_a_slip": 34,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 0
+  },
+  "4 Patram fuzzy": {
+   "slips": {
+    "count": 27.0,
+    "of": 1113.0,
+    "per_100": 2.43,
+    "low": 0.8,
+    "high": 4.6
+   },
+   "work": {
+    "count": 16.0,
+    "of": 1114.0,
+    "per_100": 1.44,
+    "low": 0.67,
+    "high": 2.37
+   },
+   "pages_with_a_slip": 9,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 0
+  },
+  "5 both, no page rule": {
+   "slips": {
+    "count": 6.0,
+    "of": 1113.0,
+    "per_100": 0.54,
+    "low": 0.1,
+    "high": 1.1
+   },
+   "work": {
+    "count": 12.0,
+    "of": 1114.0,
+    "per_100": 1.08,
+    "low": 0.36,
+    "high": 2.02
+   },
+   "pages_with_a_slip": 5,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 0
+  },
+  "6 simple": {
+   "slips": {
+    "count": 6.0,
+    "of": 1113.0,
+    "per_100": 0.54,
+    "low": 0.1,
+    "high": 1.1
+   },
+   "work": {
+    "count": 25.0,
+    "of": 1114.0,
+    "per_100": 2.24,
+    "low": 0.52,
+    "high": 4.7
+   },
+   "pages_with_a_slip": 5,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 2
+  },
+  "7 V1 app": {
+   "slips": {
+    "count": 3.0,
+    "of": 1113.0,
+    "per_100": 0.27,
+    "low": 0.0,
+    "high": 0.71
+   },
+   "work": {
+    "count": 114.0,
+    "of": 1114.0,
+    "per_100": 10.23,
+    "low": 5.16,
+    "high": 16.37
+   },
+   "pages_with_a_slip": 2,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 12
+  },
+  "8 OCR + sums": {
+   "slips": {
+    "count": 12.0,
+    "of": 1113.0,
+    "per_100": 1.08,
+    "low": 0.5,
+    "high": 1.83
+   },
+   "work": {
+    "count": 162.0,
+    "of": 1114.0,
+    "per_100": 14.54,
+    "low": 7.5,
+    "high": 23.14
+   },
+   "pages_with_a_slip": 11,
+   "slips_because_the_row_is_not_shown": 0,
+   "pages_to_count": 15
+  }
+ },
+ "each_step": {
+  "2 OCR fuzzy against 1 OCR exact": {
+   "slips": {
+    "first": 20.0,
+    "second": 112.0,
+    "difference_per_100": -8.27,
+    "low": -11.53,
+    "high": -5.38,
+    "pages_better": 36,
+    "pages_worse": 0,
+    "p": 0.0,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 24.0,
+    "second": 12.0,
+    "difference_per_100": 1.08,
+    "low": 0.41,
+    "high": 1.88,
+    "pages_better": 0,
+    "pages_worse": 9,
+    "p": 0.00391,
+    "verdict": "more"
+   }
+  },
+  "3 Patram exact against 2 OCR fuzzy": {
+   "slips": {
+    "first": 72.0,
+    "second": 20.0,
+    "difference_per_100": 4.67,
+    "low": 2.36,
+    "high": 7.26,
+    "pages_better": 8,
+    "pages_worse": 28,
+    "p": 0.00119,
+    "verdict": "more"
+   },
+   "work": {
+    "first": 7.0,
+    "second": 24.0,
+    "difference_per_100": -1.53,
+    "low": -2.59,
+    "high": -0.54,
+    "pages_better": 14,
+    "pages_worse": 2,
+    "p": 0.00418,
+    "verdict": "fewer"
+   }
+  },
+  "4 Patram fuzzy against 3 Patram exact": {
+   "slips": {
+    "first": 27.0,
+    "second": 72.0,
+    "difference_per_100": -4.04,
+    "low": -5.97,
+    "high": -2.45,
+    "pages_better": 26,
+    "pages_worse": 0,
+    "p": 0.0,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 16.0,
+    "second": 7.0,
+    "difference_per_100": 0.81,
+    "low": 0.25,
+    "high": 1.51,
+    "pages_better": 0,
+    "pages_worse": 6,
+    "p": 0.03125,
+    "verdict": "more"
+   }
+  },
+  "5 both, no page rule against 4 Patram fuzzy": {
+   "slips": {
+    "first": 6.0,
+    "second": 27.0,
+    "difference_per_100": -1.89,
+    "low": -3.82,
+    "high": -0.41,
+    "pages_better": 6,
+    "pages_worse": 1,
+    "p": 0.125,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 12.0,
+    "second": 16.0,
+    "difference_per_100": -0.36,
+    "low": -0.92,
+    "high": 0.09,
+    "pages_better": 4,
+    "pages_worse": 1,
+    "p": 0.375,
+    "verdict": "no difference shown"
+   }
+  },
+  "6 simple against 5 both, no page rule": {
+   "slips": {
+    "first": 6.0,
+    "second": 6.0,
+    "difference_per_100": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "pages_better": 0,
+    "pages_worse": 0,
+    "p": 1.0,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 25.0,
+    "second": 12.0,
+    "difference_per_100": 1.17,
+    "low": 0.0,
+    "high": 3.17,
+    "pages_better": 0,
+    "pages_worse": 2,
+    "p": 0.5,
+    "verdict": "no difference shown"
+   }
+  },
+  "7 V1 app against 6 simple": {
+   "slips": {
+    "first": 3.0,
+    "second": 6.0,
+    "difference_per_100": -0.27,
+    "low": -0.82,
+    "high": 0.27,
+    "pages_better": 5,
+    "pages_worse": 1,
+    "p": 0.21875,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 114.0,
+    "second": 25.0,
+    "difference_per_100": 8.0,
+    "low": 3.18,
+    "high": 13.93,
+    "pages_better": 4,
+    "pages_worse": 16,
+    "p": 0.01182,
+    "verdict": "more"
+   }
+  }
+ },
+ "beside": {
+  "6 simple against 2 OCR fuzzy": {
+   "slips": {
+    "first": 6.0,
+    "second": 20.0,
+    "difference_per_100": -1.26,
+    "low": -2.57,
+    "high": -0.32,
+    "pages_better": 11,
+    "pages_worse": 2,
+    "p": 0.02246,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 25.0,
+    "second": 24.0,
+    "difference_per_100": 0.09,
+    "low": -1.64,
+    "high": 2.42,
+    "pages_better": 11,
+    "pages_worse": 3,
+    "p": 0.05737,
+    "verdict": "no difference shown"
+   }
+  },
+  "6 simple against 8 OCR + sums": {
+   "slips": {
+    "first": 6.0,
+    "second": 12.0,
+    "difference_per_100": -0.54,
+    "low": -1.24,
+    "high": 0.09,
+    "pages_better": 8,
+    "pages_worse": 3,
+    "p": 0.22656,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 25.0,
+    "second": 162.0,
+    "difference_per_100": -12.31,
+    "low": -20.65,
+    "high": -5.63,
+    "pages_better": 23,
+    "pages_worse": 1,
+    "p": 0.0,
+    "verdict": "fewer"
+   }
+  },
+  "4 Patram fuzzy against 2 OCR fuzzy": {
+   "slips": {
+    "first": 27.0,
+    "second": 20.0,
+    "difference_per_100": 0.63,
+    "low": -1.32,
+    "high": 2.91,
+    "pages_better": 11,
+    "pages_worse": 6,
+    "p": 0.33231,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 16.0,
+    "second": 24.0,
+    "difference_per_100": -0.72,
+    "low": -1.68,
+    "high": 0.1,
+    "pages_better": 10,
+    "pages_worse": 4,
+    "p": 0.17957,
+    "verdict": "no difference shown"
+   }
+  },
+  "3 Patram exact against 1 OCR exact": {
+   "slips": {
+    "first": 72.0,
+    "second": 112.0,
+    "difference_per_100": -3.59,
+    "low": -6.67,
+    "high": -0.58,
+    "pages_better": 30,
+    "pages_worse": 16,
+    "p": 0.05408,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 7.0,
+    "second": 12.0,
+    "difference_per_100": -0.45,
+    "low": -1.27,
+    "high": 0.33,
+    "pages_better": 8,
+    "pages_worse": 4,
+    "p": 0.3877,
+    "verdict": "no difference shown"
+   }
+  },
+  "6 simple against 4 Patram fuzzy": {
+   "slips": {
+    "first": 6.0,
+    "second": 27.0,
+    "difference_per_100": -1.89,
+    "low": -3.82,
+    "high": -0.41,
+    "pages_better": 6,
+    "pages_worse": 1,
+    "p": 0.125,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 25.0,
+    "second": 16.0,
+    "difference_per_100": 0.81,
+    "low": -0.62,
+    "high": 2.92,
+    "pages_better": 4,
+    "pages_worse": 3,
+    "p": 1.0,
+    "verdict": "no difference shown"
+   }
+  },
+  "8 OCR + sums against 2 OCR fuzzy": {
+   "slips": {
+    "first": 12.0,
+    "second": 20.0,
+    "difference_per_100": -0.72,
+    "low": -1.68,
+    "high": -0.1,
+    "pages_better": 5,
+    "pages_worse": 0,
+    "p": 0.0625,
+    "verdict": "no difference shown"
+   },
+   "work": {
+    "first": 162.0,
+    "second": 24.0,
+    "difference_per_100": 12.4,
+    "low": 5.51,
+    "high": 21.06,
+    "pages_better": 0,
+    "pages_worse": 15,
+    "p": 6e-05,
+    "verdict": "more"
+   }
+  }
+ },
+ "same_budget": {
+  "at most 1 rows of 100": {
+   "1 OCR exact": {
+    "slips": 124,
+    "rows_to_look_at": 0,
+    "bills_with_a_slip": 48
+   },
+   "2 OCR fuzzy": {
+    "slips": 124,
+    "rows_to_look_at": 0,
+    "bills_with_a_slip": 48
+   },
+   "3 Patram exact": {
+    "slips": 72,
+    "rows_to_look_at": 7,
+    "bills_with_a_slip": 34
+   },
+   "4 Patram fuzzy": {
+    "slips": 36,
+    "rows_to_look_at": 11,
+    "bills_with_a_slip": 17
+   },
+   "5 both, no page rule": {
+    "slips": 22,
+    "rows_to_look_at": 7,
+    "bills_with_a_slip": 13
+   },
+   "6 simple": null,
+   "7 V1 app": null,
+   "8 OCR + sums": null
+  },
+  "at most 2 rows of 100": {
+   "1 OCR exact": {
+    "slips": 113,
+    "rows_to_look_at": 12,
+    "bills_with_a_slip": 41
+   },
+   "2 OCR fuzzy": {
+    "slips": 20,
+    "rows_to_look_at": 22,
+    "bills_with_a_slip": 14
+   },
+   "3 Patram exact": {
+    "slips": 72,
+    "rows_to_look_at": 7,
+    "bills_with_a_slip": 34
+   },
+   "4 Patram fuzzy": {
+    "slips": 27,
+    "rows_to_look_at": 22,
+    "bills_with_a_slip": 9
+   },
+   "5 both, no page rule": {
+    "slips": 5,
+    "rows_to_look_at": 17,
+    "bills_with_a_slip": 4
+   },
+   "6 simple": {
+    "slips": 22,
+    "rows_to_look_at": 20,
+    "bills_with_a_slip": 13
+   },
+   "7 V1 app": null,
+   "8 OCR + sums": null
+  },
+  "at most 3 rows of 100": {
+   "1 OCR exact": {
+    "slips": 113,
+    "rows_to_look_at": 12,
+    "bills_with_a_slip": 41
+   },
+   "2 OCR fuzzy": {
+    "slips": 19,
+    "rows_to_look_at": 33,
+    "bills_with_a_slip": 13
+   },
+   "3 Patram exact": {
+    "slips": 72,
+    "rows_to_look_at": 7,
+    "bills_with_a_slip": 34
+   },
+   "4 Patram fuzzy": {
+    "slips": 27,
+    "rows_to_look_at": 33,
+    "bills_with_a_slip": 9
+   },
+   "5 both, no page rule": {
+    "slips": 5,
+    "rows_to_look_at": 17,
+    "bills_with_a_slip": 4
+   },
+   "6 simple": {
+    "slips": 5,
+    "rows_to_look_at": 30,
+    "bills_with_a_slip": 4
+   },
+   "7 V1 app": null,
+   "8 OCR + sums": null
+  },
+  "at most 5 rows of 100": {
+   "1 OCR exact": {
+    "slips": 113,
+    "rows_to_look_at": 12,
+    "bills_with_a_slip": 41
+   },
+   "2 OCR fuzzy": {
+    "slips": 19,
+    "rows_to_look_at": 46,
+    "bills_with_a_slip": 13
+   },
+   "3 Patram exact": {
+    "slips": 72,
+    "rows_to_look_at": 7,
+    "bills_with_a_slip": 34
+   },
+   "4 Patram fuzzy": {
+    "slips": 27,
+    "rows_to_look_at": 54,
+    "bills_with_a_slip": 9
+   },
+   "5 both, no page rule": {
+    "slips": 5,
+    "rows_to_look_at": 17,
+    "bills_with_a_slip": 4
+   },
+   "6 simple": {
+    "slips": 5,
+    "rows_to_look_at": 30,
+    "bills_with_a_slip": 4
+   },
+   "7 V1 app": null,
+   "8 OCR + sums": null
+  }
+ },
+ "reading": {
+  "batch": {
+   "patram": {
+    "count": 1035.0,
+    "of": 1113.0,
+    "per_100": 92.99,
+    "low": 90.19,
+    "high": 95.37
+   },
+   "ocr": {
+    "count": 989.0,
+    "of": 1113.0,
+    "per_100": 88.86,
+    "low": 85.2,
+    "high": 92.12
+   },
+   "either": {
+    "count": 1076.0,
+    "of": 1113.0,
+    "per_100": 96.68,
+    "low": 94.69,
+    "high": 98.28
+   },
+   "patram_minus_ocr": {
+    "difference": 4.13,
+    "low": 1.23,
+    "high": 7.03
+   },
+   "either_minus_patram": {
+    "difference": 3.68,
+    "low": 2.21,
+    "high": 5.46
+   }
+  },
+  "expiry": {
+   "patram": {
+    "count": 1113.0,
+    "of": 1114.0,
+    "per_100": 99.91,
+    "low": 99.7,
+    "high": 100.0
+   },
+   "ocr": {
+    "count": 1098.0,
+    "of": 1114.0,
+    "per_100": 98.56,
+    "low": 97.4,
+    "high": 99.42
+   },
+   "either": {
+    "count": 1114.0,
+    "of": 1114.0,
+    "per_100": 100.0,
+    "low": 100.0,
+    "high": 100.0
+   },
+   "patram_minus_ocr": {
+    "difference": 1.35,
+    "low": 0.46,
+    "high": 2.55
+   },
+   "either_minus_patram": {
+    "difference": 0.09,
+    "low": 0.0,
+    "high": 0.3
+   }
+  },
+  "amount": {
+   "patram": {
+    "count": 880.0,
+    "of": 914.0,
+    "per_100": 96.28,
+    "low": 93.09,
+    "high": 98.71
+   },
+   "ocr": {
+    "count": 911.0,
+    "of": 914.0,
+    "per_100": 99.67,
+    "low": 99.25,
+    "high": 100.0
+   },
+   "either": {
+    "count": 913.0,
+    "of": 914.0,
+    "per_100": 99.89,
+    "low": 99.64,
+    "high": 100.0
+   },
+   "patram_minus_ocr": {
+    "difference": -3.39,
+    "low": -6.62,
+    "high": -0.96
+   },
+   "either_minus_patram": {
+    "difference": 3.61,
+    "low": 1.19,
+    "high": 6.74
+   }
+  },
+  "line": {
+   "patram": {
+    "count": 1003.0,
+    "of": 1114.0,
+    "per_100": 90.04,
+    "low": 86.26,
+    "high": 93.15
+   },
+   "ocr": {
+    "count": 982.0,
+    "of": 1114.0,
+    "per_100": 88.15,
+    "low": 84.39,
+    "high": 91.57
+   },
+   "either": {
+    "count": 1076.0,
+    "of": 1114.0,
+    "per_100": 96.59,
+    "low": 94.58,
+    "high": 98.18
+   },
+   "either_reader_whole_line": {
+    "count": 1074.0,
+    "of": 1114.0,
+    "per_100": 96.41,
+    "low": 94.38,
+    "high": 98.0
+   },
+   "patram_minus_ocr": {
+    "difference": 1.89,
+    "low": -1.9,
+    "high": 5.4
+   },
+   "either_minus_patram": {
+    "difference": 6.55,
+    "low": 4.04,
+    "high": 9.59
+   }
+  }
+ },
+ "together": {
+  "lines": 1113,
+  "both_right": 948,
+  "only_patram_right": 87,
+  "only_ocr_right": 41,
+  "both_wrong": 37,
+  "both_wrong_if_independent": 8.69,
+  "both_wrong_if_independent_inside_each_page": 23.6,
+  "phi": {
+   "value": 0.32,
+   "low": 0.18,
+   "high": 0.44
+  },
+  "odds_ratio": {
+   "value": 9.8,
+   "low": 4.85,
+   "high": 19.92
+  },
+  "patram_wrong_rescued": {
+   "value": 52.56,
+   "low": 36.78,
+   "high": 68.68
+  },
+  "ocr_wrong_rescued": {
+   "value": 70.16,
+   "low": 58.73,
+   "high": 81.42
+  },
+  "verdict": "go together"
+ },
+ "kinds": {
+  "patram": {
+   "wrong": 78,
+   "the_other_reader_is_right": 41,
+   "by_kind": {
+    "another cell": {
+     "wrong": 4,
+     "the_other_reader_is_right": 0
+    },
+    "number of another row": {
+     "wrong": 1,
+     "the_other_reader_is_right": 0
+    },
+    "blank": {
+     "wrong": 2,
+     "the_other_reader_is_right": 0
+    },
+    "stuck on": {
+     "wrong": 20,
+     "the_other_reader_is_right": 15
+    },
+    "look-alike": {
+     "wrong": 20,
+     "the_other_reader_is_right": 13
+    },
+    "lost or added": {
+     "wrong": 11,
+     "the_other_reader_is_right": 6
+    },
+    "other character": {
+     "wrong": 11,
+     "the_other_reader_is_right": 5
+    },
+    "other text": {
+     "wrong": 9,
+     "the_other_reader_is_right": 2
+    }
+   }
+  },
+  "ocr": {
+   "wrong": 124,
+   "the_other_reader_is_right": 87,
+   "by_kind": {
+    "row missing": {
+     "wrong": 8,
+     "the_other_reader_is_right": 4
+    },
+    "another cell": {
+     "wrong": 3,
+     "the_other_reader_is_right": 3
+    },
+    "blank": {
+     "wrong": 11,
+     "the_other_reader_is_right": 8
+    },
+    "stuck on": {
+     "wrong": 7,
+     "the_other_reader_is_right": 1
+    },
+    "look-alike": {
+     "wrong": 16,
+     "the_other_reader_is_right": 10
+    },
+    "lost or added": {
+     "wrong": 55,
+     "the_other_reader_is_right": 48
+    },
+    "other character": {
+     "wrong": 9,
+     "the_other_reader_is_right": 5
+    },
+    "other text": {
+     "wrong": 15,
+     "the_other_reader_is_right": 8
+    }
+   }
+  }
+ },
+ "only_one_is_right": {
+  "patram right, ocr wrong": {
+   "lines": {
+    "batch": 87,
+    "expiry": 16,
+    "amount": 2
+   },
+   "what ocr did to the batch number": {
+    "lost or added": 48,
+    "look-alike": 10,
+    "other text": 8,
+    "blank": 8,
+    "other character": 5,
+    "row missing": 4,
+    "another cell": 3,
+    "stuck on": 1
+   },
+   "pages": 39,
+   "examples": [
+    {
+     "page": "test-0004",
+     "printed": "BR-54",
+     "patram_read": "BR-54",
+     "ocr_read": "1*10.MIRA",
+     "kind": "other text"
+    },
+    {
+     "page": "test-0017",
+     "printed": "A1379",
+     "patram_read": "A1379",
+     "ocr_read": null,
+     "kind": "blank"
+    },
+    {
+     "page": "test-0023",
+     "printed": "FG-SP/0992- 99/4239",
+     "patram_read": "FG-SP/0992- 99/4239",
+     "ocr_read": "99/423908-27",
+     "kind": "other text"
+    },
+    {
+     "page": "test-0034",
+     "printed": "WY-35062",
+     "patram_read": "WY-35062",
+     "ocr_read": null,
+     "kind": "blank"
+    },
+    {
+     "page": "test-0052",
+     "printed": "287075",
+     "patram_read": "287075",
+     "ocr_read": "5287075",
+     "kind": "lost or added"
+    }
+   ]
+  },
+  "ocr right, patram wrong": {
+   "lines": {
+    "batch": 41,
+    "expiry": 1,
+    "amount": 33
+   },
+   "what patram did to the batch number": {
+    "stuck on": 15,
+    "look-alike": 13,
+    "lost or added": 6,
+    "other character": 5,
+    "other text": 2
+   },
+   "pages": 23,
+   "examples": [
+    {
+     "page": "test-0004",
+     "printed": "DL95591",
+     "ocr_read": "DL95591",
+     "patram_read": "D195591",
+     "kind": "look-alike"
+    },
+    {
+     "page": "test-0020",
+     "printed": "45202864",
+     "ocr_read": "45202864",
+     "patram_read": "VEDA 45202864",
+     "kind": "stuck on"
+    },
+    {
+     "page": "test-0029",
+     "printed": "RVMV-376B",
+     "ocr_read": "RVMV-376B",
+     "patram_read": "RVVM-376B",
+     "kind": "other character"
+    },
+    {
+     "page": "test-0052",
+     "printed": "5P39",
+     "ocr_read": "5P39",
+     "patram_read": "SP39",
+     "kind": "look-alike"
+    },
+    {
+     "page": "test-0059",
+     "printed": "LXH-S2552",
+     "ocr_read": "LXH-S2552",
+     "patram_read": "LXH-52552",
+     "kind": "look-alike"
+    }
+   ]
+  }
+ },
+ "rows_shown": {
+  "patram": {
+   "fewer than printed": 0,
+   "more": 0
+  },
+  "ocr": {
+   "fewer than printed": 5,
+   "more": 0
+  }
+ },
+ "same_steps_as_frozen": true,
+ "check": {
+  "file": null
+ },
+ "pages_one_by_one": {
+  "test-0003": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0004": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0008": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0017": {
+   "1 OCR exact": [
+    0.0,
+    3
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    3
+   ],
+   "3 Patram exact": [
+    1.0,
+    1
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    1.0,
+    1
+   ],
+   "6 simple": [
+    1.0,
+    1
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    3
+   ]
+  },
+  "test-0020": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    2.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    5
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0023": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0028": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0029": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0034": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0035": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0039": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    6
+   ],
+   "8 OCR + sums": [
+    0.0,
+    6
+   ]
+  },
+  "test-0044": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0052": {
+   "1 OCR exact": [
+    8.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    2
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    2
+   ],
+   "5 both, no page rule": [
+    0.0,
+    2
+   ],
+   "6 simple": [
+    0.0,
+    2
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    22
+   ]
+  },
+  "test-0059": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    2.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    6
+   ],
+   "8 OCR + sums": [
+    2.0,
+    0
+   ]
+  },
+  "test-0060": {
+   "1 OCR exact": [
+    4.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    1
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    1
+   ],
+   "6 simple": [
+    0.0,
+    6
+   ],
+   "7 V1 app": [
+    0.0,
+    6
+   ],
+   "8 OCR + sums": [
+    0.0,
+    6
+   ]
+  },
+  "test-0063": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0064": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0068": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    2
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    2
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0070": {
+   "1 OCR exact": [
+    6.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    2
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0075": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    16
+   ],
+   "8 OCR + sums": [
+    0.0,
+    16
+   ]
+  },
+  "test-0080": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0087": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0089": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0093": {
+   "1 OCR exact": [
+    1.0,
+    2
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    2
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    2
+   ],
+   "5 both, no page rule": [
+    0.0,
+    1
+   ],
+   "6 simple": [
+    0.0,
+    1
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    2
+   ]
+  },
+  "test-0096": {
+   "1 OCR exact": [
+    4.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    2.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    1.0,
+    0
+   ],
+   "5 both, no page rule": [
+    1.0,
+    0
+   ],
+   "6 simple": [
+    1.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    5
+   ],
+   "8 OCR + sums": [
+    1.0,
+    5
+   ]
+  },
+  "test-0097": {
+   "1 OCR exact": [
+    3.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    27
+   ]
+  },
+  "test-0098": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0100": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0101": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0106": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0107": {
+   "1 OCR exact": [
+    5.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    6.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    6.0,
+    0
+   ],
+   "5 both, no page rule": [
+    2.0,
+    0
+   ],
+   "6 simple": [
+    2.0,
+    0
+   ],
+   "7 V1 app": [
+    1.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0109": {
+   "1 OCR exact": [
+    6.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    5.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0111": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0114": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    7
+   ],
+   "8 OCR + sums": [
+    1.0,
+    1
+   ]
+  },
+  "test-0119": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0120": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    1
+   ],
+   "6 simple": [
+    0.0,
+    1
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0122": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0126": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0143": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0147": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0149": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0151": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    10
+   ],
+   "8 OCR + sums": [
+    0.0,
+    10
+   ]
+  },
+  "test-0154": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    5.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    5.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0162": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0163": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0172": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0174": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    12
+   ],
+   "8 OCR + sums": [
+    0.0,
+    12
+   ]
+  },
+  "test-0176": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0179": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    5.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    5.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0181": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0184": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0187": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0190": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0192": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0196": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0198": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0199": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0203": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0208": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    2
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    1.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    2
+   ]
+  },
+  "test-0210": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    16
+   ],
+   "8 OCR + sums": [
+    0.0,
+    16
+   ]
+  },
+  "test-0211": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    2
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    2
+   ]
+  },
+  "test-0214": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    5.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    5.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0218": {
+   "1 OCR exact": [
+    0.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0219": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0221": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0225": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0226": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0227": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0231": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    1.0,
+    0
+   ],
+   "5 both, no page rule": [
+    1.0,
+    0
+   ],
+   "6 simple": [
+    1.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0234": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0236": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0239": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0240": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    5
+   ]
+  },
+  "test-0241": {
+   "1 OCR exact": [
+    7.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0242": {
+   "1 OCR exact": [
+    13.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    8.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    2
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0243": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0245": {
+   "1 OCR exact": [
+    2.0,
+    1
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    1
+   ],
+   "3 Patram exact": [
+    0.0,
+    1
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    1
+   ],
+   "6 simple": [
+    0.0,
+    1
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0248": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0255": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0257": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0261": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0269": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0275": {
+   "1 OCR exact": [
+    3.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    1.0,
+    0
+   ]
+  },
+  "test-0276": {
+   "1 OCR exact": [
+    5.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    5.0,
+    0
+   ],
+   "3 Patram exact": [
+    2.0,
+    1
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    1
+   ],
+   "5 both, no page rule": [
+    0.0,
+    1
+   ],
+   "6 simple": [
+    0.0,
+    9
+   ],
+   "7 V1 app": [
+    0.0,
+    9
+   ],
+   "8 OCR + sums": [
+    1.0,
+    9
+   ]
+  },
+  "test-0278": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0280": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0281": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0282": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0287": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    1
+   ]
+  },
+  "test-0288": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0289": {
+   "1 OCR exact": [
+    2.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0290": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0291": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0307": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0311": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0312": {
+   "1 OCR exact": [
+    4.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    1.0,
+    1
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    1.0,
+    0
+   ],
+   "5 both, no page rule": [
+    1.0,
+    0
+   ],
+   "6 simple": [
+    1.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    5
+   ],
+   "8 OCR + sums": [
+    0.0,
+    5
+   ]
+  },
+  "test-0313": {
+   "1 OCR exact": [
+    3.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    3
+   ],
+   "3 Patram exact": [
+    1.0,
+    1
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    3
+   ],
+   "5 both, no page rule": [
+    0.0,
+    4
+   ],
+   "6 simple": [
+    0.0,
+    4
+   ],
+   "7 V1 app": [
+    2.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    3
+   ]
+  },
+  "test-0314": {
+   "1 OCR exact": [
+    4.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    1.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0315": {
+   "1 OCR exact": [
+    0.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    0
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  },
+  "test-0316": {
+   "1 OCR exact": [
+    1.0,
+    0
+   ],
+   "2 OCR fuzzy": [
+    0.0,
+    0
+   ],
+   "3 Patram exact": [
+    0.0,
+    0
+   ],
+   "4 Patram fuzzy": [
+    0.0,
+    0
+   ],
+   "5 both, no page rule": [
+    0.0,
+    0
+   ],
+   "6 simple": [
+    0.0,
+    0
+   ],
+   "7 V1 app": [
+    0.0,
+    1
+   ],
+   "8 OCR + sums": [
+    0.0,
+    0
+   ]
+  }
+ }
+}

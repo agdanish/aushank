@@ -1,0 +1,71 @@
+{
+ "what": "Plain OCR beside Patram on the public benchmark CORD v2, official test part, 100 receipts. Described afterwards, not registered. Recorded replies and recorded OCR words, no model.",
+ "definitions": "Plain OCR beside Patram on the public benchmark CORD v2, official test part, 100 receipts. Described afterwards, not registered. Recorded replies and recorded OCR words, no model.\n\n  .venv/bin/python scripts/fetch_receipts.py            once: the labels, which are not redistributed\n  .venv/bin/python scripts/v3/cord_baseline.py          results/v3/cord_baseline.json\n\npatram      V1's one look at the receipt as recorded (bf16, NVIDIA A30), its rows paired with the labels as in evaluate.py\nocr rows    rows made from the words of plain OCR by v3/receipts.inventory: a price at the right edge and the words before it. That program was made while looking at these very receipts, which favours OCR\nocr words   no reader at all but an upper limit: the price stands somewhere in the words of OCR, whoever it belongs to\nA row is right when name (85% alike, as in evaluate.py) and price are right. Brackets: 95%, 4,000 drawings of whole receipts, seed 1. p: exact sign test over receipts\n",
+ "receipts": 100,
+ "rows": 268,
+ "patram": {
+  "name": {
+   "right": 249,
+   "of": 268,
+   "percent": 92.91,
+   "low": 88.46,
+   "high": 96.55
+  },
+  "price": {
+   "right": 262,
+   "of": 268,
+   "percent": 97.76,
+   "low": 95.42,
+   "high": 99.59
+  },
+  "whole row": {
+   "right": 249,
+   "of": 268,
+   "percent": 92.91,
+   "low": 88.46,
+   "high": 96.55
+  },
+  "rows_that_are_no_item": 56
+ },
+ "ocr rows": {
+  "name": {
+   "right": 140,
+   "of": 268,
+   "percent": 52.24,
+   "low": 41.36,
+   "high": 63.3
+  },
+  "price": {
+   "right": 215,
+   "of": 268,
+   "percent": 80.22,
+   "low": 69.26,
+   "high": 90.0
+  },
+  "whole row": {
+   "right": 140,
+   "of": 268,
+   "percent": 52.24,
+   "low": 41.36,
+   "high": 63.3
+  },
+  "rows_that_are_no_item": 39
+ },
+ "ocr words": {
+  "price": {
+   "right": 233,
+   "of": 268,
+   "percent": 86.94,
+   "low": 75.87,
+   "high": 96.0
+  }
+ },
+ "whole row, patram minus ocr rows": {
+  "points": 40.67,
+  "low": 29.66,
+  "high": 51.53,
+  "receipts_better": 50,
+  "receipts_worse": 2,
+  "p": 0.0
+ }
+}

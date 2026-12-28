@@ -1,0 +1,7066 @@
+{
+ "model": [
+  "vllm:patram@02bef1fe7f87ee19288aacca852a7314567e3d96:bf16"
+ ],
+ "simulated": false,
+ "run": {
+  "what": "the test run after the freeze",
+  "frozen": "freeze-v1",
+  "left_out": [
+   "phone"
+  ]
+ },
+ "sets": {
+  "bills": {
+   "split": "blind",
+   "bills": 68,
+   "readers": {
+    "patram": {
+     "label": "Patram, one look at the page",
+     "fields": {
+      "batch": {
+       "labels": "checked by a person, who noticed 10 of 11 mistakes planted as a test; in an earlier round 0 of 11 were noticed, and its answers to rows on which both drafts agree were thrown away",
+       "bills": 67,
+       "values": 172,
+       "right": 142,
+       "wrong": 15,
+       "blank": 2,
+       "not_shown": 13,
+       "all_wrong": 30,
+       "silent": {
+        "values": 28,
+        "misread": 15,
+        "skipped": 13,
+        "per_100": 16.28,
+        "low": 10.12,
+        "high": 22.81,
+        "misread_per_100": 8.72,
+        "skipped_per_100": 7.56
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 6,
+         "rows_added": 1,
+         "wrong": 30,
+         "caught": 4,
+         "passed": 26,
+         "few": false,
+         "flagged_per_100": 4.07,
+         "flagged_low": 0.0,
+         "flagged_high": 10.24,
+         "caught_percent": 13.33,
+         "caught_low": 0.0,
+         "caught_high": 38.71,
+         "coverage_percent": 96.51,
+         "risk_per_100": 15.66,
+         "more_than_chance": false
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 2,
+         "rows_added": 0,
+         "wrong": 30,
+         "caught": 2,
+         "passed": 28,
+         "few": false,
+         "flagged_per_100": 1.16,
+         "flagged_low": 0.0,
+         "flagged_high": 3.92,
+         "caught_percent": 6.67,
+         "caught_low": 0.0,
+         "caught_high": 19.35,
+         "coverage_percent": 98.84,
+         "risk_per_100": 16.47,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 32,
+         "rows_added": 0,
+         "wrong": 30,
+         "caught": 10,
+         "passed": 20,
+         "few": false,
+         "flagged_per_100": 18.6,
+         "flagged_low": 13.43,
+         "flagged_high": 24.66,
+         "caught_percent": 33.33,
+         "caught_low": 16.13,
+         "caught_high": 52.38,
+         "coverage_percent": 81.4,
+         "risk_per_100": 14.29,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 59,
+         "rows_added": 0,
+         "wrong": 30,
+         "caught": 12,
+         "passed": 18,
+         "few": false,
+         "flagged_per_100": 34.3,
+         "flagged_low": 27.68,
+         "flagged_high": 41.67,
+         "caught_percent": 40.0,
+         "caught_low": 22.22,
+         "caught_high": 60.0,
+         "coverage_percent": 65.7,
+         "risk_per_100": 15.93,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 121,
+         "rows_added": 0,
+         "wrong": 30,
+         "caught": 16,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 70.35,
+         "flagged_low": 64.85,
+         "flagged_high": 76.54,
+         "caught_percent": 53.33,
+         "caught_low": 35.71,
+         "caught_high": 70.97,
+         "coverage_percent": 29.65,
+         "risk_per_100": 27.45,
+         "more_than_chance": false
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 25,
+         "rows_added": 19,
+         "wrong": 30,
+         "caught": 13,
+         "passed": 17,
+         "few": false,
+         "flagged_per_100": 25.58,
+         "flagged_low": 14.13,
+         "flagged_high": 42.11,
+         "caught_percent": 43.33,
+         "caught_low": 22.22,
+         "caught_high": 64.29,
+         "coverage_percent": 85.47,
+         "risk_per_100": 11.56,
+         "more_than_chance": false
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 24,
+         "rows_added": 3,
+         "wrong": 30,
+         "caught": 16,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 15.7,
+         "flagged_low": 8.38,
+         "flagged_high": 25.29,
+         "caught_percent": 53.33,
+         "caught_low": 30.42,
+         "caught_high": 75.86,
+         "coverage_percent": 86.05,
+         "risk_per_100": 9.46,
+         "more_than_chance": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 50,
+         "rows_added": 0,
+         "wrong": 30,
+         "caught": 14,
+         "passed": 16,
+         "few": false,
+         "flagged_per_100": 29.07,
+         "flagged_low": 17.22,
+         "flagged_high": 41.99,
+         "caught_percent": 46.67,
+         "caught_low": 25.0,
+         "caught_high": 68.97,
+         "coverage_percent": 70.93,
+         "risk_per_100": 13.11,
+         "more_than_chance": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 37,
+         "rows_added": 23,
+         "wrong": 30,
+         "caught": 17,
+         "passed": 13,
+         "few": false,
+         "flagged_per_100": 34.88,
+         "flagged_low": 20.9,
+         "flagged_high": 54.12,
+         "caught_percent": 56.67,
+         "caught_low": 33.33,
+         "caught_high": 79.17,
+         "coverage_percent": 78.49,
+         "risk_per_100": 9.63,
+         "more_than_chance": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          98.837,
+          16.471,
+          0.0
+         ],
+         [
+          97.674,
+          15.476,
+          0.403653
+         ],
+         [
+          96.512,
+          15.06,
+          0.461857
+         ],
+         [
+          94.767,
+          14.724,
+          0.496685
+         ],
+         [
+          93.605,
+          14.907,
+          0.500174
+         ],
+         [
+          91.86,
+          15.19,
+          0.535261
+         ],
+         [
+          90.698,
+          15.385,
+          0.547332
+         ],
+         [
+          88.953,
+          15.033,
+          0.557106
+         ],
+         [
+          87.791,
+          13.907,
+          0.600916
+         ],
+         [
+          86.047,
+          14.189,
+          0.619774
+         ],
+         [
+          84.884,
+          14.384,
+          0.656456
+         ],
+         [
+          83.14,
+          14.685,
+          0.664447
+         ],
+         [
+          81.977,
+          14.894,
+          0.686259
+         ],
+         [
+          80.233,
+          14.493,
+          0.712411
+         ],
+         [
+          79.07,
+          14.706,
+          0.751563
+         ],
+         [
+          77.326,
+          15.038,
+          0.78435
+         ],
+         [
+          76.163,
+          15.267,
+          0.804849
+         ],
+         [
+          74.419,
+          15.625,
+          0.833018
+         ],
+         [
+          73.256,
+          15.873,
+          0.833851
+         ],
+         [
+          71.512,
+          15.447,
+          0.865715
+         ],
+         [
+          70.349,
+          14.876,
+          0.87529
+         ],
+         [
+          68.605,
+          15.254,
+          0.883468
+         ],
+         [
+          67.442,
+          15.517,
+          0.89003
+         ],
+         [
+          65.698,
+          15.929,
+          0.900054
+         ],
+         [
+          64.535,
+          14.414,
+          0.907828
+         ],
+         [
+          62.209,
+          14.953,
+          0.916402
+         ],
+         [
+          61.047,
+          15.238,
+          0.923486
+         ],
+         [
+          59.302,
+          15.686,
+          0.931928
+         ],
+         [
+          58.14,
+          16.0,
+          0.936318
+         ],
+         [
+          56.395,
+          16.495,
+          0.942707
+         ],
+         [
+          55.233,
+          16.842,
+          0.948854
+         ],
+         [
+          53.488,
+          17.391,
+          0.952372
+         ],
+         [
+          52.326,
+          16.667,
+          0.955137
+         ],
+         [
+          50.581,
+          17.241,
+          0.959157
+         ],
+         [
+          49.419,
+          17.647,
+          0.961751
+         ],
+         [
+          47.674,
+          17.073,
+          0.965992
+         ],
+         [
+          46.512,
+          17.5,
+          0.967539
+         ],
+         [
+          44.767,
+          18.182,
+          0.971902
+         ],
+         [
+          43.605,
+          18.667,
+          0.973653
+         ],
+         [
+          41.86,
+          19.444,
+          0.975895
+         ],
+         [
+          40.698,
+          20.0,
+          0.977653
+         ],
+         [
+          38.953,
+          20.896,
+          0.979023
+         ],
+         [
+          37.791,
+          21.538,
+          0.980787
+         ],
+         [
+          35.465,
+          22.951,
+          0.984521
+         ],
+         [
+          34.302,
+          23.729,
+          0.984816
+         ],
+         [
+          32.558,
+          25.0,
+          0.985408
+         ],
+         [
+          31.395,
+          25.926,
+          0.987973
+         ],
+         [
+          29.651,
+          27.451,
+          0.990149
+         ],
+         [
+          28.488,
+          28.571,
+          0.99223
+         ],
+         [
+          26.163,
+          31.111,
+          0.993223
+         ],
+         [
+          24.419,
+          30.952,
+          0.994515
+         ],
+         [
+          22.674,
+          33.333,
+          0.995212
+         ],
+         [
+          21.512,
+          35.135,
+          0.996108
+         ],
+         [
+          19.186,
+          39.394,
+          0.996705
+         ],
+         [
+          18.023,
+          41.935,
+          0.997004
+         ],
+         [
+          15.698,
+          48.148,
+          0.997603
+         ],
+         [
+          14.535,
+          52.0,
+          0.997902
+         ],
+         [
+          11.047,
+          68.421,
+          0.9991
+         ],
+         [
+          9.884,
+          76.471,
+          0.9993
+         ],
+         [
+          7.558,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "checked by a person, who noticed 10 of 11 mistakes planted as a test; in an earlier round 0 of 11 were noticed, and its answers to rows on which both drafts agree were thrown away",
+       "bills": 68,
+       "values": 174,
+       "right": 159,
+       "wrong": 1,
+       "blank": 0,
+       "not_shown": 14,
+       "all_wrong": 15,
+       "silent": {
+        "values": 15,
+        "misread": 1,
+        "skipped": 14,
+        "per_100": 8.62,
+        "low": 4.08,
+        "high": 13.77,
+        "misread_per_100": 0.57,
+        "skipped_per_100": 8.05
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 4,
+         "rows_added": 1,
+         "wrong": 15,
+         "caught": 2,
+         "passed": 13,
+         "few": false,
+         "flagged_per_100": 2.87,
+         "flagged_low": 0.0,
+         "flagged_high": 6.67,
+         "caught_percent": 13.33,
+         "caught_low": 0.0,
+         "caught_high": 40.0,
+         "coverage_percent": 97.7,
+         "risk_per_100": 7.65,
+         "more_than_chance": false
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 15,
+         "caught": 0,
+         "passed": 15,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 5.54,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 29.55,
+         "coverage_percent": 100.0,
+         "risk_per_100": 8.62,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 15,
+         "caught": 0,
+         "passed": 15,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 5.54,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 29.55,
+         "coverage_percent": 100.0,
+         "risk_per_100": 8.62,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 3,
+         "rows_added": 0,
+         "wrong": 15,
+         "caught": 1,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 1.72,
+         "flagged_low": 0.0,
+         "flagged_high": 4.08,
+         "caught_percent": 6.67,
+         "caught_low": 0.0,
+         "caught_high": 25.0,
+         "coverage_percent": 98.28,
+         "risk_per_100": 8.19,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 24,
+         "rows_added": 0,
+         "wrong": 15,
+         "caught": 1,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 13.79,
+         "flagged_low": 8.44,
+         "flagged_high": 20.11,
+         "caught_percent": 6.67,
+         "caught_low": 0.0,
+         "caught_high": 25.0,
+         "coverage_percent": 86.21,
+         "risk_per_100": 9.33,
+         "more_than_chance": false
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 10,
+         "rows_added": 19,
+         "wrong": 15,
+         "caught": 3,
+         "passed": 12,
+         "few": false,
+         "flagged_per_100": 16.67,
+         "flagged_low": 6.28,
+         "flagged_high": 31.93,
+         "caught_percent": 20.0,
+         "caught_low": 0.0,
+         "caught_high": 50.0,
+         "coverage_percent": 94.25,
+         "risk_per_100": 7.32,
+         "more_than_chance": false
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 13,
+         "rows_added": 3,
+         "wrong": 15,
+         "caught": 5,
+         "passed": 10,
+         "few": false,
+         "flagged_per_100": 9.2,
+         "flagged_low": 3.66,
+         "flagged_high": 17.37,
+         "caught_percent": 33.33,
+         "caught_low": 6.24,
+         "caught_high": 69.23,
+         "coverage_percent": 92.53,
+         "risk_per_100": 6.21,
+         "more_than_chance": false
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 48,
+         "rows_added": 0,
+         "wrong": 15,
+         "caught": 6,
+         "passed": 9,
+         "few": false,
+         "flagged_per_100": 27.59,
+         "flagged_low": 15.87,
+         "flagged_high": 40.14,
+         "caught_percent": 40.0,
+         "caught_low": 12.5,
+         "caught_high": 72.74,
+         "coverage_percent": 72.41,
+         "risk_per_100": 7.14,
+         "more_than_chance": false
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 19,
+         "rows_added": 23,
+         "wrong": 15,
+         "caught": 5,
+         "passed": 10,
+         "few": false,
+         "flagged_per_100": 24.14,
+         "flagged_low": 10.93,
+         "flagged_high": 42.01,
+         "caught_percent": 33.33,
+         "caught_low": 6.24,
+         "caught_high": 69.23,
+         "coverage_percent": 89.08,
+         "risk_per_100": 6.45,
+         "more_than_chance": false
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          8.621,
+          0.0
+         ],
+         [
+          100.0,
+          8.621,
+          0.702226
+         ],
+         [
+          99.425,
+          8.092,
+          0.820944
+         ],
+         [
+          98.276,
+          8.187,
+          0.935569
+         ],
+         [
+          97.701,
+          8.235,
+          0.941011
+         ],
+         [
+          97.126,
+          8.284,
+          0.953992
+         ],
+         [
+          96.552,
+          8.333,
+          0.960501
+         ],
+         [
+          95.977,
+          8.383,
+          0.967055
+         ],
+         [
+          94.828,
+          8.485,
+          0.977067
+         ],
+         [
+          94.253,
+          8.537,
+          0.978142
+         ],
+         [
+          93.678,
+          8.589,
+          0.978632
+         ],
+         [
+          93.103,
+          8.642,
+          0.98167
+         ],
+         [
+          92.529,
+          8.696,
+          0.981768
+         ],
+         [
+          90.805,
+          8.861,
+          0.982259
+         ],
+         [
+          90.23,
+          8.917,
+          0.982456
+         ],
+         [
+          89.655,
+          8.974,
+          0.984324
+         ],
+         [
+          89.08,
+          9.032,
+          0.984423
+         ],
+         [
+          88.506,
+          9.091,
+          0.987775
+         ],
+         [
+          86.207,
+          9.333,
+          0.99005
+         ],
+         [
+          85.632,
+          9.396,
+          0.990545
+         ],
+         [
+          85.057,
+          9.459,
+          0.990743
+         ],
+         [
+          84.483,
+          9.524,
+          0.991437
+         ],
+         [
+          83.908,
+          9.589,
+          0.991536
+         ],
+         [
+          82.184,
+          9.79,
+          0.991933
+         ],
+         [
+          81.609,
+          9.859,
+          0.992032
+         ],
+         [
+          81.034,
+          9.929,
+          0.992131
+         ],
+         [
+          80.46,
+          10.0,
+          0.992727
+         ],
+         [
+          79.885,
+          10.072,
+          0.993124
+         ],
+         [
+          78.161,
+          10.294,
+          0.994515
+         ],
+         [
+          77.586,
+          10.37,
+          0.994615
+         ],
+         [
+          77.011,
+          10.448,
+          0.994913
+         ],
+         [
+          76.437,
+          10.526,
+          0.995411
+         ],
+         [
+          75.287,
+          10.687,
+          0.995908
+         ],
+         [
+          74.138,
+          10.853,
+          0.996207
+         ],
+         [
+          72.414,
+          11.111,
+          0.996406
+         ],
+         [
+          71.264,
+          11.29,
+          0.996506
+         ],
+         [
+          70.69,
+          11.382,
+          0.996606
+         ],
+         [
+          69.54,
+          11.57,
+          0.997204
+         ],
+         [
+          68.966,
+          11.667,
+          0.997304
+         ],
+         [
+          67.816,
+          11.864,
+          0.997503
+         ],
+         [
+          67.241,
+          11.966,
+          0.997703
+         ],
+         [
+          65.517,
+          12.281,
+          0.997902
+         ],
+         [
+          62.069,
+          12.963,
+          0.998102
+         ],
+         [
+          60.345,
+          13.333,
+          0.998202
+         ],
+         [
+          58.621,
+          13.725,
+          0.998301
+         ],
+         [
+          54.598,
+          14.737,
+          0.998401
+         ],
+         [
+          53.448,
+          15.054,
+          0.998501
+         ],
+         [
+          51.724,
+          15.556,
+          0.998701
+         ],
+         [
+          49.425,
+          16.279,
+          0.998801
+         ],
+         [
+          47.126,
+          17.073,
+          0.998901
+         ],
+         [
+          46.552,
+          17.284,
+          0.999
+         ],
+         [
+          45.402,
+          17.722,
+          0.9991
+         ],
+         [
+          39.08,
+          20.588,
+          0.9993
+         ],
+         [
+          37.931,
+          21.212,
+          0.9994
+         ],
+         [
+          35.057,
+          22.951,
+          0.9995
+         ],
+         [
+          32.759,
+          24.561,
+          0.9996
+         ],
+         [
+          28.736,
+          28.0,
+          0.9997
+         ],
+         [
+          13.218,
+          60.87,
+          0.9999
+         ],
+         [
+          9.77,
+          82.353,
+          1.0
+         ],
+         [
+          8.046,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "name": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 117,
+       "wrong": 3,
+       "blank": 0,
+       "not_shown": 5,
+       "all_wrong": 8,
+       "silent": {
+        "values": 8,
+        "misread": 3,
+        "skipped": 5,
+        "per_100": 6.4,
+        "low": 1.43,
+        "high": 13.16,
+        "misread_per_100": 2.4,
+        "skipped_per_100": 4.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 2,
+         "rows_added": 2,
+         "wrong": 8,
+         "caught": 0,
+         "passed": 8,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 2,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 0,
+         "passed": 8,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 27,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 54,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 101,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 2,
+         "passed": 6,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 6,
+         "rows_added": 20,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 9,
+         "rows_added": 5,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 37,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 7,
+         "passed": 1,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 16,
+         "rows_added": 27,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          6.4,
+          0.0
+         ],
+         [
+          99.2,
+          6.452,
+          0.231309
+         ],
+         [
+          97.6,
+          6.557,
+          0.435004
+         ],
+         [
+          96.0,
+          6.667,
+          0.468837
+         ],
+         [
+          94.4,
+          6.78,
+          0.492235
+         ],
+         [
+          92.8,
+          6.897,
+          0.549855
+         ],
+         [
+          91.2,
+          7.018,
+          0.558277
+         ],
+         [
+          89.6,
+          7.143,
+          0.565525
+         ],
+         [
+          88.0,
+          7.273,
+          0.579146
+         ],
+         [
+          86.4,
+          7.407,
+          0.610791
+         ],
+         [
+          84.8,
+          6.604,
+          0.62469
+         ],
+         [
+          83.2,
+          6.731,
+          0.647912
+         ],
+         [
+          81.6,
+          6.863,
+          0.674287
+         ],
+         [
+          80.0,
+          7.0,
+          0.696561
+         ],
+         [
+          78.4,
+          7.143,
+          0.717344
+         ],
+         [
+          76.8,
+          7.292,
+          0.732421
+         ],
+         [
+          75.2,
+          7.447,
+          0.741559
+         ],
+         [
+          73.6,
+          7.609,
+          0.749687
+         ],
+         [
+          72.0,
+          7.778,
+          0.764984
+         ],
+         [
+          70.4,
+          7.955,
+          0.783174
+         ],
+         [
+          68.8,
+          8.14,
+          0.829195
+         ],
+         [
+          67.2,
+          8.333,
+          0.829527
+         ],
+         [
+          65.6,
+          8.537,
+          0.848657
+         ],
+         [
+          64.0,
+          8.75,
+          0.853679
+         ],
+         [
+          62.4,
+          8.974,
+          0.870663
+         ],
+         [
+          60.8,
+          9.211,
+          0.87197
+         ],
+         [
+          59.2,
+          9.459,
+          0.873716
+         ],
+         [
+          57.6,
+          9.722,
+          0.88391
+         ],
+         [
+          56.0,
+          10.0,
+          0.914297
+         ],
+         [
+          54.4,
+          10.294,
+          0.922655
+         ],
+         [
+          53.6,
+          10.448,
+          0.923393
+         ],
+         [
+          52.0,
+          10.769,
+          0.927187
+         ],
+         [
+          50.4,
+          11.111,
+          0.930159
+         ],
+         [
+          48.8,
+          11.475,
+          0.943744
+         ],
+         [
+          47.2,
+          11.864,
+          0.94535
+         ],
+         [
+          45.6,
+          12.281,
+          0.952943
+         ],
+         [
+          44.0,
+          12.727,
+          0.955137
+         ],
+         [
+          42.4,
+          13.208,
+          0.956954
+         ],
+         [
+          40.8,
+          13.725,
+          0.95839
+         ],
+         [
+          39.2,
+          14.286,
+          0.962328
+         ],
+         [
+          37.6,
+          14.894,
+          0.964158
+         ],
+         [
+          36.0,
+          15.556,
+          0.969379
+         ],
+         [
+          34.4,
+          16.279,
+          0.972972
+         ],
+         [
+          32.8,
+          17.073,
+          0.97492
+         ],
+         [
+          31.2,
+          17.949,
+          0.975115
+         ],
+         [
+          29.6,
+          18.919,
+          0.978827
+         ],
+         [
+          28.0,
+          20.0,
+          0.981179
+         ],
+         [
+          26.4,
+          21.212,
+          0.984324
+         ],
+         [
+          24.8,
+          22.581,
+          0.986689
+         ],
+         [
+          23.2,
+          24.138,
+          0.987677
+         ],
+         [
+          21.6,
+          25.926,
+          0.989258
+         ],
+         [
+          19.2,
+          25.0,
+          0.99005
+         ],
+         [
+          16.8,
+          28.571,
+          0.992528
+         ],
+         [
+          14.4,
+          33.333,
+          0.993422
+         ],
+         [
+          12.8,
+          37.5,
+          0.994018
+         ],
+         [
+          11.2,
+          42.857,
+          0.99561
+         ],
+         [
+          8.8,
+          54.545,
+          0.997304
+         ],
+         [
+          7.2,
+          55.556,
+          0.998601
+         ],
+         [
+          5.6,
+          71.429,
+          0.9993
+         ],
+         [
+          4.0,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "strips": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 114,
+       "wrong": 6,
+       "blank": 0,
+       "not_shown": 5,
+       "all_wrong": 11,
+       "silent": {
+        "values": 11,
+        "misread": 6,
+        "skipped": 5,
+        "per_100": 8.8,
+        "low": 4.13,
+        "high": 14.55,
+        "misread_per_100": 4.8,
+        "skipped_per_100": 4.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 2,
+         "rows_added": 2,
+         "wrong": 11,
+         "caught": 0,
+         "passed": 11,
+         "few": false,
+         "flagged_per_100": 3.2,
+         "flagged_low": 0.0,
+         "flagged_high": 8.33,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 31.95,
+         "coverage_percent": 98.4,
+         "risk_per_100": 8.94,
+         "more_than_chance": false
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 0,
+         "passed": 11,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 5.54,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 31.95,
+         "coverage_percent": 100.0,
+         "risk_per_100": 8.8,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 9,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 2,
+         "passed": 9,
+         "few": false,
+         "flagged_per_100": 7.2,
+         "flagged_low": 3.28,
+         "flagged_high": 11.71,
+         "caught_percent": 18.18,
+         "caught_low": 0.0,
+         "caught_high": 50.0,
+         "coverage_percent": 92.8,
+         "risk_per_100": 7.76,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 15,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 3,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 12.0,
+         "flagged_low": 6.72,
+         "flagged_high": 18.26,
+         "caught_percent": 27.27,
+         "caught_low": 0.0,
+         "caught_high": 60.0,
+         "coverage_percent": 88.0,
+         "risk_per_100": 7.27,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 48,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 3,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 38.4,
+         "flagged_low": 30.0,
+         "flagged_high": 47.83,
+         "caught_percent": 27.27,
+         "caught_low": 0.0,
+         "caught_high": 60.0,
+         "coverage_percent": 61.6,
+         "risk_per_100": 10.39,
+         "more_than_chance": false
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 19,
+         "rows_added": 20,
+         "wrong": 11,
+         "caught": 3,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 31.2,
+         "flagged_low": 15.94,
+         "flagged_high": 52.1,
+         "caught_percent": 27.27,
+         "caught_low": 0.0,
+         "caught_high": 60.0,
+         "coverage_percent": 84.8,
+         "risk_per_100": 7.55,
+         "more_than_chance": false
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 41,
+         "rows_added": 5,
+         "wrong": 11,
+         "caught": 7,
+         "passed": 4,
+         "few": false,
+         "flagged_per_100": 36.8,
+         "flagged_low": 24.81,
+         "flagged_high": 50.72,
+         "caught_percent": 63.64,
+         "caught_low": 30.77,
+         "caught_high": 100.0,
+         "coverage_percent": 67.2,
+         "risk_per_100": 4.76,
+         "more_than_chance": false
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 37,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 6,
+         "passed": 5,
+         "few": false,
+         "flagged_per_100": 29.6,
+         "flagged_low": 17.42,
+         "flagged_high": 42.41,
+         "caught_percent": 54.55,
+         "caught_low": 20.0,
+         "caught_high": 83.37,
+         "coverage_percent": 70.4,
+         "risk_per_100": 5.68,
+         "more_than_chance": false
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 52,
+         "rows_added": 27,
+         "wrong": 11,
+         "caught": 7,
+         "passed": 4,
+         "few": false,
+         "flagged_per_100": 63.2,
+         "flagged_low": 43.16,
+         "flagged_high": 88.72,
+         "caught_percent": 63.64,
+         "caught_low": 30.77,
+         "caught_high": 100.0,
+         "coverage_percent": 58.4,
+         "risk_per_100": 5.48,
+         "more_than_chance": false
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          8.8,
+          0.0
+         ],
+         [
+          100.0,
+          8.8,
+          0.465567
+         ],
+         [
+          98.4,
+          8.943,
+          0.475114
+         ],
+         [
+          97.6,
+          8.197,
+          0.571952
+         ],
+         [
+          96.0,
+          8.333,
+          0.600796
+         ],
+         [
+          95.2,
+          8.403,
+          0.637118
+         ],
+         [
+          93.6,
+          7.692,
+          0.677734
+         ],
+         [
+          92.8,
+          7.759,
+          0.731982
+         ],
+         [
+          91.2,
+          7.018,
+          0.818976
+         ],
+         [
+          90.4,
+          7.08,
+          0.829361
+         ],
+         [
+          88.8,
+          7.207,
+          0.894581
+         ],
+         [
+          88.0,
+          7.273,
+          0.912926
+         ],
+         [
+          87.2,
+          7.339,
+          0.917502
+         ],
+         [
+          85.6,
+          7.477,
+          0.939507
+         ],
+         [
+          84.8,
+          7.547,
+          0.941294
+         ],
+         [
+          83.2,
+          7.692,
+          0.94838
+         ],
+         [
+          82.4,
+          7.767,
+          0.949899
+         ],
+         [
+          80.8,
+          7.921,
+          0.953038
+         ],
+         [
+          80.0,
+          8.0,
+          0.961462
+         ],
+         [
+          78.4,
+          8.163,
+          0.964447
+         ],
+         [
+          77.6,
+          8.247,
+          0.967152
+         ],
+         [
+          76.0,
+          8.421,
+          0.968894
+         ],
+         [
+          75.2,
+          8.511,
+          0.969185
+         ],
+         [
+          73.6,
+          8.696,
+          0.971902
+         ],
+         [
+          72.8,
+          8.791,
+          0.97268
+         ],
+         [
+          72.0,
+          8.889,
+          0.976481
+         ],
+         [
+          70.4,
+          9.091,
+          0.981965
+         ],
+         [
+          69.6,
+          9.195,
+          0.982456
+         ],
+         [
+          68.0,
+          9.412,
+          0.984423
+         ],
+         [
+          67.2,
+          9.524,
+          0.985309
+         ],
+         [
+          65.6,
+          9.756,
+          0.985506
+         ],
+         [
+          64.8,
+          9.877,
+          0.985802
+         ],
+         [
+          63.2,
+          10.127,
+          0.987973
+         ],
+         [
+          62.4,
+          10.256,
+          0.988072
+         ],
+         [
+          60.8,
+          10.526,
+          0.992131
+         ],
+         [
+          60.0,
+          10.667,
+          0.99223
+         ],
+         [
+          59.2,
+          10.811,
+          0.99233
+         ],
+         [
+          57.6,
+          9.722,
+          0.993223
+         ],
+         [
+          56.8,
+          9.859,
+          0.993521
+         ],
+         [
+          55.2,
+          10.145,
+          0.994117
+         ],
+         [
+          54.4,
+          10.294,
+          0.994217
+         ],
+         [
+          52.8,
+          10.606,
+          0.99551
+         ],
+         [
+          52.0,
+          10.769,
+          0.996207
+         ],
+         [
+          50.4,
+          11.111,
+          0.996606
+         ],
+         [
+          49.6,
+          11.29,
+          0.996905
+         ],
+         [
+          48.0,
+          11.667,
+          0.997304
+         ],
+         [
+          47.2,
+          11.864,
+          0.997403
+         ],
+         [
+          44.8,
+          12.5,
+          0.997802
+         ],
+         [
+          44.0,
+          12.727,
+          0.998102
+         ],
+         [
+          43.2,
+          12.963,
+          0.998202
+         ],
+         [
+          40.8,
+          13.725,
+          0.998601
+         ],
+         [
+          40.0,
+          14.0,
+          0.998701
+         ],
+         [
+          37.6,
+          14.894,
+          0.998901
+         ],
+         [
+          35.2,
+          15.909,
+          0.9992
+         ],
+         [
+          30.4,
+          18.421,
+          0.9994
+         ],
+         [
+          28.0,
+          20.0,
+          0.9995
+         ],
+         [
+          23.2,
+          20.69,
+          0.9997
+         ],
+         [
+          16.8,
+          23.81,
+          0.9998
+         ],
+         [
+          6.4,
+          62.5,
+          1.0
+         ],
+         [
+          4.0,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "amount": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 114,
+       "wrong": 6,
+       "blank": 0,
+       "not_shown": 5,
+       "all_wrong": 11,
+       "silent": {
+        "values": 11,
+        "misread": 6,
+        "skipped": 5,
+        "per_100": 8.8,
+        "low": 4.0,
+        "high": 14.42,
+        "misread_per_100": 4.8,
+        "skipped_per_100": 4.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 2,
+         "rows_added": 2,
+         "wrong": 11,
+         "caught": 0,
+         "passed": 11,
+         "few": false,
+         "flagged_per_100": 3.2,
+         "flagged_low": 0.0,
+         "flagged_high": 8.33,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 31.95,
+         "coverage_percent": 98.4,
+         "risk_per_100": 8.94,
+         "more_than_chance": false
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 1,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 0,
+         "passed": 11,
+         "few": false,
+         "flagged_per_100": 0.8,
+         "flagged_low": 0.0,
+         "flagged_high": 2.68,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 31.95,
+         "coverage_percent": 99.2,
+         "risk_per_100": 8.87,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 11,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 2,
+         "passed": 9,
+         "few": false,
+         "flagged_per_100": 8.8,
+         "flagged_low": 4.46,
+         "flagged_high": 13.19,
+         "caught_percent": 18.18,
+         "caught_low": 0.0,
+         "caught_high": 45.47,
+         "coverage_percent": 91.2,
+         "risk_per_100": 7.89,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 20,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 4,
+         "passed": 7,
+         "few": false,
+         "flagged_per_100": 16.0,
+         "flagged_low": 10.61,
+         "flagged_high": 21.91,
+         "caught_percent": 36.36,
+         "caught_low": 9.09,
+         "caught_high": 71.43,
+         "coverage_percent": 84.0,
+         "risk_per_100": 6.67,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 50,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 5,
+         "passed": 6,
+         "few": false,
+         "flagged_per_100": 40.0,
+         "flagged_low": 31.45,
+         "flagged_high": 49.18,
+         "caught_percent": 45.45,
+         "caught_low": 15.36,
+         "caught_high": 80.0,
+         "coverage_percent": 60.0,
+         "risk_per_100": 8.0,
+         "more_than_chance": false
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 16,
+         "rows_added": 20,
+         "wrong": 11,
+         "caught": 3,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 28.8,
+         "flagged_low": 13.38,
+         "flagged_high": 50.82,
+         "caught_percent": 27.27,
+         "caught_low": 0.0,
+         "caught_high": 58.33,
+         "coverage_percent": 87.2,
+         "risk_per_100": 7.34,
+         "more_than_chance": false
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 10,
+         "rows_added": 5,
+         "wrong": 11,
+         "caught": 3,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 12.0,
+         "flagged_low": 5.04,
+         "flagged_high": 21.88,
+         "caught_percent": 27.27,
+         "caught_low": 0.0,
+         "caught_high": 57.14,
+         "coverage_percent": 92.0,
+         "risk_per_100": 6.96,
+         "more_than_chance": false
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 37,
+         "rows_added": 0,
+         "wrong": 11,
+         "caught": 8,
+         "passed": 3,
+         "few": false,
+         "flagged_per_100": 29.6,
+         "flagged_low": 17.42,
+         "flagged_high": 42.41,
+         "caught_percent": 72.73,
+         "caught_low": 40.0,
+         "caught_high": 100.0,
+         "coverage_percent": 70.4,
+         "risk_per_100": 3.41,
+         "more_than_chance": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 20,
+         "rows_added": 27,
+         "wrong": 11,
+         "caught": 4,
+         "passed": 7,
+         "few": false,
+         "flagged_per_100": 37.6,
+         "flagged_low": 18.98,
+         "flagged_high": 62.62,
+         "caught_percent": 36.36,
+         "caught_low": 9.09,
+         "caught_high": 71.43,
+         "coverage_percent": 84.0,
+         "risk_per_100": 6.67,
+         "more_than_chance": false
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          8.8,
+          0.0
+         ],
+         [
+          100.0,
+          8.8,
+          0.333671
+         ],
+         [
+          98.4,
+          8.943,
+          0.508342
+         ],
+         [
+          97.6,
+          8.197,
+          0.532272
+         ],
+         [
+          96.0,
+          8.333,
+          0.55228
+         ],
+         [
+          95.2,
+          8.403,
+          0.561637
+         ],
+         [
+          93.6,
+          7.692,
+          0.568929
+         ],
+         [
+          92.8,
+          7.759,
+          0.572753
+         ],
+         [
+          91.2,
+          7.895,
+          0.717487
+         ],
+         [
+          90.4,
+          7.965,
+          0.744606
+         ],
+         [
+          88.8,
+          7.207,
+          0.807914
+         ],
+         [
+          88.0,
+          6.364,
+          0.857872
+         ],
+         [
+          87.2,
+          6.422,
+          0.862259
+         ],
+         [
+          85.6,
+          6.542,
+          0.892436
+         ],
+         [
+          84.8,
+          6.604,
+          0.896013
+         ],
+         [
+          83.2,
+          6.731,
+          0.912196
+         ],
+         [
+          82.4,
+          6.796,
+          0.913018
+         ],
+         [
+          80.8,
+          6.931,
+          0.939507
+         ],
+         [
+          80.0,
+          7.0,
+          0.943367
+         ],
+         [
+          78.4,
+          7.143,
+          0.955424
+         ],
+         [
+          77.6,
+          7.216,
+          0.961366
+         ],
+         [
+          75.2,
+          7.447,
+          0.963965
+         ],
+         [
+          74.4,
+          7.527,
+          0.964737
+         ],
+         [
+          72.8,
+          7.692,
+          0.966475
+         ],
+         [
+          72.0,
+          7.778,
+          0.966668
+         ],
+         [
+          70.4,
+          7.955,
+          0.969088
+         ],
+         [
+          68.8,
+          8.14,
+          0.977947
+         ],
+         [
+          68.0,
+          8.235,
+          0.978436
+         ],
+         [
+          66.4,
+          8.434,
+          0.981866
+         ],
+         [
+          65.6,
+          8.537,
+          0.984029
+         ],
+         [
+          64.0,
+          8.75,
+          0.985112
+         ],
+         [
+          63.2,
+          8.861,
+          0.985605
+         ],
+         [
+          61.6,
+          9.091,
+          0.988072
+         ],
+         [
+          60.8,
+          7.895,
+          0.989258
+         ],
+         [
+          59.2,
+          8.108,
+          0.991933
+         ],
+         [
+          58.4,
+          8.219,
+          0.992627
+         ],
+         [
+          57.6,
+          6.944,
+          0.993919
+         ],
+         [
+          56.0,
+          7.143,
+          0.99561
+         ],
+         [
+          55.2,
+          7.246,
+          0.995809
+         ],
+         [
+          52.8,
+          7.576,
+          0.996406
+         ],
+         [
+          52.0,
+          7.692,
+          0.996506
+         ],
+         [
+          50.4,
+          7.937,
+          0.996805
+         ],
+         [
+          49.6,
+          8.065,
+          0.996905
+         ],
+         [
+          47.2,
+          8.475,
+          0.997104
+         ],
+         [
+          46.4,
+          8.621,
+          0.997204
+         ],
+         [
+          44.0,
+          9.091,
+          0.997703
+         ],
+         [
+          43.2,
+          9.259,
+          0.997802
+         ],
+         [
+          40.0,
+          10.0,
+          0.998002
+         ],
+         [
+          38.4,
+          10.417,
+          0.998102
+         ],
+         [
+          36.0,
+          11.111,
+          0.998202
+         ],
+         [
+          32.0,
+          12.5,
+          0.998401
+         ],
+         [
+          31.2,
+          12.821,
+          0.998601
+         ],
+         [
+          24.8,
+          16.129,
+          0.998901
+         ],
+         [
+          24.0,
+          16.667,
+          0.999
+         ],
+         [
+          20.0,
+          20.0,
+          0.9993
+         ],
+         [
+          17.6,
+          22.727,
+          0.9994
+         ],
+         [
+          12.8,
+          31.25,
+          0.9996
+         ],
+         [
+          11.2,
+          35.714,
+          0.9997
+         ],
+         [
+          5.6,
+          71.429,
+          0.9999
+         ],
+         [
+          4.0,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      }
+     },
+     "test": {
+      "made": true,
+      "bills": 68,
+      "wrong": 75,
+      "ocr": 32,
+      "token": 17.0,
+      "ocr_percent": 42.67,
+      "token_percent": 22.67,
+      "difference": 20.0,
+      "low": 3.64,
+      "high": 39.4,
+      "bills_better": 10,
+      "bills_worse": 4,
+      "p": 0.1796,
+      "difference_on_name_strips_amount": 4.0,
+      "fields": {
+       "batch": {
+        "wrong": 30,
+        "flagged": 27,
+        "ocr": 16,
+        "token": 9.0
+       },
+       "expiry": {
+        "wrong": 15,
+        "flagged": 16,
+        "ocr": 5,
+        "token": 1.0
+       },
+       "name": {
+        "wrong": 8,
+        "flagged": 14,
+        "ocr": 1,
+        "token": 0.0
+       },
+       "strips": {
+        "wrong": 11,
+        "flagged": 46,
+        "ocr": 7,
+        "token": 3.0
+       },
+       "amount": {
+        "wrong": 11,
+        "flagged": 15,
+        "ocr": 3,
+        "token": 4.0
+       }
+      },
+      "verdict": "no difference shown between the two"
+     },
+     "matcher": {
+      "lean": {
+       "label": "Aushank, as the app runs it",
+       "silently_wrong": 28,
+       "caught": 18,
+       "eye_checks_per_100": 2.82
+      },
+      "near_expiry": {
+       "label": "Patram + fuzzy match + expiry",
+       "silently_wrong": 28,
+       "caught": 14,
+       "eye_checks_per_100": 2.26
+      }
+     }
+    },
+    "ocr": {
+     "label": "Plain OCR",
+     "fields": {
+      "batch": {
+       "labels": "checked by a person, who noticed 10 of 11 mistakes planted as a test; in an earlier round 0 of 11 were noticed, and its answers to rows on which both drafts agree were thrown away",
+       "bills": 67,
+       "values": 172,
+       "right": 148,
+       "wrong": 10,
+       "blank": 1,
+       "not_shown": 13,
+       "all_wrong": 24,
+       "silent": {
+        "values": 23,
+        "misread": 10,
+        "skipped": 13,
+        "per_100": 13.37,
+        "low": 8.09,
+        "high": 19.11,
+        "misread_per_100": 5.81,
+        "skipped_per_100": 7.56
+       },
+       "signals": {
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 1,
+         "rows_added": 0,
+         "wrong": 24,
+         "caught": 1,
+         "passed": 23,
+         "few": false,
+         "flagged_per_100": 0.58,
+         "flagged_low": 0.0,
+         "flagged_high": 2.03,
+         "caught_percent": 4.17,
+         "caught_low": 0.0,
+         "caught_high": 13.64,
+         "coverage_percent": 99.42,
+         "risk_per_100": 13.45,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 1,
+         "rows_added": 0,
+         "wrong": 24,
+         "caught": 1,
+         "passed": 23,
+         "few": false,
+         "flagged_per_100": 0.58,
+         "flagged_low": 0.0,
+         "flagged_high": 2.03,
+         "caught_percent": 4.17,
+         "caught_low": 0.0,
+         "caught_high": 13.64,
+         "coverage_percent": 99.42,
+         "risk_per_100": 13.45,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 3,
+         "rows_added": 0,
+         "wrong": 24,
+         "caught": 1,
+         "passed": 23,
+         "few": false,
+         "flagged_per_100": 1.74,
+         "flagged_low": 0.0,
+         "flagged_high": 4.22,
+         "caught_percent": 4.17,
+         "caught_low": 0.0,
+         "caught_high": 13.64,
+         "coverage_percent": 98.26,
+         "risk_per_100": 13.61,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 30,
+         "rows_added": 0,
+         "wrong": 24,
+         "caught": 5,
+         "passed": 19,
+         "few": false,
+         "flagged_per_100": 17.44,
+         "flagged_low": 10.88,
+         "flagged_high": 24.86,
+         "caught_percent": 20.83,
+         "caught_low": 5.88,
+         "caught_high": 38.46,
+         "coverage_percent": 82.56,
+         "risk_per_100": 13.38,
+         "more_than_chance": false
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          99.419,
+          13.45,
+          0.0
+         ],
+         [
+          99.419,
+          13.45,
+          0.850271
+         ],
+         [
+          98.837,
+          13.529,
+          0.874415
+         ],
+         [
+          98.256,
+          13.609,
+          0.914663
+         ],
+         [
+          97.093,
+          13.772,
+          0.930996
+         ],
+         [
+          96.512,
+          13.855,
+          0.934167
+         ],
+         [
+          95.93,
+          13.939,
+          0.934728
+         ],
+         [
+          95.349,
+          13.415,
+          0.946485
+         ],
+         [
+          94.767,
+          13.497,
+          0.949234
+         ],
+         [
+          94.186,
+          13.58,
+          0.950184
+         ],
+         [
+          93.023,
+          13.75,
+          0.951325
+         ],
+         [
+          92.442,
+          13.836,
+          0.963773
+         ],
+         [
+          91.86,
+          13.924,
+          0.967248
+         ],
+         [
+          91.279,
+          14.013,
+          0.968603
+         ],
+         [
+          90.698,
+          13.462,
+          0.970057
+         ],
+         [
+          90.116,
+          12.903,
+          0.970446
+         ],
+         [
+          89.535,
+          12.338,
+          0.981768
+         ],
+         [
+          88.372,
+          12.5,
+          0.985506
+         ],
+         [
+          87.791,
+          12.583,
+          0.987578
+         ],
+         [
+          87.209,
+          12.667,
+          0.987874
+         ],
+         [
+          86.628,
+          12.752,
+          0.988269
+         ],
+         [
+          86.047,
+          12.838,
+          0.988467
+         ],
+         [
+          85.465,
+          12.925,
+          0.988665
+         ],
+         [
+          84.302,
+          13.103,
+          0.989357
+         ],
+         [
+          83.721,
+          13.194,
+          0.989753
+         ],
+         [
+          83.14,
+          13.287,
+          0.989852
+         ],
+         [
+          82.558,
+          13.38,
+          0.990545
+         ],
+         [
+          81.977,
+          13.475,
+          0.990743
+         ],
+         [
+          81.395,
+          13.571,
+          0.99104
+         ],
+         [
+          80.814,
+          13.669,
+          0.992429
+         ],
+         [
+          79.651,
+          13.869,
+          0.992826
+         ],
+         [
+          79.07,
+          13.971,
+          0.994018
+         ],
+         [
+          78.488,
+          14.074,
+          0.994316
+         ],
+         [
+          77.907,
+          14.179,
+          0.994714
+         ],
+         [
+          77.326,
+          14.286,
+          0.994913
+         ],
+         [
+          76.744,
+          13.636,
+          0.995411
+         ],
+         [
+          75.581,
+          13.077,
+          0.996207
+         ],
+         [
+          73.256,
+          13.492,
+          0.996506
+         ],
+         [
+          72.674,
+          13.6,
+          0.996905
+         ],
+         [
+          72.093,
+          13.71,
+          0.997503
+         ],
+         [
+          71.512,
+          13.821,
+          0.997603
+         ],
+         [
+          69.767,
+          14.167,
+          0.997802
+         ],
+         [
+          69.186,
+          14.286,
+          0.997902
+         ],
+         [
+          68.023,
+          13.675,
+          0.998202
+         ],
+         [
+          67.442,
+          13.793,
+          0.998301
+         ],
+         [
+          66.279,
+          14.035,
+          0.998501
+         ],
+         [
+          65.698,
+          14.159,
+          0.998601
+         ],
+         [
+          65.116,
+          14.286,
+          0.998701
+         ],
+         [
+          64.535,
+          14.414,
+          0.998801
+         ],
+         [
+          62.791,
+          14.815,
+          0.998901
+         ],
+         [
+          61.047,
+          15.238,
+          0.9991
+         ],
+         [
+          59.884,
+          15.534,
+          0.9992
+         ],
+         [
+          58.14,
+          16.0,
+          0.9993
+         ],
+         [
+          56.977,
+          16.327,
+          0.9994
+         ],
+         [
+          55.233,
+          15.789,
+          0.9995
+         ],
+         [
+          52.907,
+          16.484,
+          0.9996
+         ],
+         [
+          47.093,
+          17.284,
+          0.9998
+         ],
+         [
+          41.86,
+          19.444,
+          0.9999
+         ],
+         [
+          23.837,
+          34.146,
+          1.0
+         ],
+         [
+          7.558,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "checked by a person, who noticed 10 of 11 mistakes planted as a test; in an earlier round 0 of 11 were noticed, and its answers to rows on which both drafts agree were thrown away",
+       "bills": 68,
+       "values": 174,
+       "right": 156,
+       "wrong": 2,
+       "blank": 1,
+       "not_shown": 15,
+       "all_wrong": 18,
+       "silent": {
+        "values": 17,
+        "misread": 2,
+        "skipped": 15,
+        "per_100": 9.77,
+        "low": 4.94,
+        "high": 15.21,
+        "misread_per_100": 1.15,
+        "skipped_per_100": 8.62
+       },
+       "signals": {}
+      },
+      "name": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 114,
+       "wrong": 0,
+       "blank": 0,
+       "not_shown": 11,
+       "all_wrong": 11,
+       "silent": {
+        "values": 11,
+        "misread": 0,
+        "skipped": 11,
+        "per_100": 8.8,
+        "low": 3.4,
+        "high": 15.56,
+        "misread_per_100": 0.0,
+        "skipped_per_100": 8.8
+       },
+       "signals": {}
+      },
+      "strips": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 84,
+       "wrong": 9,
+       "blank": 21,
+       "not_shown": 11,
+       "all_wrong": 41,
+       "silent": {
+        "values": 20,
+        "misread": 9,
+        "skipped": 11,
+        "per_100": 16.0,
+        "low": 8.63,
+        "high": 24.81,
+        "misread_per_100": 7.2,
+        "skipped_per_100": 8.8
+       },
+       "signals": {}
+      },
+      "amount": {
+       "labels": "the invoice benchmark's published labels",
+       "bills": 68,
+       "values": 125,
+       "right": 106,
+       "wrong": 7,
+       "blank": 1,
+       "not_shown": 11,
+       "all_wrong": 19,
+       "silent": {
+        "values": 18,
+        "misread": 7,
+        "skipped": 11,
+        "per_100": 14.4,
+        "low": 7.8,
+        "high": 21.88,
+        "misread_per_100": 5.6,
+        "skipped_per_100": 8.8
+       },
+       "signals": {}
+      }
+     }
+    }
+   }
+  },
+  "lists": {
+   "split": "test",
+   "bills": 16,
+   "readers": {
+    "patram": {
+     "label": "Patram, one look at the page",
+     "fields": {
+      "batch": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 123,
+       "wrong": 2,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 2,
+       "silent": {
+        "values": 2,
+        "misread": 2,
+        "skipped": 0,
+        "per_100": 1.6,
+        "low": 0.0,
+        "high": 4.96,
+        "misread_per_100": 1.6,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 40,
+         "rows_added": 1,
+         "wrong": 2,
+         "caught": 0,
+         "passed": 2,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 0,
+         "passed": 2,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 7,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 0,
+         "passed": 2,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 12,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 1,
+         "passed": 1,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 41,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 1,
+         "passed": 1,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 1,
+         "rows_added": 20,
+         "wrong": 2,
+         "caught": 1,
+         "passed": 1,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 116,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 0,
+         "passed": 2,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 2,
+         "caught": 0,
+         "passed": 2,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 117,
+         "rows_added": 21,
+         "wrong": 2,
+         "caught": 1,
+         "passed": 1,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          1.6,
+          0.0
+         ],
+         [
+          100.0,
+          1.6,
+          0.517368
+         ],
+         [
+          98.4,
+          1.626,
+          0.55666
+         ],
+         [
+          97.6,
+          1.639,
+          0.6173
+         ],
+         [
+          96.8,
+          1.653,
+          0.618598
+         ],
+         [
+          95.2,
+          1.681,
+          0.687839
+         ],
+         [
+          94.4,
+          1.695,
+          0.743639
+         ],
+         [
+          93.6,
+          1.709,
+          0.7719
+         ],
+         [
+          92.0,
+          1.739,
+          0.848063
+         ],
+         [
+          91.2,
+          1.754,
+          0.882585
+         ],
+         [
+          90.4,
+          0.885,
+          0.902488
+         ],
+         [
+          88.8,
+          0.901,
+          0.91787
+         ],
+         [
+          88.0,
+          0.909,
+          0.92118
+         ],
+         [
+          87.2,
+          0.917,
+          0.926353
+         ],
+         [
+          85.6,
+          0.935,
+          0.946769
+         ],
+         [
+          84.8,
+          0.943,
+          0.964351
+         ],
+         [
+          84.0,
+          0.952,
+          0.964833
+         ],
+         [
+          82.4,
+          0.971,
+          0.970057
+         ],
+         [
+          81.6,
+          0.98,
+          0.971708
+         ],
+         [
+          80.8,
+          0.99,
+          0.97824
+         ],
+         [
+          79.2,
+          1.01,
+          0.981179
+         ],
+         [
+          78.4,
+          1.02,
+          0.98167
+         ],
+         [
+          77.6,
+          1.031,
+          0.983144
+         ],
+         [
+          76.0,
+          1.053,
+          0.98462
+         ],
+         [
+          75.2,
+          1.064,
+          0.984718
+         ],
+         [
+          74.4,
+          1.075,
+          0.986788
+         ],
+         [
+          72.0,
+          1.111,
+          0.987973
+         ],
+         [
+          70.4,
+          1.136,
+          0.988467
+         ],
+         [
+          69.6,
+          1.149,
+          0.988764
+         ],
+         [
+          68.0,
+          1.176,
+          0.989357
+         ],
+         [
+          67.2,
+          1.19,
+          0.99005
+         ],
+         [
+          65.6,
+          1.22,
+          0.991933
+         ],
+         [
+          64.8,
+          1.235,
+          0.992429
+         ],
+         [
+          64.0,
+          1.25,
+          0.992627
+         ],
+         [
+          61.6,
+          0.0,
+          0.993124
+         ],
+         [
+          60.8,
+          0.0,
+          0.993919
+         ],
+         [
+          60.0,
+          0.0,
+          0.994117
+         ],
+         [
+          58.4,
+          0.0,
+          0.995212
+         ],
+         [
+          57.6,
+          0.0,
+          0.995311
+         ],
+         [
+          56.0,
+          0.0,
+          0.995709
+         ],
+         [
+          53.6,
+          0.0,
+          0.996108
+         ],
+         [
+          52.8,
+          0.0,
+          0.996406
+         ],
+         [
+          50.4,
+          0.0,
+          0.996805
+         ],
+         [
+          47.2,
+          0.0,
+          0.997403
+         ],
+         [
+          45.6,
+          0.0,
+          0.997603
+         ],
+         [
+          43.2,
+          0.0,
+          0.997703
+         ],
+         [
+          40.8,
+          0.0,
+          0.998102
+         ],
+         [
+          38.4,
+          0.0,
+          0.998202
+         ],
+         [
+          37.6,
+          0.0,
+          0.998301
+         ],
+         [
+          32.0,
+          0.0,
+          0.998601
+         ],
+         [
+          29.6,
+          0.0,
+          0.998701
+         ],
+         [
+          27.2,
+          0.0,
+          0.998801
+         ],
+         [
+          25.6,
+          0.0,
+          0.9991
+         ],
+         [
+          23.2,
+          0.0,
+          0.9992
+         ],
+         [
+          20.8,
+          0.0,
+          0.9993
+         ],
+         [
+          16.8,
+          0.0,
+          0.9995
+         ],
+         [
+          14.4,
+          0.0,
+          0.9996
+         ],
+         [
+          9.6,
+          0.0,
+          0.9997
+         ],
+         [
+          3.2,
+          0.0,
+          0.9999
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 120,
+       "wrong": 5,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 5,
+       "silent": {
+        "values": 5,
+        "misread": 5,
+        "skipped": 0,
+        "per_100": 4.0,
+        "low": 0.0,
+        "high": 13.76,
+        "misread_per_100": 4.0,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 0,
+         "rows_added": 1,
+         "wrong": 5,
+         "caught": 0,
+         "passed": 5,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 0,
+         "passed": 5,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 1,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 1,
+         "passed": 4,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 9,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 1,
+         "passed": 4,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 22,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 1,
+         "passed": 4,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 48,
+         "rows_added": 20,
+         "wrong": 5,
+         "caught": 0,
+         "passed": 5,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 117,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 5,
+         "passed": 0,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 5,
+         "caught": 0,
+         "passed": 5,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 117,
+         "rows_added": 21,
+         "wrong": 5,
+         "caught": 5,
+         "passed": 0,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          4.0,
+          0.0
+         ],
+         [
+          100.0,
+          4.0,
+          0.593155
+         ],
+         [
+          99.2,
+          3.226,
+          0.710703
+         ],
+         [
+          98.4,
+          3.252,
+          0.760484
+         ],
+         [
+          97.6,
+          3.279,
+          0.762159
+         ],
+         [
+          96.8,
+          3.306,
+          0.774065
+         ],
+         [
+          96.0,
+          3.333,
+          0.786392
+         ],
+         [
+          95.2,
+          3.361,
+          0.825142
+         ],
+         [
+          94.4,
+          3.39,
+          0.831603
+         ],
+         [
+          93.6,
+          3.419,
+          0.893687
+         ],
+         [
+          92.8,
+          3.448,
+          0.901406
+         ],
+         [
+          92.0,
+          3.478,
+          0.912744
+         ],
+         [
+          91.2,
+          3.509,
+          0.9132
+         ],
+         [
+          90.4,
+          3.54,
+          0.937536
+         ],
+         [
+          89.6,
+          3.571,
+          0.95552
+         ],
+         [
+          88.8,
+          3.604,
+          0.956667
+         ],
+         [
+          88.0,
+          3.636,
+          0.965412
+         ],
+         [
+          87.2,
+          3.67,
+          0.967539
+         ],
+         [
+          86.4,
+          3.704,
+          0.968022
+         ],
+         [
+          85.6,
+          3.738,
+          0.970251
+         ],
+         [
+          84.8,
+          3.774,
+          0.977947
+         ],
+         [
+          84.0,
+          3.81,
+          0.978827
+         ],
+         [
+          83.2,
+          3.846,
+          0.989852
+         ],
+         [
+          82.4,
+          3.883,
+          0.991437
+         ],
+         [
+          81.6,
+          3.922,
+          0.991734
+         ],
+         [
+          80.8,
+          3.96,
+          0.994813
+         ],
+         [
+          80.0,
+          4.0,
+          0.994913
+         ],
+         [
+          79.2,
+          4.04,
+          0.995709
+         ],
+         [
+          78.4,
+          4.082,
+          0.996406
+         ],
+         [
+          77.6,
+          4.124,
+          0.996805
+         ],
+         [
+          76.8,
+          4.167,
+          0.997403
+         ],
+         [
+          76.0,
+          4.211,
+          0.997603
+         ],
+         [
+          75.2,
+          4.255,
+          0.997703
+         ],
+         [
+          73.6,
+          4.348,
+          0.998202
+         ],
+         [
+          72.0,
+          4.444,
+          0.998601
+         ],
+         [
+          71.2,
+          4.494,
+          0.998801
+         ],
+         [
+          70.4,
+          4.545,
+          0.998901
+         ],
+         [
+          69.6,
+          4.598,
+          0.999
+         ],
+         [
+          68.8,
+          4.651,
+          0.9991
+         ],
+         [
+          64.8,
+          4.938,
+          0.9992
+         ],
+         [
+          61.6,
+          3.896,
+          0.9993
+         ],
+         [
+          59.2,
+          4.054,
+          0.9994
+         ],
+         [
+          56.8,
+          4.225,
+          0.9995
+         ],
+         [
+          52.8,
+          4.545,
+          0.9996
+         ],
+         [
+          48.0,
+          3.333,
+          0.9997
+         ],
+         [
+          30.4,
+          2.632,
+          0.9998
+         ],
+         [
+          13.6,
+          0.0,
+          0.9999
+         ]
+        ]
+       }
+      },
+      "name": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 125,
+       "wrong": 0,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 0,
+       "silent": {
+        "values": 0,
+        "misread": 0,
+        "skipped": 0,
+        "per_100": 0.0,
+        "low": 0.0,
+        "high": 21.44,
+        "misread_per_100": 0.0,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 0,
+         "rows_added": 1,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 4,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 41,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 69,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 103,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 1,
+         "rows_added": 20,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 117,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 118,
+         "rows_added": 21,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          0.0,
+          0.0
+         ],
+         [
+          99.2,
+          0.0,
+          0.153601
+         ],
+         [
+          97.6,
+          0.0,
+          0.307279
+         ],
+         [
+          96.0,
+          0.0,
+          0.439244
+         ],
+         [
+          94.4,
+          0.0,
+          0.456393
+         ],
+         [
+          92.8,
+          0.0,
+          0.508292
+         ],
+         [
+          91.2,
+          0.0,
+          0.516851
+         ],
+         [
+          89.6,
+          0.0,
+          0.518145
+         ],
+         [
+          88.0,
+          0.0,
+          0.520534
+         ],
+         [
+          86.4,
+          0.0,
+          0.537622
+         ],
+         [
+          84.0,
+          0.0,
+          0.550516
+         ],
+         [
+          82.4,
+          0.0,
+          0.568246
+         ],
+         [
+          80.8,
+          0.0,
+          0.58269
+         ],
+         [
+          79.2,
+          0.0,
+          0.588958
+         ],
+         [
+          77.6,
+          0.0,
+          0.612688
+         ],
+         [
+          76.0,
+          0.0,
+          0.617856
+         ],
+         [
+          74.4,
+          0.0,
+          0.634956
+         ],
+         [
+          72.8,
+          0.0,
+          0.640568
+         ],
+         [
+          71.2,
+          0.0,
+          0.648885
+         ],
+         [
+          69.6,
+          0.0,
+          0.66711
+         ],
+         [
+          68.0,
+          0.0,
+          0.67368
+         ],
+         [
+          66.4,
+          0.0,
+          0.717272
+         ],
+         [
+          64.8,
+          0.0,
+          0.718564
+         ],
+         [
+          63.2,
+          0.0,
+          0.727821
+         ],
+         [
+          61.6,
+          0.0,
+          0.747964
+         ],
+         [
+          60.0,
+          0.0,
+          0.750587
+         ],
+         [
+          58.4,
+          0.0,
+          0.799395
+         ],
+         [
+          56.8,
+          0.0,
+          0.815055
+         ],
+         [
+          55.2,
+          0.0,
+          0.831603
+         ],
+         [
+          53.6,
+          0.0,
+          0.863553
+         ],
+         [
+          51.2,
+          0.0,
+          0.879502
+         ],
+         [
+          49.6,
+          0.0,
+          0.891544
+         ],
+         [
+          48.0,
+          0.0,
+          0.897089
+         ],
+         [
+          46.4,
+          0.0,
+          0.899784
+         ],
+         [
+          44.0,
+          0.0,
+          0.909282
+         ],
+         [
+          42.4,
+          0.0,
+          0.910465
+         ],
+         [
+          40.8,
+          0.0,
+          0.91842
+         ],
+         [
+          39.2,
+          0.0,
+          0.919983
+         ],
+         [
+          37.6,
+          0.0,
+          0.930996
+         ],
+         [
+          36.0,
+          0.0,
+          0.934354
+         ],
+         [
+          34.4,
+          0.0,
+          0.946674
+         ],
+         [
+          32.8,
+          0.0,
+          0.951134
+         ],
+         [
+          31.2,
+          0.0,
+          0.954755
+         ],
+         [
+          29.6,
+          0.0,
+          0.960886
+         ],
+         [
+          28.0,
+          0.0,
+          0.96996
+         ],
+         [
+          26.4,
+          0.0,
+          0.973751
+         ],
+         [
+          24.8,
+          0.0,
+          0.975212
+         ],
+         [
+          23.2,
+          0.0,
+          0.977067
+         ],
+         [
+          21.6,
+          0.0,
+          0.982161
+         ],
+         [
+          20.0,
+          0.0,
+          0.98521
+         ],
+         [
+          17.6,
+          0.0,
+          0.991536
+         ],
+         [
+          16.0,
+          0.0,
+          0.99372
+         ],
+         [
+          14.4,
+          0.0,
+          0.994515
+         ],
+         [
+          12.8,
+          0.0,
+          0.995908
+         ],
+         [
+          11.2,
+          0.0,
+          0.996307
+         ],
+         [
+          9.6,
+          0.0,
+          0.999
+         ],
+         [
+          8.0,
+          0.0,
+          0.9992
+         ],
+         [
+          6.4,
+          0.0,
+          0.9995
+         ],
+         [
+          4.0,
+          0.0,
+          0.9997
+         ]
+        ]
+       }
+      }
+     },
+     "test": {
+      "made": true,
+      "bills": 16,
+      "wrong": 7,
+      "ocr": 5,
+      "token": 7.0,
+      "ocr_percent": 71.43,
+      "token_percent": 100.0,
+      "difference": -28.57,
+      "low": -100.0,
+      "high": 0.0,
+      "bills_better": 0,
+      "bills_worse": 1,
+      "p": 1.0,
+      "difference_on_name_strips_amount": 0.0,
+      "fields": {
+       "batch": {
+        "wrong": 2,
+        "flagged": 116,
+        "ocr": 0,
+        "token": 2.0
+       },
+       "expiry": {
+        "wrong": 5,
+        "flagged": 117,
+        "ocr": 5,
+        "token": 5.0
+       },
+       "name": {
+        "wrong": 0,
+        "flagged": 117,
+        "ocr": 0,
+        "token": 0.0
+       }
+      },
+      "verdict": "no difference shown between the two"
+     },
+     "matcher": {
+      "lean": {
+       "label": "Aushank, as the app runs it",
+       "silently_wrong": 2,
+       "caught": 2,
+       "eye_checks_per_100": 16.09
+      },
+      "near_expiry": {
+       "label": "Patram + fuzzy match + expiry",
+       "silently_wrong": 2,
+       "caught": 2,
+       "eye_checks_per_100": 0.0
+      }
+     }
+    },
+    "ocr": {
+     "label": "Plain OCR",
+     "fields": {
+      "batch": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 7,
+       "wrong": 2,
+       "blank": 0,
+       "not_shown": 116,
+       "all_wrong": 118,
+       "silent": {
+        "values": 118,
+        "misread": 2,
+        "skipped": 116,
+        "per_100": 94.4,
+        "low": 82.64,
+        "high": 100.0,
+        "misread_per_100": 1.6,
+        "skipped_per_100": 92.8
+       },
+       "signals": {
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 118,
+         "caught": 0,
+         "passed": 118,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 21.44,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 21.44,
+         "coverage_percent": 100.0,
+         "risk_per_100": 94.4,
+         "more_than_chance": false
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 118,
+         "caught": 0,
+         "passed": 118,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 21.44,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 21.44,
+         "coverage_percent": 100.0,
+         "risk_per_100": 94.4,
+         "more_than_chance": false
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 118,
+         "caught": 0,
+         "passed": 118,
+         "few": false,
+         "flagged_per_100": 0.0,
+         "flagged_low": 0.0,
+         "flagged_high": 21.44,
+         "caught_percent": 0.0,
+         "caught_low": 0.0,
+         "caught_high": 21.44,
+         "coverage_percent": 100.0,
+         "risk_per_100": 94.4,
+         "more_than_chance": false
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 3,
+         "rows_added": 0,
+         "wrong": 118,
+         "caught": 2,
+         "passed": 116,
+         "few": false,
+         "flagged_per_100": 2.4,
+         "flagged_low": 0.0,
+         "flagged_high": 7.44,
+         "caught_percent": 1.69,
+         "caught_low": 0.0,
+         "caught_high": 6.0,
+         "coverage_percent": 97.6,
+         "risk_per_100": 95.08,
+         "more_than_chance": false
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          94.4,
+          0.0
+         ],
+         [
+          100.0,
+          94.4,
+          0.947053
+         ],
+         [
+          99.2,
+          95.161,
+          0.961847
+         ],
+         [
+          98.4,
+          95.122,
+          0.971028
+         ],
+         [
+          97.6,
+          95.082,
+          0.9997
+         ],
+         [
+          96.8,
+          95.868,
+          0.9998
+         ],
+         [
+          96.0,
+          96.667,
+          0.9999
+         ],
+         [
+          94.4,
+          98.305,
+          1.0
+         ],
+         [
+          92.8,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 8,
+       "wrong": 1,
+       "blank": 0,
+       "not_shown": 116,
+       "all_wrong": 117,
+       "silent": {
+        "values": 117,
+        "misread": 1,
+        "skipped": 116,
+        "per_100": 93.6,
+        "low": 80.17,
+        "high": 100.0,
+        "misread_per_100": 0.8,
+        "skipped_per_100": 92.8
+       },
+       "signals": {}
+      },
+      "name": {
+       "labels": "known exactly",
+       "bills": 16,
+       "values": 125,
+       "right": 8,
+       "wrong": 1,
+       "blank": 0,
+       "not_shown": 116,
+       "all_wrong": 117,
+       "silent": {
+        "values": 117,
+        "misread": 1,
+        "skipped": 116,
+        "per_100": 93.6,
+        "low": 80.17,
+        "high": 100.0,
+        "misread_per_100": 0.8,
+        "skipped_per_100": 92.8
+       },
+       "signals": {}
+      }
+     }
+    }
+   }
+  },
+  "synthetic": {
+   "split": "test",
+   "bills": 100,
+   "readers": {
+    "patram": {
+     "label": "Patram, one look at the page",
+     "fields": {
+      "batch": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1113,
+       "right": 1035,
+       "wrong": 72,
+       "blank": 6,
+       "not_shown": 0,
+       "all_wrong": 78,
+       "silent": {
+        "values": 72,
+        "misread": 72,
+        "skipped": 0,
+        "per_100": 6.47,
+        "low": 4.13,
+        "high": 9.32,
+        "misread_per_100": 6.47,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 175,
+         "rows_added": 6,
+         "wrong": 78,
+         "caught": 28,
+         "passed": 50,
+         "few": false,
+         "flagged_per_100": 16.26,
+         "flagged_low": 8.5,
+         "flagged_high": 25.44,
+         "caught_percent": 35.9,
+         "caught_low": 19.44,
+         "caught_high": 52.83,
+         "coverage_percent": 84.28,
+         "risk_per_100": 5.33,
+         "more_than_chance": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 21,
+         "rows_added": 0,
+         "wrong": 78,
+         "caught": 17,
+         "passed": 61,
+         "few": false,
+         "flagged_per_100": 1.89,
+         "flagged_low": 1.01,
+         "flagged_high": 3.01,
+         "caught_percent": 21.79,
+         "caught_low": 12.5,
+         "caught_high": 33.79,
+         "coverage_percent": 98.11,
+         "risk_per_100": 5.59,
+         "more_than_chance": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 107,
+         "rows_added": 0,
+         "wrong": 78,
+         "caught": 43,
+         "passed": 35,
+         "few": false,
+         "flagged_per_100": 9.61,
+         "flagged_low": 7.16,
+         "flagged_high": 12.83,
+         "caught_percent": 55.13,
+         "caught_low": 41.49,
+         "caught_high": 69.49,
+         "coverage_percent": 90.39,
+         "risk_per_100": 3.48,
+         "more_than_chance": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 214,
+         "rows_added": 0,
+         "wrong": 78,
+         "caught": 62,
+         "passed": 16,
+         "few": false,
+         "flagged_per_100": 19.23,
+         "flagged_low": 16.08,
+         "flagged_high": 22.97,
+         "caught_percent": 79.49,
+         "caught_low": 68.42,
+         "caught_high": 90.2,
+         "coverage_percent": 80.77,
+         "risk_per_100": 1.78,
+         "more_than_chance": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 508,
+         "rows_added": 0,
+         "wrong": 78,
+         "caught": 71,
+         "passed": 7,
+         "few": false,
+         "flagged_per_100": 45.64,
+         "flagged_low": 40.89,
+         "flagged_high": 50.76,
+         "caught_percent": 91.03,
+         "caught_low": 83.33,
+         "caught_high": 98.11,
+         "coverage_percent": 54.36,
+         "risk_per_100": 1.16,
+         "more_than_chance": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 72,
+         "rows_added": 5,
+         "wrong": 78,
+         "caught": 49,
+         "passed": 29,
+         "few": false,
+         "flagged_per_100": 6.92,
+         "flagged_low": 4.96,
+         "flagged_high": 9.62,
+         "caught_percent": 62.82,
+         "caught_low": 48.72,
+         "caught_high": 79.66,
+         "coverage_percent": 93.53,
+         "risk_per_100": 2.79,
+         "more_than_chance": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 148,
+         "rows_added": 6,
+         "wrong": 78,
+         "caught": 64,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 13.84,
+         "flagged_low": 10.4,
+         "flagged_high": 18.12,
+         "caught_percent": 82.05,
+         "caught_low": 72.45,
+         "caught_high": 92.86,
+         "coverage_percent": 86.7,
+         "risk_per_100": 1.45,
+         "more_than_chance": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 82,
+         "rows_added": 0,
+         "wrong": 78,
+         "caught": 11,
+         "passed": 67,
+         "few": false,
+         "flagged_per_100": 7.37,
+         "flagged_low": 2.72,
+         "flagged_high": 13.41,
+         "caught_percent": 14.1,
+         "caught_low": 4.3,
+         "caught_high": 28.77,
+         "coverage_percent": 92.63,
+         "risk_per_100": 6.5,
+         "more_than_chance": false
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 291,
+         "rows_added": 17,
+         "wrong": 78,
+         "caught": 70,
+         "passed": 8,
+         "few": false,
+         "flagged_per_100": 27.67,
+         "flagged_low": 19.72,
+         "flagged_high": 36.71,
+         "caught_percent": 89.74,
+         "caught_low": 83.33,
+         "caught_high": 96.05,
+         "coverage_percent": 73.85,
+         "risk_per_100": 0.97,
+         "more_than_chance": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          99.461,
+          6.504,
+          0.0
+         ],
+         [
+          98.742,
+          5.914,
+          0.219106
+         ],
+         [
+          97.934,
+          5.413,
+          0.380983
+         ],
+         [
+          97.125,
+          5.18,
+          0.451085
+         ],
+         [
+          96.316,
+          4.757,
+          0.491153
+         ],
+         [
+          95.508,
+          4.421,
+          0.520742
+         ],
+         [
+          94.699,
+          4.364,
+          0.550846
+         ],
+         [
+          93.89,
+          3.828,
+          0.583681
+         ],
+         [
+          93.172,
+          3.761,
+          0.609754
+         ],
+         [
+          92.363,
+          3.794,
+          0.62977
+         ],
+         [
+          91.554,
+          3.729,
+          0.675096
+         ],
+         [
+          90.746,
+          3.465,
+          0.696074
+         ],
+         [
+          89.847,
+          3.4,
+          0.715338
+         ],
+         [
+          89.039,
+          3.229,
+          0.73956
+         ],
+         [
+          88.14,
+          2.956,
+          0.766592
+         ],
+         [
+          87.242,
+          2.678,
+          0.776701
+         ],
+         [
+          86.343,
+          2.706,
+          0.787179
+         ],
+         [
+          85.535,
+          2.416,
+          0.813182
+         ],
+         [
+          84.726,
+          2.333,
+          0.828449
+         ],
+         [
+          83.917,
+          2.034,
+          0.842653
+         ],
+         [
+          83.019,
+          2.056,
+          0.86088
+         ],
+         [
+          82.21,
+          2.077,
+          0.877218
+         ],
+         [
+          81.312,
+          1.989,
+          0.887009
+         ],
+         [
+          80.503,
+          1.786,
+          0.90312
+         ],
+         [
+          79.605,
+          1.693,
+          0.910192
+         ],
+         [
+          78.796,
+          1.71,
+          0.918696
+         ],
+         [
+          77.987,
+          1.728,
+          0.925242
+         ],
+         [
+          76.999,
+          1.75,
+          0.929508
+         ],
+         [
+          76.19,
+          1.651,
+          0.937817
+         ],
+         [
+          75.382,
+          1.669,
+          0.943178
+         ],
+         [
+          74.573,
+          1.566,
+          0.947527
+         ],
+         [
+          73.675,
+          1.463,
+          0.9518
+         ],
+         [
+          72.776,
+          1.481,
+          0.954469
+         ],
+         [
+          71.878,
+          1.375,
+          0.958678
+         ],
+         [
+          71.069,
+          1.391,
+          0.962713
+         ],
+         [
+          70.081,
+          1.41,
+          0.966088
+         ],
+         [
+          68.913,
+          1.434,
+          0.968216
+         ],
+         [
+          68.194,
+          1.449,
+          0.969863
+         ],
+         [
+          67.026,
+          1.475,
+          0.971611
+         ],
+         [
+          65.948,
+          1.499,
+          0.973653
+         ],
+         [
+          65.139,
+          1.379,
+          0.975505
+         ],
+         [
+          64.061,
+          1.403,
+          0.978436
+         ],
+         [
+          63.252,
+          1.42,
+          0.980199
+         ],
+         [
+          62.264,
+          1.299,
+          0.981866
+         ],
+         [
+          61.186,
+          1.322,
+          0.983832
+         ],
+         [
+          59.928,
+          1.199,
+          0.985605
+         ],
+         [
+          58.401,
+          1.231,
+          0.986788
+         ],
+         [
+          57.233,
+          1.256,
+          0.988072
+         ],
+         [
+          55.705,
+          1.129,
+          0.988961
+         ],
+         [
+          53.998,
+          0.998,
+          0.990347
+         ],
+         [
+          51.932,
+          1.038,
+          0.991437
+         ],
+         [
+          50.135,
+          0.896,
+          0.992627
+         ],
+         [
+          48.428,
+          0.928,
+          0.99362
+         ],
+         [
+          45.912,
+          0.978,
+          0.994615
+         ],
+         [
+          43.127,
+          1.042,
+          0.99561
+         ],
+         [
+          39.623,
+          1.134,
+          0.996506
+         ],
+         [
+          35.04,
+          1.282,
+          0.997403
+         ],
+         [
+          29.919,
+          0.601,
+          0.998301
+         ],
+         [
+          19.766,
+          0.455,
+          0.9992
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 1113,
+       "wrong": 1,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 1,
+       "silent": {
+        "values": 1,
+        "misread": 1,
+        "skipped": 0,
+        "per_100": 0.09,
+        "low": 0.0,
+        "high": 0.29,
+        "misread_per_100": 0.09,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 6,
+         "rows_added": 6,
+         "wrong": 1,
+         "caught": 0,
+         "passed": 1,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 1,
+         "caught": 0,
+         "passed": 1,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 0,
+         "rows_added": 0,
+         "wrong": 1,
+         "caught": 0,
+         "passed": 1,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 2,
+         "rows_added": 0,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 13,
+         "rows_added": 0,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 6,
+         "rows_added": 5,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 25,
+         "rows_added": 6,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 77,
+         "rows_added": 0,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 32,
+         "rows_added": 17,
+         "wrong": 1,
+         "caught": 1,
+         "passed": 0,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          0.09,
+          0.0
+         ],
+         [
+          100.0,
+          0.09,
+          0.705816
+         ],
+         [
+          99.91,
+          0.0,
+          0.870228
+         ],
+         [
+          99.82,
+          0.0,
+          0.955042
+         ],
+         [
+          99.731,
+          0.0,
+          0.958199
+         ],
+         [
+          99.641,
+          0.0,
+          0.961847
+         ],
+         [
+          99.461,
+          0.0,
+          0.968991
+         ],
+         [
+          99.372,
+          0.0,
+          0.972583
+         ],
+         [
+          99.282,
+          0.0,
+          0.973459
+         ],
+         [
+          99.192,
+          0.0,
+          0.975212
+         ],
+         [
+          99.102,
+          0.0,
+          0.979219
+         ],
+         [
+          99.013,
+          0.0,
+          0.981768
+         ],
+         [
+          98.923,
+          0.0,
+          0.989258
+         ],
+         [
+          98.833,
+          0.0,
+          0.990248
+         ],
+         [
+          98.743,
+          0.0,
+          0.99233
+         ],
+         [
+          98.654,
+          0.0,
+          0.992727
+         ],
+         [
+          98.564,
+          0.0,
+          0.992925
+         ],
+         [
+          98.474,
+          0.0,
+          0.99372
+         ],
+         [
+          98.294,
+          0.0,
+          0.994018
+         ],
+         [
+          98.205,
+          0.0,
+          0.994117
+         ],
+         [
+          98.025,
+          0.0,
+          0.994913
+         ],
+         [
+          97.935,
+          0.0,
+          0.995311
+         ],
+         [
+          97.846,
+          0.0,
+          0.995411
+         ],
+         [
+          97.756,
+          0.0,
+          0.995709
+         ],
+         [
+          97.666,
+          0.0,
+          0.995809
+         ],
+         [
+          97.487,
+          0.0,
+          0.995908
+         ],
+         [
+          97.307,
+          0.0,
+          0.996108
+         ],
+         [
+          97.217,
+          0.0,
+          0.996307
+         ],
+         [
+          97.038,
+          0.0,
+          0.996406
+         ],
+         [
+          96.948,
+          0.0,
+          0.996805
+         ],
+         [
+          96.589,
+          0.0,
+          0.997004
+         ],
+         [
+          96.32,
+          0.0,
+          0.997104
+         ],
+         [
+          96.23,
+          0.0,
+          0.997204
+         ],
+         [
+          96.05,
+          0.0,
+          0.997304
+         ],
+         [
+          95.871,
+          0.0,
+          0.997403
+         ],
+         [
+          95.691,
+          0.0,
+          0.997503
+         ],
+         [
+          95.422,
+          0.0,
+          0.997603
+         ],
+         [
+          95.242,
+          0.0,
+          0.997703
+         ],
+         [
+          95.063,
+          0.0,
+          0.997802
+         ],
+         [
+          94.794,
+          0.0,
+          0.997902
+         ],
+         [
+          94.524,
+          0.0,
+          0.998002
+         ],
+         [
+          94.165,
+          0.0,
+          0.998102
+         ],
+         [
+          93.537,
+          0.0,
+          0.998301
+         ],
+         [
+          93.178,
+          0.0,
+          0.998401
+         ],
+         [
+          92.46,
+          0.0,
+          0.998501
+         ],
+         [
+          92.19,
+          0.0,
+          0.998601
+         ],
+         [
+          91.293,
+          0.0,
+          0.998701
+         ],
+         [
+          90.215,
+          0.0,
+          0.998801
+         ],
+         [
+          89.587,
+          0.0,
+          0.998901
+         ],
+         [
+          88.151,
+          0.0,
+          0.999
+         ],
+         [
+          87.253,
+          0.0,
+          0.9991
+         ],
+         [
+          85.368,
+          0.0,
+          0.9992
+         ],
+         [
+          83.393,
+          0.0,
+          0.9993
+         ],
+         [
+          80.79,
+          0.0,
+          0.9994
+         ],
+         [
+          73.429,
+          0.0,
+          0.9996
+         ],
+         [
+          66.248,
+          0.0,
+          0.9997
+         ],
+         [
+          54.488,
+          0.0,
+          0.9998
+         ],
+         [
+          37.522,
+          0.0,
+          0.9999
+         ],
+         [
+          7.72,
+          0.0,
+          1.0
+         ]
+        ]
+       }
+      },
+      "name": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 1114,
+       "wrong": 0,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 0,
+       "silent": {
+        "values": 0,
+        "misread": 0,
+        "skipped": 0,
+        "per_100": 0.0,
+        "low": 0.0,
+        "high": 3.81,
+        "misread_per_100": 0.0,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 6,
+         "rows_added": 6,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 2,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 136,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 287,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 654,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 5,
+         "rows_added": 5,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 14,
+         "rows_added": 6,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 77,
+         "rows_added": 0,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 23,
+         "rows_added": 17,
+         "wrong": 0,
+         "caught": 0,
+         "passed": 0,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          0.0,
+          0.0
+         ],
+         [
+          99.102,
+          0.0,
+          0.466825
+         ],
+         [
+          98.115,
+          0.0,
+          0.500324
+         ],
+         [
+          96.858,
+          0.0,
+          0.513143
+         ],
+         [
+          95.871,
+          0.0,
+          0.530784
+         ],
+         [
+          94.794,
+          0.0,
+          0.561075
+         ],
+         [
+          93.806,
+          0.0,
+          0.579088
+         ],
+         [
+          92.819,
+          0.0,
+          0.602722
+         ],
+         [
+          91.831,
+          0.0,
+          0.624128
+         ],
+         [
+          90.754,
+          0.0,
+          0.646424
+         ],
+         [
+          89.767,
+          0.0,
+          0.66691
+         ],
+         [
+          88.779,
+          0.0,
+          0.676583
+         ],
+         [
+          87.792,
+          0.0,
+          0.702577
+         ],
+         [
+          86.715,
+          0.0,
+          0.717559
+         ],
+         [
+          85.637,
+          0.0,
+          0.741115
+         ],
+         [
+          84.65,
+          0.0,
+          0.756464
+         ],
+         [
+          83.662,
+          0.0,
+          0.783958
+         ],
+         [
+          82.675,
+          0.0,
+          0.80276
+         ],
+         [
+          81.688,
+          0.0,
+          0.816523
+         ],
+         [
+          80.61,
+          0.0,
+          0.833601
+         ],
+         [
+          79.623,
+          0.0,
+          0.853594
+         ],
+         [
+          78.636,
+          0.0,
+          0.863035
+         ],
+         [
+          77.469,
+          0.0,
+          0.87494
+         ],
+         [
+          76.481,
+          0.0,
+          0.882056
+         ],
+         [
+          75.494,
+          0.0,
+          0.891634
+         ],
+         [
+          74.417,
+          0.0,
+          0.898346
+         ],
+         [
+          73.429,
+          0.0,
+          0.905199
+         ],
+         [
+          72.442,
+          0.0,
+          0.91001
+         ],
+         [
+          71.454,
+          0.0,
+          0.913931
+         ],
+         [
+          70.467,
+          0.0,
+          0.918972
+         ],
+         [
+          69.12,
+          0.0,
+          0.925057
+         ],
+         [
+          68.043,
+          0.0,
+          0.930159
+         ],
+         [
+          66.607,
+          0.0,
+          0.935008
+         ],
+         [
+          65.619,
+          0.0,
+          0.939131
+         ],
+         [
+          64.093,
+          0.0,
+          0.942895
+         ],
+         [
+          62.657,
+          0.0,
+          0.948665
+         ],
+         [
+          61.49,
+          0.0,
+          0.95161
+         ],
+         [
+          60.233,
+          0.0,
+          0.955042
+         ],
+         [
+          58.887,
+          0.0,
+          0.957528
+         ],
+         [
+          57.72,
+          0.0,
+          0.961078
+         ],
+         [
+          56.553,
+          0.0,
+          0.965316
+         ],
+         [
+          55.206,
+          0.0,
+          0.969379
+         ],
+         [
+          53.86,
+          0.0,
+          0.972388
+         ],
+         [
+          52.693,
+          0.0,
+          0.973848
+         ],
+         [
+          51.706,
+          0.0,
+          0.976676
+         ],
+         [
+          50.449,
+          0.0,
+          0.980199
+         ],
+         [
+          48.654,
+          0.0,
+          0.982849
+         ],
+         [
+          46.679,
+          0.0,
+          0.984423
+         ],
+         [
+          45.242,
+          0.0,
+          0.986098
+         ],
+         [
+          43.896,
+          0.0,
+          0.987578
+         ],
+         [
+          42.549,
+          0.0,
+          0.989159
+         ],
+         [
+          40.485,
+          0.0,
+          0.990644
+         ],
+         [
+          38.689,
+          0.0,
+          0.991734
+         ],
+         [
+          35.637,
+          0.0,
+          0.993223
+         ],
+         [
+          33.124,
+          0.0,
+          0.994416
+         ],
+         [
+          30.7,
+          0.0,
+          0.99551
+         ],
+         [
+          27.738,
+          0.0,
+          0.996705
+         ],
+         [
+          23.609,
+          0.0,
+          0.997902
+         ],
+         [
+          17.325,
+          0.0,
+          0.999
+         ]
+        ]
+       }
+      },
+      "strips": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 1106,
+       "wrong": 8,
+       "blank": 0,
+       "not_shown": 0,
+       "all_wrong": 8,
+       "silent": {
+        "values": 8,
+        "misread": 8,
+        "skipped": 0,
+        "per_100": 0.72,
+        "low": 0.09,
+        "high": 1.7,
+        "misread_per_100": 0.72,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 6,
+         "rows_added": 6,
+         "wrong": 8,
+         "caught": 0,
+         "passed": 8,
+         "few": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 2,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 1,
+         "passed": 7,
+         "few": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 15,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 3,
+         "passed": 5,
+         "few": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 26,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 3,
+         "passed": 5,
+         "few": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 105,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 3,
+         "passed": 5,
+         "few": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 53,
+         "rows_added": 5,
+         "wrong": 8,
+         "caught": 6,
+         "passed": 2,
+         "few": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 200,
+         "rows_added": 6,
+         "wrong": 8,
+         "caught": 8,
+         "passed": 0,
+         "few": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 77,
+         "rows_added": 0,
+         "wrong": 8,
+         "caught": 0,
+         "passed": 8,
+         "few": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 232,
+         "rows_added": 17,
+         "wrong": 8,
+         "caught": 8,
+         "passed": 0,
+         "few": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          100.0,
+          0.718,
+          0.0
+         ],
+         [
+          99.82,
+          0.629,
+          0.391801
+         ],
+         [
+          99.551,
+          0.631,
+          0.509921
+         ],
+         [
+          99.372,
+          0.632,
+          0.560851
+         ],
+         [
+          99.102,
+          0.634,
+          0.572467
+         ],
+         [
+          98.833,
+          0.454,
+          0.690527
+         ],
+         [
+          98.564,
+          0.455,
+          0.719068
+         ],
+         [
+          98.294,
+          0.457,
+          0.762769
+         ],
+         [
+          98.025,
+          0.458,
+          0.805574
+         ],
+         [
+          97.846,
+          0.459,
+          0.875202
+         ],
+         [
+          97.576,
+          0.46,
+          0.908373
+         ],
+         [
+          97.307,
+          0.461,
+          0.915212
+         ],
+         [
+          97.038,
+          0.463,
+          0.925242
+         ],
+         [
+          96.768,
+          0.464,
+          0.934915
+         ],
+         [
+          96.409,
+          0.466,
+          0.946959
+         ],
+         [
+          96.23,
+          0.466,
+          0.947622
+         ],
+         [
+          95.961,
+          0.468,
+          0.955424
+         ],
+         [
+          95.691,
+          0.469,
+          0.958678
+         ],
+         [
+          95.422,
+          0.47,
+          0.96493
+         ],
+         [
+          95.153,
+          0.472,
+          0.969863
+         ],
+         [
+          94.704,
+          0.474,
+          0.971611
+         ],
+         [
+          94.524,
+          0.475,
+          0.973167
+         ],
+         [
+          94.165,
+          0.477,
+          0.974725
+         ],
+         [
+          93.896,
+          0.478,
+          0.975212
+         ],
+         [
+          93.627,
+          0.479,
+          0.977947
+         ],
+         [
+          93.357,
+          0.481,
+          0.979807
+         ],
+         [
+          93.088,
+          0.482,
+          0.980787
+         ],
+         [
+          92.908,
+          0.483,
+          0.983832
+         ],
+         [
+          92.639,
+          0.484,
+          0.985506
+         ],
+         [
+          92.19,
+          0.487,
+          0.986098
+         ],
+         [
+          91.921,
+          0.488,
+          0.987677
+         ],
+         [
+          91.562,
+          0.49,
+          0.988269
+         ],
+         [
+          91.203,
+          0.492,
+          0.989456
+         ],
+         [
+          91.023,
+          0.493,
+          0.989654
+         ],
+         [
+          90.575,
+          0.496,
+          0.990248
+         ],
+         [
+          90.036,
+          0.499,
+          0.991635
+         ],
+         [
+          89.767,
+          0.5,
+          0.992429
+         ],
+         [
+          89.497,
+          0.502,
+          0.993322
+         ],
+         [
+          88.959,
+          0.505,
+          0.99362
+         ],
+         [
+          88.689,
+          0.506,
+          0.993819
+         ],
+         [
+          88.42,
+          0.508,
+          0.994117
+         ],
+         [
+          87.971,
+          0.51,
+          0.994515
+         ],
+         [
+          87.612,
+          0.512,
+          0.995012
+         ],
+         [
+          87.253,
+          0.514,
+          0.995311
+         ],
+         [
+          86.625,
+          0.518,
+          0.99561
+         ],
+         [
+          86.266,
+          0.52,
+          0.995908
+         ],
+         [
+          85.727,
+          0.524,
+          0.996307
+         ],
+         [
+          85.099,
+          0.527,
+          0.996606
+         ],
+         [
+          84.201,
+          0.533,
+          0.996905
+         ],
+         [
+          83.303,
+          0.539,
+          0.997204
+         ],
+         [
+          82.047,
+          0.547,
+          0.997603
+         ],
+         [
+          81.239,
+          0.552,
+          0.997802
+         ],
+         [
+          79.443,
+          0.565,
+          0.998102
+         ],
+         [
+          78.187,
+          0.574,
+          0.998401
+         ],
+         [
+          75.673,
+          0.593,
+          0.998701
+         ],
+         [
+          72.711,
+          0.494,
+          0.999
+         ],
+         [
+          66.966,
+          0.536,
+          0.9993
+         ],
+         [
+          62.388,
+          0.576,
+          0.9995
+         ],
+         [
+          45.871,
+          0.783,
+          0.9998
+         ]
+        ]
+       }
+      },
+      "amount": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 882,
+       "wrong": 32,
+       "blank": 200,
+       "not_shown": 0,
+       "all_wrong": 232,
+       "silent": {
+        "values": 32,
+        "misread": 32,
+        "skipped": 0,
+        "per_100": 2.87,
+        "low": 0.96,
+        "high": 5.45,
+        "misread_per_100": 2.87,
+        "skipped_per_100": 0.0
+       },
+       "signals": {
+        "abstention": {
+         "label": "Patram's own marks and blanks, two requests",
+         "flagged": 203,
+         "rows_added": 6,
+         "wrong": 232,
+         "caught": 200,
+         "passed": 32,
+         "few": false,
+         "flagged_per_100": 18.76,
+         "flagged_low": 11.23,
+         "flagged_high": 27.74,
+         "caught_percent": 86.21,
+         "caught_low": 72.86,
+         "caught_high": 95.29,
+         "coverage_percent": 81.78,
+         "risk_per_100": 3.51,
+         "more_than_chance": true
+        },
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 202,
+         "rows_added": 0,
+         "wrong": 232,
+         "caught": 200,
+         "passed": 32,
+         "few": false,
+         "flagged_per_100": 18.13,
+         "flagged_low": 10.62,
+         "flagged_high": 26.95,
+         "caught_percent": 86.21,
+         "caught_low": 72.86,
+         "caught_high": 95.29,
+         "coverage_percent": 81.87,
+         "risk_per_100": 3.51,
+         "more_than_chance": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 217,
+         "rows_added": 0,
+         "wrong": 232,
+         "caught": 206,
+         "passed": 26,
+         "few": false,
+         "flagged_per_100": 19.48,
+         "flagged_low": 11.85,
+         "flagged_high": 28.3,
+         "caught_percent": 88.79,
+         "caught_low": 77.21,
+         "caught_high": 96.65,
+         "coverage_percent": 80.52,
+         "risk_per_100": 2.9,
+         "more_than_chance": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 236,
+         "rows_added": 0,
+         "wrong": 232,
+         "caught": 208,
+         "passed": 24,
+         "few": false,
+         "flagged_per_100": 21.18,
+         "flagged_low": 13.69,
+         "flagged_high": 29.67,
+         "caught_percent": 89.66,
+         "caught_low": 79.16,
+         "caught_high": 96.83,
+         "coverage_percent": 78.82,
+         "risk_per_100": 2.73,
+         "more_than_chance": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 298,
+         "rows_added": 0,
+         "wrong": 232,
+         "caught": 209,
+         "passed": 23,
+         "few": false,
+         "flagged_per_100": 26.75,
+         "flagged_low": 19.76,
+         "flagged_high": 35.1,
+         "caught_percent": 90.09,
+         "caught_low": 80.13,
+         "caught_high": 96.9,
+         "coverage_percent": 73.25,
+         "risk_per_100": 2.82,
+         "more_than_chance": true
+        },
+        "strips": {
+         "label": "Enlarged strips read something else, or only one of the two has it",
+         "flagged": 223,
+         "rows_added": 5,
+         "wrong": 232,
+         "caught": 218,
+         "passed": 14,
+         "few": false,
+         "flagged_per_100": 20.47,
+         "flagged_low": 12.87,
+         "flagged_high": 29.54,
+         "caught_percent": 93.97,
+         "caught_low": 87.69,
+         "caught_high": 98.41,
+         "coverage_percent": 79.98,
+         "risk_per_100": 1.57,
+         "more_than_chance": true
+        },
+        "ocr": {
+         "label": "Plain OCR reads something else, or only one of the two has it",
+         "flagged": 237,
+         "rows_added": 6,
+         "wrong": 232,
+         "caught": 232,
+         "passed": 0,
+         "few": false,
+         "flagged_per_100": 21.81,
+         "flagged_low": 14.21,
+         "flagged_high": 31.21,
+         "caught_percent": 100.0,
+         "caught_low": 87.51,
+         "caught_high": 100.0,
+         "coverage_percent": 78.73,
+         "risk_per_100": 0.0,
+         "more_than_chance": true
+        },
+        "arithmetic": {
+         "label": "The page look alone does not prove the row count (whole page)",
+         "flagged": 218,
+         "rows_added": 0,
+         "wrong": 232,
+         "caught": 201,
+         "passed": 31,
+         "few": false,
+         "flagged_per_100": 19.57,
+         "flagged_low": 11.9,
+         "flagged_high": 28.62,
+         "caught_percent": 86.64,
+         "caught_low": 73.65,
+         "caught_high": 95.72,
+         "coverage_percent": 80.43,
+         "risk_per_100": 3.46,
+         "more_than_chance": true
+        },
+        "union": {
+         "label": "Any of the first four, token limit 0.35",
+         "flagged": 245,
+         "rows_added": 17,
+         "wrong": 232,
+         "caught": 232,
+         "passed": 0,
+         "few": false,
+         "flagged_per_100": 23.52,
+         "flagged_low": 15.69,
+         "flagged_high": 33.0,
+         "caught_percent": 100.0,
+         "caught_low": 87.51,
+         "caught_high": 100.0,
+         "coverage_percent": 78.01,
+         "risk_per_100": 0.0,
+         "more_than_chance": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          82.047,
+          3.501,
+          0.0
+         ],
+         [
+          81.867,
+          3.509,
+          0.406041
+         ],
+         [
+          81.598,
+          3.41,
+          0.511504
+         ],
+         [
+          81.418,
+          3.418,
+          0.563437
+         ],
+         [
+          81.149,
+          3.208,
+          0.605137
+         ],
+         [
+          80.88,
+          3.108,
+          0.625377
+         ],
+         [
+          80.61,
+          2.895,
+          0.689285
+         ],
+         [
+          80.341,
+          2.905,
+          0.718205
+         ],
+         [
+          80.072,
+          2.915,
+          0.802278
+         ],
+         [
+          79.892,
+          2.921,
+          0.814403
+         ],
+         [
+          79.623,
+          2.818,
+          0.831769
+         ],
+         [
+          79.354,
+          2.828,
+          0.873105
+         ],
+         [
+          79.084,
+          2.724,
+          0.88692
+         ],
+         [
+          78.815,
+          2.733,
+          0.910647
+         ],
+         [
+          78.636,
+          2.74,
+          0.917319
+         ],
+         [
+          78.366,
+          2.749,
+          0.933047
+         ],
+         [
+          78.097,
+          2.644,
+          0.93763
+         ],
+         [
+          77.828,
+          2.653,
+          0.948854
+         ],
+         [
+          77.558,
+          2.662,
+          0.955997
+         ],
+         [
+          77.379,
+          2.668,
+          0.959349
+         ],
+         [
+          77.11,
+          2.678,
+          0.960597
+         ],
+         [
+          76.84,
+          2.687,
+          0.961943
+         ],
+         [
+          76.571,
+          2.696,
+          0.964833
+         ],
+         [
+          76.302,
+          2.706,
+          0.967539
+         ],
+         [
+          76.032,
+          2.715,
+          0.971319
+         ],
+         [
+          75.853,
+          2.722,
+          0.972777
+         ],
+         [
+          75.404,
+          2.738,
+          0.9757
+         ],
+         [
+          75.135,
+          2.748,
+          0.979023
+         ],
+         [
+          74.865,
+          2.758,
+          0.980689
+         ],
+         [
+          74.596,
+          2.768,
+          0.984423
+         ],
+         [
+          74.417,
+          2.774,
+          0.985013
+         ],
+         [
+          74.057,
+          2.788,
+          0.985999
+         ],
+         [
+          73.788,
+          2.798,
+          0.986788
+         ],
+         [
+          73.519,
+          2.808,
+          0.988171
+         ],
+         [
+          73.25,
+          2.819,
+          0.990347
+         ],
+         [
+          72.98,
+          2.829,
+          0.990941
+         ],
+         [
+          72.621,
+          2.843,
+          0.991834
+         ],
+         [
+          72.083,
+          2.864,
+          0.992528
+         ],
+         [
+          71.724,
+          2.879,
+          0.992925
+         ],
+         [
+          71.364,
+          2.893,
+          0.99372
+         ],
+         [
+          71.005,
+          2.908,
+          0.994316
+         ],
+         [
+          70.646,
+          2.922,
+          0.994615
+         ],
+         [
+          70.197,
+          2.941,
+          0.995012
+         ],
+         [
+          69.928,
+          2.953,
+          0.995311
+         ],
+         [
+          69.39,
+          2.975,
+          0.99561
+         ],
+         [
+          68.671,
+          2.876,
+          0.996008
+         ],
+         [
+          68.492,
+          2.883,
+          0.996307
+         ],
+         [
+          67.953,
+          2.906,
+          0.996606
+         ],
+         [
+          67.325,
+          2.933,
+          0.997004
+         ],
+         [
+          66.427,
+          2.973,
+          0.997304
+         ],
+         [
+          65.619,
+          3.01,
+          0.997603
+         ],
+         [
+          65.26,
+          3.026,
+          0.997802
+         ],
+         [
+          64.363,
+          3.068,
+          0.998102
+         ],
+         [
+          63.016,
+          3.134,
+          0.998401
+         ],
+         [
+          61.041,
+          3.235,
+          0.998701
+         ],
+         [
+          59.156,
+          3.338,
+          0.999
+         ],
+         [
+          55.566,
+          3.231,
+          0.9993
+         ],
+         [
+          50.18,
+          3.041,
+          0.9995
+         ],
+         [
+          33.214,
+          2.432,
+          0.9998
+         ]
+        ]
+       }
+      }
+     },
+     "test": {
+      "made": true,
+      "bills": 100,
+      "wrong": 319,
+      "ocr": 305,
+      "token": 266.0,
+      "ocr_percent": 95.61,
+      "token_percent": 83.39,
+      "difference": 12.23,
+      "low": 5.28,
+      "high": 20.44,
+      "bills_better": 21,
+      "bills_worse": 3,
+      "p": 0.0003,
+      "difference_on_name_strips_amount": 28.0,
+      "fields": {
+       "batch": {
+        "wrong": 78,
+        "flagged": 154,
+        "ocr": 64,
+        "token": 53.0
+       },
+       "expiry": {
+        "wrong": 1,
+        "flagged": 31,
+        "ocr": 1,
+        "token": 1.0
+       },
+       "name": {
+        "wrong": 0,
+        "flagged": 20,
+        "ocr": 0,
+        "token": 0.0
+       },
+       "strips": {
+        "wrong": 8,
+        "flagged": 206,
+        "ocr": 8,
+        "token": 3.0
+       },
+       "amount": {
+        "wrong": 232,
+        "flagged": 243,
+        "ocr": 232,
+        "token": 209.0
+       }
+      },
+      "verdict": "plain OCR catches more"
+     },
+     "matcher": {
+      "lean": {
+       "label": "Aushank, as the app runs it",
+       "silently_wrong": 72,
+       "caught": 70,
+       "eye_checks_per_100": 1.8
+      },
+      "near_expiry": {
+       "label": "Patram + fuzzy match + expiry",
+       "silently_wrong": 72,
+       "caught": 45,
+       "eye_checks_per_100": 1.44
+      }
+     }
+    },
+    "ocr": {
+     "label": "Plain OCR",
+     "fields": {
+      "batch": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1113,
+       "right": 992,
+       "wrong": 102,
+       "blank": 11,
+       "not_shown": 8,
+       "all_wrong": 121,
+       "silent": {
+        "values": 110,
+        "misread": 102,
+        "skipped": 8,
+        "per_100": 9.88,
+        "low": 6.59,
+        "high": 13.73,
+        "misread_per_100": 9.16,
+        "skipped_per_100": 0.72
+       },
+       "signals": {
+        "probability_35": {
+         "label": "Least certain token below 0.35",
+         "flagged": 11,
+         "rows_added": 0,
+         "wrong": 121,
+         "caught": 11,
+         "passed": 110,
+         "few": false,
+         "flagged_per_100": 0.99,
+         "flagged_low": 0.39,
+         "flagged_high": 1.69,
+         "caught_percent": 9.09,
+         "caught_low": 3.6,
+         "caught_high": 16.98,
+         "coverage_percent": 99.01,
+         "risk_per_100": 9.98,
+         "more_than_chance": true
+        },
+        "probability_70": {
+         "label": "Least certain token below 0.70",
+         "flagged": 11,
+         "rows_added": 0,
+         "wrong": 121,
+         "caught": 11,
+         "passed": 110,
+         "few": false,
+         "flagged_per_100": 0.99,
+         "flagged_low": 0.39,
+         "flagged_high": 1.69,
+         "caught_percent": 9.09,
+         "caught_low": 3.6,
+         "caught_high": 16.98,
+         "coverage_percent": 99.01,
+         "risk_per_100": 9.98,
+         "more_than_chance": true
+        },
+        "probability_90": {
+         "label": "Least certain token below 0.90",
+         "flagged": 21,
+         "rows_added": 0,
+         "wrong": 121,
+         "caught": 20,
+         "passed": 101,
+         "few": false,
+         "flagged_per_100": 1.89,
+         "flagged_low": 0.91,
+         "flagged_high": 3.06,
+         "caught_percent": 16.53,
+         "caught_low": 8.59,
+         "caught_high": 25.23,
+         "coverage_percent": 98.11,
+         "risk_per_100": 9.25,
+         "more_than_chance": true
+        },
+        "probability_99": {
+         "label": "Least certain token below 0.99",
+         "flagged": 119,
+         "rows_added": 0,
+         "wrong": 121,
+         "caught": 61,
+         "passed": 60,
+         "few": false,
+         "flagged_per_100": 10.69,
+         "flagged_low": 7.57,
+         "flagged_high": 14.42,
+         "caught_percent": 50.41,
+         "caught_low": 38.09,
+         "caught_high": 63.3,
+         "coverage_percent": 89.31,
+         "risk_per_100": 6.04,
+         "more_than_chance": true
+        }
+       },
+       "curves": {
+        "probability": [
+         [
+          99.012,
+          9.982,
+          0.0
+         ],
+         [
+          98.832,
+          9.818,
+          0.861741
+         ],
+         [
+          98.562,
+          9.572,
+          0.882409
+         ],
+         [
+          98.383,
+          9.406,
+          0.884352
+         ],
+         [
+          98.113,
+          9.249,
+          0.908373
+         ],
+         [
+          97.844,
+          8.999,
+          0.915395
+         ],
+         [
+          97.574,
+          8.84,
+          0.924317
+         ],
+         [
+          97.305,
+          8.772,
+          0.929229
+         ],
+         [
+          97.035,
+          8.611,
+          0.935944
+         ],
+         [
+          96.855,
+          8.534,
+          0.941294
+         ],
+         [
+          96.586,
+          8.465,
+          0.944216
+         ],
+         [
+          96.316,
+          8.302,
+          0.948285
+         ],
+         [
+          95.957,
+          8.24,
+          0.950089
+         ],
+         [
+          95.687,
+          8.169,
+          0.954278
+         ],
+         [
+          95.508,
+          8.184,
+          0.956667
+         ],
+         [
+          95.238,
+          8.019,
+          0.95887
+         ],
+         [
+          94.969,
+          7.852,
+          0.961462
+         ],
+         [
+          94.609,
+          7.787,
+          0.964062
+         ],
+         [
+          94.34,
+          7.714,
+          0.966572
+         ],
+         [
+          94.16,
+          7.634,
+          0.970154
+         ],
+         [
+          93.89,
+          7.56,
+          0.971611
+         ],
+         [
+          93.531,
+          7.397,
+          0.973361
+         ],
+         [
+          93.172,
+          7.329,
+          0.974725
+         ],
+         [
+          92.902,
+          7.157,
+          0.975895
+         ],
+         [
+          92.633,
+          7.081,
+          0.97736
+         ],
+         [
+          92.453,
+          7.094,
+          0.978632
+         ],
+         [
+          92.183,
+          6.92,
+          0.979513
+         ],
+         [
+          91.914,
+          6.843,
+          0.981277
+         ],
+         [
+          91.554,
+          6.869,
+          0.982063
+         ],
+         [
+          91.285,
+          6.89,
+          0.982652
+         ],
+         [
+          91.015,
+          6.713,
+          0.983045
+         ],
+         [
+          90.746,
+          6.436,
+          0.983734
+         ],
+         [
+          90.476,
+          6.356,
+          0.984521
+         ],
+         [
+          90.207,
+          6.175,
+          0.986985
+         ],
+         [
+          89.937,
+          6.194,
+          0.988072
+         ],
+         [
+          89.668,
+          6.012,
+          0.988961
+         ],
+         [
+          89.398,
+          6.03,
+          0.989951
+         ],
+         [
+          89.128,
+          5.948,
+          0.990446
+         ],
+         [
+          88.859,
+          5.966,
+          0.991734
+         ],
+         [
+          88.589,
+          5.882,
+          0.992032
+         ],
+         [
+          88.23,
+          5.703,
+          0.992627
+         ],
+         [
+          87.96,
+          5.516,
+          0.992925
+         ],
+         [
+          87.421,
+          5.344,
+          0.993819
+         ],
+         [
+          87.152,
+          5.155,
+          0.994217
+         ],
+         [
+          86.882,
+          4.964,
+          0.994714
+         ],
+         [
+          86.343,
+          4.787,
+          0.995012
+         ],
+         [
+          85.984,
+          4.493,
+          0.995908
+         ],
+         [
+          85.624,
+          4.512,
+          0.996207
+         ],
+         [
+          84.906,
+          4.127,
+          0.996905
+         ],
+         [
+          84.277,
+          4.051,
+          0.997204
+         ],
+         [
+          83.827,
+          3.859,
+          0.997603
+         ],
+         [
+          83.558,
+          3.763,
+          0.997802
+         ],
+         [
+          82.659,
+          3.804,
+          0.998102
+         ],
+         [
+          82.12,
+          3.829,
+          0.998401
+         ],
+         [
+          80.773,
+          3.226,
+          0.998701
+         ],
+         [
+          80.054,
+          3.143,
+          0.999
+         ],
+         [
+          78.167,
+          3.103,
+          0.9993
+         ],
+         [
+          76.55,
+          2.817,
+          0.9995
+         ],
+         [
+          70.62,
+          2.036,
+          0.9998
+         ],
+         [
+          0.719,
+          100.0,
+          1.01
+         ]
+        ]
+       }
+      },
+      "expiry": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 1095,
+       "wrong": 5,
+       "blank": 6,
+       "not_shown": 8,
+       "all_wrong": 19,
+       "silent": {
+        "values": 13,
+        "misread": 5,
+        "skipped": 8,
+        "per_100": 1.17,
+        "low": 0.44,
+        "high": 2.19,
+        "misread_per_100": 0.45,
+        "skipped_per_100": 0.72
+       },
+       "signals": {}
+      },
+      "name": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 1105,
+       "wrong": 1,
+       "blank": 0,
+       "not_shown": 8,
+       "all_wrong": 9,
+       "silent": {
+        "values": 9,
+        "misread": 1,
+        "skipped": 8,
+        "per_100": 0.81,
+        "low": 0.28,
+        "high": 1.47,
+        "misread_per_100": 0.09,
+        "skipped_per_100": 0.72
+       },
+       "signals": {}
+      },
+      "strips": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 923,
+       "wrong": 5,
+       "blank": 178,
+       "not_shown": 8,
+       "all_wrong": 191,
+       "silent": {
+        "values": 13,
+        "misread": 5,
+        "skipped": 8,
+        "per_100": 1.17,
+        "low": 0.4,
+        "high": 2.14,
+        "misread_per_100": 0.45,
+        "skipped_per_100": 0.72
+       },
+       "signals": {}
+      },
+      "amount": {
+       "labels": "known exactly",
+       "bills": 100,
+       "values": 1114,
+       "right": 909,
+       "wrong": 0,
+       "blank": 197,
+       "not_shown": 8,
+       "all_wrong": 205,
+       "silent": {
+        "values": 8,
+        "misread": 0,
+        "skipped": 8,
+        "per_100": 0.72,
+        "low": 0.24,
+        "high": 1.36,
+        "misread_per_100": 0.0,
+        "skipped_per_100": 0.72
+       },
+       "signals": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}

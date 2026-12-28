@@ -1,0 +1,10305 @@
+{
+ "what": "Aushank on the 340 invented pages of the V3 confirmation, against Patram alone and plain OCR alone. Rules: docs/v3/ELIGIBLE_PROTOCOL.md, registered before a page of these was scored. Recorded replies only, no model is called.",
+ "kind": "registered confirmation on pages nobody had seen",
+ "thresholds": {
+  "near_expiry": -0.9427,
+  "ocr_part": -0.4855,
+  "fo_part": -0.2449
+ },
+ "not_read": [],
+ "pages": 340,
+ "printed_rows": 3354,
+ "recalls": 3354,
+ "systems": {
+  "Patram exact": {
+   "slips": {
+    "count": 257.0,
+    "of": 3354.0,
+    "per_100": 7.66,
+    "low": 5.81,
+    "high": 9.8
+   },
+   "work": {
+    "count": 9.0,
+    "of": 3354.0,
+    "per_100": 0.27,
+    "low": 0.09,
+    "high": 0.48
+   },
+   "pages_with_a_slip": 103,
+   "false_stops": 1,
+   "pages_to_count": 0
+  },
+  "Patram tolerant": {
+   "slips": {
+    "count": 100.0,
+    "of": 3354.0,
+    "per_100": 2.98,
+    "low": 1.81,
+    "high": 4.38
+   },
+   "work": {
+    "count": 25.0,
+    "of": 3354.0,
+    "per_100": 0.75,
+    "low": 0.46,
+    "high": 1.07
+   },
+   "pages_with_a_slip": 36,
+   "false_stops": 1,
+   "pages_to_count": 0
+  },
+  "OCR exact": {
+   "slips": {
+    "count": 342.0,
+    "of": 3354.0,
+    "per_100": 10.2,
+    "low": 8.37,
+    "high": 12.13
+   },
+   "work": {
+    "count": 31.0,
+    "of": 3354.0,
+    "per_100": 0.92,
+    "low": 0.59,
+    "high": 1.27
+   },
+   "pages_with_a_slip": 141,
+   "false_stops": 0,
+   "pages_to_count": 0
+  },
+  "OCR tolerant": {
+   "slips": {
+    "count": 93.0,
+    "of": 3354.0,
+    "per_100": 2.77,
+    "low": 2.05,
+    "high": 3.59
+   },
+   "work": {
+    "count": 51.0,
+    "of": 3354.0,
+    "per_100": 1.52,
+    "low": 1.11,
+    "high": 1.97
+   },
+   "pages_with_a_slip": 67,
+   "false_stops": 0,
+   "pages_to_count": 0
+  },
+  "Aushank": {
+   "slips": {
+    "count": 26.0,
+    "of": 3354.0,
+    "per_100": 0.78,
+    "low": 0.4,
+    "high": 1.23
+   },
+   "work": {
+    "count": 63.0,
+    "of": 3354.0,
+    "per_100": 1.88,
+    "low": 0.79,
+    "high": 3.62
+   },
+   "pages_with_a_slip": 19,
+   "false_stops": 1,
+   "pages_to_count": 5
+  },
+  "Aushank, threshold as shipped": {
+   "slips": {
+    "count": 28.0,
+    "of": 3354.0,
+    "per_100": 0.83,
+    "low": 0.44,
+    "high": 1.29
+   },
+   "work": {
+    "count": 63.0,
+    "of": 3354.0,
+    "per_100": 1.88,
+    "low": 0.79,
+    "high": 3.62
+   },
+   "pages_with_a_slip": 21,
+   "false_stops": 1,
+   "pages_to_count": 5
+  }
+ },
+ "tests_in_order": [
+  {
+   "slips": "Aushank against Patram exact",
+   "first": 26.0,
+   "second": 257.0,
+   "difference_per_100": -6.89,
+   "low": -8.83,
+   "high": -5.16,
+   "pages_better": 97,
+   "pages_worse": 1,
+   "p": 0.0,
+   "verdict": "fewer"
+  },
+  {
+   "slips": "Aushank against OCR tolerant",
+   "first": 26.0,
+   "second": 93.0,
+   "difference_per_100": -2.0,
+   "low": -2.71,
+   "high": -1.37,
+   "pages_better": 55,
+   "pages_worse": 6,
+   "p": 0.0,
+   "verdict": "fewer"
+  },
+  {
+   "slips": "Aushank against Patram tolerant",
+   "first": 26.0,
+   "second": 100.0,
+   "difference_per_100": -2.21,
+   "low": -3.48,
+   "high": -1.14,
+   "pages_better": 28,
+   "pages_worse": 5,
+   "p": 7e-05,
+   "verdict": "fewer"
+  },
+  {
+   "slips": "Patram tolerant against OCR tolerant",
+   "first": 100.0,
+   "second": 93.0,
+   "difference_per_100": 0.21,
+   "low": -1.09,
+   "high": 1.62,
+   "pages_better": 58,
+   "pages_worse": 29,
+   "p": 0.00248,
+   "verdict": "no difference shown"
+  }
+ ],
+ "work_beside_the_tests": {
+  "Aushank against Patram exact": {
+   "first": 63.0,
+   "second": 9.0,
+   "difference_per_100": 1.61,
+   "low": 0.54,
+   "high": 3.35,
+   "pages_better": 3,
+   "pages_worse": 24,
+   "p": 5e-05,
+   "verdict": "more"
+  },
+  "Aushank against OCR tolerant": {
+   "first": 63.0,
+   "second": 51.0,
+   "difference_per_100": 0.36,
+   "low": -0.7,
+   "high": 2.01,
+   "pages_better": 30,
+   "pages_worse": 15,
+   "p": 0.0357,
+   "verdict": "no difference shown"
+  },
+  "Aushank against Patram tolerant": {
+   "first": 63.0,
+   "second": 25.0,
+   "difference_per_100": 1.13,
+   "low": 0.06,
+   "high": 2.88,
+   "pages_better": 10,
+   "pages_worse": 15,
+   "p": 0.42436,
+   "verdict": "no difference shown"
+  },
+  "Patram tolerant against OCR tolerant": {
+   "first": 25.0,
+   "second": 51.0,
+   "difference_per_100": -0.78,
+   "low": -1.27,
+   "high": -0.3,
+   "pages_better": 34,
+   "pages_worse": 12,
+   "p": 0.00164,
+   "verdict": "fewer"
+  }
+ },
+ "same_budget": {
+  "at most 1 rows of 100": {
+   "Patram exact": {
+    "slips": 257,
+    "rows_to_look_at": 9,
+    "bills_with_a_slip": 103
+   },
+   "Patram tolerant": {
+    "slips": 99,
+    "rows_to_look_at": 33,
+    "bills_with_a_slip": 35
+   },
+   "OCR exact": {
+    "slips": 342,
+    "rows_to_look_at": 31,
+    "bills_with_a_slip": 141
+   },
+   "OCR tolerant": {
+    "slips": 119,
+    "rows_to_look_at": 33,
+    "bills_with_a_slip": 79
+   },
+   "Aushank": null,
+   "Aushank, threshold as shipped": null
+  },
+  "at most 2 rows of 100": {
+   "Patram exact": {
+    "slips": 257,
+    "rows_to_look_at": 9,
+    "bills_with_a_slip": 103
+   },
+   "Patram tolerant": {
+    "slips": 99,
+    "rows_to_look_at": 67,
+    "bills_with_a_slip": 35
+   },
+   "OCR exact": {
+    "slips": 342,
+    "rows_to_look_at": 31,
+    "bills_with_a_slip": 141
+   },
+   "OCR tolerant": {
+    "slips": 91,
+    "rows_to_look_at": 67,
+    "bills_with_a_slip": 65
+   },
+   "Aushank": {
+    "slips": 25,
+    "rows_to_look_at": 67,
+    "bills_with_a_slip": 19
+   },
+   "Aushank, threshold as shipped": {
+    "slips": 25,
+    "rows_to_look_at": 67,
+    "bills_with_a_slip": 19
+   }
+  },
+  "at most 3 rows of 100": {
+   "Patram exact": {
+    "slips": 257,
+    "rows_to_look_at": 9,
+    "bills_with_a_slip": 103
+   },
+   "Patram tolerant": {
+    "slips": 99,
+    "rows_to_look_at": 98,
+    "bills_with_a_slip": 35
+   },
+   "OCR exact": {
+    "slips": 342,
+    "rows_to_look_at": 31,
+    "bills_with_a_slip": 141
+   },
+   "OCR tolerant": {
+    "slips": 86,
+    "rows_to_look_at": 93,
+    "bills_with_a_slip": 61
+   },
+   "Aushank": {
+    "slips": 22,
+    "rows_to_look_at": 88,
+    "bills_with_a_slip": 18
+   },
+   "Aushank, threshold as shipped": {
+    "slips": 22,
+    "rows_to_look_at": 88,
+    "bills_with_a_slip": 18
+   }
+  },
+  "at most 5 rows of 100": {
+   "Patram exact": {
+    "slips": 257,
+    "rows_to_look_at": 9,
+    "bills_with_a_slip": 103
+   },
+   "Patram tolerant": {
+    "slips": 86,
+    "rows_to_look_at": 167,
+    "bills_with_a_slip": 27
+   },
+   "OCR exact": {
+    "slips": 342,
+    "rows_to_look_at": 31,
+    "bills_with_a_slip": 141
+   },
+   "OCR tolerant": {
+    "slips": 85,
+    "rows_to_look_at": 135,
+    "bills_with_a_slip": 60
+   },
+   "Aushank": {
+    "slips": 22,
+    "rows_to_look_at": 88,
+    "bills_with_a_slip": 18
+   },
+   "Aushank, threshold as shipped": {
+    "slips": 22,
+    "rows_to_look_at": 88,
+    "bills_with_a_slip": 18
+   }
+  },
+  "at most 10 rows of 100": {
+   "Patram exact": {
+    "slips": 257,
+    "rows_to_look_at": 9,
+    "bills_with_a_slip": 103
+   },
+   "Patram tolerant": {
+    "slips": 85,
+    "rows_to_look_at": 335,
+    "bills_with_a_slip": 26
+   },
+   "OCR exact": {
+    "slips": 342,
+    "rows_to_look_at": 31,
+    "bills_with_a_slip": 141
+   },
+   "OCR tolerant": {
+    "slips": 70,
+    "rows_to_look_at": 335,
+    "bills_with_a_slip": 53
+   },
+   "Aushank": {
+    "slips": 20,
+    "rows_to_look_at": 307,
+    "bills_with_a_slip": 16
+   },
+   "Aushank, threshold as shipped": {
+    "slips": 20,
+    "rows_to_look_at": 307,
+    "bills_with_a_slip": 16
+   }
+  }
+ },
+ "reading": {
+  "batch": {
+   "patram": {
+    "count": 3088.0,
+    "of": 3354.0,
+    "per_100": 92.07,
+    "low": 89.94,
+    "high": 93.92
+   },
+   "ocr": {
+    "count": 2981.0,
+    "of": 3354.0,
+    "per_100": 88.88,
+    "low": 86.87,
+    "high": 90.72
+   },
+   "either": {
+    "count": 3235.0,
+    "of": 3354.0,
+    "per_100": 96.45,
+    "low": 95.04,
+    "high": 97.6
+   },
+   "patram_minus_ocr": {
+    "difference": 3.19,
+    "low": 1.23,
+    "high": 5.14
+   },
+   "either_minus_patram": {
+    "difference": 4.38,
+    "low": 3.24,
+    "high": 5.68
+   }
+  },
+  "expiry": {
+   "patram": {
+    "count": 3320.0,
+    "of": 3349.0,
+    "per_100": 99.13,
+    "low": 98.64,
+    "high": 99.52
+   },
+   "ocr": {
+    "count": 3256.0,
+    "of": 3349.0,
+    "per_100": 97.22,
+    "low": 96.35,
+    "high": 97.98
+   },
+   "either": {
+    "count": 3342.0,
+    "of": 3349.0,
+    "per_100": 99.79,
+    "low": 99.6,
+    "high": 99.94
+   },
+   "patram_minus_ocr": {
+    "difference": 1.91,
+    "low": 1.08,
+    "high": 2.77
+   },
+   "either_minus_patram": {
+    "difference": 0.66,
+    "low": 0.3,
+    "high": 1.1
+   }
+  },
+  "amount": {
+   "patram": {
+    "count": 2958.0,
+    "of": 3048.0,
+    "per_100": 97.05,
+    "low": 95.7,
+    "high": 98.19
+   },
+   "ocr": {
+    "count": 3010.0,
+    "of": 3048.0,
+    "per_100": 98.75,
+    "low": 98.2,
+    "high": 99.2
+   },
+   "either": {
+    "count": 3043.0,
+    "of": 3048.0,
+    "per_100": 99.84,
+    "low": 99.68,
+    "high": 99.97
+   },
+   "patram_minus_ocr": {
+    "difference": -1.71,
+    "low": -3.13,
+    "high": -0.45
+   },
+   "either_minus_patram": {
+    "difference": 2.79,
+    "low": 1.64,
+    "high": 4.14
+   }
+  },
+  "line": {
+   "patram": {
+    "count": 3016.0,
+    "of": 3354.0,
+    "per_100": 89.92,
+    "low": 87.56,
+    "high": 92.02
+   },
+   "ocr": {
+    "count": 2929.0,
+    "of": 3354.0,
+    "per_100": 87.33,
+    "low": 85.18,
+    "high": 89.27
+   },
+   "either": {
+    "count": 3227.0,
+    "of": 3354.0,
+    "per_100": 96.21,
+    "low": 94.76,
+    "high": 97.4
+   },
+   "either_reader_whole_line": {
+    "count": 3221.0,
+    "of": 3354.0,
+    "per_100": 96.03,
+    "low": 94.58,
+    "high": 97.23
+   },
+   "patram_minus_ocr": {
+    "difference": 2.59,
+    "low": 0.22,
+    "high": 4.88
+   },
+   "either_minus_patram": {
+    "difference": 6.29,
+    "low": 4.78,
+    "high": 8.0
+   }
+  }
+ },
+ "together": {
+  "lines": 3354,
+  "both_right": 2834,
+  "only_patram_right": 254,
+  "only_ocr_right": 147,
+  "both_wrong": 119,
+  "both_wrong_if_independent": 29.58,
+  "both_wrong_if_independent_inside_each_page": 65.76,
+  "phi": {
+   "value": 0.31,
+   "low": 0.23,
+   "high": 0.4
+  },
+  "odds_ratio": {
+   "value": 9.02,
+   "low": 5.78,
+   "high": 13.95
+  },
+  "patram_wrong_rescued": {
+   "value": 55.26,
+   "low": 45.38,
+   "high": 64.66
+  },
+  "ocr_wrong_rescued": {
+   "value": 68.1,
+   "low": 59.04,
+   "high": 76.8
+  },
+  "verdict": "go together"
+ },
+ "kinds": {
+  "patram": {
+   "wrong": 266,
+   "the_other_reader_is_right": 147,
+   "by_kind": {
+    "row missing": {
+     "wrong": 4,
+     "the_other_reader_is_right": 3
+    },
+    "another cell": {
+     "wrong": 10,
+     "the_other_reader_is_right": 5
+    },
+    "number of another row": {
+     "wrong": 3,
+     "the_other_reader_is_right": 1
+    },
+    "blank": {
+     "wrong": 5,
+     "the_other_reader_is_right": 2
+    },
+    "stuck on": {
+     "wrong": 62,
+     "the_other_reader_is_right": 46
+    },
+    "look-alike": {
+     "wrong": 61,
+     "the_other_reader_is_right": 33
+    },
+    "lost or added": {
+     "wrong": 49,
+     "the_other_reader_is_right": 27
+    },
+    "other character": {
+     "wrong": 33,
+     "the_other_reader_is_right": 14
+    },
+    "other text": {
+     "wrong": 39,
+     "the_other_reader_is_right": 16
+    }
+   }
+  },
+  "ocr": {
+   "wrong": 373,
+   "the_other_reader_is_right": 254,
+   "by_kind": {
+    "row missing": {
+     "wrong": 38,
+     "the_other_reader_is_right": 23
+    },
+    "another cell": {
+     "wrong": 15,
+     "the_other_reader_is_right": 10
+    },
+    "number of another row": {
+     "wrong": 1,
+     "the_other_reader_is_right": 0
+    },
+    "blank": {
+     "wrong": 29,
+     "the_other_reader_is_right": 18
+    },
+    "stuck on": {
+     "wrong": 31,
+     "the_other_reader_is_right": 23
+    },
+    "look-alike": {
+     "wrong": 26,
+     "the_other_reader_is_right": 10
+    },
+    "lost or added": {
+     "wrong": 186,
+     "the_other_reader_is_right": 153
+    },
+    "other character": {
+     "wrong": 12,
+     "the_other_reader_is_right": 5
+    },
+    "other text": {
+     "wrong": 35,
+     "the_other_reader_is_right": 12
+    }
+   }
+  }
+ },
+ "both_readers_the_same_wrong_number": 36,
+ "by_part": {
+  "locked": {
+   "pages": 120,
+   "printed_rows": 666,
+   "recalls": 666,
+   "systems": {
+    "Patram exact": {
+     "slips": {
+      "count": 78.0,
+      "of": 666.0,
+      "per_100": 11.71,
+      "low": 7.31,
+      "high": 16.82
+     },
+     "work": {
+      "count": 5.0,
+      "of": 666.0,
+      "per_100": 0.75,
+      "low": 0.14,
+      "high": 1.6
+     },
+     "pages_with_a_slip": 32,
+     "false_stops": 1,
+     "pages_to_count": 0
+    },
+    "Patram tolerant": {
+     "slips": {
+      "count": 61.0,
+      "of": 666.0,
+      "per_100": 9.16,
+      "low": 4.84,
+      "high": 14.33
+     },
+     "work": {
+      "count": 11.0,
+      "of": 666.0,
+      "per_100": 1.65,
+      "low": 0.72,
+      "high": 2.88
+     },
+     "pages_with_a_slip": 20,
+     "false_stops": 1,
+     "pages_to_count": 0
+    },
+    "OCR exact": {
+     "slips": {
+      "count": 32.0,
+      "of": 666.0,
+      "per_100": 4.8,
+      "low": 2.85,
+      "high": 7.03
+     },
+     "work": {
+      "count": 8.0,
+      "of": 666.0,
+      "per_100": 1.2,
+      "low": 0.44,
+      "high": 2.24
+     },
+     "pages_with_a_slip": 24,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "OCR tolerant": {
+     "slips": {
+      "count": 22.0,
+      "of": 666.0,
+      "per_100": 3.3,
+      "low": 1.68,
+      "high": 5.3
+     },
+     "work": {
+      "count": 12.0,
+      "of": 666.0,
+      "per_100": 1.8,
+      "low": 0.75,
+      "high": 3.06
+     },
+     "pages_with_a_slip": 16,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "Aushank": {
+     "slips": {
+      "count": 10.0,
+      "of": 666.0,
+      "per_100": 1.5,
+      "low": 0.31,
+      "high": 3.18
+     },
+     "work": {
+      "count": 10.0,
+      "of": 666.0,
+      "per_100": 1.5,
+      "low": 0.57,
+      "high": 2.76
+     },
+     "pages_with_a_slip": 6,
+     "false_stops": 1,
+     "pages_to_count": 2
+    },
+    "Aushank, threshold as shipped": {
+     "slips": {
+      "count": 10.0,
+      "of": 666.0,
+      "per_100": 1.5,
+      "low": 0.31,
+      "high": 3.18
+     },
+     "work": {
+      "count": 10.0,
+      "of": 666.0,
+      "per_100": 1.5,
+      "low": 0.57,
+      "high": 2.76
+     },
+     "pages_with_a_slip": 6,
+     "false_stops": 1,
+     "pages_to_count": 2
+    }
+   }
+  },
+  "reserved": {
+   "pages": 220,
+   "printed_rows": 2688,
+   "recalls": 2688,
+   "systems": {
+    "Patram exact": {
+     "slips": {
+      "count": 179.0,
+      "of": 2688.0,
+      "per_100": 6.66,
+      "low": 4.75,
+      "high": 8.87
+     },
+     "work": {
+      "count": 4.0,
+      "of": 2688.0,
+      "per_100": 0.15,
+      "low": 0.03,
+      "high": 0.3
+     },
+     "pages_with_a_slip": 71,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "Patram tolerant": {
+     "slips": {
+      "count": 39.0,
+      "of": 2688.0,
+      "per_100": 1.45,
+      "low": 0.65,
+      "high": 2.41
+     },
+     "work": {
+      "count": 14.0,
+      "of": 2688.0,
+      "per_100": 0.52,
+      "low": 0.28,
+      "high": 0.8
+     },
+     "pages_with_a_slip": 16,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "OCR exact": {
+     "slips": {
+      "count": 310.0,
+      "of": 2688.0,
+      "per_100": 11.53,
+      "low": 9.25,
+      "high": 13.93
+     },
+     "work": {
+      "count": 23.0,
+      "of": 2688.0,
+      "per_100": 0.86,
+      "low": 0.51,
+      "high": 1.23
+     },
+     "pages_with_a_slip": 117,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "OCR tolerant": {
+     "slips": {
+      "count": 71.0,
+      "of": 2688.0,
+      "per_100": 2.64,
+      "low": 1.84,
+      "high": 3.6
+     },
+     "work": {
+      "count": 39.0,
+      "of": 2688.0,
+      "per_100": 1.45,
+      "low": 1.01,
+      "high": 1.95
+     },
+     "pages_with_a_slip": 51,
+     "false_stops": 0,
+     "pages_to_count": 0
+    },
+    "Aushank": {
+     "slips": {
+      "count": 16.0,
+      "of": 2688.0,
+      "per_100": 0.6,
+      "low": 0.27,
+      "high": 1.02
+     },
+     "work": {
+      "count": 53.0,
+      "of": 2688.0,
+      "per_100": 1.97,
+      "low": 0.67,
+      "high": 4.03
+     },
+     "pages_with_a_slip": 13,
+     "false_stops": 0,
+     "pages_to_count": 3
+    },
+    "Aushank, threshold as shipped": {
+     "slips": {
+      "count": 18.0,
+      "of": 2688.0,
+      "per_100": 0.67,
+      "low": 0.33,
+      "high": 1.11
+     },
+     "work": {
+      "count": 53.0,
+      "of": 2688.0,
+      "per_100": 1.97,
+      "low": 0.67,
+      "high": 4.03
+     },
+     "pages_with_a_slip": 15,
+     "false_stops": 0,
+     "pages_to_count": 3
+    }
+   }
+  }
+ },
+ "by_family": {
+  "boxed": {
+   "pages": 22,
+   "recalls": 93,
+   "printed_rows": 93,
+   "Patram exact": [
+    4.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    10.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    1
+   ]
+  },
+  "capture": {
+   "pages": 10,
+   "recalls": 58,
+   "printed_rows": 58,
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    4.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    4.0,
+    0
+   ],
+   "Aushank": [
+    4.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    4.0,
+    0
+   ]
+  },
+  "clean": {
+   "pages": 10,
+   "recalls": 63,
+   "printed_rows": 63,
+   "Patram exact": [
+    9.0,
+    0
+   ],
+   "Patram tolerant": [
+    8.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "dense": {
+   "pages": 79,
+   "recalls": 1746,
+   "printed_rows": 1746,
+   "Patram exact": [
+    113.0,
+    2
+   ],
+   "Patram tolerant": [
+    12.0,
+    10
+   ],
+   "OCR exact": [
+    187.0,
+    15
+   ],
+   "OCR tolerant": [
+    21.0,
+    25
+   ],
+   "Aushank": [
+    11.0,
+    40
+   ],
+   "Aushank, threshold as shipped": [
+    11.0,
+    40
+   ]
+  },
+  "dotmatrix": {
+   "pages": 24,
+   "recalls": 248,
+   "printed_rows": 248,
+   "Patram exact": [
+    7.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    29.0,
+    3
+   ],
+   "OCR tolerant": [
+    7.0,
+    5
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "faint_free": {
+   "pages": 10,
+   "recalls": 59,
+   "printed_rows": 59,
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    7.0,
+    0
+   ],
+   "OCR tolerant": [
+    6.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "faint_priced": {
+   "pages": 10,
+   "recalls": 60,
+   "printed_rows": 60,
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    4.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    1
+   ]
+  },
+  "free_row": {
+   "pages": 10,
+   "recalls": 52,
+   "printed_rows": 52,
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "handwritten": {
+   "pages": 19,
+   "recalls": 139,
+   "printed_rows": 139,
+   "Patram exact": [
+    24.0,
+    1
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    41.0,
+    0
+   ],
+   "OCR tolerant": [
+    29.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    10
+   ],
+   "Aushank, threshold as shipped": [
+    2.0,
+    10
+   ]
+  },
+  "hard_codes": {
+   "pages": 10,
+   "recalls": 52,
+   "printed_rows": 52,
+   "Patram exact": [
+    11.0,
+    0
+   ],
+   "Patram tolerant": [
+    4.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    3
+   ],
+   "OCR tolerant": [
+    0.0,
+    3
+   ],
+   "Aushank": [
+    2.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    2.0,
+    0
+   ]
+  },
+  "hidden_fields": {
+   "pages": 10,
+   "recalls": 64,
+   "printed_rows": 64,
+   "Patram exact": [
+    7.0,
+    0
+   ],
+   "Patram tolerant": [
+    3.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    3
+   ],
+   "OCR tolerant": [
+    2.0,
+    4
+   ],
+   "Aushank": [
+    3.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    3.0,
+    1
+   ]
+  },
+  "maker_beside": {
+   "pages": 10,
+   "recalls": 66,
+   "printed_rows": 66,
+   "Patram exact": [
+    23.0,
+    0
+   ],
+   "Patram tolerant": [
+    22.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "open": {
+   "pages": 19,
+   "recalls": 113,
+   "printed_rows": 113,
+   "Patram exact": [
+    29.0,
+    0
+   ],
+   "Patram tolerant": [
+    25.0,
+    1
+   ],
+   "OCR exact": [
+    27.0,
+    2
+   ],
+   "OCR tolerant": [
+    9.0,
+    4
+   ],
+   "Aushank": [
+    3.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    3.0,
+    2
+   ]
+  },
+  "repeated": {
+   "pages": 10,
+   "recalls": 52,
+   "printed_rows": 52,
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    2.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reversed": {
+   "pages": 19,
+   "recalls": 135,
+   "printed_rows": 135,
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    7.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "row_damage": {
+   "pages": 10,
+   "recalls": 66,
+   "printed_rows": 66,
+   "Patram exact": [
+    2.0,
+    3
+   ],
+   "Patram tolerant": [
+    0.0,
+    3
+   ],
+   "OCR exact": [
+    5.0,
+    2
+   ],
+   "OCR tolerant": [
+    3.0,
+    3
+   ],
+   "Aushank": [
+    0.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    2
+   ]
+  },
+  "ruled": {
+   "pages": 24,
+   "recalls": 47,
+   "printed_rows": 47,
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    3
+   ],
+   "OCR tolerant": [
+    0.0,
+    3
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "shared_band": {
+   "pages": 10,
+   "recalls": 55,
+   "printed_rows": 55,
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "thin": {
+   "pages": 10,
+   "recalls": 19,
+   "printed_rows": 19,
+   "Patram exact": [
+    17.0,
+    2
+   ],
+   "Patram tolerant": [
+    17.0,
+    4
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    6
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    6
+   ]
+  },
+  "voucher": {
+   "pages": 14,
+   "recalls": 167,
+   "printed_rows": 167,
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    7.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  }
+ },
+ "pages_one_by_one": {
+  "locked:v3l-001": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-002": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-003": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-004": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-005": {
+   "Patram exact": [
+    7.0,
+    0
+   ],
+   "Patram tolerant": [
+    7.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-006": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-007": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-008": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-009": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-010": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-011": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-012": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-013": {
+   "Patram exact": [
+    0.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-014": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-015": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-016": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-017": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-018": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-019": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-020": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "locked:v3l-021": {
+   "Patram exact": [
+    0.0,
+    2
+   ],
+   "Patram tolerant": [
+    0.0,
+    2
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    2
+   ]
+  },
+  "locked:v3l-022": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    2.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    2
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "locked:v3l-023": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-024": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-025": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-026": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-027": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-028": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-029": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-030": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-031": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-032": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-033": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-034": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-035": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    3.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-036": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-037": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-038": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-039": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-040": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-041": {
+   "Patram exact": [
+    6.0,
+    0
+   ],
+   "Patram tolerant": [
+    6.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-042": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-043": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-044": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-045": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-046": {
+   "Patram exact": [
+    0.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-047": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-048": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-049": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-050": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-051": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-052": {
+   "Patram exact": [
+    8.0,
+    0
+   ],
+   "Patram tolerant": [
+    8.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-053": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-054": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    2.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-055": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-056": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-057": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    4.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    2
+   ],
+   "OCR tolerant": [
+    0.0,
+    2
+   ],
+   "Aushank": [
+    2.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    2.0,
+    0
+   ]
+  },
+  "locked:v3l-058": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-059": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-060": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-061": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-062": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    3.0,
+    2
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-063": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "locked:v3l-064": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-065": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-066": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-067": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    3.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-068": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-069": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-070": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    2.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-071": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-072": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-073": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-074": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-075": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-076": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-077": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-078": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-079": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-080": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-081": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-082": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-083": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-084": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-085": {
+   "Patram exact": [
+    8.0,
+    0
+   ],
+   "Patram tolerant": [
+    8.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-086": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-087": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-088": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-089": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-090": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-091": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    2.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    2
+   ]
+  },
+  "locked:v3l-092": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-093": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-094": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-095": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-096": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "locked:v3l-097": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-098": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-099": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-100": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    4.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    4.0,
+    0
+   ],
+   "Aushank": [
+    4.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    4.0,
+    0
+   ]
+  },
+  "locked:v3l-101": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-102": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-103": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    3.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-104": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-105": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-106": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-107": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-108": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-109": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-110": {
+   "Patram exact": [
+    1.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "locked:v3l-111": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-112": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-113": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-114": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-115": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-116": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-117": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-118": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-119": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "locked:v3l-120": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0155": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0185": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0010": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0025": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    7.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0145": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0295": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0067": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    1
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0153": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0148": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0057": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0121": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0298": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0167": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0294": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0104": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0066": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0103": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0026": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0247": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0130": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0183": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0082": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0134": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0156": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0071": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0049": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0137": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0036": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0306": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0244": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0233": {
+   "Patram exact": [
+    17.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    10.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0301": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0220": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0056": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0258": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0310": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0217": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0319": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0250": {
+   "Patram exact": [
+    5.0,
+    0
+   ],
+   "Patram tolerant": [
+    5.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0271": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0138": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0251": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0228": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0040": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0077": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0296": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0223": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0186": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0164": {
+   "Patram exact": [
+    1.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    2
+   ]
+  },
+  "reserved:test-0206": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0050": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0171": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0009": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0272": {
+   "Patram exact": [
+    5.0,
+    0
+   ],
+   "Patram tolerant": [
+    5.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0016": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0117": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0309": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0092": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0079": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0197": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0238": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0146": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0209": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0002": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0142": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0084": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0165": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0304": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0277": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0177": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0136": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0266": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0166": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0078": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0038": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0094": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0091": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0053": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0232": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    11.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0115": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0088": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0031": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0263": {
+   "Patram exact": [
+    16.0,
+    0
+   ],
+   "Patram tolerant": [
+    5.0,
+    0
+   ],
+   "OCR exact": [
+    16.0,
+    2
+   ],
+   "OCR tolerant": [
+    6.0,
+    3
+   ],
+   "Aushank": [
+    4.0,
+    3
+   ],
+   "Aushank, threshold as shipped": [
+    4.0,
+    3
+   ]
+  },
+  "reserved:test-0237": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0072": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0202": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0069": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0141": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0095": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0303": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0015": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0318": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0043": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0308": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0267": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0011": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0207": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0201": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0024": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    2.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0188": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0268": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0150": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0045": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0170": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0021": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0273": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0083": {
+   "Patram exact": [
+    0.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0074": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0297": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0222": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0113": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0140": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0058": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0168": {
+   "Patram exact": [
+    0.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0284": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0246": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0274": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0125": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0317": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0256": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0105": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    1
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0037": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0169": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0124": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0279": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0076": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0182": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0108": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0302": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0000": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0005": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0047": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0055": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0152": {
+   "Patram exact": [
+    6.0,
+    0
+   ],
+   "Patram tolerant": [
+    6.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0292": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    1
+   ],
+   "OCR tolerant": [
+    3.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0085": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    2
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0204": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    3.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    5
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    5
+   ]
+  },
+  "reserved:test-0178": {
+   "Patram exact": [
+    8.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    8.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0135": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0012": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0062": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0048": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0123": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0090": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0180": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0112": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0046": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0073": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0129": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0213": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    2
+   ],
+   "OCR tolerant": [
+    0.0,
+    2
+   ],
+   "Aushank": [
+    0.0,
+    24
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    24
+   ]
+  },
+  "reserved:test-0260": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0224": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0173": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0102": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0131": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0110": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0159": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0160": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0265": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0200": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0252": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0235": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0099": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0027": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0205": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    8.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0116": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0305": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0216": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0193": {
+   "Patram exact": [
+    0.0,
+    1
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    2
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    2
+   ]
+  },
+  "reserved:test-0195": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    6.0,
+    0
+   ],
+   "OCR tolerant": [
+    5.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0215": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0230": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0013": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0061": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    11.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0249": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0022": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0139": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    6.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0161": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0065": {
+   "Patram exact": [
+    2.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0054": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0081": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0286": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0253": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0032": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0019": {
+   "Patram exact": [
+    5.0,
+    0
+   ],
+   "Patram tolerant": [
+    5.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0042": {
+   "Patram exact": [
+    4.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    0
+   ]
+  },
+  "reserved:test-0285": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    1.0,
+    1
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    1.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    1.0,
+    1
+   ]
+  },
+  "reserved:test-0283": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0270": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0229": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0254": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0262": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0041": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0007": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0001": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    4.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0157": {
+   "Patram exact": [
+    6.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    7.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0264": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0051": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    5.0,
+    0
+   ],
+   "OCR tolerant": [
+    4.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0259": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0128": {
+   "Patram exact": [
+    3.0,
+    0
+   ],
+   "Patram tolerant": [
+    3.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0293": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0006": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0127": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0086": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0030": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    2.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0118": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0033": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    3.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0014": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0144": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0175": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    1
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0018": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0194": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0189": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    1
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    1
+   ],
+   "Aushank": [
+    0.0,
+    1
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    1
+   ]
+  },
+  "reserved:test-0132": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    1.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    4
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    4
+   ]
+  },
+  "reserved:test-0133": {
+   "Patram exact": [
+    1.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    9.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0158": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0299": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0300": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0212": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    0.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  },
+  "reserved:test-0191": {
+   "Patram exact": [
+    0.0,
+    0
+   ],
+   "Patram tolerant": [
+    0.0,
+    0
+   ],
+   "OCR exact": [
+    1.0,
+    0
+   ],
+   "OCR tolerant": [
+    0.0,
+    0
+   ],
+   "Aushank": [
+    0.0,
+    0
+   ],
+   "Aushank, threshold as shipped": [
+    0.0,
+    0
+   ]
+  }
+ }
+}

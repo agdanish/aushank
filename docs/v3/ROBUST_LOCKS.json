@@ -1,0 +1,13 @@
+{
+ "what": "freeze of the robustness test, before Patram or OCR read any of its pictures",
+ "files": {
+  "docs/v3/ROBUST_PROTOCOL.md": "b61b2d44847ba6bbef5d1269b97eeabdc1957db1337c17395f9b841c1c7fcb36",
+  "v3/camera.py": "e396ca28715f08aa5e4a943bc3754c48086ac4bb6cb58a38b3b13bc0f62e9c2d",
+  "scripts/v3/robust.py": "7700de3378d97fbd2b8f7f79907fb3561422af40476b2bc804319fa4cbab7715",
+  "scripts/v3/print_score.py": "b3ffb50dbb55e2c12cd8c947f48008cc496471930a795c543fe3becf1d42647f",
+  "docs/v3/V3_LOCKS.json": "2250466af048b8fe483eca094d5fc4b0fd0b9d91338aa7ce0c8385dbf41ee32f",
+  "v3data/print/seals.json": "3f073930d65cc53fbec3a902ba3c5d947f431217da71c57b062987c589f83901",
+  "results/v3/robust_strengths.json": "73f4bc647d4feb72de373a87e0142bc45063866578ad1d3e20057a420af1baa8",
+  "v3data/robust/seals.json": "361abf6844ef98bf19b788a89e6d35ca34d6676684ca1ab0a8c15156943e7204"
+ }
+}

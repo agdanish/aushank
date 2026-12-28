@@ -1,0 +1,31 @@
+name: launch
+on: [push, workflow_dispatch]
+jobs:
+  start:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, macos-15-intel, ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: python launch.py check
+      - run: python tests/launch_smoke.py
+  without_python:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel, ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: a path with the tools of the system and no Python
+        run: |
+          mkdir "$RUNNER_TEMP/tools"
+          for t in sh uname sysctl dirname mkdir rm curl tar gzip cut sha256sum shasum openssl; do p=$(command -v $t) && ln -s "$p" "$RUNNER_TEMP/tools/$t" || true; done
+          PATH="$RUNNER_TEMP/tools" /bin/sh aushank.sh install
+          PATH="$RUNNER_TEMP/tools" /bin/sh aushank.sh check

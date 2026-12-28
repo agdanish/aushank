@@ -1,0 +1,5629 @@
+{
+ "what": "What each reader adds on the 340 invented bills of the main test, and what a new list does to stored readings (scripts/lab_contribution.py). Recorded replies, no model",
+ "kind": "EXPLORATORY: asked after the main test was scored. The registered result is results/v3/eligible.json and stays as it is",
+ "bills": 340,
+ "lines": 3354,
+ "batches": 3354,
+ "slips_and_work": {
+  "Patram exact": [
+   257,
+   9
+  ],
+  "Patram tolerant": [
+   100,
+   25
+  ],
+  "OCR exact": [
+   342,
+   31
+  ],
+  "OCR tolerant": [
+   93,
+   51
+  ],
+  "Aushank": [
+   26,
+   63
+  ]
+ },
+ "same_as_the_registered_result": true,
+ "reading_of_the_batch_number": {
+  "lines": 3354,
+  "both right": 2834,
+  "only Patram right": 254,
+  "only OCR right": 147,
+  "both wrong": 119,
+  "bills_with_a_line_that_both_misread": 62
+ },
+ "errors_that_go_together": {
+  "both_readers_give_the_same_wrong_number": 36,
+  "of_lines_that_both_misread": 119,
+  "of_these_same_wrong_numbers_Aushank_lets_through": 2,
+  "both_wrong_if_the_readers_were_independent": 29.58,
+  "independent_inside_each_bill": 65.76,
+  "phi": {
+   "value": 0.31,
+   "low": 0.23,
+   "high": 0.4
+  },
+  "source": "results/v3/eligible.json, together"
+ },
+ "slips_of_Aushank_by_reading": {
+  "both readers misread it": 26
+ },
+ "recovered_and_newly_missed": {
+  "Patram exact": {
+   "slips_of_the_rival": 257,
+   "recovered_by_Aushank": 232,
+   "missed_by_both": 25,
+   "newly_missed_by_Aushank": 1,
+   "bills_where_it_recovers": 97,
+   "bills_where_it_newly_misses": 1,
+   "newly_missed_where_the_rival_read_no_number_and_so_asked": 0,
+   "newly_missed": [
+    {
+     "bill": "test-0083",
+     "line": 2,
+     "family": "boxed",
+     "printed": "EA/H/57 1",
+     "Patram_read": "EA",
+     "OCR_read": "Ang-29"
+    }
+   ]
+  },
+  "Patram tolerant": {
+   "slips_of_the_rival": 100,
+   "recovered_by_Aushank": 82,
+   "missed_by_both": 18,
+   "newly_missed_by_Aushank": 8,
+   "bills_where_it_recovers": 28,
+   "bills_where_it_newly_misses": 6,
+   "newly_missed_where_the_rival_read_no_number_and_so_asked": 0,
+   "newly_missed": [
+    {
+     "bill": "test-0037",
+     "line": 11,
+     "family": "dense",
+     "printed": "BVRP60455, TVJK85519",
+     "Patram_read": "BVPR60455, TVJK85519",
+     "OCR_read": "TVJK8551907-28"
+    },
+    {
+     "bill": "test-0077",
+     "line": 11,
+     "family": "dense",
+     "printed": "AW-ZJ9-86-6S20-66",
+     "Patram_read": "AW-ZJP-86-6520-66",
+     "OCR_read": "-6S20-6605/29"
+    },
+    {
+     "bill": "test-0083",
+     "line": 2,
+     "family": "boxed",
+     "printed": "EA/H/57 1",
+     "Patram_read": "EA",
+     "OCR_read": "Ang-29"
+    },
+    {
+     "bill": "test-0178",
+     "line": 23,
+     "family": "dense",
+     "printed": "NH150860",
+     "Patram_read": "1 NH150860",
+     "OCR_read": "1NH150860"
+    },
+    {
+     "bill": "test-0263",
+     "line": 2,
+     "family": "dense",
+     "printed": "SL 401644",
+     "Patram_read": "SK01644",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0263",
+     "line": 14,
+     "family": "dense",
+     "printed": "UL046A237",
+     "Patram_read": "UJ46A237",
+     "OCR_read": "UNA46A237"
+    },
+    {
+     "bill": "test-0263",
+     "line": 15,
+     "family": "dense",
+     "printed": "LTRP1798",
+     "Patram_read": "LXP1798",
+     "OCR_read": "LVP1798"
+    },
+    {
+     "bill": "v3l-096",
+     "line": 4,
+     "family": "hidden_fields",
+     "printed": "AFT-8339",
+     "Patram_read": "AHT 8839",
+     "OCR_read": "GEL30GM"
+    }
+   ]
+  },
+  "OCR exact": {
+   "slips_of_the_rival": 342,
+   "recovered_by_Aushank": 324,
+   "missed_by_both": 18,
+   "newly_missed_by_Aushank": 8,
+   "bills_where_it_recovers": 134,
+   "bills_where_it_newly_misses": 7,
+   "newly_missed_where_the_rival_read_no_number_and_so_asked": 7,
+   "newly_missed": [
+    {
+     "bill": "test-0069",
+     "line": 23,
+     "family": "dense",
+     "printed": "E-RY-164",
+     "Patram_read": "2-E-RY146",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0105",
+     "line": 13,
+     "family": "dense",
+     "printed": "BET61DBA",
+     "Patram_read": "BET16BAA",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0249",
+     "line": 12,
+     "family": "dense",
+     "printed": "VX51-82",
+     "Patram_read": "VX6161",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0263",
+     "line": 2,
+     "family": "dense",
+     "printed": "SL 401644",
+     "Patram_read": "SK01644",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-022",
+     "line": 2,
+     "family": "hidden_fields",
+     "printed": "Z-771",
+     "Patram_read": "PUNAZ776",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-057",
+     "line": 1,
+     "family": "hard_codes",
+     "printed": "166",
+     "Patram_read": "VEDA 166",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-057",
+     "line": 4,
+     "family": "hard_codes",
+     "printed": "378",
+     "Patram_read": "VEDA 378",
+     "OCR_read": "10'S"
+    },
+    {
+     "bill": "v3l-063",
+     "line": 5,
+     "family": "hidden_fields",
+     "printed": "HCK-837",
+     "Patram_read": "JCK183",
+     "OCR_read": null
+    }
+   ]
+  },
+  "OCR tolerant": {
+   "slips_of_the_rival": 93,
+   "recovered_by_Aushank": 76,
+   "missed_by_both": 17,
+   "newly_missed_by_Aushank": 9,
+   "bills_where_it_recovers": 56,
+   "bills_where_it_newly_misses": 8,
+   "newly_missed_where_the_rival_read_no_number_and_so_asked": 7,
+   "newly_missed": [
+    {
+     "bill": "test-0069",
+     "line": 23,
+     "family": "dense",
+     "printed": "E-RY-164",
+     "Patram_read": "2-E-RY146",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0105",
+     "line": 13,
+     "family": "dense",
+     "printed": "BET61DBA",
+     "Patram_read": "BET16BAA",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0178",
+     "line": 23,
+     "family": "dense",
+     "printed": "NH150860",
+     "Patram_read": "1 NH150860",
+     "OCR_read": "1NH150860"
+    },
+    {
+     "bill": "test-0249",
+     "line": 12,
+     "family": "dense",
+     "printed": "VX51-82",
+     "Patram_read": "VX6161",
+     "OCR_read": null
+    },
+    {
+     "bill": "test-0263",
+     "line": 2,
+     "family": "dense",
+     "printed": "SL 401644",
+     "Patram_read": "SK01644",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-022",
+     "line": 2,
+     "family": "hidden_fields",
+     "printed": "Z-771",
+     "Patram_read": "PUNAZ776",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-057",
+     "line": 1,
+     "family": "hard_codes",
+     "printed": "166",
+     "Patram_read": "VEDA 166",
+     "OCR_read": null
+    },
+    {
+     "bill": "v3l-057",
+     "line": 4,
+     "family": "hard_codes",
+     "printed": "378",
+     "Patram_read": "VEDA 378",
+     "OCR_read": "10'S"
+    },
+    {
+     "bill": "v3l-063",
+     "line": 5,
+     "family": "hidden_fields",
+     "printed": "HCK-837",
+     "Patram_read": "JCK183",
+     "OCR_read": null
+    }
+   ]
+  }
+ },
+ "bill_by_bill": {
+  "Patram exact": {
+   "slips": {
+    "first": 26.0,
+    "second": 257.0,
+    "difference_per_100": -6.89,
+    "low": -8.83,
+    "high": -5.16,
+    "pages_better": 97,
+    "pages_worse": 1,
+    "p": 0.0,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 63.0,
+    "second": 9.0,
+    "difference_per_100": 1.61,
+    "low": 0.54,
+    "high": 3.35,
+    "pages_better": 3,
+    "pages_worse": 24,
+    "p": 5e-05,
+    "verdict": "more"
+   }
+  },
+  "Patram tolerant": {
+   "slips": {
+    "first": 26.0,
+    "second": 100.0,
+    "difference_per_100": -2.21,
+    "low": -3.48,
+    "high": -1.14,
+    "pages_better": 28,
+    "pages_worse": 5,
+    "p": 7e-05,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 63.0,
+    "second": 25.0,
+    "difference_per_100": 1.13,
+    "low": 0.06,
+    "high": 2.88,
+    "pages_better": 10,
+    "pages_worse": 15,
+    "p": 0.42436,
+    "verdict": "no difference shown"
+   }
+  },
+  "OCR exact": {
+   "slips": {
+    "first": 26.0,
+    "second": 342.0,
+    "difference_per_100": -9.42,
+    "low": -11.28,
+    "high": -7.72,
+    "pages_better": 133,
+    "pages_worse": 4,
+    "p": 0.0,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 63.0,
+    "second": 31.0,
+    "difference_per_100": 0.95,
+    "low": -0.09,
+    "high": 2.6,
+    "pages_better": 22,
+    "pages_worse": 25,
+    "p": 0.77087,
+    "verdict": "no difference shown"
+   }
+  },
+  "OCR tolerant": {
+   "slips": {
+    "first": 26.0,
+    "second": 93.0,
+    "difference_per_100": -2.0,
+    "low": -2.71,
+    "high": -1.37,
+    "pages_better": 55,
+    "pages_worse": 6,
+    "p": 0.0,
+    "verdict": "fewer"
+   },
+   "work": {
+    "first": 63.0,
+    "second": 51.0,
+    "difference_per_100": 0.36,
+    "low": -0.7,
+    "high": 2.01,
+    "pages_better": 30,
+    "pages_worse": 15,
+    "p": 0.0357,
+    "verdict": "no difference shown"
+   }
+  }
+ },
+ "at_the_same_work": {
+  "lines_to_look_at_for_100_printed": 2,
+  "slips": {
+   "Patram exact": 257,
+   "Patram tolerant": 99,
+   "OCR exact": 342,
+   "OCR tolerant": 91,
+   "Aushank": 25
+  },
+  "lines_to_look_at": {
+   "Patram exact": 9,
+   "Patram tolerant": 67,
+   "OCR exact": 31,
+   "OCR tolerant": 67,
+   "Aushank": 67
+  },
+  "Aushank_against": {
+   "Patram tolerant": {
+    "first": 25.0,
+    "second": 99.0,
+    "difference_per_100": -2.21,
+    "low": -3.5,
+    "high": -1.12,
+    "pages_better": 26,
+    "pages_worse": 4,
+    "p": 6e-05,
+    "verdict": "fewer"
+   },
+   "OCR tolerant": {
+    "first": 25.0,
+    "second": 91.0,
+    "difference_per_100": -1.97,
+    "low": -2.7,
+    "high": -1.33,
+    "pages_better": 54,
+    "pages_worse": 7,
+    "p": 0.0,
+    "verdict": "fewer"
+   }
+  },
+  "limits": "The threshold of every system was moved after the fact on these same bills. The exact systems have no threshold and cannot use the work they are allowed. Our filter had dropped 13 rows of plain OCR; with them OCR tolerant has 82 slips here, not 91 (results/audit/main_trace.json)"
+ },
+ "by_family": {
+  "boxed": {
+   "bills": 22,
+   "batches": 93,
+   "batch_numbers_right": {
+    "patram": 88,
+    "ocr": 83
+   },
+   "slips": {
+    "Patram exact": 4,
+    "Patram tolerant": 0,
+    "OCR exact": 10,
+    "OCR tolerant": 2,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 1.08
+  },
+  "capture": {
+   "bills": 10,
+   "batches": 58,
+   "batch_numbers_right": {
+    "patram": 54,
+    "ocr": 54
+   },
+   "slips": {
+    "Patram exact": 4,
+    "Patram tolerant": 4,
+    "OCR exact": 4,
+    "OCR tolerant": 4,
+    "Aushank": 4
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 6.9
+  },
+  "clean": {
+   "bills": 10,
+   "batches": 63,
+   "batch_numbers_right": {
+    "patram": 54,
+    "ocr": 62
+   },
+   "slips": {
+    "Patram exact": 9,
+    "Patram tolerant": 8,
+    "OCR exact": 1,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "dense": {
+   "bills": 79,
+   "batches": 1746,
+   "batch_numbers_right": {
+    "patram": 1631,
+    "ocr": 1544
+   },
+   "slips": {
+    "Patram exact": 113,
+    "Patram tolerant": 12,
+    "OCR exact": 187,
+    "OCR tolerant": 21,
+    "Aushank": 11
+   },
+   "work": {
+    "Patram exact": 2,
+    "Patram tolerant": 10,
+    "OCR exact": 15,
+    "OCR tolerant": 25,
+    "Aushank": 40
+   },
+   "slips_of_Aushank_per_100": 0.63
+  },
+  "dotmatrix": {
+   "bills": 24,
+   "batches": 248,
+   "batch_numbers_right": {
+    "patram": 241,
+    "ocr": 216
+   },
+   "slips": {
+    "Patram exact": 7,
+    "Patram tolerant": 1,
+    "OCR exact": 29,
+    "OCR tolerant": 7,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 3,
+    "OCR tolerant": 5,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "faint_free": {
+   "bills": 10,
+   "batches": 59,
+   "batch_numbers_right": {
+    "patram": 58,
+    "ocr": 52
+   },
+   "slips": {
+    "Patram exact": 1,
+    "Patram tolerant": 0,
+    "OCR exact": 7,
+    "OCR tolerant": 6,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "faint_priced": {
+   "bills": 10,
+   "batches": 60,
+   "batch_numbers_right": {
+    "patram": 58,
+    "ocr": 56
+   },
+   "slips": {
+    "Patram exact": 2,
+    "Patram tolerant": 1,
+    "OCR exact": 4,
+    "OCR tolerant": 4,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 1.67
+  },
+  "free_row": {
+   "bills": 10,
+   "batches": 52,
+   "batch_numbers_right": {
+    "patram": 52,
+    "ocr": 51
+   },
+   "slips": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 1,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "handwritten": {
+   "bills": 19,
+   "batches": 139,
+   "batch_numbers_right": {
+    "patram": 114,
+    "ocr": 98
+   },
+   "slips": {
+    "Patram exact": 24,
+    "Patram tolerant": 1,
+    "OCR exact": 41,
+    "OCR tolerant": 29,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 10
+   },
+   "slips_of_Aushank_per_100": 0.72
+  },
+  "hard_codes": {
+   "bills": 10,
+   "batches": 52,
+   "batch_numbers_right": {
+    "patram": 41,
+    "ocr": 48
+   },
+   "slips": {
+    "Patram exact": 11,
+    "Patram tolerant": 4,
+    "OCR exact": 1,
+    "OCR tolerant": 0,
+    "Aushank": 2
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 3,
+    "OCR tolerant": 3,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 3.85
+  },
+  "hidden_fields": {
+   "bills": 10,
+   "batches": 64,
+   "batch_numbers_right": {
+    "patram": 57,
+    "ocr": 59
+   },
+   "slips": {
+    "Patram exact": 7,
+    "Patram tolerant": 3,
+    "OCR exact": 2,
+    "OCR tolerant": 2,
+    "Aushank": 3
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 3,
+    "OCR tolerant": 4,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 4.69
+  },
+  "maker_beside": {
+   "bills": 10,
+   "batches": 66,
+   "batch_numbers_right": {
+    "patram": 43,
+    "ocr": 62
+   },
+   "slips": {
+    "Patram exact": 23,
+    "Patram tolerant": 22,
+    "OCR exact": 4,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "open": {
+   "bills": 19,
+   "batches": 113,
+   "batch_numbers_right": {
+    "patram": 84,
+    "ocr": 84
+   },
+   "slips": {
+    "Patram exact": 29,
+    "Patram tolerant": 25,
+    "OCR exact": 27,
+    "OCR tolerant": 9,
+    "Aushank": 3
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 2,
+    "OCR tolerant": 4,
+    "Aushank": 2
+   },
+   "slips_of_Aushank_per_100": 2.65
+  },
+  "repeated": {
+   "bills": 10,
+   "batches": 52,
+   "batch_numbers_right": {
+    "patram": 50,
+    "ocr": 52
+   },
+   "slips": {
+    "Patram exact": 2,
+    "Patram tolerant": 2,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "reversed": {
+   "bills": 19,
+   "batches": 135,
+   "batch_numbers_right": {
+    "patram": 135,
+    "ocr": 128
+   },
+   "slips": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 7,
+    "OCR tolerant": 2,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "row_damage": {
+   "bills": 10,
+   "batches": 66,
+   "batch_numbers_right": {
+    "patram": 61,
+    "ocr": 59
+   },
+   "slips": {
+    "Patram exact": 2,
+    "Patram tolerant": 0,
+    "OCR exact": 5,
+    "OCR tolerant": 3,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 3,
+    "Patram tolerant": 3,
+    "OCR exact": 2,
+    "OCR tolerant": 3,
+    "Aushank": 2
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "ruled": {
+   "bills": 24,
+   "batches": 47,
+   "batch_numbers_right": {
+    "patram": 46,
+    "ocr": 42
+   },
+   "slips": {
+    "Patram exact": 1,
+    "Patram tolerant": 0,
+    "OCR exact": 2,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 3,
+    "OCR tolerant": 3,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "shared_band": {
+   "bills": 10,
+   "batches": 55,
+   "batch_numbers_right": {
+    "patram": 55,
+    "ocr": 53
+   },
+   "slips": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 2,
+    "OCR tolerant": 2,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "thin": {
+   "bills": 10,
+   "batches": 19,
+   "batch_numbers_right": {
+    "patram": 0,
+    "ocr": 18
+   },
+   "slips": {
+    "Patram exact": 17,
+    "Patram tolerant": 17,
+    "OCR exact": 1,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 2,
+    "Patram tolerant": 4,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 6
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "voucher": {
+   "bills": 14,
+   "batches": 167,
+   "batch_numbers_right": {
+    "patram": 166,
+    "ocr": 160
+   },
+   "slips": {
+    "Patram exact": 1,
+    "Patram tolerant": 0,
+    "OCR exact": 7,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  }
+ },
+ "by_layout": {
+  "boxed": {
+   "bills": 40,
+   "batches": 192,
+   "batch_numbers_right": {
+    "patram": 185,
+    "ocr": 178
+   },
+   "slips": {
+    "Patram exact": 6,
+    "Patram tolerant": 0,
+    "OCR exact": 13,
+    "OCR tolerant": 4,
+    "Aushank": 2
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 2,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 1.04
+  },
+  "dense": {
+   "bills": 104,
+   "batches": 1878,
+   "batch_numbers_right": {
+    "patram": 1749,
+    "ocr": 1671
+   },
+   "slips": {
+    "Patram exact": 124,
+    "Patram tolerant": 23,
+    "OCR exact": 190,
+    "OCR tolerant": 22,
+    "Aushank": 12
+   },
+   "work": {
+    "Patram exact": 5,
+    "Patram tolerant": 15,
+    "OCR exact": 17,
+    "OCR tolerant": 27,
+    "Aushank": 45
+   },
+   "slips_of_Aushank_per_100": 0.64
+  },
+  "dotmatrix": {
+   "bills": 45,
+   "batches": 382,
+   "batch_numbers_right": {
+    "patram": 371,
+    "ocr": 344
+   },
+   "slips": {
+    "Patram exact": 11,
+    "Patram tolerant": 2,
+    "OCR exact": 34,
+    "OCR tolerant": 11,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 3,
+    "OCR exact": 4,
+    "OCR tolerant": 7,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 0.26
+  },
+  "handwritten": {
+   "bills": 19,
+   "batches": 139,
+   "batch_numbers_right": {
+    "patram": 114,
+    "ocr": 98
+   },
+   "slips": {
+    "Patram exact": 24,
+    "Patram tolerant": 1,
+    "OCR exact": 41,
+    "OCR tolerant": 29,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 10
+   },
+   "slips_of_Aushank_per_100": 0.72
+  },
+  "open": {
+   "bills": 53,
+   "batches": 289,
+   "batch_numbers_right": {
+    "patram": 206,
+    "ocr": 241
+   },
+   "slips": {
+    "Patram exact": 82,
+    "Patram tolerant": 71,
+    "OCR exact": 43,
+    "OCR tolerant": 20,
+    "Aushank": 10
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 3,
+    "OCR exact": 5,
+    "OCR tolerant": 9,
+    "Aushank": 5
+   },
+   "slips_of_Aushank_per_100": 3.46
+  },
+  "reversed": {
+   "bills": 19,
+   "batches": 135,
+   "batch_numbers_right": {
+    "patram": 135,
+    "ocr": 128
+   },
+   "slips": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 7,
+    "OCR tolerant": 2,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "ruled": {
+   "bills": 46,
+   "batches": 172,
+   "batch_numbers_right": {
+    "patram": 162,
+    "ocr": 161
+   },
+   "slips": {
+    "Patram exact": 9,
+    "Patram tolerant": 3,
+    "OCR exact": 7,
+    "OCR tolerant": 4,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 2,
+    "OCR exact": 4,
+    "OCR tolerant": 5,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "voucher": {
+   "bills": 14,
+   "batches": 167,
+   "batch_numbers_right": {
+    "patram": 166,
+    "ocr": 160
+   },
+   "slips": {
+    "Patram exact": 1,
+    "Patram tolerant": 0,
+    "OCR exact": 7,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  }
+ },
+ "by_quality": {
+  "blurred": {
+   "bills": 9,
+   "batches": 59,
+   "batch_numbers_right": {
+    "patram": 48,
+    "ocr": 48
+   },
+   "slips": {
+    "Patram exact": 11,
+    "Patram tolerant": 6,
+    "OCR exact": 11,
+    "OCR tolerant": 3,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 1.69
+  },
+  "carbon_phone": {
+   "bills": 22,
+   "batches": 281,
+   "batch_numbers_right": {
+    "patram": 251,
+    "ocr": 208
+   },
+   "slips": {
+    "Patram exact": 30,
+    "Patram tolerant": 7,
+    "OCR exact": 71,
+    "OCR tolerant": 3,
+    "Aushank": 2
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 3,
+    "OCR exact": 2,
+    "OCR tolerant": 4,
+    "Aushank": 3
+   },
+   "slips_of_Aushank_per_100": 0.71
+  },
+  "carbon_scan": {
+   "bills": 25,
+   "batches": 300,
+   "batch_numbers_right": {
+    "patram": 265,
+    "ocr": 254
+   },
+   "slips": {
+    "Patram exact": 33,
+    "Patram tolerant": 14,
+    "OCR exact": 43,
+    "OCR tolerant": 9,
+    "Aushank": 6
+   },
+   "work": {
+    "Patram exact": 2,
+    "Patram tolerant": 2,
+    "OCR exact": 3,
+    "OCR tolerant": 5,
+    "Aushank": 6
+   },
+   "slips_of_Aushank_per_100": 2.0
+  },
+  "challenge page": {
+   "bills": 120,
+   "batches": 666,
+   "batch_numbers_right": {
+    "patram": 583,
+    "ocr": 626
+   },
+   "slips": {
+    "Patram exact": 78,
+    "Patram tolerant": 61,
+    "OCR exact": 32,
+    "OCR tolerant": 22,
+    "Aushank": 10
+   },
+   "work": {
+    "Patram exact": 5,
+    "Patram tolerant": 11,
+    "OCR exact": 8,
+    "OCR tolerant": 12,
+    "Aushank": 10
+   },
+   "slips_of_Aushank_per_100": 1.5
+  },
+  "clean_scan": {
+   "bills": 24,
+   "batches": 287,
+   "batch_numbers_right": {
+    "patram": 287,
+    "ocr": 272
+   },
+   "slips": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 15,
+    "OCR tolerant": 3,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "faded_scan": {
+   "bills": 22,
+   "batches": 339,
+   "batch_numbers_right": {
+    "patram": 334,
+    "ocr": 327
+   },
+   "slips": {
+    "Patram exact": 5,
+    "Patram tolerant": 0,
+    "OCR exact": 12,
+    "OCR tolerant": 3,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "forwarded": {
+   "bills": 20,
+   "batches": 266,
+   "batch_numbers_right": {
+    "patram": 234,
+    "ocr": 240
+   },
+   "slips": {
+    "Patram exact": 32,
+    "Patram tolerant": 7,
+    "OCR exact": 26,
+    "OCR tolerant": 4,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 0,
+    "OCR tolerant": 2,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "phone": {
+   "bills": 22,
+   "batches": 223,
+   "batch_numbers_right": {
+    "patram": 216,
+    "ocr": 205
+   },
+   "slips": {
+    "Patram exact": 7,
+    "Patram tolerant": 0,
+    "OCR exact": 17,
+    "OCR tolerant": 4,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 3,
+    "Aushank": 1
+   },
+   "slips_of_Aushank_per_100": 0.45
+  },
+  "phone_hard": {
+   "bills": 26,
+   "batches": 306,
+   "batch_numbers_right": {
+    "patram": 271,
+    "ocr": 250
+   },
+   "slips": {
+    "Patram exact": 34,
+    "Patram tolerant": 5,
+    "OCR exact": 50,
+    "OCR tolerant": 32,
+    "Aushank": 5
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 3,
+    "OCR exact": 6,
+    "OCR tolerant": 8,
+    "Aushank": 36
+   },
+   "slips_of_Aushank_per_100": 1.63
+  },
+  "photocopy": {
+   "bills": 31,
+   "batches": 399,
+   "batch_numbers_right": {
+    "patram": 380,
+    "ocr": 348
+   },
+   "slips": {
+    "Patram exact": 18,
+    "Patram tolerant": 0,
+    "OCR exact": 41,
+    "OCR tolerant": 7,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 10,
+    "OCR tolerant": 14,
+    "Aushank": 4
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "worn_scan": {
+   "bills": 19,
+   "batches": 228,
+   "batch_numbers_right": {
+    "patram": 219,
+    "ocr": 203
+   },
+   "slips": {
+    "Patram exact": 9,
+    "Patram tolerant": 0,
+    "OCR exact": 24,
+    "OCR tolerant": 3,
+    "Aushank": 1
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 0.44
+  }
+ },
+ "worst": {
+  "family_with_most_slips_per_batch": {
+   "family": "capture",
+   "bills": 10,
+   "batches": 58,
+   "batch_numbers_right": {
+    "patram": 54,
+    "ocr": 54
+   },
+   "slips": {
+    "Patram exact": 4,
+    "Patram tolerant": 4,
+    "OCR exact": 4,
+    "OCR tolerant": 4,
+    "Aushank": 4
+   },
+   "work": {
+    "Patram exact": 0,
+    "Patram tolerant": 0,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "slips_of_Aushank_per_100": 6.9
+  },
+  "family_with_most_work_per_line": {
+   "family": "thin",
+   "bills": 10,
+   "batches": 19,
+   "batch_numbers_right": {
+    "patram": 0,
+    "ocr": 18
+   },
+   "slips": {
+    "Patram exact": 17,
+    "Patram tolerant": 17,
+    "OCR exact": 1,
+    "OCR tolerant": 0,
+    "Aushank": 0
+   },
+   "work": {
+    "Patram exact": 2,
+    "Patram tolerant": 4,
+    "OCR exact": 0,
+    "OCR tolerant": 0,
+    "Aushank": 6
+   },
+   "slips_of_Aushank_per_100": 0.0
+  },
+  "three_failures": {
+   "rule": "one bill of the worst family, then the first bills with a slip in the order of the SHA-256 of their names, one of each family",
+   "bills": [
+    {
+     "bill": "v3l-100",
+     "family": "capture",
+     "line": 1,
+     "printed": "54M658",
+     "Patram_read": "SAHA 54M658",
+     "OCR_read": null,
+     "what_happened": {
+      "Patram": "stuck on",
+      "OCR": "row missing"
+     }
+    },
+    {
+     "bill": "test-0250",
+     "family": "open",
+     "line": 1,
+     "printed": "8",
+     "Patram_read": "ZENA 8",
+     "OCR_read": "10'5",
+     "what_happened": {
+      "Patram": "stuck on",
+      "OCR": "other text"
+     }
+    },
+    {
+     "bill": "test-0263",
+     "family": "dense",
+     "line": 2,
+     "printed": "SL 401644",
+     "Patram_read": "SK01644",
+     "OCR_read": null,
+     "what_happened": {
+      "Patram": "other text",
+      "OCR": "blank"
+     }
+    }
+   ]
+  },
+  "families_where_Aushank_has_more_slips_than_a_rival": {
+   "Patram exact": [],
+   "Patram tolerant": [
+    "boxed"
+   ],
+   "OCR exact": [
+    "hard_codes",
+    "hidden_fields"
+   ],
+   "OCR tolerant": [
+    "hard_codes",
+    "hidden_fields"
+   ]
+  }
+ },
+ "review": {
+  "Patram exact": {
+   "lines_to_look_at": 9,
+   "for_100_bills": 2.6,
+   "for_100_lines": 0.27,
+   "bills_with_any_work": 8,
+   "bills_to_count_whole": 0,
+   "false_STOP": 1
+  },
+  "Patram tolerant": {
+   "lines_to_look_at": 25,
+   "for_100_bills": 7.4,
+   "for_100_lines": 0.75,
+   "bills_with_any_work": 23,
+   "bills_to_count_whole": 0,
+   "false_STOP": 1
+  },
+  "OCR exact": {
+   "lines_to_look_at": 31,
+   "for_100_bills": 9.1,
+   "for_100_lines": 0.92,
+   "bills_with_any_work": 28,
+   "bills_to_count_whole": 0,
+   "false_STOP": 0
+  },
+  "OCR tolerant": {
+   "lines_to_look_at": 51,
+   "for_100_bills": 15.0,
+   "for_100_lines": 1.52,
+   "bills_with_any_work": 45,
+   "bills_to_count_whole": 0,
+   "false_STOP": 0
+  },
+  "Aushank": {
+   "lines_to_look_at": 63,
+   "for_100_bills": 18.5,
+   "for_100_lines": 1.88,
+   "bills_with_any_work": 27,
+   "bills_to_count_whole": 5,
+   "false_STOP": 1
+  },
+  "of the work of Aushank, lines of bills to be counted": 36
+ },
+ "without_one_family_at_a_time": {
+  "Patram exact": {
+   "slips": {
+    "all_bills": -6.89,
+    "lowest": -8.02,
+    "highest": -6.33,
+    "verdict_on_all_bills": "fewer",
+    "verdict_changes_without": {}
+   },
+   "work": {
+    "all_bills": 1.61,
+    "lowest": 1.0,
+    "highest": 1.74,
+    "verdict_on_all_bills": "more",
+    "verdict_changes_without": {
+     "dense": "no difference shown"
+    }
+   }
+  },
+  "Patram tolerant": {
+   "slips": {
+    "all_bills": -2.21,
+    "lowest": -4.54,
+    "highest": -1.58,
+    "verdict_on_all_bills": "fewer",
+    "verdict_changes_without": {}
+   },
+   "work": {
+    "all_bills": 1.13,
+    "lowest": 0.5,
+    "highest": 1.26,
+    "verdict_on_all_bills": "no difference shown",
+    "verdict_changes_without": {}
+   }
+  },
+  "OCR exact": {
+   "slips": {
+    "all_bills": -9.42,
+    "lowest": -9.7,
+    "highest": -8.58,
+    "verdict_on_all_bills": "fewer",
+    "verdict_changes_without": {}
+   },
+   "work": {
+    "all_bills": 0.95,
+    "lowest": 0.44,
+    "highest": 1.13,
+    "verdict_on_all_bills": "no difference shown",
+    "verdict_changes_without": {}
+   }
+  },
+  "OCR tolerant": {
+   "slips": {
+    "all_bills": -2.0,
+    "lowest": -3.54,
+    "highest": -1.21,
+    "verdict_on_all_bills": "fewer",
+    "verdict_changes_without": {}
+   },
+   "work": {
+    "all_bills": 0.36,
+    "lowest": -0.19,
+    "highest": 0.55,
+    "verdict_on_all_bills": "no difference shown",
+    "verdict_changes_without": {}
+   }
+  }
+ },
+ "control_list": {
+  "entries_on_the_official_list": 3005,
+  "entries_on_the_control_list": 3005,
+  "bills": 340,
+  "lines_shown": 3400,
+  "STOP_SALE": 1,
+  "CHECK_BY_EYE": 27,
+  "of_these_no_number_could_be_read": 8,
+  "bills_with_a_flagged_line": 22,
+  "bills_to_count_whole": 5,
+  "extra_questions_of_the_product_on_other_lines": 12,
+  "bills_that_only_the_extra_questions_send_to_a_count": 1,
+  "bills_with_nothing_to_do": 304,
+  "wrong_STOP": [
+   "v3l-062"
+  ],
+  "note": "Rows of plain OCR that the reader had set aside are not part of this count, so the page can ask a little more"
+ },
+ "new_list_on_stored_readings": {
+  "bills": 340,
+  "model_calls": 0,
+  "batch_found": 336,
+  "with_STOP_SALE": 291,
+  "with_CHECK_BY_EYE": 45,
+  "not_found_but_an_extra_question_is_asked": 0,
+  "not_found_but_the_bill_was_to_be_counted_anyway": 1,
+  "not_found_and_nobody_is_asked": 3,
+  "other_lines_newly_flagged": 1,
+  "open_questions_that_disappeared": 0,
+  "bills_not_found": [
+   {
+    "bill": "v3l-022",
+    "family": "hidden_fields",
+    "batch": "Z-771"
+   },
+   {
+    "bill": "test-0088",
+    "family": "dotmatrix",
+    "batch": "6B12"
+   },
+   {
+    "bill": "test-0139",
+    "family": "open",
+    "batch": "FZ397866"
+   }
+  ],
+  "note": "One batch for each bill, chosen by the fingerprint of the bill's name. Threshold and questions as in the product"
+ },
+ "for_the_page": [
+  {
+   "text": "batches would slip past Aushank, each put on the list once. Patram alone with the same tolerance lets 100 through, plain OCR 93",
+   "value": 26,
+   "of": 3354,
+   "kind": "registered",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "text": "batch numbers were read rightly by Patram and wrongly by plain OCR",
+   "value": 254,
+   "of": 3354,
+   "kind": "described",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "text": "batch numbers were read rightly by plain OCR and wrongly by Patram",
+   "value": 147,
+   "of": 3354,
+   "kind": "described",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "text": "of the batches that Patram alone lets through are found when both readers are compared",
+   "value": 82,
+   "of": 100,
+   "kind": "exploratory",
+   "source": "results/lab/contribution.json"
+  },
+  {
+   "text": "lines have to be looked at although nothing is wrong with them. Patram alone with the same tolerance asks for 25",
+   "value": 63,
+   "of": 3354,
+   "kind": "registered",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "text": "batch numbers were misread by both readers. Every batch that slips past Aushank is one of these",
+   "value": 119,
+   "of": 3354,
+   "kind": "described",
+   "source": "results/v3/eligible.json"
+  },
+  {
+   "text": "stored bills showed their batch when a list with it arrived later, without a new photo and without a model",
+   "value": 336,
+   "of": 340,
+   "kind": "exploratory",
+   "source": "results/lab/contribution.json"
+  }
+ ],
+ "each_bill": {
+  "v3l-001": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-002": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-003": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-004": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "v3l-005": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-006": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-007": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-008": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-009": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     2
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-010": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-011": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-012": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "Patram tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-013": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "v3l-014": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-015": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-016": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-017": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-018": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "v3l-019": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-020": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "Patram tolerant": [
+     1
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ],
+    "Aushank": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-021": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "Patram exact": 2,
+    "Patram tolerant": 2,
+    "Aushank": 2
+   }
+  },
+  "v3l-022": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2
+    ],
+    "Patram tolerant": [
+     1,
+     2
+    ],
+    "Aushank": [
+     2
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 2
+   }
+  },
+  "v3l-023": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     4
+    ]
+   },
+   "work": {}
+  },
+  "v3l-024": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-025": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-026": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-027": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-028": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-029": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-030": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "Patram tolerant": 1
+   }
+  },
+  "v3l-031": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     3
+    ],
+    "OCR tolerant": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-032": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-033": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1
+   }
+  },
+  "v3l-034": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-035": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-036": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "v3l-037": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-038": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-039": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     5
+    ],
+    "OCR tolerant": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "v3l-040": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-041": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "work": {}
+  },
+  "v3l-042": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-043": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-044": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     7
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {
+    "Aushank": 1
+   }
+  },
+  "v3l-045": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "Patram tolerant": [
+     1
+    ]
+   },
+   "work": {
+    "Aushank": 1
+   }
+  },
+  "v3l-046": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     5
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1
+   }
+  },
+  "v3l-047": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     5
+    ],
+    "OCR tolerant": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "v3l-048": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-049": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     2
+    ],
+    "OCR exact": [
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "v3l-050": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-051": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-052": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "OCR exact": [
+     8
+    ]
+   },
+   "work": {}
+  },
+  "v3l-053": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-054": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2
+    ],
+    "Patram tolerant": [
+     1,
+     2
+    ]
+   },
+   "work": {}
+  },
+  "v3l-055": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     4
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "v3l-056": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-057": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Aushank": [
+     1,
+     4
+    ]
+   },
+   "work": {
+    "OCR exact": 2,
+    "OCR tolerant": 2
+   }
+  },
+  "v3l-058": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-059": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-060": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-061": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "v3l-062": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3
+    ]
+   },
+   "work": {
+    "Patram tolerant": 2,
+    "Aushank": 1
+   }
+  },
+  "v3l-063": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     5
+    ],
+    "Patram tolerant": [
+     5
+    ],
+    "Aushank": [
+     5
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "v3l-064": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-065": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-066": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     3,
+     4
+    ],
+    "Patram tolerant": [
+     3
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1
+   }
+  },
+  "v3l-067": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     3
+    ],
+    "OCR exact": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "OCR tolerant": [
+     1,
+     4,
+     5
+    ]
+   },
+   "work": {}
+  },
+  "v3l-068": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-069": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-070": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     3,
+     4
+    ],
+    "Patram tolerant": [
+     3,
+     4
+    ]
+   },
+   "work": {}
+  },
+  "v3l-071": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-072": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-073": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-074": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-075": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-076": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "v3l-077": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-078": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-079": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "Patram tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-080": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     6
+    ],
+    "OCR tolerant": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "v3l-081": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-082": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-083": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-084": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-085": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "OCR exact": [
+     1,
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-086": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-087": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-088": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     3
+    ],
+    "OCR exact": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-089": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-090": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-091": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2
+    ],
+    "Patram tolerant": [
+     1,
+     2
+    ]
+   },
+   "work": {
+    "Aushank": 2
+   }
+  },
+  "v3l-092": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-093": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-094": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-095": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-096": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     4
+    ],
+    "OCR exact": [
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ],
+    "Aushank": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "v3l-097": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-098": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-099": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-100": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "OCR exact": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "OCR tolerant": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Aushank": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "work": {}
+  },
+  "v3l-101": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "v3l-102": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-103": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3
+    ],
+    "OCR exact": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-104": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-105": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-106": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-107": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-108": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-109": {
+   "family": "hidden_fields",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     4
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "v3l-110": {
+   "family": "row_damage",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "OCR exact": [
+     3
+    ],
+    "OCR tolerant": [
+     3
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "v3l-111": {
+   "family": "thin",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "Patram tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "v3l-112": {
+   "family": "shared_band",
+   "quality": "challenge page",
+   "slips": {
+    "OCR exact": [
+     2,
+     3
+    ],
+    "OCR tolerant": [
+     2,
+     3
+    ]
+   },
+   "work": {}
+  },
+  "v3l-113": {
+   "family": "faint_free",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-114": {
+   "family": "clean",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-115": {
+   "family": "repeated",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-116": {
+   "family": "maker_beside",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "v3l-117": {
+   "family": "faint_priced",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-118": {
+   "family": "capture",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-119": {
+   "family": "free_row",
+   "quality": "challenge page",
+   "slips": {},
+   "work": {}
+  },
+  "v3l-120": {
+   "family": "hard_codes",
+   "quality": "challenge page",
+   "slips": {
+    "Patram exact": [
+     1,
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0155": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0185": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {},
+   "work": {
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0010": {
+   "family": "ruled",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0025": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     5,
+     8,
+     27
+    ],
+    "OCR exact": [
+     6,
+     8,
+     10,
+     14,
+     20,
+     23,
+     26
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0145": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     19,
+     20
+    ],
+    "OCR exact": [
+     12,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1
+   }
+  },
+  "test-0295": {
+   "family": "open",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     2,
+     4
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0067": {
+   "family": "open",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     2,
+     3
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0153": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0148": {
+   "family": "ruled",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0057": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0121": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0298": {
+   "family": "ruled",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0167": {
+   "family": "open",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     3,
+     4,
+     5
+    ],
+    "OCR tolerant": [
+     4,
+     5
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0294": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     5
+    ],
+    "OCR exact": [
+     5
+    ],
+    "OCR tolerant": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0104": {
+   "family": "dotmatrix",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "test-0066": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0103": {
+   "family": "ruled",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0026": {
+   "family": "open",
+   "quality": "forwarded",
+   "slips": {
+    "OCR exact": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "OCR tolerant": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0247": {
+   "family": "dotmatrix",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0130": {
+   "family": "boxed",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0183": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0082": {
+   "family": "ruled",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0134": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     11,
+     12
+    ]
+   },
+   "work": {}
+  },
+  "test-0156": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0071": {
+   "family": "open",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0049": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     5
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0137": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     26
+    ],
+    "OCR tolerant": [
+     26
+    ]
+   },
+   "work": {}
+  },
+  "test-0036": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0306": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0244": {
+   "family": "dotmatrix",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0233": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     1,
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21
+    ],
+    "OCR exact": [
+     1,
+     3,
+     6,
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21
+    ],
+    "OCR tolerant": [
+     20
+    ]
+   },
+   "work": {}
+  },
+  "test-0301": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     7
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0220": {
+   "family": "open",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0056": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     11,
+     12
+    ],
+    "OCR exact": [
+     1,
+     4,
+     14,
+     16
+    ]
+   },
+   "work": {}
+  },
+  "test-0258": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0310": {
+   "family": "boxed",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0217": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     16
+    ],
+    "OCR exact": [
+     6,
+     9
+    ],
+    "OCR tolerant": [
+     9
+    ]
+   },
+   "work": {}
+  },
+  "test-0319": {
+   "family": "dense",
+   "quality": "blurred",
+   "slips": {
+    "Patram exact": [
+     1,
+     7,
+     9
+    ]
+   },
+   "work": {}
+  },
+  "test-0250": {
+   "family": "open",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ],
+    "Aushank": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0271": {
+   "family": "ruled",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0138": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {
+    "Patram exact": [
+     9
+    ],
+    "OCR exact": [
+     7,
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0251": {
+   "family": "boxed",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0228": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0040": {
+   "family": "boxed",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0077": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "Patram exact": [
+     4,
+     11
+    ],
+    "OCR exact": [
+     4,
+     11
+    ],
+    "OCR tolerant": [
+     11
+    ],
+    "Aushank": [
+     11
+    ]
+   },
+   "work": {}
+  },
+  "test-0296": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {
+    "OCR exact": [
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0223": {
+   "family": "open",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0186": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "OCR exact": [
+     1,
+     3,
+     4,
+     6
+    ],
+    "OCR tolerant": [
+     1,
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0164": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     9
+    ],
+    "OCR exact": [
+     9
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1,
+    "Aushank": 2
+   }
+  },
+  "test-0206": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0050": {
+   "family": "ruled",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0171": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0009": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0272": {
+   "family": "open",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "Patram tolerant": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "OCR exact": [
+     2,
+     3,
+     6
+    ],
+    "OCR tolerant": [
+     6
+    ],
+    "Aushank": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0016": {
+   "family": "dotmatrix",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     5
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0117": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     19
+    ]
+   },
+   "work": {}
+  },
+  "test-0309": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0092": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0079": {
+   "family": "ruled",
+   "quality": "blurred",
+   "slips": {},
+   "work": {}
+  },
+  "test-0197": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "OCR exact": [
+     2,
+     12
+    ]
+   },
+   "work": {}
+  },
+  "test-0238": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0146": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     3
+    ],
+    "OCR exact": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "test-0209": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0002": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     3,
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0142": {
+   "family": "ruled",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0084": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0165": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "Patram exact": [
+     7,
+     10
+    ]
+   },
+   "work": {}
+  },
+  "test-0304": {
+   "family": "dotmatrix",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0277": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     10,
+     17,
+     18,
+     21
+    ],
+    "Patram tolerant": [
+     18
+    ],
+    "OCR exact": [
+     4,
+     5,
+     20,
+     21,
+     23
+    ]
+   },
+   "work": {}
+  },
+  "test-0177": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     1
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0136": {
+   "family": "ruled",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0266": {
+   "family": "boxed",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0166": {
+   "family": "open",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0078": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     6
+    ],
+    "OCR exact": [
+     2,
+     6
+    ],
+    "OCR tolerant": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0038": {
+   "family": "ruled",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0094": {
+   "family": "ruled",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0091": {
+   "family": "boxed",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0053": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     7,
+     8
+    ],
+    "OCR exact": [
+     7,
+     8,
+     20
+    ]
+   },
+   "work": {}
+  },
+  "test-0232": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     1,
+     5,
+     6,
+     11,
+     13,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0115": {
+   "family": "boxed",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     1,
+     2
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0088": {
+   "family": "dotmatrix",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     8
+    ],
+    "OCR exact": [
+     8
+    ],
+    "OCR tolerant": [
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0031": {
+   "family": "boxed",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0263": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23
+    ],
+    "Patram tolerant": [
+     11,
+     16,
+     20,
+     21,
+     22
+    ],
+    "OCR exact": [
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23
+    ],
+    "OCR tolerant": [
+     9,
+     11,
+     14,
+     15,
+     20,
+     22
+    ],
+    "Aushank": [
+     2,
+     14,
+     15,
+     22
+    ]
+   },
+   "work": {
+    "OCR exact": 2,
+    "OCR tolerant": 3,
+    "Aushank": 3
+   }
+  },
+  "test-0237": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     14
+    ],
+    "OCR tolerant": [
+     14
+    ]
+   },
+   "work": {}
+  },
+  "test-0072": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0202": {
+   "family": "open",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     4
+    ],
+    "OCR exact": [
+     4,
+     5
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0069": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     16,
+     22,
+     23
+    ],
+    "Patram tolerant": [
+     23
+    ],
+    "OCR exact": [
+     8
+    ],
+    "Aushank": [
+     23
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0141": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     6
+    ],
+    "OCR tolerant": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0095": {
+   "family": "dotmatrix",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0303": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     4
+    ],
+    "OCR exact": [
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0015": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     3,
+     9
+    ],
+    "OCR exact": [
+     3,
+     9
+    ],
+    "OCR tolerant": [
+     9
+    ]
+   },
+   "work": {}
+  },
+  "test-0318": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0043": {
+   "family": "dotmatrix",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0308": {
+   "family": "ruled",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0267": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     6
+    ],
+    "OCR exact": [
+     1,
+     6
+    ],
+    "OCR tolerant": [
+     1,
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0011": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0207": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     1,
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0201": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "Patram exact": [
+     15
+    ],
+    "OCR exact": [
+     10
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0024": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     4
+    ],
+    "OCR exact": [
+     4,
+     6,
+     8
+    ],
+    "OCR tolerant": [
+     6,
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0188": {
+   "family": "open",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     7
+    ],
+    "OCR exact": [
+     9
+    ]
+   },
+   "work": {}
+  },
+  "test-0268": {
+   "family": "ruled",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0150": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     3,
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0045": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     1,
+     24
+    ],
+    "OCR tolerant": [
+     24
+    ]
+   },
+   "work": {}
+  },
+  "test-0170": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0021": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     6,
+     11
+    ],
+    "OCR tolerant": [
+     11
+    ]
+   },
+   "work": {}
+  },
+  "test-0273": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {
+    "Patram exact": [
+     14
+    ]
+   },
+   "work": {}
+  },
+  "test-0083": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     1,
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ],
+    "Aushank": [
+     2
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1
+   }
+  },
+  "test-0074": {
+   "family": "dotmatrix",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0297": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0222": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0113": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     18
+    ]
+   },
+   "work": {}
+  },
+  "test-0140": {
+   "family": "ruled",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0058": {
+   "family": "dotmatrix",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     3,
+     6,
+     7
+    ],
+    "OCR exact": [
+     3,
+     4,
+     6,
+     7,
+     9
+    ],
+    "OCR tolerant": [
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0168": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0284": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     15
+    ]
+   },
+   "work": {}
+  },
+  "test-0246": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0274": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     14
+    ],
+    "OCR exact": [
+     13
+    ]
+   },
+   "work": {}
+  },
+  "test-0125": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     18
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0317": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0256": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     26
+    ],
+    "OCR exact": [
+     12,
+     19
+    ]
+   },
+   "work": {}
+  },
+  "test-0105": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     13,
+     17
+    ],
+    "Patram tolerant": [
+     13
+    ],
+    "OCR exact": [
+     12,
+     20,
+     24
+    ],
+    "OCR tolerant": [
+     24
+    ],
+    "Aushank": [
+     13
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0037": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     11
+    ],
+    "OCR exact": [
+     11
+    ],
+    "OCR tolerant": [
+     11
+    ],
+    "Aushank": [
+     11
+    ]
+   },
+   "work": {}
+  },
+  "test-0169": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     3,
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0124": {
+   "family": "dotmatrix",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     8
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0279": {
+   "family": "reversed",
+   "quality": "blurred",
+   "slips": {},
+   "work": {}
+  },
+  "test-0076": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     10
+    ]
+   },
+   "work": {}
+  },
+  "test-0182": {
+   "family": "ruled",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0108": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0302": {
+   "family": "open",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0000": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0005": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "Patram exact": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "OCR exact": [
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "work": {}
+  },
+  "test-0047": {
+   "family": "dotmatrix",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     2,
+     8
+    ],
+    "Patram tolerant": [
+     8
+    ],
+    "OCR exact": [
+     6,
+     7,
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0055": {
+   "family": "boxed",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0152": {
+   "family": "open",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0292": {
+   "family": "dotmatrix",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     1,
+     4,
+     8,
+     9
+    ],
+    "OCR tolerant": [
+     4,
+     8,
+     9
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0085": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     16
+    ],
+    "OCR exact": [
+     1,
+     4,
+     6,
+     9
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 2
+   }
+  },
+  "test-0204": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     2
+    ],
+    "OCR exact": [
+     2,
+     4,
+     5
+    ],
+    "OCR tolerant": [
+     2,
+     4,
+     5
+    ]
+   },
+   "work": {
+    "Aushank": 5
+   }
+  },
+  "test-0178": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     5,
+     7,
+     8,
+     9,
+     11,
+     13,
+     17,
+     23
+    ],
+    "OCR exact": [
+     1,
+     5,
+     7,
+     9,
+     11,
+     13,
+     17,
+     23
+    ],
+    "Aushank": [
+     23
+    ]
+   },
+   "work": {}
+  },
+  "test-0135": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0012": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0062": {
+   "family": "ruled",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0048": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0123": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     3
+    ],
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0090": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0180": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0112": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     1,
+     3,
+     5,
+     9,
+     25
+    ],
+    "OCR tolerant": [
+     9
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0046": {
+   "family": "dotmatrix",
+   "quality": "worn_scan",
+   "slips": {
+    "OCR exact": [
+     2,
+     4,
+     5,
+     11,
+     12
+    ]
+   },
+   "work": {}
+  },
+  "test-0073": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "OCR exact": [
+     13
+    ]
+   },
+   "work": {}
+  },
+  "test-0129": {
+   "family": "dense",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0213": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     7
+    ]
+   },
+   "work": {
+    "OCR exact": 2,
+    "OCR tolerant": 2,
+    "Aushank": 24
+   }
+  },
+  "test-0260": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0224": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {
+    "OCR exact": [
+     1,
+     6,
+     9,
+     10,
+     14
+    ],
+    "OCR tolerant": [
+     10
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0173": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     12
+    ]
+   },
+   "work": {}
+  },
+  "test-0102": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0131": {
+   "family": "ruled",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0110": {
+   "family": "boxed",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0159": {
+   "family": "handwritten",
+   "quality": "blurred",
+   "slips": {
+    "OCR exact": [
+     1,
+     2,
+     5
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0160": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     19,
+     20,
+     21,
+     22
+    ],
+    "OCR exact": [
+     2,
+     5,
+     12,
+     20
+    ]
+   },
+   "work": {}
+  },
+  "test-0265": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     21,
+     22,
+     27
+    ],
+    "OCR exact": [
+     16,
+     21,
+     22
+    ]
+   },
+   "work": {}
+  },
+  "test-0200": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     2,
+     5,
+     13
+    ]
+   },
+   "work": {}
+  },
+  "test-0252": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0235": {
+   "family": "boxed",
+   "quality": "worn_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0099": {
+   "family": "reversed",
+   "quality": "blurred",
+   "slips": {},
+   "work": {}
+  },
+  "test-0027": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0205": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     5,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     17
+    ]
+   },
+   "work": {}
+  },
+  "test-0116": {
+   "family": "dotmatrix",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0305": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0216": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     7,
+     8,
+     9
+    ]
+   },
+   "work": {}
+  },
+  "test-0193": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     14
+    ]
+   },
+   "work": {
+    "Patram exact": 1,
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1,
+    "Aushank": 2
+   }
+  },
+  "test-0195": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     4,
+     5,
+     6
+    ],
+    "OCR exact": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "OCR tolerant": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   "work": {}
+  },
+  "test-0215": {
+   "family": "ruled",
+   "quality": "forwarded",
+   "slips": {},
+   "work": {}
+  },
+  "test-0230": {
+   "family": "boxed",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0013": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     14
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0061": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     14
+    ],
+    "Patram tolerant": [
+     14
+    ],
+    "OCR exact": [
+     1,
+     2,
+     5,
+     14,
+     16,
+     17,
+     18,
+     19,
+     22,
+     24,
+     27
+    ]
+   },
+   "work": {}
+  },
+  "test-0249": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     11,
+     12
+    ],
+    "Patram tolerant": [
+     12
+    ],
+    "Aushank": [
+     12
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0022": {
+   "family": "ruled",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0139": {
+   "family": "open",
+   "quality": "blurred",
+   "slips": {
+    "Patram exact": [
+     7,
+     10
+    ],
+    "Patram tolerant": [
+     10
+    ],
+    "OCR exact": [
+     1,
+     3,
+     6,
+     7,
+     9,
+     10
+    ],
+    "OCR tolerant": [
+     3
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0161": {
+   "family": "dense",
+   "quality": "forwarded",
+   "slips": {
+    "Patram exact": [
+     10,
+     26,
+     27
+    ],
+    "Patram tolerant": [
+     10
+    ]
+   },
+   "work": {}
+  },
+  "test-0065": {
+   "family": "dense",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     12,
+     17
+    ],
+    "OCR exact": [
+     8,
+     10,
+     13,
+     23
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0054": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0081": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     3,
+     4,
+     5,
+     18
+    ]
+   },
+   "work": {}
+  },
+  "test-0286": {
+   "family": "ruled",
+   "quality": "carbon_phone",
+   "slips": {
+    "OCR exact": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0253": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     25
+    ],
+    "OCR exact": [
+     7
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0032": {
+   "family": "boxed",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0019": {
+   "family": "open",
+   "quality": "blurred",
+   "slips": {
+    "Patram exact": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "Patram tolerant": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "OCR exact": [
+     2
+    ],
+    "OCR tolerant": [
+     2
+    ],
+    "Aushank": [
+     2
+    ]
+   },
+   "work": {}
+  },
+  "test-0042": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     1,
+     3,
+     6,
+     7
+    ],
+    "Patram tolerant": [
+     3
+    ],
+    "OCR exact": [
+     3
+    ],
+    "OCR tolerant": [
+     3
+    ],
+    "Aushank": [
+     3
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1
+   }
+  },
+  "test-0285": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     3
+    ],
+    "Patram tolerant": [
+     3
+    ],
+    "OCR exact": [
+     2,
+     3
+    ],
+    "OCR tolerant": [
+     3
+    ],
+    "Aushank": [
+     3
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0283": {
+   "family": "dotmatrix",
+   "quality": "photocopy",
+   "slips": {
+    "OCR exact": [
+     11
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0270": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0229": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {}
+  },
+  "test-0254": {
+   "family": "ruled",
+   "quality": "carbon_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0262": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "OCR exact": [
+     7,
+     13,
+     22
+    ],
+    "OCR tolerant": [
+     13
+    ]
+   },
+   "work": {}
+  },
+  "test-0041": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0007": {
+   "family": "ruled",
+   "quality": "carbon_phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0001": {
+   "family": "dense",
+   "quality": "worn_scan",
+   "slips": {
+    "Patram exact": [
+     6,
+     24,
+     25
+    ],
+    "OCR exact": [
+     6,
+     12,
+     24,
+     25
+    ]
+   },
+   "work": {}
+  },
+  "test-0157": {
+   "family": "dense",
+   "quality": "photocopy",
+   "slips": {
+    "Patram exact": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     12
+    ],
+    "OCR exact": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     12,
+     25
+    ],
+    "OCR tolerant": [
+     8
+    ]
+   },
+   "work": {
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0264": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0051": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     1,
+     3,
+     4,
+     5,
+     8
+    ],
+    "OCR tolerant": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "work": {}
+  },
+  "test-0259": {
+   "family": "boxed",
+   "quality": "blurred",
+   "slips": {
+    "Patram exact": [
+     2
+    ],
+    "OCR exact": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "test-0128": {
+   "family": "open",
+   "quality": "carbon_scan",
+   "slips": {
+    "Patram exact": [
+     1,
+     2,
+     4
+    ],
+    "Patram tolerant": [
+     1,
+     2,
+     4
+    ]
+   },
+   "work": {
+    "Aushank": 1
+   }
+  },
+  "test-0293": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     8
+    ]
+   },
+   "work": {}
+  },
+  "test-0006": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     5
+    ],
+    "OCR exact": [
+     4,
+     5
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {}
+  },
+  "test-0127": {
+   "family": "boxed",
+   "quality": "worn_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0086": {
+   "family": "dotmatrix",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0030": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {
+    "OCR exact": [
+     10,
+     11
+    ]
+   },
+   "work": {}
+  },
+  "test-0118": {
+   "family": "dotmatrix",
+   "quality": "worn_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0033": {
+   "family": "dense",
+   "quality": "phone_hard",
+   "slips": {
+    "Patram exact": [
+     20
+    ],
+    "OCR exact": [
+     20,
+     21,
+     22
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0014": {
+   "family": "open",
+   "quality": "phone",
+   "slips": {
+    "Patram exact": [
+     5
+    ]
+   },
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0144": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     1
+    ],
+    "OCR tolerant": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0175": {
+   "family": "ruled",
+   "quality": "photocopy",
+   "slips": {},
+   "work": {
+    "OCR exact": 1,
+    "OCR tolerant": 1
+   }
+  },
+  "test-0018": {
+   "family": "reversed",
+   "quality": "clean_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0194": {
+   "family": "boxed",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     3
+    ],
+    "OCR tolerant": [
+     3
+    ]
+   },
+   "work": {}
+  },
+  "test-0189": {
+   "family": "dense",
+   "quality": "clean_scan",
+   "slips": {
+    "OCR exact": [
+     4
+    ]
+   },
+   "work": {
+    "Patram tolerant": 1,
+    "OCR tolerant": 1,
+    "Aushank": 1
+   }
+  },
+  "test-0132": {
+   "family": "handwritten",
+   "quality": "phone_hard",
+   "slips": {
+    "OCR exact": [
+     4
+    ],
+    "OCR tolerant": [
+     4
+    ]
+   },
+   "work": {
+    "Aushank": 4
+   }
+  },
+  "test-0133": {
+   "family": "dense",
+   "quality": "carbon_phone",
+   "slips": {
+    "Patram exact": [
+     6
+    ],
+    "OCR exact": [
+     3,
+     4,
+     6,
+     9,
+     11,
+     12,
+     13,
+     19,
+     20
+    ]
+   },
+   "work": {}
+  },
+  "test-0158": {
+   "family": "dense",
+   "quality": "phone",
+   "slips": {
+    "OCR exact": [
+     1
+    ]
+   },
+   "work": {}
+  },
+  "test-0299": {
+   "family": "boxed",
+   "quality": "blurred",
+   "slips": {},
+   "work": {}
+  },
+  "test-0300": {
+   "family": "voucher",
+   "quality": "faded_scan",
+   "slips": {},
+   "work": {}
+  },
+  "test-0212": {
+   "family": "dotmatrix",
+   "quality": "phone",
+   "slips": {},
+   "work": {}
+  },
+  "test-0191": {
+   "family": "open",
+   "quality": "carbon_scan",
+   "slips": {
+    "OCR exact": [
+     5
+    ]
+   },
+   "work": {}
+  }
+ }
+}

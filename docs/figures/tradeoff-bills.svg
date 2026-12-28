@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Segoe UI,Arial,sans-serif" font-size="14" role="img" aria-label="Failed batches missed against eye checks">
+<rect width="760" height="440" fill="#fff"/><text x="70" y="26" font-size="16" font-weight="600">Failed batches missed against lines a person must check: bills</text>
+<line x1="70" x2="550" y1="380.0" y2="380.0" stroke="#e4e4de"/><text x="62" y="385.0" text-anchor="end" fill="#555">0</text>
+<text x="70.0" y="400" text-anchor="middle" fill="#555">0</text>
+<line x1="70" x2="550" y1="314.0" y2="314.0" stroke="#e4e4de"/><text x="62" y="319.0" text-anchor="end" fill="#555">4</text>
+<text x="166.0" y="400" text-anchor="middle" fill="#555">2</text>
+<line x1="70" x2="550" y1="248.0" y2="248.0" stroke="#e4e4de"/><text x="62" y="253.0" text-anchor="end" fill="#555">7</text>
+<text x="262.0" y="400" text-anchor="middle" fill="#555">4</text>
+<line x1="70" x2="550" y1="182.0" y2="182.0" stroke="#e4e4de"/><text x="62" y="187.0" text-anchor="end" fill="#555">11</text>
+<text x="358.0" y="400" text-anchor="middle" fill="#555">6</text>
+<line x1="70" x2="550" y1="116.0" y2="116.0" stroke="#e4e4de"/><text x="62" y="121.0" text-anchor="end" fill="#555">14</text>
+<text x="454.0" y="400" text-anchor="middle" fill="#555">8</text>
+<line x1="70" x2="550" y1="50.0" y2="50.0" stroke="#e4e4de"/><text x="62" y="55.0" text-anchor="end" fill="#555">18</text>
+<text x="550.0" y="400" text-anchor="middle" fill="#555">10</text>
+<text x="310.0" y="426" text-anchor="middle">Innocent lines sent to a person, per 100</text>
+<text transform="translate(20 215.0) rotate(-90)" text-anchor="middle">Failed batches missed, per 100</text>
+<polyline fill="none" stroke="#8a8f98" stroke-width="2" stroke-dasharray="6 4" points="151.4,208.6 178.5,208.6 178.5,230.0 476.8,230.0 476.8,240.7 550.0,240.7"/>
+<polyline fill="none" stroke="#b98a2f" stroke-width="2" stroke-dasharray="2 4" points="151.4,80.0 232.7,80.0 232.7,90.7 259.8,90.7 259.8,101.4 314.1,101.4 314.1,112.1 395.4,112.1 395.4,122.9 550.0,122.9"/>
+<polyline fill="none" stroke="#5b7fb5" stroke-width="2" stroke-dasharray="8 3 2 3" points="97.1,165.7 151.4,165.7 151.4,176.4 205.6,176.4 205.6,187.1 503.9,187.1 503.9,197.9 550.0,197.9"/>
+<polyline fill="none" stroke="#0c5a43" stroke-width="3" stroke-dasharray="" points="205.6,262.1 232.7,262.1 232.7,283.6 550.0,283.6"/>
+<text x="558" y="127.9" fill="#b98a2f" font-weight="600">Patram + token confidence</text>
+<text x="558" y="202.9" fill="#5b7fb5" font-weight="600">Plain OCR + fuzzy + expiry</text>
+<text x="558" y="245.7" fill="#8a8f98" font-weight="600">Patram + fuzzy + expiry</text>
+<text x="558" y="288.6" fill="#0c5a43" font-weight="600">Aushank</text>
+</svg>

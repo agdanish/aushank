@@ -1,0 +1,61 @@
+{
+ "what": "Character errors Patram 1.5 made on 15-character GSTINs printed on synthetic invoices (clean, skewed and dense pages; blurred pages left out). Counts only.",
+ "from": "replies recorded in the public MIT-licensed repository github.com/Vaaibhavarora25/pramaan-patram (results/patram15_dev48_cache.json), read on 24 Dec 2026",
+ "caution": "Third-party recordings, small sample, and not batch numbers. Used only as a starting prior and to size experiments. Replace with confusions learned from your own development pages.",
+ "full_page": {
+  "strings": 72,
+  "ops": {
+   "=": 1032,
+   "s:Z>2": 4,
+   "s:A>4": 2,
+   "s:Q>O": 4,
+   "s:F>V": 1,
+   "s:V>F": 1,
+   "s:5>6": 2,
+   "s:C>O": 1,
+   "s:J>C": 1,
+   "s:C>J": 1,
+   "i:>8": 1,
+   "s:I>1": 2,
+   "s:Y>V": 2,
+   "s:B>8": 3,
+   "s:O>0": 3,
+   "i:>P": 1,
+   "d:B>": 1,
+   "s:6>8": 5,
+   "s:4>A": 1,
+   "s:S>5": 1,
+   "d:V>": 1,
+   "d:R>": 1,
+   "i:>6": 1,
+   "d:9>": 1,
+   "d:X>": 1,
+   "d:F>": 1,
+   "s:P>B": 1,
+   "s:F>P": 1,
+   "d:C>": 1,
+   "d:3>": 1,
+   "s:1>I": 1,
+   "i:>0": 1,
+   "s:Q>I": 1,
+   "s:1>2": 1,
+   "s:Z>Y": 1
+  }
+ },
+ "zoomed_header_crop": {
+  "strings": 28,
+  "ops": {
+   "=": 407,
+   "s:O>0": 1,
+   "s:4>6": 1,
+   "s:6>8": 3,
+   "d:6>": 1,
+   "s:B>8": 1,
+   "s:I>1": 1,
+   "s:Q>O": 2,
+   "s:P>F": 1,
+   "d:I>": 1,
+   "d:A>": 1
+  }
+ }
+}

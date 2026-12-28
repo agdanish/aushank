@@ -1,0 +1,4 @@
+# pictures are made again from their seeds: scripts/v3/make_challenge.py
+images/
+incoming/
+!challenge-development/images/

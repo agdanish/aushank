@@ -1,0 +1,44 @@
+[
+ {
+  "id": "carbon",
+  "title": "Carbon copy",
+  "image": "carbon.jpg",
+  "sha256": "924c41cfe0e737d440472ce6413c45aac6ee9589ddd70cfa0e63a6139c63fc70"
+ },
+ {
+  "id": "photo",
+  "title": "Phone photo, stamped",
+  "image": "photo.jpg",
+  "sha256": "03921a3b8ae8c2663af7d8863903b672c242ecb93f1e04ba4ef3263ba7e48547"
+ },
+ {
+  "id": "long",
+  "title": "Long bill, 22 lines",
+  "image": "long.jpg",
+  "sha256": "ecf8271339add3b67265529cfcabf316f44c3f1c52a0366a99f670f8ee52538d"
+ },
+ {
+  "id": "dots",
+  "title": "Faded dot-matrix print",
+  "image": "dots.jpg",
+  "sha256": "afb70dce946844159e2bcce6ef1084e7d3627ba37ea9b3f555cd1019e64c3fe4"
+ },
+ {
+  "id": "issue",
+  "title": "Hospital issue voucher",
+  "image": "issue.jpg",
+  "sha256": "f012c5afd38aee782c8ee09ce2f2c721fdf5c08d8ee44d68567087f19a025f3e"
+ },
+ {
+  "id": "memo",
+  "title": "Cash memo without batch numbers",
+  "image": "memo.jpg",
+  "sha256": "9ba76097bb36296b8d45a0251289fe217c7b321c41cb74bb6d50e5b9f6c5dc32"
+ },
+ {
+  "id": "folded",
+  "title": "Folded, one line hidden",
+  "image": "folded.jpg",
+  "sha256": "a63b707705b2623a5c40177bb344b0af2630745a32ea80ef849ea5d3fd79e841"
+ }
+]

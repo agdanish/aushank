@@ -1,0 +1,956 @@
+{
+ "what": "Where the two scorers of the main test differ on the rivals (results/audit/recompute_main.json), line by line. Changes no result.",
+ "kind": "described afterwards",
+ "pages": [
+  {
+   "system": "OCR exact",
+   "page": "locked:v3l-101",
+   "slips_first": [],
+   "slips_second": [
+    4
+   ],
+   "tries": {
+    "second scorer as it is": [
+     4
+    ],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     4
+    ],
+    "with both": []
+   },
+   "lines_shown": {
+    "first": 5,
+    "second": 5
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "SODIUM CHLORIDE 0.9% INJ",
+      "batch": "L45157A",
+      "expiry": "2029-10",
+      "amount": 9046.39
+     },
+     "first": {
+      "product": "SODIUM",
+      "batch": null,
+      "expiry": "10/2022",
+      "amount": "957.29"
+     },
+     "second": null
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "locked:v3l-110",
+   "slips_first": [
+    2
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     2
+    ],
+    "with both": [
+     2
+    ]
+   },
+   "lines_shown": {
+    "first": 6,
+    "second": 7
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "VITAMIN B COMPLEX CAP",
+      "batch": "SRR181146",
+      "expiry": "2028-10",
+      "amount": 277.85
+     },
+     "first": null,
+     "second": {
+      "product": "VITAMIN B COMPLEX CAP",
+      "batch": null,
+      "expiry": null,
+      "amount": "277.85"
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "locked:v3l-112",
+   "slips_first": [
+    1,
+    2
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     1,
+     2
+    ],
+    "with both": [
+     1,
+     2
+    ]
+   },
+   "lines_shown": {
+    "first": 4,
+    "second": 6
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "GTK0008",
+      "expiry": "2028-12",
+      "amount": 6169.68
+     },
+     "first": null,
+     "second": {
+      "product": "23 ORSPOWDER221GM",
+      "batch": "GTK0008",
+      "expiry": "5",
+      "amount": null
+     }
+    },
+    {
+     "printed": {
+      "product": "OFLOXACIN 200 TAB",
+      "batch": "T-5835621",
+      "expiry": "2029-08",
+      "amount": 258.5
+     },
+     "first": null,
+     "second": {
+      "product": "OFLOXACIN2OTAB",
+      "batch": "T-5835621",
+      "expiry": null,
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "reserved:test-0024",
+   "slips_first": [
+    3,
+    5,
+    7
+   ],
+   "slips_second": [
+    3,
+    7
+   ],
+   "tries": {
+    "second scorer as it is": [
+     3,
+     7
+    ],
+    "with the pairing of the first": [
+     3,
+     7
+    ],
+    "with plain OCR read alone": [
+     3,
+     5,
+     7
+    ],
+    "with both": [
+     3,
+     5,
+     7
+    ]
+   },
+   "lines_shown": {
+    "first": 7,
+    "second": 8
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "PANTOPRAZOLE DSR CAP",
+      "batch": "M22846632",
+      "expiry": "2027-07",
+      "amount": 5997.96
+     },
+     "first": null,
+     "second": {
+      "product": "6 PANTOPRAZOLE DSR CAP",
+      "batch": "M22846632",
+      "expiry": "07127",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "reserved:test-0051",
+   "slips_first": [
+    0,
+    2,
+    3,
+    4,
+    7
+   ],
+   "slips_second": [
+    2,
+    3,
+    7
+   ],
+   "tries": {
+    "second scorer as it is": [
+     2,
+     3,
+     7
+    ],
+    "with the pairing of the first": [
+     2,
+     3,
+     7
+    ],
+    "with plain OCR read alone": [
+     0,
+     2,
+     3,
+     4,
+     7
+    ],
+    "with both": [
+     0,
+     2,
+     3,
+     4,
+     7
+    ]
+   },
+   "lines_shown": {
+    "first": 6,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "GABAPENTIN 300 CAP",
+      "batch": "DRE69250",
+      "expiry": "2029-02",
+      "amount": 387.58
+     },
+     "first": null,
+     "second": {
+      "product": "GABAPENTIN 300 CAP",
+      "batch": "DRE69250",
+      "expiry": "02129",
+      "amount": null
+     }
+    },
+    {
+     "printed": {
+      "product": "GENTAMICIN 80MG INJ",
+      "batch": "BPW14797",
+      "expiry": "2028-04",
+      "amount": 961.06
+     },
+     "first": null,
+     "second": {
+      "product": "5 GENTAMICIN 8OMG INJ",
+      "batch": "BPW14797",
+      "expiry": "04128",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "reserved:test-0058",
+   "slips_first": [
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "slips_second": [
+    2,
+    3,
+    6,
+    8
+   ],
+   "tries": {
+    "second scorer as it is": [
+     2,
+     3,
+     6,
+     8
+    ],
+    "with the pairing of the first": [
+     2,
+     3,
+     6,
+     8
+    ],
+    "with plain OCR read alone": [
+     2,
+     3,
+     5,
+     6,
+     8
+    ],
+    "with both": [
+     2,
+     3,
+     5,
+     6,
+     8
+    ]
+   },
+   "lines_shown": {
+    "first": 8,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "PREGABALIN 75 CAP",
+      "batch": "757696TS36",
+      "expiry": "2029-01",
+      "amount": 16821.13
+     },
+     "first": null,
+     "second": {
+      "product": "6 PREGABALIN 75 CAP",
+      "batch": "757696TS36",
+      "expiry": "01/.29 12",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR exact",
+   "page": "reserved:test-0292",
+   "slips_first": [
+    0,
+    3,
+    7,
+    8
+   ],
+   "slips_second": [
+    0,
+    3,
+    8
+   ],
+   "tries": {
+    "second scorer as it is": [
+     0,
+     3,
+     8
+    ],
+    "with the pairing of the first": [
+     0,
+     3,
+     8
+    ],
+    "with plain OCR read alone": [
+     0,
+     3,
+     7,
+     8
+    ],
+    "with both": [
+     0,
+     3,
+     7,
+     8
+    ]
+   },
+   "lines_shown": {
+    "first": 8,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "PBL09285",
+      "expiry": "2028-05",
+      "amount": 7763.44
+     },
+     "first": null,
+     "second": {
+      "product": "8 ORS.POWDER 21GM",
+      "batch": "PBL09285",
+      "expiry": "05/.28",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "locked:v3l-101",
+   "slips_first": [],
+   "slips_second": [
+    4
+   ],
+   "tries": {
+    "second scorer as it is": [
+     4
+    ],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     4
+    ],
+    "with both": []
+   },
+   "lines_shown": {
+    "first": 5,
+    "second": 5
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "SODIUM CHLORIDE 0.9% INJ",
+      "batch": "L45157A",
+      "expiry": "2029-10",
+      "amount": 9046.39
+     },
+     "first": {
+      "product": "SODIUM",
+      "batch": null,
+      "expiry": "10/2022",
+      "amount": "957.29"
+     },
+     "second": null
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "locked:v3l-110",
+   "slips_first": [
+    2
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     2
+    ],
+    "with both": [
+     2
+    ]
+   },
+   "lines_shown": {
+    "first": 6,
+    "second": 7
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "VITAMIN B COMPLEX CAP",
+      "batch": "SRR181146",
+      "expiry": "2028-10",
+      "amount": 277.85
+     },
+     "first": null,
+     "second": {
+      "product": "VITAMIN B COMPLEX CAP",
+      "batch": null,
+      "expiry": null,
+      "amount": "277.85"
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "locked:v3l-112",
+   "slips_first": [
+    1,
+    2
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     1,
+     2
+    ],
+    "with both": [
+     1,
+     2
+    ]
+   },
+   "lines_shown": {
+    "first": 4,
+    "second": 6
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "GTK0008",
+      "expiry": "2028-12",
+      "amount": 6169.68
+     },
+     "first": null,
+     "second": {
+      "product": "23 ORSPOWDER221GM",
+      "batch": "GTK0008",
+      "expiry": "5",
+      "amount": null
+     }
+    },
+    {
+     "printed": {
+      "product": "OFLOXACIN 200 TAB",
+      "batch": "T-5835621",
+      "expiry": "2029-08",
+      "amount": 258.5
+     },
+     "first": null,
+     "second": {
+      "product": "OFLOXACIN2OTAB",
+      "batch": "T-5835621",
+      "expiry": null,
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "reserved:test-0024",
+   "slips_first": [
+    5,
+    7
+   ],
+   "slips_second": [
+    7
+   ],
+   "tries": {
+    "second scorer as it is": [
+     7
+    ],
+    "with the pairing of the first": [
+     7
+    ],
+    "with plain OCR read alone": [
+     5,
+     7
+    ],
+    "with both": [
+     5,
+     7
+    ]
+   },
+   "lines_shown": {
+    "first": 7,
+    "second": 8
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "PANTOPRAZOLE DSR CAP",
+      "batch": "M22846632",
+      "expiry": "2027-07",
+      "amount": 5997.96
+     },
+     "first": null,
+     "second": {
+      "product": "6 PANTOPRAZOLE DSR CAP",
+      "batch": "M22846632",
+      "expiry": "07127",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "reserved:test-0051",
+   "slips_first": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "slips_second": [
+    2,
+    3
+   ],
+   "tries": {
+    "second scorer as it is": [
+     2,
+     3
+    ],
+    "with the pairing of the first": [
+     2,
+     3
+    ],
+    "with plain OCR read alone": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "with both": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   "lines_shown": {
+    "first": 6,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "GABAPENTIN 300 CAP",
+      "batch": "DRE69250",
+      "expiry": "2029-02",
+      "amount": 387.58
+     },
+     "first": null,
+     "second": {
+      "product": "GABAPENTIN 300 CAP",
+      "batch": "DRE69250",
+      "expiry": "02129",
+      "amount": null
+     }
+    },
+    {
+     "printed": {
+      "product": "GENTAMICIN 80MG INJ",
+      "batch": "BPW14797",
+      "expiry": "2028-04",
+      "amount": 961.06
+     },
+     "first": null,
+     "second": {
+      "product": "5 GENTAMICIN 8OMG INJ",
+      "batch": "BPW14797",
+      "expiry": "04128",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "reserved:test-0058",
+   "slips_first": [
+    5
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": [],
+    "with plain OCR read alone": [
+     5
+    ],
+    "with both": [
+     5
+    ]
+   },
+   "lines_shown": {
+    "first": 8,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "PREGABALIN 75 CAP",
+      "batch": "757696TS36",
+      "expiry": "2029-01",
+      "amount": 16821.13
+     },
+     "first": null,
+     "second": {
+      "product": "6 PREGABALIN 75 CAP",
+      "batch": "757696TS36",
+      "expiry": "01/.29 12",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "OCR tolerant",
+   "page": "reserved:test-0292",
+   "slips_first": [
+    3,
+    7,
+    8
+   ],
+   "slips_second": [
+    3,
+    8
+   ],
+   "tries": {
+    "second scorer as it is": [
+     3,
+     8
+    ],
+    "with the pairing of the first": [
+     3,
+     8
+    ],
+    "with plain OCR read alone": [
+     3,
+     7,
+     8
+    ],
+    "with both": [
+     3,
+     7,
+     8
+    ]
+   },
+   "lines_shown": {
+    "first": 8,
+    "second": 9
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "PBL09285",
+      "expiry": "2028-05",
+      "amount": 7763.44
+     },
+     "first": null,
+     "second": {
+      "product": "8 ORS.POWDER 21GM",
+      "batch": "PBL09285",
+      "expiry": "05/.28",
+      "amount": null
+     }
+    }
+   ]
+  },
+  {
+   "system": "Patram exact",
+   "page": "locked:v3l-021",
+   "slips_first": [],
+   "slips_second": [
+    0,
+    1
+   ],
+   "tries": {
+    "second scorer as it is": [
+     0,
+     1
+    ],
+    "with the pairing of the first": []
+   },
+   "lines_shown": {
+    "first": 2,
+    "second": 2
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "DOMPERIDONE 10 TAB",
+      "batch": "WP/ZNF0080",
+      "expiry": "2027-09",
+      "amount": 2124.28
+     },
+     "first": {
+      "product": "COS",
+      "batch": "COS/PHOS/PHOS/PHOS",
+      "expiry": "04-03",
+      "amount": "2,70,000.00"
+     },
+     "second": null
+    },
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "KX-48224",
+      "expiry": "2028-09",
+      "amount": 464.76
+     },
+     "first": {
+      "product": "COS",
+      "batch": "COS/PHOS/PHOS/PHOS",
+      "expiry": "04-03",
+      "amount": "1,35,000.00"
+     },
+     "second": null
+    }
+   ]
+  },
+  {
+   "system": "Patram tolerant",
+   "page": "locked:v3l-021",
+   "slips_first": [],
+   "slips_second": [
+    0,
+    1
+   ],
+   "tries": {
+    "second scorer as it is": [
+     0,
+     1
+    ],
+    "with the pairing of the first": []
+   },
+   "lines_shown": {
+    "first": 2,
+    "second": 2
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "DOMPERIDONE 10 TAB",
+      "batch": "WP/ZNF0080",
+      "expiry": "2027-09",
+      "amount": 2124.28
+     },
+     "first": {
+      "product": "COS",
+      "batch": "COS/PHOS/PHOS/PHOS",
+      "expiry": "04-03",
+      "amount": "2,70,000.00"
+     },
+     "second": null
+    },
+    {
+     "printed": {
+      "product": "ORS POWDER 21GM",
+      "batch": "KX-48224",
+      "expiry": "2028-09",
+      "amount": 464.76
+     },
+     "first": {
+      "product": "COS",
+      "batch": "COS/PHOS/PHOS/PHOS",
+      "expiry": "04-03",
+      "amount": "1,35,000.00"
+     },
+     "second": null
+    }
+   ]
+  },
+  {
+   "system": "Patram tolerant",
+   "page": "locked:v3l-066",
+   "slips_first": [
+    2
+   ],
+   "slips_second": [],
+   "tries": {
+    "second scorer as it is": [],
+    "with the pairing of the first": []
+   },
+   "lines_shown": {
+    "first": 4,
+    "second": 4
+   },
+   "rows": [
+    {
+     "printed": {
+      "product": "MONTELUKAST LC TAB",
+      "batch": "SWB700R",
+      "expiry": "2027-09",
+      "amount": 923.93
+     },
+     "first": {
+      "product": "MONTELUKAST LC TAB",
+      "batch": "3003",
+      "expiry": "09/27",
+      "amount": "923.93"
+     },
+     "second": {
+      "product": "MONTELUKAST LC TAB",
+      "batch": "3003",
+      "expiry": "09/27",
+      "amount": "923.93"
+     }
+    }
+   ]
+  }
+ ],
+ "ocr_with_every_row": {
+  "what": "plain OCR alone, scored by the first scorer with every row that it gave",
+  "bills": 340,
+  "bills_with_other_rows": 9,
+  "rows_more": 13,
+  "OCR exact": {
+   "slips": 334,
+   "work": 32,
+   "registered_slips": 342,
+   "registered_work": 31,
+   "Aushank against it": {
+    "first": 26.0,
+    "second": 334.0,
+    "difference_per_100": -9.18,
+    "low": -10.97,
+    "high": -7.5,
+    "pages_better": 131,
+    "pages_worse": 4,
+    "p": 0.0,
+    "verdict": "fewer"
+   }
+  },
+  "OCR tolerant": {
+   "slips": 85,
+   "work": 52,
+   "registered_slips": 93,
+   "registered_work": 51,
+   "Aushank against it": {
+    "first": 26.0,
+    "second": 85.0,
+    "difference_per_100": -1.76,
+    "low": -2.41,
+    "high": -1.18,
+    "pages_better": 52,
+    "pages_worse": 6,
+    "p": 0.0,
+    "verdict": "fewer"
+   }
+  },
+  "same_budget": {
+   "at most 1 rows of 100": {
+    "slips": 127,
+    "rows_to_look_at": 33,
+    "bills_with_a_slip": 87
+   },
+   "at most 2 rows of 100": {
+    "slips": 82,
+    "rows_to_look_at": 67,
+    "bills_with_a_slip": 62
+   },
+   "at most 3 rows of 100": {
+    "slips": 77,
+    "rows_to_look_at": 94,
+    "bills_with_a_slip": 58
+   },
+   "at most 5 rows of 100": {
+    "slips": 76,
+    "rows_to_look_at": 136,
+    "bills_with_a_slip": 57
+   },
+   "at most 10 rows of 100": {
+    "slips": 59,
+    "rows_to_look_at": 335,
+    "bills_with_a_slip": 49
+   }
+  }
+ }
+}

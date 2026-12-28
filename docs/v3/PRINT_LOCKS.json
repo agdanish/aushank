@@ -1,0 +1,9 @@
+{
+ "what": "freeze of the test on photographs, before any photograph was read",
+ "files": {
+  "docs/v3/PRINT_PROTOCOL.md": "c24fcdcc4fc82e20b74ea2a7d25f12e746c894f7997c2b2f37a1a34015b6a694",
+  "docs/v3/V3_LOCKS.json": "2250466af048b8fe483eca094d5fc4b0fd0b9d91338aa7ce0c8385dbf41ee32f",
+  "scripts/v3/print_score.py": "b3ffb50dbb55e2c12cd8c947f48008cc496471930a795c543fe3becf1d42647f",
+  "v3data/print/seals.json": "3f073930d65cc53fbec3a902ba3c5d947f431217da71c57b062987c589f83901"
+ }
+}

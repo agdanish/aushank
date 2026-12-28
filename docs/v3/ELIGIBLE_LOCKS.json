@@ -1,0 +1,12 @@
+{
+ "what": "registration of docs/v3/ELIGIBLE_PROTOCOL.md, before one of its pages was scored",
+ "files": {
+  "docs/v3/ELIGIBLE_PROTOCOL.md": "97f4b751ca9a900edba159c23db35db05a9491c59fed018645e872a2c706854a",
+  "scripts/v3/eligible.py": "e19c6176be2a21b4263b9380d35f047593d9efb1d713cb441bc26d201290a8c0",
+  "scripts/v3/contribution.py": "49f94c927122aa0aaf88d11bb535fcfdaa658fb545bf22659cdbc6cb678bef97",
+  "scripts/v3/v3_on_bills.py": "7cb30297335318e52e9c554b8ab879806ad716bf91c8c1c6ad4ba870b73fef26",
+  "scripts/v3/v3_score.py": "68c671bd447d5a8f2bd4ca51915b8964ef580f256935dc9724ddf61ee5956802",
+  "docs/v3/V3_LOCKS.json": "2250466af048b8fe483eca094d5fc4b0fd0b9d91338aa7ce0c8385dbf41ee32f",
+  "results/v3/decide_test.json": "8bffa1bcc6d5817068cd99757da5074a6e5ccfee41eff0f4f8145316b027c1c8"
+ }
+}

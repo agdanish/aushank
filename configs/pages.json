@@ -1,0 +1,8 @@
+{
+ "why": "The GPU budget does not pay for all invented pages. Chosen by a fingerprint of the page name, before the freeze and before any model read one of them. docs/TEST_PLAN.md, section 3",
+ "word": "aushank, fewer invented pages, 26 December 2026",
+ "synthetic": {
+  "calibration": 60,
+  "test": 100
+ }
+}

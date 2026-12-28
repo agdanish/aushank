@@ -1,0 +1,5090 @@
+{
+ "what": "Does the evidence ledger (v3/ledger.py) beat 'arithmetic, or Patram and OCR have the same number of rows'? Exploratory, development data only.",
+ "exploratory": true,
+ "sets": {
+  "synthetic:calibration": {
+   "ledger_sha256": "649dee2dfc1764bdc3ba3ad9c941ce9f414ca32d5c23354ee93367bdc327c0ad",
+   "pages": 60,
+   "printed_rows": 549,
+   "readings_equal_to_the_frozen_merge": 60,
+   "pages_where_a_printed_row_is_really_missing": [],
+   "v3_states": {
+    "accounted_for by both": 52,
+    "accounted_for by arithmetic": 6,
+    "open": 2
+   },
+   "do_witnesses_fail_together": {
+    "rows": 549,
+    "ocr_has_no_line_joined_with_it": 8,
+    "no_ink": 0,
+    "neither": 0
+   },
+   "strength": {
+    "pages_with_a_row_lost_by_both_readers": 0,
+    "of": 60,
+    "upper_95_percent": 4.9,
+    "proofs": {
+     "ledger": {
+      "complete_pages_with_this_proof": 0,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 0.0,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.0
+     },
+     "arithmetic": {
+      "complete_pages_with_this_proof": 6,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 0.0,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.0
+     },
+     "both": {
+      "complete_pages_with_this_proof": 52,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 1.3,
+       "faint_30_free": 6.2,
+       "faint_15_free": 14.7,
+       "both_skip_free_ink_lost": 7.6
+      },
+      "worst": 14.7,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.72
+     }
+    }
+   },
+   "complete_pages": {
+    "v1": {
+     "pages_sent_to_a_person": 0,
+     "percent": 0.0,
+     "percent_95": [
+      0.0,
+      6.0
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 0,
+     "which": {},
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "same_count": {
+     "pages_sent_to_a_person": 1,
+     "percent": 1.7,
+     "percent_95": [
+      0.0,
+      8.9
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 0,
+     "which": {
+      "calibration-0010": "count"
+     },
+     "sent_for_nothing": 1,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "v1_or_same": {
+     "pages_sent_to_a_person": 0,
+     "percent": 0.0,
+     "percent_95": [
+      0.0,
+      6.0
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 0,
+     "which": {},
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "counts3_or_v1": {
+     "pages_sent_to_a_person": 0,
+     "percent": 0.0,
+     "percent_95": [
+      0.0,
+      6.0
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 0,
+     "which": {},
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "ledger": {
+     "pages_sent_to_a_person": 8,
+     "percent": 13.3,
+     "percent_95": [
+      5.9,
+      24.6
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 9,
+     "which": {
+      "calibration-0022": 1,
+      "calibration-0024": 1,
+      "calibration-0033": 1,
+      "calibration-0089": 1,
+      "calibration-0161": 2,
+      "calibration-0175": 1,
+      "calibration-0195": 1,
+      "calibration-0196": 1
+     },
+     "sent_for_nothing": 8,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "ledger_or_v1": {
+     "pages_sent_to_a_person": 0,
+     "percent": 0.0,
+     "percent_95": [
+      0.0,
+      6.0
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 0,
+     "which": {},
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "v3": {
+     "pages_sent_to_a_person": 2,
+     "percent": 3.3,
+     "percent_95": [
+      0.4,
+      11.5
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 2,
+     "which": {
+      "calibration-0195": 1,
+      "calibration-0196": 1
+     },
+     "sent_for_nothing": 2,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    }
+   },
+   "errors": {
+    "patram_skips": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 71,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 71,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 71,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 26,
+      "pointed": 11
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 11,
+      "pointed": 11
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 23,
+      "pointed": 11
+     }
+    },
+    "both_skip": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.7,
+      "percent_95_by_page": [
+       99.1,
+       100.0
+      ],
+      "page_not_called_complete": 542,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 518,
+      "caught_percent_mean_of_pages": 1.8,
+      "percent_95_by_page": [
+       0.0,
+       5.3
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 518,
+      "caught_percent_mean_of_pages": 1.8,
+      "percent_95_by_page": [
+       0.0,
+       5.3
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.7,
+      "percent_95_by_page": [
+       99.1,
+       100.0
+      ],
+      "page_not_called_complete": 542,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 535
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.7,
+      "percent_95_by_page": [
+       99.1,
+       100.0
+      ],
+      "page_not_called_complete": 542,
+      "pointed": 534
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 535
+     }
+    },
+    "both_skip_ink_lost": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.7,
+      "percent_95_by_page": [
+       99.1,
+       100.0
+      ],
+      "page_not_called_complete": 542,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 518,
+      "caught_percent_mean_of_pages": 1.8,
+      "percent_95_by_page": [
+       0.0,
+       5.3
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 518,
+      "caught_percent_mean_of_pages": 1.8,
+      "percent_95_by_page": [
+       0.0,
+       5.3
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 518,
+      "caught_percent_mean_of_pages": 1.8,
+      "percent_95_by_page": [
+       0.0,
+       5.3
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 497
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.7,
+      "percent_95_by_page": [
+       99.1,
+       100.0
+      ],
+      "page_not_called_complete": 542,
+      "pointed": 496
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 497
+     }
+    },
+    "both_skip_free": {
+     "v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 33,
+      "caught_percent_mean_of_pages": 89.8,
+      "percent_95_by_page": [
+       83.7,
+       95.0
+      ],
+      "page_not_called_complete": 492,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 500,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.7
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 500,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.7
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 33,
+      "caught_percent_mean_of_pages": 89.8,
+      "percent_95_by_page": [
+       83.7,
+       95.0
+      ],
+      "page_not_called_complete": 492,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 525,
+      "pointed": 520
+     },
+     "ledger_or_v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 33,
+      "caught_percent_mean_of_pages": 89.8,
+      "percent_95_by_page": [
+       83.7,
+       95.0
+      ],
+      "page_not_called_complete": 492,
+      "pointed": 487
+     },
+     "v3": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 525,
+      "pointed": 520
+     }
+    },
+    "both_skip_free_ink_lost": {
+     "v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 33,
+      "caught_percent_mean_of_pages": 89.8,
+      "percent_95_by_page": [
+       83.7,
+       95.0
+      ],
+      "page_not_called_complete": 492,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 500,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.7
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 500,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.7
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 500,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.7
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 27,
+      "caught_percent_mean_of_pages": 92.4,
+      "percent_95_by_page": [
+       89.3,
+       95.2
+      ],
+      "page_not_called_complete": 498,
+      "pointed": 467
+     },
+     "ledger_or_v1": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 37,
+      "caught_percent_mean_of_pages": 89.0,
+      "percent_95_by_page": [
+       82.9,
+       94.1
+      ],
+      "page_not_called_complete": 488,
+      "pointed": 458
+     },
+     "v3": {
+      "cases": 525,
+      "pages": 51,
+      "silent": 27,
+      "caught_percent_mean_of_pages": 92.4,
+      "percent_95_by_page": [
+       89.3,
+       95.2
+      ],
+      "page_not_called_complete": 498,
+      "pointed": 467
+     }
+    },
+    "faint_50": {
+     "v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 48,
+      "caught_percent_mean_of_pages": 69.1,
+      "percent_95_by_page": [
+       57.4,
+       80.2
+      ],
+      "page_not_called_complete": 111,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 156
+     },
+     "ledger_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 156
+     },
+     "v3": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 156
+     }
+    },
+    "faint_50_free": {
+     "v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 81.4,
+      "percent_95_by_page": [
+       74.8,
+       87.6
+      ],
+      "page_not_called_complete": 122,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 62,
+      "caught_percent_mean_of_pages": 58.2,
+      "percent_95_by_page": [
+       45.8,
+       69.3
+      ],
+      "page_not_called_complete": 88,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 98.7,
+      "percent_95_by_page": [
+       96.7,
+       100.0
+      ],
+      "page_not_called_complete": 148,
+      "pointed": 147
+     },
+     "ledger_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 81.4,
+      "percent_95_by_page": [
+       74.8,
+       87.6
+      ],
+      "page_not_called_complete": 122,
+      "pointed": 121
+     },
+     "v3": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 98.7,
+      "percent_95_by_page": [
+       96.7,
+       100.0
+      ],
+      "page_not_called_complete": 148,
+      "pointed": 147
+     }
+    },
+    "faint_30": {
+     "v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 152
+     },
+     "ledger_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 152
+     },
+     "v3": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 152
+     }
+    },
+    "faint_30_free": {
+     "v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 81.4,
+      "percent_95_by_page": [
+       74.8,
+       87.6
+      ],
+      "page_not_called_complete": 122,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 9,
+      "caught_percent_mean_of_pages": 93.8,
+      "percent_95_by_page": [
+       89.9,
+       97.4
+      ],
+      "page_not_called_complete": 141,
+      "pointed": 137
+     },
+     "ledger_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 81.4,
+      "percent_95_by_page": [
+       74.8,
+       87.6
+      ],
+      "page_not_called_complete": 122,
+      "pointed": 118
+     },
+     "v3": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 9,
+      "caught_percent_mean_of_pages": 93.8,
+      "percent_95_by_page": [
+       89.9,
+       97.4
+      ],
+      "page_not_called_complete": 141,
+      "pointed": 137
+     }
+    },
+    "faint_15": {
+     "v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 157,
+      "caught_percent_mean_of_pages": 1.2,
+      "percent_95_by_page": [
+       0.0,
+       3.7
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 135
+     },
+     "ledger_or_v1": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 135
+     },
+     "v3": {
+      "cases": 159,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 159,
+      "pointed": 135
+     }
+    },
+    "faint_15_free": {
+     "v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 81.4,
+      "percent_95_by_page": [
+       74.8,
+       87.6
+      ],
+      "page_not_called_complete": 122,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 148,
+      "caught_percent_mean_of_pages": 1.3,
+      "percent_95_by_page": [
+       0.0,
+       3.9
+      ],
+      "page_not_called_complete": 2,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 85.3,
+      "percent_95_by_page": [
+       80.7,
+       89.9
+      ],
+      "page_not_called_complete": 128,
+      "pointed": 110
+     },
+     "ledger_or_v1": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 31,
+      "caught_percent_mean_of_pages": 79.4,
+      "percent_95_by_page": [
+       72.9,
+       85.6
+      ],
+      "page_not_called_complete": 119,
+      "pointed": 101
+     },
+     "v3": {
+      "cases": 150,
+      "pages": 51,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 85.3,
+      "percent_95_by_page": [
+       80.7,
+       89.9
+      ],
+      "page_not_called_complete": 128,
+      "pointed": 110
+     }
+    },
+    "patram_repeats": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       96.6,
+       99.6
+      ],
+      "page_not_called_complete": 536,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 25,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       94.7,
+       100.0
+      ],
+      "page_not_called_complete": 517,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 31,
+      "caught_percent_mean_of_pages": 96.5,
+      "percent_95_by_page": [
+       91.9,
+       99.3
+      ],
+      "page_not_called_complete": 510,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       96.6,
+       99.6
+      ],
+      "page_not_called_complete": 536,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 25
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 25
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 22,
+      "pointed": 22
+     }
+    },
+    "patram_invents": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 5,
+      "caught_percent_mean_of_pages": 99.1,
+      "percent_95_by_page": [
+       98.1,
+       99.8
+      ],
+      "page_not_called_complete": 538,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 26,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 517,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 31,
+      "caught_percent_mean_of_pages": 97.2,
+      "percent_95_by_page": [
+       93.0,
+       99.6
+      ],
+      "page_not_called_complete": 512,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 5,
+      "caught_percent_mean_of_pages": 99.1,
+      "percent_95_by_page": [
+       98.1,
+       99.8
+      ],
+      "page_not_called_complete": 538,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 29,
+      "pointed": 29
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 5,
+      "caught_percent_mean_of_pages": 99.1,
+      "percent_95_by_page": [
+       98.1,
+       99.8
+      ],
+      "page_not_called_complete": 24,
+      "pointed": 24
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 26,
+      "pointed": 26
+     }
+    },
+    "skip_and_invent": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       97.3,
+       99.8
+      ],
+      "page_not_called_complete": 537,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 25,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       94.7,
+       100.0
+      ],
+      "page_not_called_complete": 518,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 30,
+      "caught_percent_mean_of_pages": 97.1,
+      "percent_95_by_page": [
+       92.8,
+       99.7
+      ],
+      "page_not_called_complete": 513,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 30,
+      "caught_percent_mean_of_pages": 97.1,
+      "percent_95_by_page": [
+       92.8,
+       99.7
+      ],
+      "page_not_called_complete": 513,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 10
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       97.3,
+       99.8
+      ],
+      "page_not_called_complete": 537,
+      "pointed": 10
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 10
+     }
+    },
+    "skip_and_repeat": {
+     "v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 25,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       94.7,
+       100.0
+      ],
+      "page_not_called_complete": 518,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 25,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       94.7,
+       100.0
+      ],
+      "page_not_called_complete": 518,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 25,
+      "caught_percent_mean_of_pages": 98.2,
+      "percent_95_by_page": [
+       94.7,
+       100.0
+      ],
+      "page_not_called_complete": 518,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 90
+     },
+     "ledger_or_v1": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 90
+     },
+     "v3": {
+      "cases": 543,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 543,
+      "pointed": 90
+     }
+    },
+    "patram_merges": {
+     "v1": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 141,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 486,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 141,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 141,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 9
+     },
+     "ledger_or_v1": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 39,
+      "pointed": 9
+     },
+     "v3": {
+      "cases": 486,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 8
+     }
+    },
+    "both_merge": {
+     "v1": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       98.9,
+       100.0
+      ],
+      "page_not_called_complete": 472,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 448,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.6
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 448,
+      "caught_percent_mean_of_pages": 1.9,
+      "percent_95_by_page": [
+       0.0,
+       5.6
+      ],
+      "page_not_called_complete": 25,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       98.9,
+       100.0
+      ],
+      "page_not_called_complete": 472,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 473,
+      "pointed": 397
+     },
+     "ledger_or_v1": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       98.9,
+       100.0
+      ],
+      "page_not_called_complete": 472,
+      "pointed": 396
+     },
+     "v3": {
+      "cases": 473,
+      "pages": 54,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 473,
+      "pointed": 397
+     }
+    }
+   }
+  },
+  "challenge:development": {
+   "ledger_sha256": "649dee2dfc1764bdc3ba3ad9c941ce9f414ca32d5c23354ee93367bdc327c0ad",
+   "pages": 19,
+   "printed_rows": 110,
+   "readings_equal_to_the_frozen_merge": 19,
+   "pages_where_a_printed_row_is_really_missing": [
+    {
+     "doc_id": "v3d-010",
+     "family": "faint_priced",
+     "rows": [
+      3
+     ],
+     "of": 4,
+     "called_complete_by": [
+      "same_count",
+      "v1_or_same",
+      "counts3_or_v1"
+     ],
+     "v3_places": [
+      [
+       "room",
+       96,
+       134
+      ]
+     ]
+    }
+   ],
+   "v3_states": {
+    "accounted_for by both": 14,
+    "open": 5
+   },
+   "do_witnesses_fail_together": {
+    "rows": 109,
+    "ocr_has_no_line_joined_with_it": 3,
+    "no_ink": 4,
+    "neither": 3
+   },
+   "strength": {
+    "pages_with_a_row_lost_by_both_readers": 1,
+    "of": 19,
+    "upper_95_percent": 22.6,
+    "proofs": {
+     "ledger": {
+      "complete_pages_with_this_proof": 0,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 0.0,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.0
+     },
+     "arithmetic": {
+      "complete_pages_with_this_proof": 0,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 0.0,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.0
+     },
+     "both": {
+      "complete_pages_with_this_proof": 14,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 1.4,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 8.9,
+       "both_skip_free_ink_lost": 9.2
+      },
+      "worst": 9.2,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 2.08
+     }
+    }
+   },
+   "complete_pages": {
+    "v1": {
+     "pages_sent_to_a_person": 4,
+     "percent": 21.1,
+     "percent_95": [
+      6.1,
+      45.6
+     ],
+     "pages_to_count": 4,
+     "places_to_look_at": 0,
+     "which": {
+      "v3d-007": "count",
+      "v3d-010": "count",
+      "v3d-012": "count",
+      "v3d-017": "count"
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "same_count": {
+     "pages_sent_to_a_person": 2,
+     "percent": 10.5,
+     "percent_95": [
+      1.3,
+      33.1
+     ],
+     "pages_to_count": 2,
+     "places_to_look_at": 0,
+     "which": {
+      "v3d-012": "count",
+      "v3d-018": "count"
+     },
+     "sent_for_nothing": 1,
+     "called_complete_with_a_hidden_row": [
+      "v3d-010"
+     ],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "v3d-007",
+      "v3d-017"
+     ]
+    },
+    "v1_or_same": {
+     "pages_sent_to_a_person": 1,
+     "percent": 5.3,
+     "percent_95": [
+      0.1,
+      26.0
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 0,
+     "which": {
+      "v3d-012": "count"
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [
+      "v3d-010"
+     ],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "v3d-007",
+      "v3d-017"
+     ]
+    },
+    "counts3_or_v1": {
+     "pages_sent_to_a_person": 1,
+     "percent": 5.3,
+     "percent_95": [
+      0.1,
+      26.0
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 0,
+     "which": {
+      "v3d-012": "count"
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [
+      "v3d-010"
+     ],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "v3d-007",
+      "v3d-017"
+     ]
+    },
+    "ledger": {
+     "pages_sent_to_a_person": 5,
+     "percent": 26.3,
+     "percent_95": [
+      9.1,
+      51.2
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 7,
+     "which": {
+      "v3d-007": 1,
+      "v3d-010": 1,
+      "v3d-012": 2,
+      "v3d-017": 2,
+      "v3d-018": 1
+     },
+     "sent_for_nothing": 1,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "ledger_or_v1": {
+     "pages_sent_to_a_person": 4,
+     "percent": 21.1,
+     "percent_95": [
+      6.1,
+      45.6
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 6,
+     "which": {
+      "v3d-007": 1,
+      "v3d-010": 1,
+      "v3d-012": 2,
+      "v3d-017": 2
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "v3": {
+     "pages_sent_to_a_person": 5,
+     "percent": 26.3,
+     "percent_95": [
+      9.1,
+      51.2
+     ],
+     "pages_to_count": 0,
+     "places_to_look_at": 7,
+     "which": {
+      "v3d-007": 1,
+      "v3d-010": 1,
+      "v3d-012": 2,
+      "v3d-017": 2,
+      "v3d-018": 1
+     },
+     "sent_for_nothing": 1,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    }
+   },
+   "errors": {
+    "patram_skips": {
+     "v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 11,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 98.3,
+      "percent_95_by_page": [
+       95.6,
+       100.0
+      ],
+      "page_not_called_complete": 93,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 98.3,
+      "percent_95_by_page": [
+       95.6,
+       100.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 98.3,
+      "percent_95_by_page": [
+       95.6,
+       100.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 18,
+      "pointed": 0
+     },
+     "ledger_or_v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 11,
+      "pointed": 0
+     },
+     "v3": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 18,
+      "pointed": 0
+     }
+    },
+    "both_skip": {
+     "v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 107,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 95,
+      "caught_percent_mean_of_pages": 14.9,
+      "percent_95_by_page": [
+       0.0,
+       31.7
+      ],
+      "page_not_called_complete": 13,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 95,
+      "caught_percent_mean_of_pages": 14.9,
+      "percent_95_by_page": [
+       0.0,
+       31.7
+      ],
+      "page_not_called_complete": 13,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 10,
+      "caught_percent_mean_of_pages": 91.3,
+      "percent_95_by_page": [
+       79.0,
+       99.1
+      ],
+      "page_not_called_complete": 98,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 108,
+      "pointed": 101
+     },
+     "ledger_or_v1": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 107,
+      "pointed": 100
+     },
+     "v3": {
+      "cases": 108,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 108,
+      "pointed": 101
+     }
+    },
+    "both_skip_ink_lost": {
+     "v1": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 93,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 93,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 87,
+      "caught_percent_mean_of_pages": 21.4,
+      "percent_95_by_page": [
+       4.8,
+       42.9
+      ],
+      "page_not_called_complete": 18,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 88
+     },
+     "ledger_or_v1": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 88
+     },
+     "v3": {
+      "cases": 105,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       95.8,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 88
+     }
+    },
+    "both_skip_free": {
+     "v1": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 79.1,
+      "percent_95_by_page": [
+       60.4,
+       93.3
+      ],
+      "page_not_called_complete": 75,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 91,
+      "caught_percent_mean_of_pages": 5.7,
+      "percent_95_by_page": [
+       0.0,
+       17.1
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 91,
+      "caught_percent_mean_of_pages": 5.7,
+      "percent_95_by_page": [
+       0.0,
+       17.1
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 29,
+      "caught_percent_mean_of_pages": 72.4,
+      "percent_95_by_page": [
+       52.1,
+       89.8
+      ],
+      "page_not_called_complete": 68,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 97,
+      "pointed": 94
+     },
+     "ledger_or_v1": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 79.1,
+      "percent_95_by_page": [
+       60.4,
+       93.3
+      ],
+      "page_not_called_complete": 75,
+      "pointed": 72
+     },
+     "v3": {
+      "cases": 97,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 97,
+      "pointed": 94
+     }
+    },
+    "both_skip_free_ink_lost": {
+     "v1": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 79.1,
+      "percent_95_by_page": [
+       60.4,
+       93.3
+      ],
+      "page_not_called_complete": 74,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 90,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 90,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 85,
+      "caught_percent_mean_of_pages": 11.4,
+      "percent_95_by_page": [
+       0.0,
+       29.5
+      ],
+      "page_not_called_complete": 11,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 90.8,
+      "percent_95_by_page": [
+       86.1,
+       95.4
+      ],
+      "page_not_called_complete": 88,
+      "pointed": 79
+     },
+     "ledger_or_v1": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 22,
+      "caught_percent_mean_of_pages": 79.1,
+      "percent_95_by_page": [
+       60.4,
+       93.3
+      ],
+      "page_not_called_complete": 74,
+      "pointed": 65
+     },
+     "v3": {
+      "cases": 96,
+      "pages": 15,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 90.8,
+      "percent_95_by_page": [
+       86.1,
+       95.4
+      ],
+      "page_not_called_complete": 88,
+      "pointed": 79
+     }
+    },
+    "faint_50": {
+     "v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 92.6,
+      "percent_95_by_page": [
+       79.6,
+       100.0
+      ],
+      "page_not_called_complete": 49,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 51
+     },
+     "ledger_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 50
+     },
+     "v3": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 51
+     }
+    },
+    "faint_50_free": {
+     "v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 14,
+      "caught_percent_mean_of_pages": 68.9,
+      "percent_95_by_page": [
+       48.9,
+       86.7
+      ],
+      "page_not_called_complete": 31,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 45,
+      "pointed": 44
+     },
+     "ledger_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 32
+     },
+     "v3": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 45,
+      "pointed": 44
+     }
+    },
+    "faint_30": {
+     "v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 41,
+      "caught_percent_mean_of_pages": 24.1,
+      "percent_95_by_page": [
+       5.6,
+       44.4
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 46
+     },
+     "ledger_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 45
+     },
+     "v3": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 46
+     }
+    },
+    "faint_30_free": {
+     "v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 39,
+      "caught_percent_mean_of_pages": 13.3,
+      "percent_95_by_page": [
+       0.0,
+       31.1
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 45,
+      "pointed": 43
+     },
+     "ledger_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 31
+     },
+     "v3": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 45,
+      "pointed": 43
+     }
+    },
+    "faint_15": {
+     "v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 45,
+      "caught_percent_mean_of_pages": 16.7,
+      "percent_95_by_page": [
+       0.0,
+       33.3
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 41,
+      "caught_percent_mean_of_pages": 24.1,
+      "percent_95_by_page": [
+       5.6,
+       44.4
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 42
+     },
+     "ledger_or_v1": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.1,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 52,
+      "pointed": 41
+     },
+     "v3": {
+      "cases": 53,
+      "pages": 18,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 53,
+      "pointed": 42
+     }
+    },
+    "faint_15_free": {
+     "v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 42,
+      "caught_percent_mean_of_pages": 6.7,
+      "percent_95_by_page": [
+       0.0,
+       20.0
+      ],
+      "page_not_called_complete": 3,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 39,
+      "caught_percent_mean_of_pages": 13.3,
+      "percent_95_by_page": [
+       0.0,
+       31.1
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 91.1,
+      "percent_95_by_page": [
+       82.2,
+       97.8
+      ],
+      "page_not_called_complete": 41,
+      "pointed": 35
+     },
+     "ledger_or_v1": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 73.3,
+      "percent_95_by_page": [
+       55.6,
+       88.9
+      ],
+      "page_not_called_complete": 33,
+      "pointed": 27
+     },
+     "v3": {
+      "cases": 45,
+      "pages": 15,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 91.1,
+      "percent_95_by_page": [
+       82.2,
+       97.8
+      ],
+      "page_not_called_complete": 41,
+      "pointed": 35
+     }
+    },
+    "patram_repeats": {
+     "v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.7,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.7,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.7,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 104,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 16,
+      "pointed": 16
+     },
+     "ledger_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       97.5,
+       100.0
+      ],
+      "page_not_called_complete": 15,
+      "pointed": 15
+     },
+     "v3": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 16,
+      "pointed": 16
+     }
+    },
+    "patram_invents": {
+     "v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       96.5,
+       100.0
+      ],
+      "page_not_called_complete": 105,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       96.5,
+       100.0
+      ],
+      "page_not_called_complete": 105,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       96.5,
+       100.0
+      ],
+      "page_not_called_complete": 105,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 17,
+      "pointed": 17
+     },
+     "ledger_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 98.8,
+      "percent_95_by_page": [
+       96.5,
+       100.0
+      ],
+      "page_not_called_complete": 16,
+      "pointed": 16
+     },
+     "v3": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 17,
+      "pointed": 17
+     }
+    },
+    "skip_and_invent": {
+     "v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 2
+     },
+     "ledger_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 2
+     },
+     "v3": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 2
+     }
+    },
+    "skip_and_repeat": {
+     "v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 18
+     },
+     "ledger_or_v1": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 18
+     },
+     "v3": {
+      "cases": 106,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 106,
+      "pointed": 18
+     }
+    },
+    "patram_merges": {
+     "v1": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 23,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.5,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 78,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.5,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 13,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 97.5,
+      "percent_95_by_page": [
+       94.1,
+       100.0
+      ],
+      "page_not_called_complete": 13,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "ledger_or_v1": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "v3": {
+      "cases": 88,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     }
+    },
+    "both_merge": {
+     "v1": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 84,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 78,
+      "caught_percent_mean_of_pages": 11.8,
+      "percent_95_by_page": [
+       0.0,
+       29.4
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 78,
+      "caught_percent_mean_of_pages": 11.8,
+      "percent_95_by_page": [
+       0.0,
+       29.4
+      ],
+      "page_not_called_complete": 6,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 94.1,
+      "percent_95_by_page": [
+       82.4,
+       100.0
+      ],
+      "page_not_called_complete": 78,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 84,
+      "pointed": 74
+     },
+     "ledger_or_v1": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 84,
+      "pointed": 74
+     },
+     "v3": {
+      "cases": 84,
+      "pages": 17,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 84,
+      "pointed": 74
+     }
+    }
+   }
+  },
+  "synthetic:test": {
+   "ledger_sha256": "649dee2dfc1764bdc3ba3ad9c941ce9f414ca32d5c23354ee93367bdc327c0ad",
+   "pages": 100,
+   "printed_rows": 1114,
+   "readings_equal_to_the_frozen_merge": 100,
+   "pages_where_a_printed_row_is_really_missing": [],
+   "v3_states": {
+    "accounted_for by both": 83,
+    "accounted_for by arithmetic": 2,
+    "open": 11,
+    "accounted_for by ledger": 4
+   },
+   "do_witnesses_fail_together": {
+    "rows": 1114,
+    "ocr_has_no_line_joined_with_it": 12,
+    "no_ink": 7,
+    "neither": 7
+   },
+   "strength": {
+    "pages_with_a_row_lost_by_both_readers": 0,
+    "of": 100,
+    "upper_95_percent": 3.0,
+    "proofs": {
+     "ledger": {
+      "complete_pages_with_this_proof": 4,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 1.4,
+       "both_skip_ink_lost": 0.4,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 1.4,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.04
+     },
+     "arithmetic": {
+      "complete_pages_with_this_proof": 2,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.0,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.0,
+       "faint_30_free": 0.0,
+       "faint_15_free": 0.0,
+       "both_skip_free_ink_lost": 0.0
+      },
+      "worst": 0.0,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.0,
+      "and_at_most_in_the_worst_case": 0.0
+     },
+     "both": {
+      "complete_pages_with_this_proof": 83,
+      "percent_of_pages_with_a_lost_row_that_still_get_it": {
+       "both_skip": 0.4,
+       "faint_50": 0.0,
+       "faint_30": 0.0,
+       "faint_15": 0.0,
+       "both_skip_ink_lost": 0.0,
+       "both_skip_free": 0.0,
+       "faint_50_free": 0.5,
+       "faint_30_free": 3.9,
+       "faint_15_free": 9.8,
+       "both_skip_free_ink_lost": 3.1
+      },
+      "worst": 9.8,
+      "false_assurance_per_100_pages_at_most_if_the_ink_is_whole": 0.01,
+      "and_at_most_in_the_worst_case": 0.29
+     }
+    }
+   },
+   "complete_pages": {
+    "v1": {
+     "pages_sent_to_a_person": 12,
+     "percent": 12.0,
+     "percent_95": [
+      6.4,
+      20.0
+     ],
+     "pages_to_count": 12,
+     "places_to_look_at": 0,
+     "which": {
+      "test-0020": "count",
+      "test-0039": "count",
+      "test-0059": "count",
+      "test-0060": "count",
+      "test-0075": "count",
+      "test-0096": "count",
+      "test-0114": "count",
+      "test-0151": "count",
+      "test-0174": "count",
+      "test-0210": "count",
+      "test-0276": "count",
+      "test-0312": "count"
+     },
+     "sent_for_nothing": 5,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "same_count": {
+     "pages_sent_to_a_person": 4,
+     "percent": 4.0,
+     "percent_95": [
+      1.1,
+      9.9
+     ],
+     "pages_to_count": 4,
+     "places_to_look_at": 0,
+     "which": {
+      "test-0023": "count",
+      "test-0060": "count",
+      "test-0101": "count",
+      "test-0245": "count"
+     },
+     "sent_for_nothing": 3,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "test-0020",
+      "test-0059",
+      "test-0096",
+      "test-0114",
+      "test-0276",
+      "test-0312"
+     ]
+    },
+    "v1_or_same": {
+     "pages_sent_to_a_person": 1,
+     "percent": 1.0,
+     "percent_95": [
+      0.0,
+      5.4
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 0,
+     "which": {
+      "test-0060": "count"
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "test-0020",
+      "test-0059",
+      "test-0096",
+      "test-0114",
+      "test-0276",
+      "test-0312"
+     ]
+    },
+    "counts3_or_v1": {
+     "pages_sent_to_a_person": 1,
+     "percent": 1.0,
+     "percent_95": [
+      0.0,
+      5.4
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 0,
+     "which": {
+      "test-0060": "count"
+     },
+     "sent_for_nothing": 0,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": [
+      "test-0020",
+      "test-0059",
+      "test-0096",
+      "test-0114",
+      "test-0276",
+      "test-0312"
+     ]
+    },
+    "ledger": {
+     "pages_sent_to_a_person": 13,
+     "percent": 13.0,
+     "percent_95": [
+      7.1,
+      21.2
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 18,
+     "which": {
+      "test-0004": 1,
+      "test-0008": 2,
+      "test-0060": 3,
+      "test-0096": 1,
+      "test-0107": 1,
+      "test-0114": 1,
+      "test-0151": 1,
+      "test-0176": 2,
+      "test-0187": 1,
+      "test-0203": 1,
+      "test-0240": 1,
+      "test-0276": "count",
+      "test-0312": 3
+     },
+     "sent_for_nothing": 8,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "ledger_or_v1": {
+     "pages_sent_to_a_person": 6,
+     "percent": 6.0,
+     "percent_95": [
+      2.2,
+      12.6
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 9,
+     "which": {
+      "test-0060": 3,
+      "test-0096": 1,
+      "test-0114": 1,
+      "test-0151": 1,
+      "test-0276": "count",
+      "test-0312": 3
+     },
+     "sent_for_nothing": 1,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    },
+    "v3": {
+     "pages_sent_to_a_person": 11,
+     "percent": 11.0,
+     "percent_95": [
+      5.6,
+      18.8
+     ],
+     "pages_to_count": 1,
+     "places_to_look_at": 16,
+     "which": {
+      "test-0008": 2,
+      "test-0060": 3,
+      "test-0096": 1,
+      "test-0114": 1,
+      "test-0151": 1,
+      "test-0176": 2,
+      "test-0187": 1,
+      "test-0203": 1,
+      "test-0240": 1,
+      "test-0276": "count",
+      "test-0312": 3
+     },
+     "sent_for_nothing": 6,
+     "called_complete_with_a_hidden_row": [],
+     "called_complete_with_a_line_that_is_not_printed": []
+    }
+   },
+   "errors": {
+    "patram_skips": {
+     "v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.1,
+       100.0
+      ],
+      "page_not_called_complete": 144,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       97.8,
+       100.0
+      ],
+      "page_not_called_complete": 1099,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 7,
+      "caught_percent_mean_of_pages": 98.7,
+      "percent_95_by_page": [
+       97.1,
+       99.8
+      ],
+      "page_not_called_complete": 137,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.1,
+       100.0
+      ],
+      "page_not_called_complete": 143,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 70,
+      "pointed": 2
+     },
+     "ledger_or_v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.1,
+       100.0
+      ],
+      "page_not_called_complete": 41,
+      "pointed": 2
+     },
+     "v3": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 70,
+      "pointed": 2
+     }
+    },
+    "both_skip": {
+     "v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 13,
+      "caught_percent_mean_of_pages": 97.6,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 1094,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 1026,
+      "caught_percent_mean_of_pages": 4.5,
+      "percent_95_by_page": [
+       1.3,
+       8.8
+      ],
+      "page_not_called_complete": 81,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 1028,
+      "caught_percent_mean_of_pages": 4.2,
+      "percent_95_by_page": [
+       1.0,
+       8.4
+      ],
+      "page_not_called_complete": 79,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 13,
+      "caught_percent_mean_of_pages": 97.6,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 1094,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 1105,
+      "pointed": 1079
+     },
+     "ledger_or_v1": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 13,
+      "caught_percent_mean_of_pages": 97.6,
+      "percent_95_by_page": [
+       94.4,
+       100.0
+      ],
+      "page_not_called_complete": 1094,
+      "pointed": 1071
+     },
+     "v3": {
+      "cases": 1107,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 1105,
+      "pointed": 1079
+     }
+    },
+    "both_skip_ink_lost": {
+     "v1": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 10,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 1090,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 1023,
+      "caught_percent_mean_of_pages": 4.2,
+      "percent_95_by_page": [
+       1.0,
+       8.4
+      ],
+      "page_not_called_complete": 77,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 1023,
+      "caught_percent_mean_of_pages": 4.2,
+      "percent_95_by_page": [
+       1.0,
+       8.4
+      ],
+      "page_not_called_complete": 77,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 1023,
+      "caught_percent_mean_of_pages": 4.2,
+      "percent_95_by_page": [
+       1.0,
+       8.4
+      ],
+      "page_not_called_complete": 77,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.1,
+       99.9
+      ],
+      "page_not_called_complete": 1096,
+      "pointed": 1008
+     },
+     "ledger_or_v1": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 14,
+      "caught_percent_mean_of_pages": 97.4,
+      "percent_95_by_page": [
+       94.1,
+       99.8
+      ],
+      "page_not_called_complete": 1086,
+      "pointed": 1000
+     },
+     "v3": {
+      "cases": 1100,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.1,
+       99.9
+      ],
+      "page_not_called_complete": 1096,
+      "pointed": 1008
+     }
+    },
+    "faint_50": {
+     "v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 268,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 65,
+      "caught_percent_mean_of_pages": 76.0,
+      "percent_95_by_page": [
+       67.7,
+       83.9
+      ],
+      "page_not_called_complete": 209,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 274,
+      "pointed": 258
+     },
+     "ledger_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 268,
+      "pointed": 254
+     },
+     "v3": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 274,
+      "pointed": 258
+     }
+    },
+    "faint_30": {
+     "v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 268,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 262,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       1.1,
+       8.3
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 274,
+      "pointed": 253
+     },
+     "ledger_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 268,
+      "pointed": 249
+     },
+     "v3": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 274,
+      "pointed": 253
+     }
+    },
+    "faint_15": {
+     "v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 6,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 268,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 264,
+      "caught_percent_mean_of_pages": 3.6,
+      "percent_95_by_page": [
+       0.7,
+       7.5
+      ],
+      "page_not_called_complete": 10,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 262,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       1.1,
+       8.3
+      ],
+      "page_not_called_complete": 12,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       97.1,
+       99.6
+      ],
+      "page_not_called_complete": 270,
+      "pointed": 204
+     },
+     "ledger_or_v1": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 10,
+      "caught_percent_mean_of_pages": 96.4,
+      "percent_95_by_page": [
+       92.8,
+       99.3
+      ],
+      "page_not_called_complete": 264,
+      "pointed": 200
+     },
+     "v3": {
+      "cases": 274,
+      "pages": 93,
+      "silent": 4,
+      "caught_percent_mean_of_pages": 98.6,
+      "percent_95_by_page": [
+       97.1,
+       99.6
+      ],
+      "page_not_called_complete": 270,
+      "pointed": 204
+     }
+    },
+    "patram_repeats": {
+     "v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 10,
+      "caught_percent_mean_of_pages": 99.5,
+      "percent_95_by_page": [
+       99.2,
+       99.8
+      ],
+      "page_not_called_complete": 1095,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 70,
+      "caught_percent_mean_of_pages": 96.9,
+      "percent_95_by_page": [
+       92.9,
+       100.0
+      ],
+      "page_not_called_complete": 1031,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 78,
+      "caught_percent_mean_of_pages": 96.5,
+      "percent_95_by_page": [
+       92.5,
+       99.6
+      ],
+      "page_not_called_complete": 1023,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 10,
+      "caught_percent_mean_of_pages": 99.5,
+      "percent_95_by_page": [
+       99.2,
+       99.8
+      ],
+      "page_not_called_complete": 1095,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 68,
+      "pointed": 56
+     },
+     "ledger_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 68,
+      "pointed": 56
+     },
+     "v3": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 68,
+      "pointed": 56
+     }
+    },
+    "patram_invents": {
+     "v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.6,
+       99.6
+      ],
+      "page_not_called_complete": 1093,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 74,
+      "caught_percent_mean_of_pages": 96.8,
+      "percent_95_by_page": [
+       92.5,
+       100.0
+      ],
+      "page_not_called_complete": 1031,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 85,
+      "caught_percent_mean_of_pages": 96.0,
+      "percent_95_by_page": [
+       91.7,
+       99.2
+      ],
+      "page_not_called_complete": 1020,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.6,
+       99.6
+      ],
+      "page_not_called_complete": 1093,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 244,
+      "pointed": 225
+     },
+     "ledger_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 12,
+      "caught_percent_mean_of_pages": 99.2,
+      "percent_95_by_page": [
+       98.6,
+       99.6
+      ],
+      "page_not_called_complete": 232,
+      "pointed": 213
+     },
+     "v3": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 244,
+      "pointed": 225
+     }
+    },
+    "skip_and_invent": {
+     "v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 92,
+      "caught_percent_mean_of_pages": 87.8,
+      "percent_95_by_page": [
+       83.1,
+       92.0
+      ],
+      "page_not_called_complete": 1013,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 77,
+      "caught_percent_mean_of_pages": 96.2,
+      "percent_95_by_page": [
+       92.0,
+       99.3
+      ],
+      "page_not_called_complete": 1028,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 165,
+      "caught_percent_mean_of_pages": 84.2,
+      "percent_95_by_page": [
+       78.5,
+       89.2
+      ],
+      "page_not_called_complete": 940,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 165,
+      "caught_percent_mean_of_pages": 84.2,
+      "percent_95_by_page": [
+       78.5,
+       89.2
+      ],
+      "page_not_called_complete": 940,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 1105,
+      "pointed": 9
+     },
+     "ledger_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 92,
+      "caught_percent_mean_of_pages": 87.8,
+      "percent_95_by_page": [
+       83.1,
+       92.0
+      ],
+      "page_not_called_complete": 1013,
+      "pointed": 9
+     },
+     "v3": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 1105,
+      "pointed": 9
+     }
+    },
+    "skip_and_repeat": {
+     "v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 1105,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 77,
+      "caught_percent_mean_of_pages": 96.2,
+      "percent_95_by_page": [
+       92.0,
+       99.3
+      ],
+      "page_not_called_complete": 1028,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 77,
+      "caught_percent_mean_of_pages": 96.2,
+      "percent_95_by_page": [
+       92.0,
+       99.3
+      ],
+      "page_not_called_complete": 1028,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 77,
+      "caught_percent_mean_of_pages": 96.2,
+      "percent_95_by_page": [
+       92.0,
+       99.3
+      ],
+      "page_not_called_complete": 1028,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 1103,
+      "pointed": 118
+     },
+     "ledger_or_v1": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 1103,
+      "pointed": 118
+     },
+     "v3": {
+      "cases": 1105,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       99.0,
+       100.0
+      ],
+      "page_not_called_complete": 1103,
+      "pointed": 118
+     }
+    },
+    "patram_merges": {
+     "v1": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 3,
+      "caught_percent_mean_of_pages": 99.3,
+      "percent_95_by_page": [
+       98.0,
+       100.0
+      ],
+      "page_not_called_complete": 254,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.5,
+      "percent_95_by_page": [
+       98.4,
+       100.0
+      ],
+      "page_not_called_complete": 1003,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 5,
+      "caught_percent_mean_of_pages": 98.7,
+      "percent_95_by_page": [
+       97.1,
+       100.0
+      ],
+      "page_not_called_complete": 250,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 3,
+      "caught_percent_mean_of_pages": 99.3,
+      "percent_95_by_page": [
+       98.0,
+       100.0
+      ],
+      "page_not_called_complete": 254,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       98.8,
+       100.0
+      ],
+      "page_not_called_complete": 115,
+      "pointed": 1
+     },
+     "ledger_or_v1": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 3,
+      "caught_percent_mean_of_pages": 99.3,
+      "percent_95_by_page": [
+       98.0,
+       100.0
+      ],
+      "page_not_called_complete": 89,
+      "pointed": 1
+     },
+     "v3": {
+      "cases": 1007,
+      "pages": 93,
+      "silent": 2,
+      "caught_percent_mean_of_pages": 99.6,
+      "percent_95_by_page": [
+       98.8,
+       100.0
+      ],
+      "page_not_called_complete": 115,
+      "pointed": 1
+     }
+    },
+    "both_merge": {
+     "v1": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 985,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 921,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       1.1,
+       8.6
+      ],
+      "page_not_called_complete": 72,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 921,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       1.1,
+       8.6
+      ],
+      "page_not_called_complete": 72,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 985,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 993,
+      "pointed": 854
+     },
+     "ledger_or_v1": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 97.8,
+      "percent_95_by_page": [
+       94.6,
+       100.0
+      ],
+      "page_not_called_complete": 985,
+      "pointed": 848
+     },
+     "v3": {
+      "cases": 993,
+      "pages": 93,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 993,
+      "pointed": 854
+     }
+    },
+    "both_skip_free": {
+     "v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 94.2,
+      "percent_95_by_page": [
+       89.6,
+       97.8
+      ],
+      "page_not_called_complete": 847,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 802,
+      "caught_percent_mean_of_pages": 4.4,
+      "percent_95_by_page": [
+       0.0,
+       10.1
+      ],
+      "page_not_called_complete": 73,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 803,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       0.0,
+       10.0
+      ],
+      "page_not_called_complete": 72,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 94.2,
+      "percent_95_by_page": [
+       89.6,
+       97.8
+      ],
+      "page_not_called_complete": 847,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 875,
+      "pointed": 873
+     },
+     "ledger_or_v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 94.2,
+      "percent_95_by_page": [
+       89.6,
+       97.8
+      ],
+      "page_not_called_complete": 847,
+      "pointed": 845
+     },
+     "v3": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 0,
+      "caught_percent_mean_of_pages": 100.0,
+      "percent_95_by_page": [
+       100.0,
+       100.0
+      ],
+      "page_not_called_complete": 875,
+      "pointed": 873
+     }
+    },
+    "both_skip_free_ink_lost": {
+     "v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 94.2,
+      "percent_95_by_page": [
+       89.6,
+       97.8
+      ],
+      "page_not_called_complete": 847,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 802,
+      "caught_percent_mean_of_pages": 4.4,
+      "percent_95_by_page": [
+       0.0,
+       10.1
+      ],
+      "page_not_called_complete": 73,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 803,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       0.0,
+       10.0
+      ],
+      "page_not_called_complete": 72,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 803,
+      "caught_percent_mean_of_pages": 4.3,
+      "percent_95_by_page": [
+       0.0,
+       10.0
+      ],
+      "page_not_called_complete": 72,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 18,
+      "caught_percent_mean_of_pages": 96.9,
+      "percent_95_by_page": [
+       95.0,
+       98.4
+      ],
+      "page_not_called_complete": 857,
+      "pointed": 803
+     },
+     "ledger_or_v1": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 28,
+      "caught_percent_mean_of_pages": 94.2,
+      "percent_95_by_page": [
+       89.6,
+       97.8
+      ],
+      "page_not_called_complete": 847,
+      "pointed": 795
+     },
+     "v3": {
+      "cases": 875,
+      "pages": 68,
+      "silent": 18,
+      "caught_percent_mean_of_pages": 96.9,
+      "percent_95_by_page": [
+       95.0,
+       98.4
+      ],
+      "page_not_called_complete": 857,
+      "pointed": 803
+     }
+    },
+    "faint_50_free": {
+     "v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 191,
+      "caught_percent_mean_of_pages": 3.9,
+      "percent_95_by_page": [
+       0.0,
+       8.8
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 192,
+      "caught_percent_mean_of_pages": 3.4,
+      "percent_95_by_page": [
+       0.0,
+       7.8
+      ],
+      "page_not_called_complete": 7,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 59,
+      "caught_percent_mean_of_pages": 70.1,
+      "percent_95_by_page": [
+       59.8,
+       79.4
+      ],
+      "page_not_called_complete": 140,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.5,
+      "percent_95_by_page": [
+       98.5,
+       100.0
+      ],
+      "page_not_called_complete": 198,
+      "pointed": 194
+     },
+     "ledger_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 172
+     },
+     "v3": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 1,
+      "caught_percent_mean_of_pages": 99.5,
+      "percent_95_by_page": [
+       98.5,
+       100.0
+      ],
+      "page_not_called_complete": 198,
+      "pointed": 194
+     }
+    },
+    "faint_30_free": {
+     "v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 191,
+      "caught_percent_mean_of_pages": 3.9,
+      "percent_95_by_page": [
+       0.0,
+       8.8
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 192,
+      "caught_percent_mean_of_pages": 3.4,
+      "percent_95_by_page": [
+       0.0,
+       7.8
+      ],
+      "page_not_called_complete": 7,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 190,
+      "caught_percent_mean_of_pages": 4.4,
+      "percent_95_by_page": [
+       1.0,
+       8.8
+      ],
+      "page_not_called_complete": 9,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 96.1,
+      "percent_95_by_page": [
+       93.6,
+       98.5
+      ],
+      "page_not_called_complete": 191,
+      "pointed": 182
+     },
+     "ledger_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 166
+     },
+     "v3": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 8,
+      "caught_percent_mean_of_pages": 96.1,
+      "percent_95_by_page": [
+       93.6,
+       98.5
+      ],
+      "page_not_called_complete": 191,
+      "pointed": 182
+     }
+    },
+    "faint_15_free": {
+     "v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 0
+     },
+     "same_count": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 191,
+      "caught_percent_mean_of_pages": 3.9,
+      "percent_95_by_page": [
+       0.0,
+       8.8
+      ],
+      "page_not_called_complete": 8,
+      "pointed": 0
+     },
+     "v1_or_same": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 192,
+      "caught_percent_mean_of_pages": 3.4,
+      "percent_95_by_page": [
+       0.0,
+       7.8
+      ],
+      "page_not_called_complete": 7,
+      "pointed": 0
+     },
+     "counts3_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 190,
+      "caught_percent_mean_of_pages": 4.4,
+      "percent_95_by_page": [
+       1.0,
+       8.8
+      ],
+      "page_not_called_complete": 9,
+      "pointed": 0
+     },
+     "ledger": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 20,
+      "caught_percent_mean_of_pages": 90.2,
+      "percent_95_by_page": [
+       86.8,
+       93.6
+      ],
+      "page_not_called_complete": 179,
+      "pointed": 134
+     },
+     "ledger_or_v1": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 24,
+      "caught_percent_mean_of_pages": 88.2,
+      "percent_95_by_page": [
+       83.3,
+       93.1
+      ],
+      "page_not_called_complete": 175,
+      "pointed": 130
+     },
+     "v3": {
+      "cases": 199,
+      "pages": 68,
+      "silent": 20,
+      "caught_percent_mean_of_pages": 90.2,
+      "percent_95_by_page": [
+       86.8,
+       93.6
+      ],
+      "page_not_called_complete": 179,
+      "pointed": 134
+     }
+    }
+   }
+  }
+ }
+}

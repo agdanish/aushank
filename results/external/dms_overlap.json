@@ -1,0 +1,23 @@
+{
+ "what": "How many batches of the failed lists held here name one of the 13 medicines that Delhi's Drugs Monitoring System asks chemists to enter? No model.",
+ "definitions": "How many batches of the failed lists held here name one of the 13 medicines that Delhi's Drugs Monitoring System asks chemists to enter? No model.\n\n  python scripts/dms_overlap.py            writes results/external/dms_overlap.json\n\nThe 13 names: \"SOP for Drugs Monitoring System\", chemist module, page 5, Drugs Control Department, Government of NCT of Delhi, https://drugsmonitoring.delhi.gov.in, read on 28 December 2026.\nCounted by the name in the product text of the list. A product listed under a brand alone is not found, so this is a lower bound. It says nothing about Delhi: the lists cover the country.\n",
+ "batches_held": 3005,
+ "medicines_of_the_portal": 13,
+ "batches_that_name_one": 84,
+ "medicines_with_a_failed_batch": 9,
+ "by_medicine": {
+  "Alprazolam": 6,
+  "Buprenorphine": 26,
+  "Chlordiazepoxide": 0,
+  "Codeine": 4,
+  "Diazepam": 3,
+  "Diphenoxylate": 0,
+  "Midazolam": 2,
+  "Nitrazepam": 7,
+  "Pentazocine": 0,
+  "Pregabalin": 18,
+  "Tapentadol": 4,
+  "Tramadol": 14,
+  "Zolpidem": 0
+ }
+}

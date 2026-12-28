@@ -1,0 +1,3529 @@
+{
+ "what": "replies of the real Patram 1.5 recorded and published by other entrants; codes on invented pages, no batch numbers, not our runs",
+ "readings": 9367,
+ "sources": 9,
+ "first_answers": 5011,
+ "list": {
+  "batches": 3005,
+  "coverage": "January 2019 to November 2026"
+ },
+ "slips": {
+  "GSTIN": {
+   "readings": 2270,
+   "wrong": 594,
+   "slips": 510,
+   "another_text": 84,
+   "slips_with_a_missing_or_added_character": 208,
+   "slips_within_four_look_alike_pairs": 109,
+   "slips_within_every_look_alike_pair": 224,
+   "slips_per_100_characters": 2.67,
+   "swaps": [
+    [
+     "Z read as 2",
+     139
+    ],
+    [
+     "O read as 0",
+     91
+    ],
+    [
+     "I read as 1",
+     38
+    ],
+    [
+     "S read as 5",
+     24
+    ],
+    [
+     "0 read as O",
+     13
+    ],
+    [
+     "B read as 8",
+     12
+    ],
+    [
+     "1 read as I",
+     11
+    ],
+    [
+     "Q read as O",
+     11
+    ],
+    [
+     "6 read as 8",
+     9
+    ],
+    [
+     "F read as P",
+     7
+    ],
+    [
+     "Y read as V",
+     7
+    ],
+    [
+     "5 read as S",
+     7
+    ]
+   ]
+  },
+  "all other codes": {
+   "readings": 2741,
+   "wrong": 180,
+   "slips": 102,
+   "another_text": 78,
+   "slips_with_a_missing_or_added_character": 27,
+   "slips_within_four_look_alike_pairs": 30,
+   "slips_within_every_look_alike_pair": 45,
+   "slips_per_100_characters": 0.58,
+   "swaps": [
+    [
+     "0 read as O",
+     13
+    ],
+    [
+     "B read as 8",
+     9
+    ],
+    [
+     "S read as 5",
+     8
+    ],
+    [
+     "X read as B",
+     6
+    ],
+    [
+     "B read as X",
+     6
+    ],
+    [
+     "9 read as 8",
+     5
+    ],
+    [
+     "6 read as 5",
+     4
+    ],
+    [
+     "5 read as 6",
+     4
+    ],
+    [
+     "8 read as 0",
+     4
+    ],
+    [
+     "I read as 1",
+     4
+    ],
+    [
+     "O read as 0",
+     4
+    ],
+    [
+     "6 read as 4",
+     3
+    ]
+   ]
+  }
+ },
+ "doubt": {
+  "least certain token, whole code": {
+   "GSTIN": {
+    "right": 860,
+    "wrong": 346,
+    "auc": 0.913
+   },
+   "all other codes": {
+    "right": 1213,
+    "wrong": 47,
+    "auc": 0.988
+   }
+  },
+  "characters": 23894,
+  "auc_per_character": 0.934,
+  "auc_inside_a_wrong_code": 0.75,
+  "wrong_codes_looked_into": 301,
+  "by_doubt": [
+   {
+    "from": 0,
+    "to": 0.001,
+    "characters": 8196,
+    "wrong_percent": 0.0
+   },
+   {
+    "from": 0.001,
+    "to": 0.01,
+    "characters": 6710,
+    "wrong_percent": 0.2
+   },
+   {
+    "from": 0.01,
+    "to": 0.1,
+    "characters": 4802,
+    "wrong_percent": 1.2
+   },
+   {
+    "from": 0.1,
+    "to": 0.35,
+    "characters": 2336,
+    "wrong_percent": 5.2
+   },
+   {
+    "from": 0.35,
+    "to": 0.5,
+    "characters": 816,
+    "wrong_percent": 15.1
+   },
+   {
+    "from": 0.5,
+    "to": 1,
+    "characters": 1034,
+    "wrong_percent": 33.8
+   }
+  ],
+  "curve": [
+   -1.47,
+   0.87
+  ],
+  "another_text": {
+   "codes": 2466,
+   "another_text": 55,
+   "with_a_token_below_0.35": 49,
+   "right_with_a_token_below_0.35_percent": 0.9,
+   "curve": [
+    -3.91,
+    1.62
+   ]
+  }
+ },
+ "asked_again": [
+  {
+   "source": "Adda2003/patram-shield",
+   "wrong_answers_asked_again": 79,
+   "still_wrong_percent": 99,
+   "same_slip_percent": 94
+  },
+  {
+   "source": "Avi36005/Pramaan",
+   "wrong_answers_asked_again": 180,
+   "still_wrong_percent": 47,
+   "same_slip_percent": 36
+  },
+  {
+   "source": "GowthamRam2000/pakka",
+   "wrong_answers_asked_again": 10,
+   "still_wrong_percent": 80,
+   "same_slip_percent": 80
+  },
+  {
+   "source": "Prasannaverse13/uraikal",
+   "wrong_answers_asked_again": 156,
+   "still_wrong_percent": 90,
+   "same_slip_percent": 77
+  },
+  {
+   "source": "Vaaibhavarora25/pramaan-patram",
+   "wrong_answers_asked_again": 77,
+   "still_wrong_percent": 91,
+   "same_slip_percent": 73
+  },
+  {
+   "source": "Vishy-MK/gst-bill-trust",
+   "wrong_answers_asked_again": 234,
+   "still_wrong_percent": 85,
+   "same_slip_percent": 38
+  },
+  {
+   "source": "priyansh-narang2308/satyapan",
+   "wrong_answers_asked_again": 53,
+   "still_wrong_percent": 79,
+   "same_slip_percent": 57
+  },
+  {
+   "source": "tradersirin-hash/jaanch",
+   "wrong_answers_asked_again": 105,
+   "still_wrong_percent": 97,
+   "same_slip_percent": 72
+  },
+  {
+   "source": "yablokolabs/pramaan",
+   "wrong_answers_asked_again": 24,
+   "still_wrong_percent": 83,
+   "same_slip_percent": 75
+  }
+ ],
+ "enlarged_crop": {
+  "codes": 1140,
+  "page_wrong": 80,
+  "crop_wrong": 57,
+  "both_wrong": 33,
+  "same_slip_in_both": 23
+ },
+ "second_look": {
+  "below": 0.7,
+  "GSTIN": {
+   "wrong_codes_caught_percent": 89,
+   "right_codes_asked_again_percent": 29
+  },
+  "all other codes": {
+   "wrong_codes_caught_percent": 96,
+   "right_codes_asked_again_percent": 5
+  }
+ },
+ "direct_count": {
+  "codes": 1260,
+  "wrong": 47,
+  "another_text": 8,
+  "teams": 5,
+  "wrong_by_team": {
+   "Adda2003/patram-shield": 3,
+   "GowthamRam2000/pakka": 4,
+   "Vishy-MK/gst-bill-trust": 28,
+   "priyansh-narang2308/satyapan": 4,
+   "tradersirin-hash/jaanch": 8
+  },
+  "most_wrong_codes_from_one_team": 28,
+  "median_length": 8.0,
+  "rules": {
+   "exact match": {
+    "wrong_codes_stopped": 0,
+    "stopped_for_nothing_per_100": 0.1,
+    "by_team": {
+     "Adda2003/patram-shield": 0,
+     "GowthamRam2000/pakka": 0,
+     "Vishy-MK/gst-bill-trust": 0,
+     "priyansh-narang2308/satyapan": 0,
+     "tradersirin-hash/jaanch": 0
+    }
+   },
+   "four look-alike pairs as equal": {
+    "wrong_codes_stopped": 11,
+    "stopped_for_nothing_per_100": 0.1,
+    "by_team": {
+     "Adda2003/patram-shield": 0,
+     "GowthamRam2000/pakka": 0,
+     "Vishy-MK/gst-bill-trust": 10,
+     "priyansh-narang2308/satyapan": 1,
+     "tradersirin-hash/jaanch": 0
+    }
+   },
+   "every look-alike pair as equal": {
+    "wrong_codes_stopped": 19,
+    "stopped_for_nothing_per_100": 0.4,
+    "by_team": {
+     "Adda2003/patram-shield": 0,
+     "GowthamRam2000/pakka": 1,
+     "Vishy-MK/gst-bill-trust": 14,
+     "priyansh-narang2308/satyapan": 2,
+     "tradersirin-hash/jaanch": 2
+    }
+   },
+   "up to 1 edit": {
+    "wrong_codes_stopped": 23,
+    "stopped_for_nothing_per_100": 0.4,
+    "by_team": {
+     "Adda2003/patram-shield": 1,
+     "GowthamRam2000/pakka": 2,
+     "Vishy-MK/gst-bill-trust": 12,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 4
+    }
+   },
+   "up to 2 edits": {
+    "wrong_codes_stopped": 38,
+    "stopped_for_nothing_per_100": 7.5,
+    "by_team": {
+     "Adda2003/patram-shield": 1,
+     "GowthamRam2000/pakka": 3,
+     "Vishy-MK/gst-bill-trust": 24,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 6
+    }
+   },
+   "token confidence, tuned for 3 stops in 100": {
+    "wrong_codes_stopped": 38,
+    "stopped_for_nothing_per_100": 5.2,
+    "by_team": {
+     "Adda2003/patram-shield": 2,
+     "GowthamRam2000/pakka": 4,
+     "Vishy-MK/gst-bill-trust": 25,
+     "priyansh-narang2308/satyapan": 2,
+     "tradersirin-hash/jaanch": 5
+    }
+   },
+   "up to 1 edit or token confidence, tuned for 3 stops in 100": {
+    "wrong_codes_stopped": 45,
+    "stopped_for_nothing_per_100": 5.3,
+    "by_team": {
+     "Adda2003/patram-shield": 3,
+     "GowthamRam2000/pakka": 4,
+     "Vishy-MK/gst-bill-trust": 27,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 7
+    }
+   },
+   "token confidence, near numbers first, tuned for 1 stop in 100": {
+    "wrong_codes_stopped": 35,
+    "stopped_for_nothing_per_100": 1.5,
+    "by_team": {
+     "Adda2003/patram-shield": 2,
+     "GowthamRam2000/pakka": 2,
+     "Vishy-MK/gst-bill-trust": 22,
+     "priyansh-narang2308/satyapan": 3,
+     "tradersirin-hash/jaanch": 6
+    }
+   },
+   "token confidence, near numbers first, tuned for 3 stops in 100": {
+    "wrong_codes_stopped": 46,
+    "stopped_for_nothing_per_100": 5.2,
+    "by_team": {
+     "Adda2003/patram-shield": 3,
+     "GowthamRam2000/pakka": 4,
+     "Vishy-MK/gst-bill-trust": 28,
+     "priyansh-narang2308/satyapan": 3,
+     "tradersirin-hash/jaanch": 8
+    }
+   },
+   "ours, without allowing for another text, tuned for 3 stops in 100": {
+    "wrong_codes_stopped": 43,
+    "stopped_for_nothing_per_100": 4.9,
+    "by_team": {
+     "Adda2003/patram-shield": 1,
+     "GowthamRam2000/pakka": 3,
+     "Vishy-MK/gst-bill-trust": 28,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 7
+    }
+   },
+   "ours, tuned for 1 stop in 100": {
+    "wrong_codes_stopped": 42,
+    "stopped_for_nothing_per_100": 1.8,
+    "by_team": {
+     "Adda2003/patram-shield": 2,
+     "GowthamRam2000/pakka": 2,
+     "Vishy-MK/gst-bill-trust": 28,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 6
+    }
+   },
+   "ours, tuned for 3 stops in 100": {
+    "wrong_codes_stopped": 46,
+    "stopped_for_nothing_per_100": 5.0,
+    "by_team": {
+     "Adda2003/patram-shield": 3,
+     "GowthamRam2000/pakka": 3,
+     "Vishy-MK/gst-bill-trust": 28,
+     "priyansh-narang2308/satyapan": 4,
+     "tradersirin-hash/jaanch": 8
+    }
+   }
+  }
+ },
+ "moved_onto_batch_numbers": [
+  {
+   "as_on": "invoice, bill and patient numbers",
+   "batch_numbers": 8000,
+   "misread_percent": 3.4,
+   "another_text_percent": 0.6,
+   "innocent_line": {
+    "its maker has other failed batches": {
+     "exact match": {
+      "missed_per_100": 3.4,
+      "eye_checks_per_100": 0.0
+     },
+     "four look-alike pairs as equal": {
+      "missed_per_100": 3.2,
+      "eye_checks_per_100": 0.1
+     },
+     "every look-alike pair as equal": {
+      "missed_per_100": 1.9,
+      "eye_checks_per_100": 7.7
+     },
+     "up to 1 edit": {
+      "missed_per_100": 1.7,
+      "eye_checks_per_100": 21.7
+     },
+     "up to 2 edits": {
+      "missed_per_100": 0.6,
+      "eye_checks_per_100": 52.8
+     },
+     "token confidence, as many checks as one edit": {
+      "missed_per_100": 0.1,
+      "eye_checks_per_100": 21.6
+     },
+     "token confidence, within 3 checks": {
+      "missed_per_100": 1.4,
+      "eye_checks_per_100": 3.1
+     },
+     "token confidence, near numbers first, as many checks as one edit": {
+      "missed_per_100": 0.0,
+      "eye_checks_per_100": 22.1
+     },
+     "token confidence, near numbers first, within 3 checks": {
+      "missed_per_100": 1.3,
+      "eye_checks_per_100": 2.5
+     },
+     "edits, least certain first, as many checks as one edit": {
+      "missed_per_100": 1.8,
+      "eye_checks_per_100": 19.3
+     },
+     "edits, least certain first, within 3 checks": {
+      "missed_per_100": 1.9,
+      "eye_checks_per_100": 3.0
+     },
+     "weighted edits, or token confidence, as many checks as one edit": {
+      "missed_per_100": 0.0,
+      "eye_checks_per_100": 21.6
+     },
+     "weighted edits, or token confidence, within 3 checks": {
+      "missed_per_100": 0.8,
+      "eye_checks_per_100": 2.9
+     },
+     "record linkage, as many checks as one edit": {
+      "missed_per_100": 0.6,
+      "eye_checks_per_100": 17.1
+     },
+     "record linkage, within 3 checks": {
+      "missed_per_100": 2.1,
+      "eye_checks_per_100": 2.4
+     },
+     "classifier, as many checks as one edit": {
+      "missed_per_100": 1.3,
+      "eye_checks_per_100": 20.4
+     },
+     "classifier, within 3 checks": {
+      "missed_per_100": 2.8,
+      "eye_checks_per_100": 2.6
+     },
+     "ours, as many checks as one edit": {
+      "missed_per_100": 0.0,
+      "eye_checks_per_100": 22.1
+     },
+     "ours, within 3 checks": {
+      "missed_per_100": 0.9,
+      "eye_checks_per_100": 3.3
+     },
+     "ours, without probabilities, as many checks as one edit": {
+      "missed_per_100": 1.1,
+      "eye_checks_per_100": 21.1
+     },
+     "ours, without probabilities, within 3 checks": {
+      "missed_per_100": 2.5,
+      "eye_checks_per_100": 3.3
+     }
+    },
+    "its maker has none": {
+     "exact match": {
+      "missed_per_100": 3.4,
+      "eye_checks_per_100": 0.0
+     },
+     "four look-alike pairs as equal": {
+      "missed_per_100": 3.2,
+      "eye_checks_per_100": 0.0
+     },
+     "every look-alike pair as equal": {
+      "missed_per_100": 1.9,
+      "eye_checks_per_100": 2.1
+     },
+     "up to 1 edit": {
+      "missed_per_100": 1.7,
+      "eye_checks_per_100": 5.0
+     },
+     "up to 2 edits": {
+      "missed_per_100": 0.6,
+      "eye_checks_per_100": 32.3
+     },
+     "token confidence, as many checks as one edit": {
+      "missed_per_100": 0.5,
+      "eye_checks_per_100": 5.6
+     },
+     "token confidence, within 3 checks": {
+      "missed_per_100": 1.4,
+      "eye_checks_per_100": 3.1
+     },
+     "token confidence, near numbers first, as many checks as one edit": {
+      "missed_per_100": 0.1,
+      "eye_checks_per_100": 5.4
+     },
+     "token confidence, near numbers first, within 3 checks": {
+      "missed_per_100": 0.3,
+      "eye_checks_per_100": 3.3
+     },
+     "edits, least certain first, as many checks as one edit": {
+      "missed_per_100": 1.7,
+      "eye_checks_per_100": 5.2
+     },
+     "edits, least certain first, within 3 checks": {
+      "missed_per_100": 1.8,
+      "eye_checks_per_100": 2.6
+     },
+     "weighted edits, or token confidence, as many checks as one edit": {
+      "missed_per_100": 0.1,
+      "eye_checks_per_100": 5.4
+     },
+     "weighted edits, or token confidence, within 3 checks": {
+      "missed_per_100": 0.2,
+      "eye_checks_per_100": 3.0
+     },
+     "record linkage, as many checks as one edit": {
+      "missed_per_100": 0.7,
+      "eye_checks_per_100": 4.3
+     },
+     "record linkage, within 3 checks": {
+      "missed_per_100": 0.8,
+      "eye_checks_per_100": 3.1
+     },
+     "classifier, as many checks as one edit": {
+      "missed_per_100": 1.3,
+      "eye_checks_per_100": 5.2
+     },
+     "classifier, within 3 checks": {
+      "missed_per_100": 1.4,
+      "eye_checks_per_100": 3.1
+     },
+     "ours, as many checks as one edit": {
+      "missed_per_100": 0.1,
+      "eye_checks_per_100": 5.4
+     },
+     "ours, within 3 checks": {
+      "missed_per_100": 0.2,
+      "eye_checks_per_100": 3.2
+     },
+     "ours, without probabilities, as many checks as one edit": {
+      "missed_per_100": 1.2,
+      "eye_checks_per_100": 4.3
+     },
+     "ours, without probabilities, within 3 checks": {
+      "missed_per_100": 1.6,
+      "eye_checks_per_100": 2.4
+     }
+    }
+   }
+  },
+  {
+   "as_on": "tax numbers, 15 characters",
+   "batch_numbers": 8000,
+   "misread_percent": 17.5,
+   "another_text_percent": 3.6,
+   "innocent_line": {
+    "its maker has other failed batches": {
+     "exact match": {
+      "missed_per_100": 17.5,
+      "eye_checks_per_100": 0.0
+     },
+     "four look-alike pairs as equal": {
+      "missed_per_100": 16.4,
+      "eye_checks_per_100": 0.1
+     },
+     "every look-alike pair as equal": {
+      "missed_per_100": 14.4,
+      "eye_checks_per_100": 7.1
+     },
+     "up to 1 edit": {
+      "missed_per_100": 8.6,
+      "eye_checks_per_100": 20.1
+     },
+     "up to 2 edits": {
+      "missed_per_100": 4.1,
+      "eye_checks_per_100": 49.8
+     },
+     "token confidence, as many checks as one edit": {
+      "missed_per_100": 4.1,
+      "eye_checks_per_100": 18.2
+     },
+     "token confidence, within 3 checks": {
+      "missed_per_100": 14.0,
+      "eye_checks_per_100": 2.8
+     },
+     "token confidence, near numbers first, as many checks as one edit": {
+      "missed_per_100": 2.2,
+      "eye_checks_per_100": 19.5
+     },
+     "token confidence, near numbers first, within 3 checks": {
+      "missed_per_100": 10.9,
+      "eye_checks_per_100": 2.9
+     },
+     "edits, least certain first, as many checks as one edit": {
+      "missed_per_100": 7.3,
+      "eye_checks_per_100": 21.6
+     },
+     "edits, least certain first, within 3 checks": {
+      "missed_per_100": 10.7,
+      "eye_checks_per_100": 3.1
+     },
+     "weighted edits, or token confidence, as many checks as one edit": {
+      "missed_per_100": 2.4,
+      "eye_checks_per_100": 19.1
+     },
+     "weighted edits, or token confidence, within 3 checks": {
+      "missed_per_100": 10.6,
+      "eye_checks_per_100": 3.2
+     },
+     "record linkage, as many checks as one edit": {
+      "missed_per_100": 5.3,
+      "eye_checks_per_100": 20.1
+     },
+     "record linkage, within 3 checks": {
+      "missed_per_100": 11.2,
+      "eye_checks_per_100": 2.5
+     },
+     "classifier, as many checks as one edit": {
+      "missed_per_100": 7.8,
+      "eye_checks_per_100": 21.6
+     },
+     "classifier, within 3 checks": {
+      "missed_per_100": 14.8,
+      "eye_checks_per_100": 2.7
+     },
+     "ours, as many checks as one edit": {
+      "missed_per_100": 1.7,
+      "eye_checks_per_100": 19.8
+     },
+     "ours, within 3 checks": {
+      "missed_per_100": 8.7,
+      "eye_checks_per_100": 2.8
+     },
+     "ours, without probabilities, as many checks as one edit": {
+      "missed_per_100": 7.0,
+      "eye_checks_per_100": 20.7
+     },
+     "ours, without probabilities, within 3 checks": {
+      "missed_per_100": 11.7,
+      "eye_checks_per_100": 3.0
+     }
+    },
+    "its maker has none": {
+     "exact match": {
+      "missed_per_100": 17.5,
+      "eye_checks_per_100": 0.0
+     },
+     "four look-alike pairs as equal": {
+      "missed_per_100": 16.4,
+      "eye_checks_per_100": 0.0
+     },
+     "every look-alike pair as equal": {
+      "missed_per_100": 14.4,
+      "eye_checks_per_100": 1.9
+     },
+     "up to 1 edit": {
+      "missed_per_100": 8.6,
+      "eye_checks_per_100": 5.1
+     },
+     "up to 2 edits": {
+      "missed_per_100": 4.1,
+      "eye_checks_per_100": 31.5
+     },
+     "token confidence, as many checks as one edit": {
+      "missed_per_100": 12.1,
+      "eye_checks_per_100": 5.1
+     },
+     "token confidence, within 3 checks": {
+      "missed_per_100": 14.0,
+      "eye_checks_per_100": 2.8
+     },
+     "token confidence, near numbers first, as many checks as one edit": {
+      "missed_per_100": 6.6,
+      "eye_checks_per_100": 5.2
+     },
+     "token confidence, near numbers first, within 3 checks": {
+      "missed_per_100": 8.9,
+      "eye_checks_per_100": 3.1
+     },
+     "edits, least certain first, as many checks as one edit": {
+      "missed_per_100": 8.1,
+      "eye_checks_per_100": 5.1
+     },
+     "edits, least certain first, within 3 checks": {
+      "missed_per_100": 8.6,
+      "eye_checks_per_100": 3.0
+     },
+     "weighted edits, or token confidence, as many checks as one edit": {
+      "missed_per_100": 6.5,
+      "eye_checks_per_100": 5.0
+     },
+     "weighted edits, or token confidence, within 3 checks": {
+      "missed_per_100": 8.6,
+      "eye_checks_per_100": 3.0
+     },
+     "record linkage, as many checks as one edit": {
+      "missed_per_100": 9.3,
+      "eye_checks_per_100": 3.2
+     },
+     "record linkage, within 3 checks": {
+      "missed_per_100": 9.4,
+      "eye_checks_per_100": 3.0
+     },
+     "classifier, as many checks as one edit": {
+      "missed_per_100": 7.8,
+      "eye_checks_per_100": 5.1
+     },
+     "classifier, within 3 checks": {
+      "missed_per_100": 9.6,
+      "eye_checks_per_100": 3.0
+     },
+     "ours, as many checks as one edit": {
+      "missed_per_100": 4.0,
+      "eye_checks_per_100": 5.1
+     },
+     "ours, within 3 checks": {
+      "missed_per_100": 5.5,
+      "eye_checks_per_100": 2.8
+     },
+     "ours, without probabilities, as many checks as one edit": {
+      "missed_per_100": 7.2,
+      "eye_checks_per_100": 4.9
+     },
+     "ours, without probabilities, within 3 checks": {
+      "missed_per_100": 7.7,
+      "eye_checks_per_100": 2.8
+     }
+    }
+   }
+  }
+ ],
+ "silent": {
+  "what": "codes of invented pages that the real Patram 1.5 read for other teams; not batch numbers, not our runs",
+  "certainty": {
+   "tax numbers": {
+    "codes": 1206,
+    "wrong": 346,
+    "mean_certainty": 0.674,
+    "share_right": 0.713,
+    "brier": 0.1082,
+    "brier_of_the_constant_guess": 0.2046,
+    "ece_ten_equal_groups": 0.099,
+    "auc": 0.913,
+    "auc_by_team": {
+     "Adda2003/patram-shield": 0.843,
+     "Vishy-MK/gst-bill-trust": 0.933,
+     "priyansh-narang2308/satyapan": 0.886,
+     "tradersirin-hash/jaanch": 0.889
+    },
+    "table": [
+     {
+      "certainty_from": 0.0,
+      "to": 0.2,
+      "mean_certainty": 0.12,
+      "wrong": {
+       "of": 85,
+       "n": 84,
+       "percent": 98.8,
+       "low": 96.3,
+       "high": 100.0
+      }
+     },
+     {
+      "certainty_from": 0.2,
+      "to": 0.35,
+      "mean_certainty": 0.28,
+      "wrong": {
+       "of": 94,
+       "n": 81,
+       "percent": 86.2,
+       "low": 65.0,
+       "high": 94.9
+      }
+     },
+     {
+      "certainty_from": 0.35,
+      "to": 0.5,
+      "mean_certainty": 0.43,
+      "wrong": {
+       "of": 134,
+       "n": 93,
+       "percent": 69.4,
+       "low": 51.0,
+       "high": 78.6
+      }
+     },
+     {
+      "certainty_from": 0.5,
+      "to": 0.65,
+      "mean_certainty": 0.57,
+      "wrong": {
+       "of": 180,
+       "n": 45,
+       "percent": 25.0,
+       "low": 11.7,
+       "high": 35.3
+      }
+     },
+     {
+      "certainty_from": 0.65,
+      "to": 0.8,
+      "mean_certainty": 0.73,
+      "wrong": {
+       "of": 199,
+       "n": 16,
+       "percent": 8.0,
+       "low": 3.1,
+       "high": 14.1
+      }
+     },
+     {
+      "certainty_from": 0.8,
+      "to": 0.9,
+      "mean_certainty": 0.85,
+      "wrong": {
+       "of": 200,
+       "n": 19,
+       "percent": 9.5,
+       "low": 3.6,
+       "high": 16.5
+      }
+     },
+     {
+      "certainty_from": 0.9,
+      "to": 0.95,
+      "mean_certainty": 0.93,
+      "wrong": {
+       "of": 131,
+       "n": 6,
+       "percent": 4.6,
+       "low": 0.0,
+       "high": 8.7
+      }
+     },
+     {
+      "certainty_from": 0.95,
+      "to": 0.99,
+      "mean_certainty": 0.97,
+      "wrong": {
+       "of": 162,
+       "n": 2,
+       "percent": 1.2,
+       "low": 0.0,
+       "high": 6.8
+      }
+     },
+     {
+      "certainty_from": 0.99,
+      "to": 1.0,
+      "mean_certainty": 0.99,
+      "wrong": {
+       "of": 21,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 14.6,
+       "bound": "exact, over documents"
+      }
+     }
+    ],
+    "certain_and_still_wrong": {
+     "0.5": {
+      "codes_this_certain_percent": 74.0,
+      "wrong_among_them": {
+       "of": 893,
+       "n": 88,
+       "percent": 9.9,
+       "low": 6.1,
+       "high": 12.8
+      },
+      "share_of_all_wrong_codes": {
+       "of": 346,
+       "n": 88,
+       "percent": 25.4,
+       "low": 19.2,
+       "high": 43.6
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        14,
+        125
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        46,
+        407
+       ],
+       "priyansh-narang2308/satyapan": [
+        9,
+        158
+       ],
+       "tradersirin-hash/jaanch": [
+        19,
+        203
+       ]
+      }
+     },
+     "0.8": {
+      "codes_this_certain_percent": 42.6,
+      "wrong_among_them": {
+       "of": 514,
+       "n": 27,
+       "percent": 5.3,
+       "low": 2.7,
+       "high": 8.7
+      },
+      "share_of_all_wrong_codes": {
+       "of": 346,
+       "n": 27,
+       "percent": 7.8,
+       "low": 4.3,
+       "high": 18.0
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        7,
+        73
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        12,
+        244
+       ],
+       "priyansh-narang2308/satyapan": [
+        2,
+        80
+       ],
+       "tradersirin-hash/jaanch": [
+        6,
+        117
+       ]
+      }
+     },
+     "0.9": {
+      "codes_this_certain_percent": 26.0,
+      "wrong_among_them": {
+       "of": 314,
+       "n": 8,
+       "percent": 2.5,
+       "low": 0.5,
+       "high": 5.7
+      },
+      "share_of_all_wrong_codes": {
+       "of": 346,
+       "n": 8,
+       "percent": 2.3,
+       "low": 0.5,
+       "high": 6.9
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        3,
+        47
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        4,
+        164
+       ],
+       "priyansh-narang2308/satyapan": [
+        1,
+        35
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        68
+       ]
+      }
+     },
+     "0.95": {
+      "codes_this_certain_percent": 15.2,
+      "wrong_among_them": {
+       "of": 183,
+       "n": 2,
+       "percent": 1.1,
+       "low": 0.0,
+       "high": 6.4
+      },
+      "share_of_all_wrong_codes": {
+       "of": 346,
+       "n": 2,
+       "percent": 0.6,
+       "low": 0.0,
+       "high": 4.2
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        2,
+        23
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        98
+       ],
+       "priyansh-narang2308/satyapan": [
+        0,
+        17
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        45
+       ]
+      }
+     },
+     "0.99": {
+      "codes_this_certain_percent": 1.7,
+      "wrong_among_them": {
+       "of": 21,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 14.6,
+       "bound": "exact, over documents"
+      },
+      "share_of_all_wrong_codes": {
+       "of": 346,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 1.4,
+       "bound": "exact, over documents"
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        0,
+        1
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        13
+       ],
+       "priyansh-narang2308/satyapan": [
+        0,
+        2
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        5
+       ]
+      }
+     }
+    },
+    "risk_at_coverage": {
+     "50": 5.64,
+     "60": 6.49,
+     "70": 8.05,
+     "80": 13.78,
+     "90": 21.18,
+     "95": 24.96,
+     "100": 28.69
+    },
+    "area_under_risk_coverage": {
+     "certainty": 0.0789,
+     "random_order": 0.2869,
+     "perfect_order": 0.0459
+    }
+   },
+   "other codes": {
+    "codes": 1260,
+    "wrong": 47,
+    "mean_certainty": 0.936,
+    "share_right": 0.963,
+    "brier": 0.0191,
+    "brier_of_the_constant_guess": 0.0359,
+    "ece_ten_equal_groups": 0.027,
+    "auc": 0.988,
+    "auc_by_team": {
+     "Adda2003/patram-shield": null,
+     "GowthamRam2000/pakka": null,
+     "Vishy-MK/gst-bill-trust": 0.965,
+     "priyansh-narang2308/satyapan": null,
+     "tradersirin-hash/jaanch": 1.0
+    },
+    "table": [
+     {
+      "certainty_from": 0.0,
+      "to": 0.2,
+      "mean_certainty": 0.12,
+      "wrong": {
+       "of": 12,
+       "n": 12,
+       "percent": 100.0,
+       "low": 77.9,
+       "high": 100.0,
+       "bound": "exact, over documents"
+      }
+     },
+     {
+      "certainty_from": 0.2,
+      "to": 0.35,
+      "mean_certainty": 0.28,
+      "wrong": {
+       "of": 15,
+       "n": 10,
+       "percent": 66.7,
+       "low": 33.3,
+       "high": 100.0
+      }
+     },
+     {
+      "certainty_from": 0.35,
+      "to": 0.5,
+      "mean_certainty": 0.42,
+      "wrong": {
+       "of": 26,
+       "n": 12,
+       "percent": 46.2,
+       "low": 22.7,
+       "high": 100.0
+      }
+     },
+     {
+      "certainty_from": 0.5,
+      "to": 0.65,
+      "mean_certainty": 0.58,
+      "wrong": {
+       "of": 35,
+       "n": 11,
+       "percent": 31.4,
+       "low": 0.0,
+       "high": 57.1
+      }
+     },
+     {
+      "certainty_from": 0.65,
+      "to": 0.8,
+      "mean_certainty": 0.73,
+      "wrong": {
+       "of": 39,
+       "n": 1,
+       "percent": 2.6,
+       "low": 0.0,
+       "high": 9.4
+      }
+     },
+     {
+      "certainty_from": 0.8,
+      "to": 0.9,
+      "mean_certainty": 0.86,
+      "wrong": {
+       "of": 50,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 5.9,
+       "bound": "exact, over documents"
+      }
+     },
+     {
+      "certainty_from": 0.9,
+      "to": 0.95,
+      "mean_certainty": 0.93,
+      "wrong": {
+       "of": 77,
+       "n": 1,
+       "percent": 1.3,
+       "low": 0.0,
+       "high": 7.3
+      }
+     },
+     {
+      "certainty_from": 0.95,
+      "to": 0.99,
+      "mean_certainty": 0.98,
+      "wrong": {
+       "of": 237,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 1.3,
+       "bound": "exact, over documents"
+      }
+     },
+     {
+      "certainty_from": 0.99,
+      "to": 1.0,
+      "mean_certainty": 1.0,
+      "wrong": {
+       "of": 769,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 0.5,
+       "bound": "exact, over documents"
+      }
+     }
+    ],
+    "certain_and_still_wrong": {
+     "0.5": {
+      "codes_this_certain_percent": 95.8,
+      "wrong_among_them": {
+       "of": 1207,
+       "n": 13,
+       "percent": 1.1,
+       "low": 0.1,
+       "high": 3.1
+      },
+      "share_of_all_wrong_codes": {
+       "of": 47,
+       "n": 13,
+       "percent": 27.7,
+       "low": 4.8,
+       "high": 42.6
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        1,
+        86
+       ],
+       "GowthamRam2000/pakka": [
+        0,
+        402
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        10,
+        277
+       ],
+       "priyansh-narang2308/satyapan": [
+        1,
+        94
+       ],
+       "tradersirin-hash/jaanch": [
+        1,
+        348
+       ]
+      }
+     },
+     "0.8": {
+      "codes_this_certain_percent": 89.9,
+      "wrong_among_them": {
+       "of": 1133,
+       "n": 1,
+       "percent": 0.1,
+       "low": 0.0,
+       "high": 0.6
+      },
+      "share_of_all_wrong_codes": {
+       "of": 47,
+       "n": 1,
+       "percent": 2.1,
+       "low": 0.0,
+       "high": 17.6
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        0,
+        84
+       ],
+       "GowthamRam2000/pakka": [
+        0,
+        386
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        241
+       ],
+       "priyansh-narang2308/satyapan": [
+        1,
+        89
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        333
+       ]
+      }
+     },
+     "0.9": {
+      "codes_this_certain_percent": 86.0,
+      "wrong_among_them": {
+       "of": 1083,
+       "n": 1,
+       "percent": 0.1,
+       "low": 0.0,
+       "high": 0.6
+      },
+      "share_of_all_wrong_codes": {
+       "of": 47,
+       "n": 1,
+       "percent": 2.1,
+       "low": 0.0,
+       "high": 17.6
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        0,
+        82
+       ],
+       "GowthamRam2000/pakka": [
+        0,
+        375
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        229
+       ],
+       "priyansh-narang2308/satyapan": [
+        1,
+        82
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        315
+       ]
+      }
+     },
+     "0.95": {
+      "codes_this_certain_percent": 79.8,
+      "wrong_among_them": {
+       "of": 1006,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 0.4,
+       "bound": "exact, over documents"
+      },
+      "share_of_all_wrong_codes": {
+       "of": 47,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 6.2,
+       "bound": "exact, over documents"
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        0,
+        80
+       ],
+       "GowthamRam2000/pakka": [
+        0,
+        365
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        216
+       ],
+       "priyansh-narang2308/satyapan": [
+        0,
+        68
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        277
+       ]
+      }
+     },
+     "0.99": {
+      "codes_this_certain_percent": 61.0,
+      "wrong_among_them": {
+       "of": 769,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 0.5,
+       "bound": "exact, over documents"
+      },
+      "share_of_all_wrong_codes": {
+       "of": 47,
+       "n": 0,
+       "percent": 0.0,
+       "low": 0.0,
+       "high": 6.2,
+       "bound": "exact, over documents"
+      },
+      "by_team": {
+       "Adda2003/patram-shield": [
+        0,
+        78
+       ],
+       "GowthamRam2000/pakka": [
+        0,
+        308
+       ],
+       "Vishy-MK/gst-bill-trust": [
+        0,
+        191
+       ],
+       "priyansh-narang2308/satyapan": [
+        0,
+        43
+       ],
+       "tradersirin-hash/jaanch": [
+        0,
+        149
+       ]
+      }
+     }
+    },
+    "risk_at_coverage": {
+     "50": 0.0,
+     "60": 0.0,
+     "70": 0.0,
+     "80": 0.0,
+     "90": 0.09,
+     "95": 0.84,
+     "100": 3.73
+    },
+    "area_under_risk_coverage": {
+     "certainty": 0.0012,
+     "random_order": 0.0373,
+     "perfect_order": 0.0007
+    }
+   }
+  },
+  "cut_chosen_on_the_other_teams": {
+   "tax numbers": {
+    "by_team": {
+     "Adda2003/patram-shield": {
+      "cut": 0.941,
+      "codes": 153,
+      "above": 27,
+      "wrong_above": 2,
+      "wrong": 36
+     },
+     "Vishy-MK/gst-bill-trust": {
+      "cut": 0.974,
+      "codes": 622,
+      "above": 52,
+      "wrong_above": 0,
+      "wrong": 229
+     },
+     "priyansh-narang2308/satyapan": {
+      "cut": 0.974,
+      "codes": 195,
+      "above": 8,
+      "wrong_above": 0,
+      "wrong": 32
+     },
+     "tradersirin-hash/jaanch": {
+      "cut": 0.974,
+      "codes": 236,
+      "above": 25,
+      "wrong_above": 0,
+      "wrong": 49
+     }
+    },
+    "codes": 1206,
+    "above": 112,
+    "wrong_above": 2,
+    "wrong": 346
+   },
+   "other codes": {
+    "by_team": {
+     "Adda2003/patram-shield": {
+      "cut": 0.911,
+      "codes": 89,
+      "above": 81,
+      "wrong_above": 0,
+      "wrong": 3
+     },
+     "GowthamRam2000/pakka": {
+      "cut": 0.911,
+      "codes": 407,
+      "above": 373,
+      "wrong_above": 0,
+      "wrong": 4
+     },
+     "Vishy-MK/gst-bill-trust": {
+      "cut": 0.911,
+      "codes": 311,
+      "above": 226,
+      "wrong_above": 0,
+      "wrong": 28
+     },
+     "priyansh-narang2308/satyapan": {
+      "cut": 0.751,
+      "codes": 98,
+      "above": 89,
+      "wrong_above": 1,
+      "wrong": 4
+     },
+     "tradersirin-hash/jaanch": {
+      "cut": 0.911,
+      "codes": 355,
+      "above": 312,
+      "wrong_above": 0,
+      "wrong": 8
+     }
+    },
+    "codes": 1260,
+    "above": 1081,
+    "wrong_above": 1,
+    "wrong": 47
+   }
+  },
+  "damaged_pages_only": {
+   "tax numbers": {
+    "codes": 931,
+    "wrong": 324,
+    "at_0.8_or_more": 361,
+    "wrong_at_0.8_or_more": 25
+   },
+   "other codes": {
+    "codes": 750,
+    "wrong": 46,
+    "at_0.8_or_more": 636,
+    "wrong_at_0.8_or_more": 1
+   }
+  },
+  "highest_certainty_of_a_wrong_other_code": 0.911,
+  "asked_twice": {
+   "the same picture, another question": {
+    "tax numbers": {
+     "codes": 1043,
+     "wrong_first": 275,
+     "caught_because_the_second_differs": {
+      "of": 275,
+      "n": 113,
+      "percent": 41.1,
+      "low": 22.0,
+      "high": 64.9
+     },
+     "right_ones_flagged": {
+      "of": 768,
+      "n": 43,
+      "percent": 5.6,
+      "low": 1.7,
+      "high": 11.8
+     },
+     "wrong_among_the_agreeing": {
+      "of": 887,
+      "n": 162,
+      "percent": 18.3,
+      "low": 12.1,
+      "high": 27.0
+     },
+     "by_team": {
+      "Adda2003/patram-shield": {
+       "wrong_first": 36,
+       "caught": 1
+      },
+      "Prasannaverse13/uraikal": {
+       "wrong_first": 61,
+       "caught": 13
+      },
+      "Vaaibhavarora25/pramaan-patram": {
+       "wrong_first": 54,
+       "caught": 26
+      },
+      "priyansh-narang2308/satyapan": {
+       "wrong_first": 34,
+       "caught": 20
+      },
+      "tradersirin-hash/jaanch": {
+       "wrong_first": 49,
+       "caught": 16
+      },
+      "yablokolabs/pramaan": {
+       "wrong_first": 41,
+       "caught": 37
+      }
+     }
+    },
+    "other codes": {
+     "codes": 1434,
+     "wrong_first": 61,
+     "caught_because_the_second_differs": {
+      "of": 61,
+      "n": 30,
+      "percent": 49.2,
+      "low": 14.3,
+      "high": 75.0
+     },
+     "right_ones_flagged": {
+      "of": 1373,
+      "n": 12,
+      "percent": 0.9,
+      "low": 0.1,
+      "high": 2.8
+     },
+     "wrong_among_the_agreeing": {
+      "of": 1392,
+      "n": 31,
+      "percent": 2.2,
+      "low": 1.1,
+      "high": 4.3
+     },
+     "by_team": {
+      "Adda2003/patram-shield": {
+       "wrong_first": 3,
+       "caught": 1
+      },
+      "GowthamRam2000/pakka": {
+       "wrong_first": 2,
+       "caught": 0
+      },
+      "Prasannaverse13/uraikal": {
+       "wrong_first": 14,
+       "caught": 2
+      },
+      "Vaaibhavarora25/pramaan-patram": {
+       "wrong_first": 8,
+       "caught": 8
+      },
+      "priyansh-narang2308/satyapan": {
+       "wrong_first": 5,
+       "caught": 1
+      },
+      "tradersirin-hash/jaanch": {
+       "wrong_first": 8,
+       "caught": 2
+      },
+      "yablokolabs/pramaan": {
+       "wrong_first": 21,
+       "caught": 16
+      }
+     }
+    }
+   },
+   "an enlarged part of the page": {
+    "tax numbers": {
+     "codes": 633,
+     "wrong_first": 112,
+     "caught_because_the_second_differs": {
+      "of": 112,
+      "n": 79,
+      "percent": 70.5,
+      "low": 61.9,
+      "high": 79.5
+     },
+     "right_ones_flagged": {
+      "of": 521,
+      "n": 27,
+      "percent": 5.2,
+      "low": 3.0,
+      "high": 8.9
+     },
+     "wrong_among_the_agreeing": {
+      "of": 527,
+      "n": 33,
+      "percent": 6.3,
+      "low": 3.8,
+      "high": 23.2
+     },
+     "by_team": {
+      "Avi36005/Pramaan": {
+       "wrong_first": 73,
+       "caught": 51
+      },
+      "Vishy-MK/gst-bill-trust": {
+       "wrong_first": 39,
+       "caught": 28
+      }
+     }
+    },
+    "other codes": {
+     "codes": 851,
+     "wrong_first": 40,
+     "caught_because_the_second_differs": {
+      "of": 40,
+      "n": 28,
+      "percent": 70.0,
+      "low": 46.7,
+      "high": 87.5
+     },
+     "right_ones_flagged": {
+      "of": 811,
+      "n": 7,
+      "percent": 0.9,
+      "low": 0.0,
+      "high": 5.1
+     },
+     "wrong_among_the_agreeing": {
+      "of": 816,
+      "n": 12,
+      "percent": 1.5,
+      "low": 0.7,
+      "high": 8.1
+     },
+     "by_team": {
+      "Avi36005/Pramaan": {
+       "wrong_first": 34,
+       "caught": 24
+      },
+      "Vishy-MK/gst-bill-trust": {
+       "wrong_first": 6,
+       "caught": 4
+      }
+     }
+    }
+   }
+  },
+  "asking_twice_against_certainty": {
+   "tax numbers": {
+    "codes": 672,
+    "wrong_first": 156,
+    "right_ones_flagged_by_each": 27,
+    "certainty_below": 0.506,
+    "caught_by_asking_twice": {
+     "of": 156,
+     "n": 65,
+     "percent": 41.7,
+     "low": 14.9,
+     "high": 69.3
+    },
+    "caught_by_certainty": {
+     "of": 156,
+     "n": 104,
+     "percent": 66.7,
+     "low": 55.7,
+     "high": 77.0
+    },
+    "caught_by_either": {
+     "of": 156,
+     "n": 113,
+     "percent": 72.4,
+     "low": 59.4,
+     "high": 85.0
+    },
+    "certainty_minus_asking_twice": {
+     "points": 25.0,
+     "low": 3.3,
+     "high": 48.7
+    },
+    "by_team": {
+     "Adda2003/patram-shield": {
+      "wrong_first": 36,
+      "asking_twice": 1,
+      "certainty": 22
+     },
+     "Vishy-MK/gst-bill-trust": {
+      "wrong_first": 39,
+      "asking_twice": 28,
+      "certainty": 28
+     },
+     "priyansh-narang2308/satyapan": {
+      "wrong_first": 32,
+      "asking_twice": 20,
+      "certainty": 24
+     },
+     "tradersirin-hash/jaanch": {
+      "wrong_first": 49,
+      "asking_twice": 16,
+      "certainty": 30
+     }
+    },
+    "caught_by_neither": 43,
+    "only_by_asking_twice": 9,
+    "only_by_certainty": 48
+   },
+   "other codes": {
+    "codes": 902,
+    "wrong_first": 23,
+    "right_ones_flagged_by_each": 9,
+    "certainty_below": 0.552,
+    "caught_by_asking_twice": {
+     "of": 23,
+     "n": 8,
+     "percent": 34.8,
+     "low": 9.1,
+     "high": 62.9
+    },
+    "caught_by_certainty": {
+     "of": 23,
+     "n": 20,
+     "percent": 87.0,
+     "low": 64.7,
+     "high": 100.0
+    },
+    "caught_by_either": {
+     "of": 23,
+     "n": 21,
+     "percent": 91.3,
+     "low": 69.2,
+     "high": 100.0
+    },
+    "certainty_minus_asking_twice": {
+     "points": 52.2,
+     "low": 16.7,
+     "high": 83.3
+    },
+    "by_team": {
+     "Adda2003/patram-shield": {
+      "wrong_first": 3,
+      "asking_twice": 1,
+      "certainty": 2
+     },
+     "GowthamRam2000/pakka": {
+      "wrong_first": 2,
+      "asking_twice": 0,
+      "certainty": 2
+     },
+     "Vishy-MK/gst-bill-trust": {
+      "wrong_first": 6,
+      "asking_twice": 4,
+      "certainty": 5
+     },
+     "priyansh-narang2308/satyapan": {
+      "wrong_first": 4,
+      "asking_twice": 1,
+      "certainty": 3
+     },
+     "tradersirin-hash/jaanch": {
+      "wrong_first": 8,
+      "asking_twice": 2,
+      "certainty": 8
+     }
+    },
+    "caught_by_neither": 2,
+    "only_by_asking_twice": 1,
+    "only_by_certainty": 13
+   }
+  },
+  "second_look_on_the_same_pages": {
+   "team": "Vishy-MK/gst-bill-trust",
+   "wrong_first": 40,
+   "caught_by_another_question": 17,
+   "caught_by_the_enlarged_part": 28,
+   "only_by_another_question": 4,
+   "only_by_the_enlarged_part": 15
+  },
+  "wrong_with_certainty_of_0.8_or_more": {
+   "codes": 28,
+   "tax_numbers": 27,
+   "look_alikes_only": 23,
+   "documents": 24,
+   "steps": [
+    [
+     "O read as 0",
+     12
+    ],
+    [
+     "Z read as 2",
+     9
+    ],
+    [
+     "I read as 1",
+     4
+    ],
+    [
+     "R lost",
+     2
+    ],
+    [
+     "0 read as O",
+     2
+    ],
+    [
+     "Z added",
+     2
+    ],
+    [
+     "5 read as S",
+     2
+    ],
+    [
+     "P read as Z",
+     1
+    ],
+    [
+     "6 read as 8",
+     1
+    ],
+    [
+     "1 read as I",
+     1
+    ]
+   ]
+  },
+  "same_invented_number": {
+   "number": "INV2024001",
+   "pages": 4,
+   "teams": 3,
+   "highest_certainty": 0.41
+  },
+  "another_field_of_the_page": {
+   "team": "Prasannaverse13/uraikal",
+   "wrong_receipt_numbers": 54,
+   "of_them_a_vehicle_number": 53,
+   "note": "a wrong field of the same receipt, not a misread code"
+  },
+  "read_by_eye": {
+   "wrong_other_codes": 47,
+   "picture_seen": 42,
+   "true_value_is_what_the_page_shows_or_cannot_be_told": 40,
+   "number_cut_off_by_the_edge_of_the_picture": [
+    "gst_055_skew",
+    "gst_057_skew"
+   ],
+   "picture_not_published": 5,
+   "note": "the two cut-off numbers are errors of the page, not of the reader; they are counted as wrong here and left out in the second count of 'rivals'"
+  }
+ },
+ "rivals": {
+  "what": "each true number put on the failed list in turn; rules learned without the team they are used on; equal eye checks per 100 codes",
+  "codes": 1259,
+  "wrong": 47,
+  "documents": 970,
+  "documents_with_a_wrong_reading": 47,
+  "wrong_by_team": {
+   "tradersirin-hash/jaanch": 8,
+   "Vishy-MK/gst-bill-trust": 28,
+   "priyansh-narang2308/satyapan": 4,
+   "Adda2003/patram-shield": 3,
+   "GowthamRam2000/pakka": 4
+  },
+  "folds": {
+   "Adda2003/patram-shield": {
+    "channel": {
+     "doubt_from": -1.469,
+     "doubt_slope": 0.87,
+     "another_from": -3.846,
+     "another_slope": 1.562,
+     "slip_from": -0.403,
+     "slip_slope": 1.473,
+     "drop_share": 0.165,
+     "extra_share": 0.092
+    },
+    "linkage_m": [
+     [
+      0.9,
+      [
+       1262,
+       4,
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0.35,
+      [
+       590,
+       56,
+       42,
+       30,
+       22,
+       23
+      ]
+     ],
+     [
+      0.0,
+      [
+       18,
+       14,
+       22,
+       4,
+       27,
+       108
+      ]
+     ]
+    ],
+    "bonus_for_one_and_two_edits": [
+     4.5,
+     2.5
+    ],
+    "wrong_codes_to_learn_from": 44
+   },
+   "GowthamRam2000/pakka": {
+    "channel": {
+     "doubt_from": -1.454,
+     "doubt_slope": 0.862,
+     "another_from": -3.964,
+     "another_slope": 1.626,
+     "slip_from": -0.406,
+     "slip_slope": 1.467,
+     "drop_share": 0.161,
+     "extra_share": 0.091
+    },
+    "linkage_m": [
+     [
+      0.9,
+      [
+       1013,
+       5,
+       1,
+       2,
+       0,
+       1
+      ]
+     ],
+     [
+      0.35,
+      [
+       639,
+       67,
+       46,
+       33,
+       27,
+       23
+      ]
+     ],
+     [
+      0.0,
+      [
+       18,
+       15,
+       23,
+       4,
+       29,
+       113
+      ]
+     ]
+    ],
+    "bonus_for_one_and_two_edits": [
+     5.0,
+     2.5
+    ],
+    "wrong_codes_to_learn_from": 43
+   },
+   "Vishy-MK/gst-bill-trust": {
+    "channel": {
+     "doubt_from": -1.743,
+     "doubt_slope": 1.019,
+     "another_from": -3.83,
+     "another_slope": 1.752,
+     "slip_from": -0.04,
+     "slip_slope": 1.526,
+     "drop_share": 0.187,
+     "extra_share": 0.101
+    },
+    "linkage_m": [
+     [
+      0.9,
+      [
+       999,
+       3,
+       0,
+       2,
+       0,
+       0
+      ]
+     ],
+     [
+      0.35,
+      [
+       389,
+       32,
+       19,
+       5,
+       12,
+       6
+      ]
+     ],
+     [
+      0.0,
+      [
+       9,
+       5,
+       11,
+       0,
+       6,
+       35
+      ]
+     ]
+    ],
+    "bonus_for_one_and_two_edits": [
+     5.0,
+     1.5
+    ],
+    "wrong_codes_to_learn_from": 19
+   },
+   "priyansh-narang2308/satyapan": {
+    "channel": {
+     "doubt_from": -1.405,
+     "doubt_slope": 0.841,
+     "another_from": -3.869,
+     "another_slope": 1.572,
+     "slip_from": -0.393,
+     "slip_slope": 1.498,
+     "drop_share": 0.166,
+     "extra_share": 0.085
+    },
+    "linkage_m": [
+     [
+      0.9,
+      [
+       1273,
+       3,
+       1,
+       2,
+       0,
+       1
+      ]
+     ],
+     [
+      0.35,
+      [
+       530,
+       58,
+       43,
+       32,
+       25,
+       21
+      ]
+     ],
+     [
+      0.0,
+      [
+       13,
+       13,
+       21,
+       4,
+       28,
+       105
+      ]
+     ]
+    ],
+    "bonus_for_one_and_two_edits": [
+     4.0,
+     2.5
+    ],
+    "wrong_codes_to_learn_from": 43
+   },
+   "tradersirin-hash/jaanch": {
+    "channel": {
+     "doubt_from": -1.457,
+     "doubt_slope": 0.844,
+     "another_from": -4.023,
+     "another_slope": 1.682,
+     "slip_from": -0.513,
+     "slip_slope": 1.403,
+     "drop_share": 0.158,
+     "extra_share": 0.084
+    },
+    "linkage_m": [
+     [
+      0.9,
+      [
+       1005,
+       5,
+       1,
+       2,
+       0,
+       1
+      ]
+     ],
+     [
+      0.35,
+      [
+       516,
+       59,
+       34,
+       32,
+       22,
+       19
+      ]
+     ],
+     [
+      0.0,
+      [
+       18,
+       13,
+       19,
+       4,
+       26,
+       99
+      ]
+     ]
+    ],
+    "bonus_for_one_and_two_edits": [
+     5.5,
+     3.5
+    ],
+    "wrong_codes_to_learn_from": 39
+   }
+  },
+  "rules": {
+   "exact": {
+    "label": "Exact match",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 0.0,
+     "GowthamRam2000/pakka": 0.0,
+     "Vishy-MK/gst-bill-trust": 0.0,
+     "priyansh-narang2308/satyapan": 0.0,
+     "tradersirin-hash/jaanch": 0.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -85.1,
+      "low": -100.0,
+      "high": -69.5,
+      "documents_better": 40,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -93.6,
+      "low": -100.0,
+      "high": -79.7,
+      "documents_better": 44,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -100.0,
+      "low": -100.0,
+      "high": -86.6,
+      "documents_better": 47,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -100.0,
+      "low": -100.0,
+      "high": -97.6,
+      "documents_better": 47,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -100.0,
+      "low": -100.0,
+      "high": -100.0,
+      "documents_better": 47,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     }
+    }
+   },
+   "lookalike": {
+    "label": "Four look-alike pairs as equal",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 11.0,
+     "2": 11.0,
+     "3": 11.0,
+     "5": 11.0,
+     "10": 11.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 11.0,
+     "2": 11.0,
+     "3": 11.0,
+     "5": 11.0,
+     "10": 11.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 0.0,
+     "GowthamRam2000/pakka": 0.0,
+     "Vishy-MK/gst-bill-trust": 10.0,
+     "priyansh-narang2308/satyapan": 1.0,
+     "tradersirin-hash/jaanch": 0.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -61.7,
+      "low": -100.0,
+      "high": -40.6,
+      "documents_better": 29,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -70.2,
+      "low": -100.0,
+      "high": -47.7,
+      "documents_better": 33,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -76.6,
+      "low": -100.0,
+      "high": -53.1,
+      "documents_better": 36,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -76.6,
+      "low": -100.0,
+      "high": -59.5,
+      "documents_better": 36,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -76.6,
+      "low": -100.0,
+      "high": -60.6,
+      "documents_better": 36,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     }
+    }
+   },
+   "confidence": {
+    "label": "Lowest token probability",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 12.0,
+     "2": 21.2,
+     "3": 30.0,
+     "5": 37.0,
+     "10": 46.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 11.6,
+     "2": 20.0,
+     "3": 23.9,
+     "5": 30.5,
+     "10": 36.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 2.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 15.0,
+     "priyansh-narang2308/satyapan": 2.0,
+     "tradersirin-hash/jaanch": 7.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -59.6,
+      "low": -75.1,
+      "high": -26.1,
+      "documents_better": 29,
+      "documents_worse": 1,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -48.6,
+      "low": -67.8,
+      "high": 0.0,
+      "documents_better": 26,
+      "documents_worse": 3,
+      "p": 0.0,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -36.2,
+      "low": -61.1,
+      "high": 0.0,
+      "documents_better": 17,
+      "documents_worse": 0,
+      "p": 0.0,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -21.3,
+      "low": -49.6,
+      "high": 0.0,
+      "documents_better": 10,
+      "documents_worse": 0,
+      "p": 0.002,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -2.1,
+      "low": -29.8,
+      "high": 0.0,
+      "documents_better": 1,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "near": {
+    "label": "Edit distance",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 35.0,
+     "2": 38.0,
+     "3": 38.0,
+     "5": 38.0,
+     "10": 41.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 23.9,
+     "2": 32.0,
+     "3": 36.0,
+     "5": 39.0,
+     "10": 39.5
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 1.0,
+     "GowthamRam2000/pakka": 3.0,
+     "Vishy-MK/gst-bill-trust": 24.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 6.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -10.6,
+      "low": -41.7,
+      "high": 0.5,
+      "documents_better": 6,
+      "documents_worse": 1,
+      "p": 0.125,
+      "teams_better": 2,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -45.5,
+      "high": -2.5,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -45.0,
+      "high": -4.3,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -44.3,
+      "high": -5.0,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -37.0,
+      "high": 0.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "weighted": {
+    "label": "Edit distance weighted by look-alikes",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 37.0,
+     "2": 38.0,
+     "3": 41.0,
+     "5": 41.0,
+     "10": 41.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 38.9,
+     "2": 41.0,
+     "3": 41.0,
+     "5": 41.0,
+     "10": 42.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 1.0,
+     "GowthamRam2000/pakka": 3.0,
+     "Vishy-MK/gst-bill-trust": 25.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -6.4,
+      "low": -37.0,
+      "high": 8.2,
+      "documents_better": 4,
+      "documents_worse": 1,
+      "p": 0.375,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -39.1,
+      "high": 2.2,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -38.5,
+      "high": 0.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -36.4,
+      "high": 0.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -31.6,
+      "high": 0.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "near_or_unsure": {
+    "label": "Edit distance, or lowest token probability",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 32.0,
+     "2": 40.0,
+     "3": 45.8,
+     "5": 47.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 30.4,
+     "2": 34.8,
+     "3": 38.0,
+     "5": 43.5,
+     "10": 47.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 2.8,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 27.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -17.0,
+      "low": -31.4,
+      "high": 4.6,
+      "documents_better": 10,
+      "documents_worse": 2,
+      "p": 0.0386,
+      "teams_better": 2,
+      "teams_worse": 1,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -8.5,
+      "low": -26.0,
+      "high": 0.4,
+      "documents_better": 4,
+      "documents_worse": 0,
+      "p": 0.125,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -2.6,
+      "low": -20.7,
+      "high": 0.0,
+      "documents_better": 1,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -10.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "weighted_or_unsure": {
+    "label": "Weighted edit distance, or lowest token probability",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 42.0,
+     "2": 42.0,
+     "3": 44.0,
+     "5": 47.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 39.9,
+     "2": 42.8,
+     "3": 43.0,
+     "5": 44.0,
+     "10": 47.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 2.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 26.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": 4.3,
+      "low": -23.1,
+      "high": 14.3,
+      "documents_better": 0,
+      "documents_worse": 2,
+      "p": 0.5,
+      "teams_better": 0,
+      "teams_worse": 1,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -4.3,
+      "low": -16.7,
+      "high": 7.1,
+      "documents_better": 2,
+      "documents_worse": 0,
+      "p": 0.5,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -6.4,
+      "low": -14.6,
+      "high": 0.0,
+      "documents_better": 3,
+      "documents_worse": 0,
+      "p": 0.25,
+      "teams_better": 2,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -11.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "linkage": {
+    "label": "Fellegi-Sunter record linkage",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 35.0,
+     "2": 38.0,
+     "3": 38.0,
+     "5": 38.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 36.9,
+     "2": 37.8,
+     "3": 38.0,
+     "5": 41.9,
+     "10": 43.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 1.0,
+     "GowthamRam2000/pakka": 3.0,
+     "Vishy-MK/gst-bill-trust": 24.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 6.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -10.6,
+      "low": -37.9,
+      "high": 4.9,
+      "documents_better": 6,
+      "documents_worse": 1,
+      "p": 0.125,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -39.1,
+      "high": 0.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -35.6,
+      "high": 0.0,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -30.2,
+      "high": 0.0,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -18.1,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "classifier": {
+    "label": "Logistic classifier",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 38.0,
+     "2": 38.0,
+     "3": 38.0,
+     "5": 39.0,
+     "10": 42.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 38.9,
+     "2": 39.0,
+     "3": 39.0,
+     "5": 39.0,
+     "10": 40.5
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 1.0,
+     "GowthamRam2000/pakka": 3.0,
+     "Vishy-MK/gst-bill-trust": 24.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 6.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -4.3,
+      "low": -42.9,
+      "high": 8.7,
+      "documents_better": 3,
+      "documents_worse": 1,
+      "p": 0.625,
+      "teams_better": 2,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -43.5,
+      "high": 2.3,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -42.1,
+      "high": -3.2,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -17.0,
+      "low": -38.1,
+      "high": -4.3,
+      "documents_better": 8,
+      "documents_worse": 0,
+      "p": 0.0078,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "ours misses fewer"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": -10.6,
+      "low": -30.8,
+      "high": 0.0,
+      "documents_better": 5,
+      "documents_worse": 0,
+      "p": 0.0625,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "ours": {
+    "label": "Our doubt matching",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 40.0,
+     "2": 44.0,
+     "3": 47.0,
+     "5": 47.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 40.9,
+     "2": 42.0,
+     "3": 44.0,
+     "5": 45.0,
+     "10": 47.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 3.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 28.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 8.0
+    }
+   },
+   "linkage_plus": {
+    "label": "Record linkage with our allowance for another text",
+    "learned_without_the_team": true,
+    "added_after_the_first_run": true,
+    "wrong_readings_caught": {
+     "1": 19.6,
+     "2": 39.0,
+     "3": 43.0,
+     "5": 46.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 18.9,
+     "2": 24.8,
+     "3": 32.0,
+     "5": 40.0,
+     "10": 46.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 3.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 25.0,
+     "priyansh-narang2308/satyapan": 3.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -43.4,
+      "low": -68.5,
+      "high": 5.9,
+      "documents_better": 21,
+      "documents_worse": 1,
+      "p": 0.0,
+      "teams_better": 5,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -10.6,
+      "low": -55.6,
+      "high": 0.0,
+      "documents_better": 8,
+      "documents_worse": 3,
+      "p": 0.2266,
+      "teams_better": 2,
+      "teams_worse": 2,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -8.5,
+      "low": -35.4,
+      "high": 0.0,
+      "documents_better": 4,
+      "documents_worse": 0,
+      "p": 0.125,
+      "teams_better": 2,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -2.1,
+      "low": -18.8,
+      "high": 0.0,
+      "documents_better": 1,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -5.2,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "near_or_unsure_shipped": {
+    "label": "Edit distance, or lowest token probability, as shipped",
+    "learned_without_the_team": false,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 31.6,
+     "2": 38.2,
+     "3": 45.0,
+     "5": 47.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 25.9,
+     "2": 33.8,
+     "3": 36.0,
+     "5": 41.5,
+     "10": 47.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 3.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 27.0,
+     "priyansh-narang2308/satyapan": 3.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -17.9,
+      "low": -44.4,
+      "high": 4.1,
+      "documents_better": 10,
+      "documents_worse": 2,
+      "p": 0.0386,
+      "teams_better": 2,
+      "teams_worse": 1,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.4,
+      "low": -30.0,
+      "high": 0.0,
+      "documents_better": 8,
+      "documents_worse": 2,
+      "p": 0.1094,
+      "teams_better": 3,
+      "teams_worse": 1,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -4.3,
+      "low": -23.7,
+      "high": 0.0,
+      "documents_better": 2,
+      "documents_worse": 0,
+      "p": 0.5,
+      "teams_better": 2,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -11.1,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "linkage_shipped": {
+    "label": "Record linkage, as shipped",
+    "learned_without_the_team": false,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 37.0,
+     "2": 38.0,
+     "3": 38.0,
+     "5": 39.5,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 38.9,
+     "2": 39.8,
+     "3": 40.0,
+     "5": 43.0,
+     "10": 43.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 1.0,
+     "GowthamRam2000/pakka": 3.0,
+     "Vishy-MK/gst-bill-trust": 24.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 6.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": -6.4,
+      "low": -36.8,
+      "high": 9.0,
+      "documents_better": 4,
+      "documents_worse": 1,
+      "p": 0.375,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -12.8,
+      "low": -37.5,
+      "high": 1.0,
+      "documents_better": 6,
+      "documents_worse": 0,
+      "p": 0.0312,
+      "teams_better": 3,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": -19.1,
+      "low": -34.0,
+      "high": 0.0,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": -15.9,
+      "low": -28.3,
+      "high": 0.0,
+      "documents_better": 9,
+      "documents_worse": 0,
+      "p": 0.0039,
+      "teams_better": 4,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -14.9,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   },
+   "ours_shipped": {
+    "label": "Our doubt matching, as shipped",
+    "learned_without_the_team": false,
+    "added_after_the_first_run": false,
+    "wrong_readings_caught": {
+     "1": 41.6,
+     "2": 42.0,
+     "3": 47.0,
+     "5": 47.0,
+     "10": 47.0
+    },
+    "wrong_readings_caught_same_share_of_every_team": {
+     "1": 40.9,
+     "2": 44.0,
+     "3": 44.0,
+     "5": 44.0,
+     "10": 47.0
+    },
+    "caught_at_3_by_team": {
+     "Adda2003/patram-shield": 3.0,
+     "GowthamRam2000/pakka": 4.0,
+     "Vishy-MK/gst-bill-trust": 28.0,
+     "priyansh-narang2308/satyapan": 4.0,
+     "tradersirin-hash/jaanch": 8.0
+    },
+    "ours_minus_this": {
+     "1": {
+      "missed_of_100_wrong_readings": 3.4,
+      "low": -4.3,
+      "high": 9.5,
+      "documents_better": 0,
+      "documents_worse": 2,
+      "p": 0.5,
+      "teams_better": 0,
+      "teams_worse": 1,
+      "verdict": "no difference shown"
+     },
+     "2": {
+      "missed_of_100_wrong_readings": -4.3,
+      "low": -5.9,
+      "high": 6.0,
+      "documents_better": 2,
+      "documents_worse": 0,
+      "p": 0.5,
+      "teams_better": 1,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "3": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -6.2,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "5": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": -2.7,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     },
+     "10": {
+      "missed_of_100_wrong_readings": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "documents_better": 0,
+      "documents_worse": 0,
+      "p": 1.0,
+      "teams_better": 0,
+      "teams_worse": 0,
+      "verdict": "no difference shown"
+     }
+    }
+   }
+  },
+  "fewer_codes": {
+   "without Vishy-MK/gst-bill-trust, which gave most of the errors": {
+    "codes": 949,
+    "wrong": 19,
+    "wrong_readings_caught": {
+     "exact": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+     },
+     "lookalike": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "10": 1.0
+     },
+     "confidence": {
+      "1": 7.5,
+      "2": 16.0,
+      "3": 17.0,
+      "5": 18.0,
+      "10": 18.0
+     },
+     "near": {
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "5": 14.0,
+      "10": 16.0
+     },
+     "weighted": {
+      "1": 14.0,
+      "2": 16.0,
+      "3": 16.0,
+      "5": 16.0,
+      "10": 16.0
+     },
+     "near_or_unsure": {
+      "1": 16.5,
+      "2": 19.0,
+      "3": 19.0,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "weighted_or_unsure": {
+      "1": 17.0,
+      "2": 19.0,
+      "3": 19.0,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "linkage": {
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.8,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "classifier": {
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "5": 14.0,
+      "10": 17.0
+     },
+     "ours": {
+      "1": 17.5,
+      "2": 19.0,
+      "3": 19.0,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "linkage_plus": {
+      "1": 16.5,
+      "2": 18.0,
+      "3": 18.0,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "near_or_unsure_shipped": {
+      "1": 16.0,
+      "2": 18.0,
+      "3": 19.0,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "linkage_shipped": {
+      "1": 14.0,
+      "2": 14.0,
+      "3": 17.2,
+      "5": 19.0,
+      "10": 19.0
+     },
+     "ours_shipped": {
+      "1": 17.5,
+      "2": 19.0,
+      "3": 19.0,
+      "5": 19.0,
+      "10": 19.0
+     }
+    }
+   },
+   "without the two numbers that the edge of the picture cuts off": {
+    "codes": 1257,
+    "wrong": 45,
+    "wrong_readings_caught": {
+     "exact": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+     },
+     "lookalike": {
+      "1": 11.0,
+      "2": 11.0,
+      "3": 11.0,
+      "5": 11.0,
+      "10": 11.0
+     },
+     "confidence": {
+      "1": 11.0,
+      "2": 20.1,
+      "3": 28.7,
+      "5": 35.0,
+      "10": 44.0
+     },
+     "near": {
+      "1": 35.0,
+      "2": 38.0,
+      "3": 38.0,
+      "5": 38.0,
+      "10": 41.0
+     },
+     "weighted": {
+      "1": 37.0,
+      "2": 38.0,
+      "3": 41.0,
+      "5": 41.0,
+      "10": 41.0
+     },
+     "near_or_unsure": {
+      "1": 31.6,
+      "2": 40.1,
+      "3": 45.0,
+      "5": 45.0,
+      "10": 45.0
+     },
+     "weighted_or_unsure": {
+      "1": 41.0,
+      "2": 41.0,
+      "3": 43.7,
+      "5": 45.0,
+      "10": 45.0
+     },
+     "linkage": {
+      "1": 35.0,
+      "2": 38.0,
+      "3": 38.0,
+      "5": 38.0,
+      "10": 45.0
+     },
+     "classifier": {
+      "1": 38.0,
+      "2": 38.0,
+      "3": 38.0,
+      "5": 39.0,
+      "10": 42.0
+     },
+     "ours": {
+      "1": 39.6,
+      "2": 43.0,
+      "3": 45.0,
+      "5": 45.0,
+      "10": 45.0
+     },
+     "linkage_plus": {
+      "1": 20.6,
+      "2": 38.0,
+      "3": 41.0,
+      "5": 44.0,
+      "10": 45.0
+     },
+     "near_or_unsure_shipped": {
+      "1": 32.0,
+      "2": 38.0,
+      "3": 43.0,
+      "5": 45.0,
+      "10": 45.0
+     },
+     "linkage_shipped": {
+      "1": 37.0,
+      "2": 38.0,
+      "3": 38.0,
+      "5": 39.3,
+      "10": 45.0
+     },
+     "ours_shipped": {
+      "1": 41.0,
+      "2": 41.1,
+      "3": 45.0,
+      "5": 45.0,
+      "10": 45.0
+     }
+    }
+   }
+  }
+ }
+}

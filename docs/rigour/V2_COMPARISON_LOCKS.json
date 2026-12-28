@@ -1,0 +1,13 @@
+{
+ "what": "freeze of V3 on V2's bills, before Patram read a V2 page and before a person typed one",
+ "files": {
+  "docs/rigour/V2_COMPARISON_PROTOCOL.md": "d7b68ddb612737375624398db65800962f7f196880dd6fd3c9d69cf075cf1a3b",
+  "docs/v3/V3_LOCKS.json": "2250466af048b8fe483eca094d5fc4b0fd0b9d91338aa7ce0c8385dbf41ee32f",
+  "docs/rigour/V2_LOCKS.json": "ebcc0d04818d09412f2d0e1d2603a5d6280b55e6b423800f240b9d984526b8e4",
+  "scripts/v3/v3_on_bills.py": "7cb30297335318e52e9c554b8ab879806ad716bf91c8c1c6ad4ba870b73fef26",
+  "scripts/v3/v3_as_shown.py": "a6ff02e15eb307f830530800e64ce45cf5d568902b8027ed2a038cc414ed99ba",
+  "scripts/rigour/adjudicate.py": "4dc749d19820be541f23f552df8c20d022f65a9d588aed720806fdca64a9d662",
+  "docs/rigour/V2_ADJUDICATION.md": "614cd1bf833447636a8da060113bc450b7f908e37b7f06392488a44613564b77",
+  "results/rigour/v2_gate.json": "d37eed5611f288cdf1daf8a0989190b28943a966229f701a116537f90e632ada"
+ }
+}

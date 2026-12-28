@@ -1,0 +1,226 @@
+{
+ "what": "PP-OCR through RapidOCR on invented bills. No Patram.",
+ "groups": {
+  "clean_scan": {
+   "pages": 10,
+   "lines": 84,
+   "found_exact_near_expiry": [
+    100.0,
+    96.4,
+    100.0,
+    97.6
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    96.4,
+    100.0,
+    97.6
+   ],
+   "scale": 1.0
+  },
+  "all printed": {
+   "pages": 100,
+   "lines": 827,
+   "found_exact_near_expiry": [
+    99.5,
+    91.7,
+    94.9,
+    96.9
+   ],
+   "same_at_patram_page_scale": [
+    99.5,
+    92.3,
+    95.4,
+    97.1
+   ],
+   "scale": 0.87
+  },
+  "worn_scan": {
+   "pages": 10,
+   "lines": 86,
+   "found_exact_near_expiry": [
+    100.0,
+    100.0,
+    100.0,
+    95.3
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    100.0,
+    100.0,
+    95.3
+   ],
+   "scale": 1.0
+  },
+  "carbon_scan": {
+   "pages": 10,
+   "lines": 76,
+   "found_exact_near_expiry": [
+    98.7,
+    75.0,
+    88.2,
+    97.4
+   ],
+   "same_at_patram_page_scale": [
+    98.7,
+    75.0,
+    88.2,
+    97.4
+   ],
+   "scale": 1.0
+  },
+  "faded_scan": {
+   "pages": 10,
+   "lines": 94,
+   "found_exact_near_expiry": [
+    100.0,
+    98.9,
+    98.9,
+    100.0
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    98.9,
+    98.9,
+    100.0
+   ],
+   "scale": 1.0
+  },
+  "photocopy": {
+   "pages": 10,
+   "lines": 82,
+   "found_exact_near_expiry": [
+    97.6,
+    90.2,
+    93.9,
+    91.5
+   ],
+   "same_at_patram_page_scale": [
+    97.6,
+    90.2,
+    93.9,
+    91.5
+   ],
+   "scale": 1.0
+  },
+  "phone": {
+   "pages": 10,
+   "lines": 95,
+   "found_exact_near_expiry": [
+    100.0,
+    94.7,
+    97.9,
+    100.0
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    91.6,
+    96.8,
+    100.0
+   ],
+   "scale": 0.57
+  },
+  "phone_hard": {
+   "pages": 10,
+   "lines": 75,
+   "found_exact_near_expiry": [
+    98.7,
+    81.3,
+    82.7,
+    88.0
+   ],
+   "same_at_patram_page_scale": [
+    98.7,
+    82.7,
+    85.3,
+    90.7
+   ],
+   "scale": 0.58
+  },
+  "carbon_phone": {
+   "pages": 10,
+   "lines": 82,
+   "found_exact_near_expiry": [
+    100.0,
+    84.1,
+    91.5,
+    98.8
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    92.7,
+    95.1,
+    98.8
+   ],
+   "scale": 0.57
+  },
+  "forwarded": {
+   "pages": 10,
+   "lines": 76,
+   "found_exact_near_expiry": [
+    100.0,
+    94.7,
+    94.7,
+    98.7
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    94.7,
+    94.7,
+    98.7
+   ],
+   "scale": 1.0
+  },
+  "blurred": {
+   "pages": 10,
+   "lines": 77,
+   "found_exact_near_expiry": [
+    100.0,
+    97.4,
+    98.7,
+    100.0
+   ],
+   "same_at_patram_page_scale": [
+    100.0,
+    97.4,
+    98.7,
+    100.0
+   ],
+   "scale": 1.0
+  },
+  "handwriting font": {
+   "pages": 24,
+   "lines": 161,
+   "found_exact_near_expiry": [
+    90.7,
+    76.4,
+    89.4,
+    82.6
+   ],
+   "same_at_patram_page_scale": [
+    90.1,
+    77.0,
+    88.8,
+    83.2
+   ],
+   "scale": 0.8
+  },
+  "all handwriting font": {
+   "pages": 24,
+   "lines": 161,
+   "found_exact_near_expiry": [
+    90.7,
+    76.4,
+    89.4,
+    82.6
+   ],
+   "same_at_patram_page_scale": [
+    90.1,
+    77.0,
+    88.8,
+    83.2
+   ],
+   "scale": 0.8
+  }
+ }
+}

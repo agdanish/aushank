@@ -1,0 +1,31 @@
+{
+ "what": "Two invented development bills in one picture, read live by Patram 1.5 (revision 02bef1fe7f87, 8 bits, processor) through the app, 28 December 2026. Two tries, no rate. Other programs ran beside it, so the seconds are too long",
+ "tries": [
+  {
+   "picture": "one above the other",
+   "pages": [
+    "v3d-005",
+    "v3d-023"
+   ],
+   "printed_lines": 13,
+   "lines_shown": 13,
+   "finished": false,
+   "status": "check",
+   "asks_about_two_bills": true,
+   "seconds": 180
+  },
+  {
+   "picture": "side by side",
+   "pages": [
+    "v3d-005",
+    "v3d-023"
+   ],
+   "printed_lines": 13,
+   "lines_shown": 5,
+   "finished": false,
+   "status": "check",
+   "asks_about_two_bills": true,
+   "seconds": 129
+  }
+ ]
+}

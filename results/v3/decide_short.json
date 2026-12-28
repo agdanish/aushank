@@ -1,0 +1,153 @@
+{
+ "note": "Development on recordings of invented pages. The test pages had been seen before. No confirmation. No real bill was used for any number or choice in this file. The lost character is invented.",
+ "sets": {
+  "tune": {
+   "cases": {
+    "nobody": 79,
+    "Patram": 340,
+    "both": 340
+   },
+   "missed": {
+    "fo_linkage": {
+     "nobody": 2,
+     "Patram": 0,
+     "both": 30
+    },
+    "fo_part": {
+     "nobody": 2,
+     "Patram": 0,
+     "both": 0
+    },
+    "doubt_fo": {
+     "nobody": 0,
+     "Patram": 3,
+     "both": 41
+    },
+    "v3_border": {
+     "nobody": 0,
+     "Patram": 1,
+     "both": 94
+    },
+    "v3_short3": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 93
+    },
+    "v3_short4": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 93
+    },
+    "v3_short5": {
+     "nobody": 1,
+     "Patram": 1,
+     "both": 258
+    },
+    "d_score": {
+     "nobody": 0,
+     "Patram": 3,
+     "both": 46
+    },
+    "d_no_probabilities": {
+     "nobody": 0,
+     "Patram": 1,
+     "both": 27
+    },
+    "d_short3": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 47
+    },
+    "d_short4": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 55
+    },
+    "d_short5": {
+     "nobody": 1,
+     "Patram": 1,
+     "both": 176
+    },
+    "e_part_both": {
+     "nobody": 2,
+     "Patram": 0,
+     "both": 0
+    }
+   }
+  },
+  "test": {
+   "cases": {
+    "nobody": 187,
+    "Patram": 811,
+    "both": 811
+   },
+   "missed": {
+    "fo_linkage": {
+     "nobody": 0,
+     "Patram": 1,
+     "both": 52
+    },
+    "fo_part": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 0
+    },
+    "doubt_fo": {
+     "nobody": 0,
+     "Patram": 4,
+     "both": 89
+    },
+    "v3_border": {
+     "nobody": 0,
+     "Patram": 3,
+     "both": 178
+    },
+    "v3_short3": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 175
+    },
+    "v3_short4": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 175
+    },
+    "v3_short5": {
+     "nobody": 1,
+     "Patram": 0,
+     "both": 606
+    },
+    "d_score": {
+     "nobody": 0,
+     "Patram": 4,
+     "both": 106
+    },
+    "d_no_probabilities": {
+     "nobody": 0,
+     "Patram": 3,
+     "both": 50
+    },
+    "d_short3": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 105
+    },
+    "d_short4": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 114
+    },
+    "d_short5": {
+     "nobody": 1,
+     "Patram": 0,
+     "both": 394
+    },
+    "e_part_both": {
+     "nobody": 0,
+     "Patram": 0,
+     "both": 0
+    }
+   }
+  }
+ }
+}

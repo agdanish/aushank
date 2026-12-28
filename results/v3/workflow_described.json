@@ -1,0 +1,123 @@
+{
+ "what": "What lies behind the timing test. DESCRIBED AFTER THE RESULT WAS SEEN: it changes nothing in results/v3/workflow_ready.json, which stands as registered.",
+ "persons": {
+  "person-1": {
+   "listed_bills_with_the_tool": 10,
+   "their_answers_name": {
+    "the line on the paper": 4,
+    "the row of the table that holds the listed batch": 4,
+    "no line": 2,
+    "something else": 0
+   },
+   "found_by_either_numbering": 8,
+   "by_what_the_tool_said": {
+    "STOP SALE": {
+     "bills": 8,
+     "named": 8
+    },
+    "CHECK BY EYE": {
+     "bills": 2,
+     "named": 0
+    }
+   },
+   "found_by_hand": 9,
+   "wrong_of_bills_by_task": {
+    "hand": {
+     "listed": [
+      1,
+      10
+     ],
+     "neighbour": [
+      0,
+      4
+     ],
+     "none": [
+      1,
+      6
+     ]
+    },
+    "tool": {
+     "listed": [
+      6,
+      10
+     ],
+     "neighbour": [
+      2,
+      3
+     ],
+     "none": [
+      0,
+      6
+     ]
+    }
+   },
+   "pairs_without_interruption": {
+    "pairs": 17,
+    "time_ratio": 0.574,
+    "low": 0.321,
+    "high": 1.021,
+    "p": 0.0896
+   },
+   "longest_seconds": 117.6
+  },
+  "person-2": {
+   "listed_bills_with_the_tool": 10,
+   "their_answers_name": {
+    "the line on the paper": 1,
+    "the row of the table that holds the listed batch": 8,
+    "no line": 1,
+    "something else": 0
+   },
+   "found_by_either_numbering": 9,
+   "by_what_the_tool_said": {
+    "CHECK BY EYE": {
+     "bills": 2,
+     "named": 1
+    },
+    "STOP SALE": {
+     "bills": 8,
+     "named": 8
+    }
+   },
+   "found_by_hand": 7,
+   "wrong_of_bills_by_task": {
+    "hand": {
+     "listed": [
+      3,
+      10
+     ],
+     "neighbour": [
+      1,
+      4
+     ],
+     "none": [
+      2,
+      6
+     ]
+    },
+    "tool": {
+     "listed": [
+      9,
+      10
+     ],
+     "neighbour": [
+      0,
+      4
+     ],
+     "none": [
+      0,
+      6
+     ]
+    }
+   },
+   "pairs_without_interruption": {
+    "pairs": 17,
+    "time_ratio": 0.503,
+    "low": 0.35,
+    "high": 0.699,
+    "p": 0.00105
+   },
+   "longest_seconds": 1046.7
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "what": "Receipts of CORD v2: how often does Patram's one look drop, merge, repeat or invent a row on a real photograph, and which rule sees it? Needs the files of receipts_fetch.py and receipts_ocr.py.\n\n  .venv/bin/python scripts/v3/receipts_eval.py test              replies of V1 (bf16, GPU), results/recordings/receipts-test.jsonl\n  .venv/bin/python scripts/v3/receipts_eval.py validation        replies of scripts/v3/receipts_read.py (8 bits, processor). Scores the receipts that are there and says how many\n  .venv/bin/python scripts/v3/receipts_eval.py locked            refused until V3 is frozen\nWrites results/v3/receipts_eval_<part>.json. The rules were built on test and are EXPLORATORY there. The receipt is the unit, intervals are exact (Clopper and Pearson, 95%).\n\nreading as_given: Patram's list as it came. items_only: lines named total, tax, payment or discount, and all after them, set aside by code (v3/receipts.only_items).\nnatural    what really happened, and for each rule: sent = receipts sent to a person, silent = receipts with a wrong list that the rule calls complete\nsimulated  on receipts that Patram read right, with two rows or more, one row chosen by a fixed hash is spoilt:\n  patram_drops, both_drop    the row is missing in Patram's list, or in OCR as well (its ink stays on the page)\n  ..._free                   the same, and the row cost nothing: the sum stays as it was\n  both_lose_what_ocr_really_lost   no choice: on receipts where OCR really lost rows, Patram's list loses the same ones\n  repeats, merges, invents   the row twice; joined with the next one under one price; a row of another receipt behind it\n",
+ "definition": "A printed item row is one thing that the shop charged for: a name with its price, however many lines of print it takes up.\n  1. Every entry of the item list with a name and any price of its own (row price, unit price or subtotal of the row, also 0) is a row.\n  2. An addition printed under an item (\"add chicken box 909\") is a row of its own when its price is above zero, because the sum is wrong without it.\n  3. No row, and so neither missing when left out nor extra when read: an addition without a price or at price 0 (\"less ice\"), a remark or size on its own line, and an entry without any price.\n  4. A quantity line (\"2 x 4.000\"), a heading over an item, a second line of a long name and a discount on one item belong to that item.\n  5. Subtotals, tax, service, rounding, discounts on the whole receipt (also where CORD lists one as an item, with a price below zero), payment and change are never rows.\nName and price as the people of CORD typed them. Where they left a price out (a masked digit), the unit price or the quantity stands for it.",
+ "part": "validation",
+ "receipts": 0,
+ "of": 100,
+ "models": {},
+ "ocr_inventory": {
+  "receipts": 99,
+  "right": {
+   "k": 80,
+   "n": 99,
+   "percent": 80.8,
+   "interval": [
+    71.7,
+    88.0
+   ]
+  },
+  "printed_item_rows": 214,
+  "rows_missing": 29,
+  "receipts_with_a_missing_row": {
+   "k": 15,
+   "n": 99,
+   "percent": 15.2,
+   "interval": [
+    8.7,
+    23.8
+   ]
+  },
+  "of_these_seen_by_ink": {
+   "k": 3,
+   "n": 15,
+   "percent": 20.0,
+   "interval": [
+    4.3,
+    48.1
+   ]
+  },
+  "of_these_seen_by_ink_or_open_end": {
+   "k": 8,
+   "n": 15,
+   "percent": 53.3,
+   "interval": [
+    26.6,
+    78.7
+   ]
+  },
+  "ink_left_over_on_right_ones": {
+   "k": 1,
+   "n": 80,
+   "percent": 1.2,
+   "interval": [
+    0.0,
+    6.8
+   ]
+  },
+  "missing": [
+   {
+    "doc_id": "cord-validation-063",
+    "missing": [
+     "ISI CAMPUR [43636.0]"
+    ],
+    "ink_left_over": 1,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-089",
+    "missing": [
+     "Plastic Bag Small [0.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-065",
+    "missing": [
+     "BASO TAHU [43636.0]",
+     "NASI PUTIH [6000.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": false
+   },
+   {
+    "doc_id": "cord-validation-041",
+    "missing": [
+     "U SEOL [390000.0]",
+     "U SAM GYEOP [0.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-069",
+    "missing": [
+     "SOTO MEDAN+NASI [59500.0]",
+     "GADO-GADO [34500.0]",
+     "SOTO BETAWI + NASI [57500.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": false
+   },
+   {
+    "doc_id": "cord-validation-081",
+    "missing": [
+     "SURIMI [29091.0]",
+     "CREAMY CHK CLS FTC [42727.0]",
+     "MIX 4FUN CHOCOLATE [19091.0]",
+     "GREEN ITSODA PITCHER [60909.0]",
+     "SC/R GRILLED STEAK [99091.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-036",
+    "missing": [
+     "Soft Ori 3 Top [17272.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": false
+   },
+   {
+    "doc_id": "cord-validation-062",
+    "missing": [
+     "French Fries [10909.0]",
+     "Cheese Burger [36364.0]",
+     "Milo [9091.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-051",
+    "missing": [
+     "Wagyu Rice Box [10000.0]"
+    ],
+    "ink_left_over": 1,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-054",
+    "missing": [
+     "6001-Plastic Bag Small [0.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-073",
+    "missing": [
+     "ICED TT [20000.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": false
+   },
+   {
+    "doc_id": "cord-validation-096",
+    "missing": [
+     "Choco Cheese [13636.0]"
+    ],
+    "ink_left_over": 1,
+    "end_found": false
+   },
+   {
+    "doc_id": "cord-validation-037",
+    "missing": [
+     "- Gyro Platter Regular [50000.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-093",
+    "missing": [
+     "PAKET BER4 [138182.0]",
+     "50% CHICKEN ROYAL [18182.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": true
+   },
+   {
+    "doc_id": "cord-validation-045",
+    "missing": [
+     "AOP Seafood [85000.0]",
+     "Omurice Katsu Curry [95000.0]",
+     "Earl Gray Tea [35000.0]",
+     "Hot Tea [25000.0]"
+    ],
+    "ink_left_over": 0,
+    "end_found": false
+   }
+  ],
+  "prices_where_ocr_gave_no_word": {
+   "prices": 17,
+   "receipts": 8,
+   "with_a_row_of_ink": 7,
+   "reported_by_the_check": 1,
+   "list": [
+    {
+     "doc_id": "cord-validation-063",
+     "price": "43.636",
+     "row_of_ink": true,
+     "check_reports_it": true
+    },
+    {
+     "doc_id": "cord-validation-089",
+     "price": "0",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-065",
+     "price": "43.636",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-065",
+     "price": "6.000",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-069",
+     "price": "59.500",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-069",
+     "price": "34.500",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-069",
+     "price": "57.500",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-036",
+     "price": "17,272",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-036",
+     "price": "0",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-036",
+     "price": "0",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-036",
+     "price": "0",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-054",
+     "price": "0",
+     "row_of_ink": true,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-073",
+     "price": "20,000",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-045",
+     "price": "85,000",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-045",
+     "price": "95,000",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-045",
+     "price": "35,000",
+     "row_of_ink": false,
+     "check_reports_it": false
+    },
+    {
+     "doc_id": "cord-validation-045",
+     "price": "25,000",
+     "row_of_ink": false,
+     "check_reports_it": false
+    }
+   ]
+  }
+ }
+}

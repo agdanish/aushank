@@ -1,0 +1,89 @@
+{
+ "what": "A simulation of the power of the test of docs/TEST_PLAN.md, section 4. The error rates are assumptions, not Patram's.",
+ "tuning_bills": 63,
+ "tuning_lines": 159,
+ "invented_test_pages": 100,
+ "invented_test_lines": 1114,
+ "scenarios": {
+  "8 against 1": {
+   "missed_per_100_reference": 8,
+   "missed_per_100_ours": 1,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.977,
+   "blind_size_bunched": 0.931,
+   "invented_test": 1.0
+  },
+  "6 against 1": {
+   "missed_per_100_reference": 6,
+   "missed_per_100_ours": 1,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.82975,
+   "blind_size_bunched": 0.737,
+   "invented_test": 1.0
+  },
+  "5 against 1": {
+   "missed_per_100_reference": 5,
+   "missed_per_100_ours": 1,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.6365,
+   "blind_size_bunched": 0.54125,
+   "invented_test": 1.0
+  },
+  "3 against 1": {
+   "missed_per_100_reference": 3,
+   "missed_per_100_ours": 1,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.1185,
+   "blind_size_bunched": 0.09975,
+   "invented_test": 1.0
+  },
+  "plain OCR on the 64 tuning bills, against fuzzy match + expiry": {
+   "missed_per_100_reference": 8.8,
+   "missed_per_100_ours": 3.8,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.8385,
+   "blind_size_bunched": 0.738,
+   "invented_test": 1.0
+  },
+  "the same, ours alone misses 1 per 100": {
+   "missed_per_100_reference": 8.8,
+   "missed_per_100_ours": 3.8,
+   "missed_per_100_only_ours": 1,
+   "blind_size_spread": 0.58975,
+   "blind_size_bunched": 0.539,
+   "invented_test": 1.0
+  },
+  "plain OCR on invented tuning pages, against fuzzy match + expiry": {
+   "missed_per_100_reference": 7.0,
+   "missed_per_100_ours": 4.3,
+   "missed_per_100_only_ours": 0.05,
+   "blind_size_spread": 0.2865,
+   "blind_size_bunched": 0.247,
+   "invented_test": 1.0
+  },
+  "plain OCR on tuning bills, against fuzzy or confidence": {
+   "missed_per_100_reference": 5.7,
+   "missed_per_100_ours": 3.8,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.09775,
+   "blind_size_bunched": 0.087,
+   "invented_test": 1.0
+  },
+  "slips of the recordings moved onto batch numbers": {
+   "missed_per_100_reference": 1.6,
+   "missed_per_100_ours": 0.9,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.002,
+   "blind_size_bunched": 0.0015,
+   "invented_test": 0.764
+  },
+  "1.5 against 1": {
+   "missed_per_100_reference": 1.5,
+   "missed_per_100_ours": 1,
+   "missed_per_100_only_ours": 0,
+   "blind_size_spread": 0.0005,
+   "blind_size_bunched": 0.0,
+   "invented_test": 0.458
+  }
+ }
+}

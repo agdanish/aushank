@@ -1,0 +1,91 @@
+{
+ "what": "Does the app's own warning \"This photo is blurred\" come on the pictures where failed batches slip by?",
+ "kind": "described afterwards; the warning is unchanged since 25 December",
+ "limit": 0.17,
+ "by_kind": {
+  "clean": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 0,
+   "slips_on_warned_pictures": 0
+  },
+  "hand strong": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 21,
+   "slips_on_warned_pictures": 0
+  },
+  "screen strong": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 18,
+   "slips_on_warned_pictures": 0
+  },
+  "dark strong": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 2,
+   "slips_on_warned_pictures": 0
+  },
+  "blur strong": {
+   "pictures": 24,
+   "warned": 24,
+   "recalls": 171,
+   "slips": 44,
+   "slips_on_warned_pictures": 44
+  },
+  "sent strong": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 26,
+   "slips_on_warned_pictures": 0
+  },
+  "hand mild": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 14,
+   "slips_on_warned_pictures": 0
+  },
+  "screen mild": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 1,
+   "slips_on_warned_pictures": 0
+  },
+  "dark mild": {
+   "pictures": 24,
+   "warned": 0,
+   "recalls": 171,
+   "slips": 1,
+   "slips_on_warned_pictures": 0
+  },
+  "blur mild": {
+   "pictures": 24,
+   "warned": 4,
+   "recalls": 171,
+   "slips": 0,
+   "slips_on_warned_pictures": 0
+  }
+ },
+ "damaged": {
+  "pictures": 216,
+  "warned": 28,
+  "recalls": 1539,
+  "slips": 127,
+  "slips_on_warned_pictures": 44
+ },
+ "main_test": {
+  "pages": 340,
+  "warned": 0,
+  "slips": 26,
+  "slips_on_warned_pages": 0,
+  "pages_warned": []
+ }
+}

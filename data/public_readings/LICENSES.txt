@@ -1,0 +1,35 @@
+Licences of the repositories that the readings in codes.jsonl.gz come from. Read on 26 December 2026.
+Changes: only codes were taken, reduced to edit steps and probabilities. data/public_confusions.json was counted from the third one.
+
+1. MIT License
+
+https://github.com/tradersirin-hash/jaanch          Copyright (c) 2026 Trader Sirin
+https://github.com/Vishy-MK/gst-bill-trust          Copyright (c) 2026 Vishy-MK
+https://github.com/Vaaibhavarora25/pramaan-patram   Copyright (c) 2026 Vaaibhav Arora
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Apache License 2.0, the text of which is in the file LICENSE of this repository
+
+https://github.com/GowthamRam2000/pakka
+https://github.com/priyansh-narang2308/satyapan
+https://github.com/Adda2003/patram-shield           Copyright 2026 Adarsh Kumar
+https://github.com/Avi36005/Pramaan
+https://github.com/Prasannaverse13/uraikal
+https://github.com/yablokolabs/pramaan              named in its README; it has no licence file

@@ -1,0 +1,7873 @@
+{
+ "what": "V3 as a whole against the strongest simple system, on the same pages: what slips by unseen, and what a person has to look at.",
+ "kind": "development: these pages were seen while V3 was made",
+ "not_read": [],
+ "all": {
+  "pages": 60,
+  "recalls": 324,
+  "of_these_not_legible": 6,
+  "printed_rows": 324,
+  "thin_pages": 5,
+  "turned_pages": 0,
+  "V3": {
+   "slip_by_unseen": 0.0,
+   "of_these_legible": 0.0,
+   "missed_in_all": 1.0,
+   "rows_to_look_at": 11,
+   "pages_to_count": 0,
+   "pages_without_any_work": 50
+  },
+  "simple": {
+   "slip_by_unseen": 2.0,
+   "of_these_legible": 0.0,
+   "missed_in_all": 2.0,
+   "rows_to_look_at": 10,
+   "pages_to_count": 1,
+   "pages_without_any_work": 55
+  },
+  "careful": {
+   "slip_by_unseen": 4.0,
+   "of_these_legible": 3.0,
+   "missed_in_all": 5.0,
+   "rows_to_look_at": 29,
+   "pages_to_count": 8,
+   "pages_without_any_work": 51
+  },
+  "rows_not_on_paper_shown": {
+   "V3": 1,
+   "simple": 11
+  },
+  "matching_alone": {
+   "decide": {
+    "missed": 1.0,
+    "eye_checks": 3
+   },
+   "fo_linkage": {
+    "missed": 5.0,
+    "eye_checks": 3
+   },
+   "fo_linkage@v3": {
+    "missed": 5.0,
+    "eye_checks": 1
+   },
+   "fo_part": {
+    "missed": 2.0,
+    "eye_checks": 5
+   },
+   "fo_part@v3": {
+    "missed": 2.0,
+    "eye_checks": 2
+   },
+   "near_expiry": {
+    "missed": 23.0,
+    "eye_checks": 7
+   },
+   "near_expiry@v3": {
+    "missed": 15.0,
+    "eye_checks": 2
+   }
+  },
+  "tests": {
+   "slips: V3 against simple": {
+    "first": 0.0,
+    "second": 2.0,
+    "difference_per_100": -0.62,
+    "low": -1.56,
+    "high": 0.0,
+    "pages_better": 2,
+    "pages_worse": 0,
+    "p": 0.5,
+    "verdict": "no difference shown"
+   },
+   "slips: V3 against careful": {
+    "first": 0.0,
+    "second": 4.0,
+    "difference_per_100": -1.23,
+    "low": -2.87,
+    "high": 0.0,
+    "pages_better": 3,
+    "pages_worse": 0,
+    "p": 0.25,
+    "verdict": "no difference shown"
+   },
+   "work: V3 against simple": {
+    "first": 11.0,
+    "second": 10.0,
+    "difference_per_100": 0.31,
+    "low": -2.88,
+    "high": 2.8,
+    "pages_better": 3,
+    "pages_worse": 7,
+    "p": 0.34375,
+    "verdict": "no difference shown"
+   },
+   "work: V3 against careful": {
+    "first": 11.0,
+    "second": 29.0,
+    "difference_per_100": -5.56,
+    "low": -12.14,
+    "high": -0.3,
+    "pages_better": 8,
+    "pages_worse": 6,
+    "p": 0.79053,
+    "verdict": "no difference shown"
+   },
+   "slips: V3 against simple with at least as many rows to look at": {
+    "first": 0.0,
+    "second": 2.0,
+    "difference_per_100": -0.62,
+    "low": -1.56,
+    "high": 0.0,
+    "pages_better": 2,
+    "pages_worse": 0,
+    "p": 0.5,
+    "verdict": "no difference shown"
+   },
+   "rows shown that nobody printed: V3 against simple": {
+    "first": 1.0,
+    "second": 11.0,
+    "difference_per_100": -3.09,
+    "low": -6.27,
+    "high": -0.88,
+    "pages_better": 6,
+    "pages_worse": 0,
+    "p": 0.03125,
+    "verdict": "fewer"
+   },
+   "matching alone: decide against fo_part, same readings": {
+    "first": 1.0,
+    "second": 2.0,
+    "difference_per_100": -0.31,
+    "low": -0.96,
+    "high": 0.0,
+    "pages_better": 1,
+    "pages_worse": 0,
+    "p": 1.0,
+    "verdict": "no difference shown"
+   }
+  },
+  "simple_at_equal_work": {
+   "threshold": -0.24575460782358616,
+   "rows_to_look_at": 11,
+   "V3_rows_to_look_at": 11,
+   "slip_by_unseen": 2.0
+  },
+  "slips_of_V3": [],
+  "by_family": {
+   "capture": {
+    "pages": 5,
+    "recalls": 26,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     2.0,
+     0
+    ]
+   },
+   "clean": {
+    "pages": 5,
+    "recalls": 29,
+    "V3": [
+     0.0,
+     1
+    ],
+    "simple": [
+     0.0,
+     1
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "faint_free": {
+    "pages": 5,
+    "recalls": 27,
+    "V3": [
+     0.0,
+     4
+    ],
+    "simple": [
+     0.0,
+     5
+    ],
+    "careful": [
+     0.0,
+     5
+    ]
+   },
+   "faint_priced": {
+    "pages": 5,
+    "recalls": 29,
+    "V3": [
+     0.0,
+     2
+    ],
+    "simple": [
+     1.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     4
+    ]
+   },
+   "free_row": {
+    "pages": 5,
+    "recalls": 25,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "hard_codes": {
+    "pages": 5,
+    "recalls": 28,
+    "V3": [
+     0.0,
+     1
+    ],
+    "simple": [
+     0.0,
+     1
+    ],
+    "careful": [
+     0.0,
+     1
+    ]
+   },
+   "hidden_fields": {
+    "pages": 5,
+    "recalls": 28,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "maker_beside": {
+    "pages": 5,
+    "recalls": 32,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "repeated": {
+    "pages": 5,
+    "recalls": 31,
+    "V3": [
+     0.0,
+     1
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "row_damage": {
+    "pages": 5,
+    "recalls": 34,
+    "V3": [
+     0.0,
+     2
+    ],
+    "simple": [
+     1.0,
+     0
+    ],
+    "careful": [
+     2.0,
+     8
+    ]
+   },
+   "shared_band": {
+    "pages": 5,
+    "recalls": 26,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     0
+    ],
+    "careful": [
+     0.0,
+     0
+    ]
+   },
+   "thin": {
+    "pages": 5,
+    "recalls": 9,
+    "V3": [
+     0.0,
+     0
+    ],
+    "simple": [
+     0.0,
+     3
+    ],
+    "careful": [
+     0.0,
+     11
+    ]
+   }
+  }
+ },
+ "pages": [
+  {
+   "page": "v3d-001",
+   "part": "development",
+   "family": "hidden_fields",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -2.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-002",
+   "part": "development",
+   "family": "repeated",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -6.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-003",
+   "part": "development",
+   "family": "capture",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-004",
+   "part": "development",
+   "family": "hard_codes",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     1
+    ],
+    "fo_linkage": [
+     0.0,
+     1
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     1
+    ],
+    "fo_part": [
+     0.0,
+     1
+    ],
+    "fo_part@v3": [
+     0.0,
+     1
+    ],
+    "near_expiry": [
+     0.0,
+     1
+    ],
+    "near_expiry@v3": [
+     0.0,
+     1
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.0,
+      false
+     ],
+     [
+      0.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-005",
+   "part": "development",
+   "family": "clean",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-006",
+   "part": "development",
+   "family": "maker_beside",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -2.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -6.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-007",
+   "part": "development",
+   "family": "thin",
+   "printed": 1,
+   "recalls": 1,
+   "recalls_not_legible": 0,
+   "thin": true,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 1
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     1
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     1
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -0.10736268161123907,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-008",
+   "part": "development",
+   "family": "free_row",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-009",
+   "part": "development",
+   "family": "shared_band",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     3.0,
+     0
+    ],
+    "near_expiry@v3": [
+     3.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.5550309829188849,
+      false,
+      false
+     ],
+     [
+      0.44908991741694954,
+      false,
+      false
+     ],
+     [
+      0.40519274590553156,
+      false,
+      false
+     ],
+     [
+      0.35900857447386575,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -0.9449690170811151,
+      false
+     ],
+     [
+      -1.0509100825830504,
+      false
+     ],
+     [
+      -4.594807254094468,
+      false
+     ],
+     [
+      -1.6409914255261342,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-010",
+   "part": "development",
+   "family": "faint_priced",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     1.0,
+     0
+    ],
+    "fo_linkage": [
+     1.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     1.0,
+     0
+    ],
+    "fo_part": [
+     1.0,
+     0
+    ],
+    "fo_part@v3": [
+     1.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     0
+    ],
+    "near_expiry@v3": [
+     1.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      -1000000000.0,
+      false,
+      true
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1000000000.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 1.0,
+    "row_not_shown": 1,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 1.0,
+    "slips_legible": 0.0,
+    "missed": 1.0,
+    "row_not_shown": 1,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 1.0,
+    "row_not_shown": 1,
+    "work": 4,
+    "page_to_count": true
+   },
+   "simple_equal": 1.0
+  },
+  {
+   "page": "v3d-011",
+   "part": "development",
+   "family": "row_damage",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-012",
+   "part": "development",
+   "family": "faint_free",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 1,
+    "simple": 2
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.015758488029616793,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.984241511970383,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.576508949374631,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 2,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 5,
+    "page_to_count": true
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 5,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-013",
+   "part": "development",
+   "family": "row_damage",
+   "printed": 7,
+   "recalls": 7,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     1
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     1
+    ],
+    "near_expiry@v3": [
+     0.0,
+     1
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-014",
+   "part": "development",
+   "family": "shared_band",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.0,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-015",
+   "part": "development",
+   "family": "capture",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-016",
+   "part": "development",
+   "family": "repeated",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-017",
+   "part": "development",
+   "family": "thin",
+   "printed": 2,
+   "recalls": 2,
+   "recalls_not_legible": 0,
+   "thin": true,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 2
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     2
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     2
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     2
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      1000000000.0,
+      false
+     ],
+     [
+      1000000000.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 2,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 4,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-018",
+   "part": "development",
+   "family": "faint_free",
+   "printed": 7,
+   "recalls": 7,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.04739048374330277,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.952609516256697,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-019",
+   "part": "development",
+   "family": "maker_beside",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.21402271689137092,
+      false,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.785977283108629,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-020",
+   "part": "development",
+   "family": "hard_codes",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.49435521857699355,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.5056447814230065,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-021",
+   "part": "development",
+   "family": "hidden_fields",
+   "printed": 7,
+   "recalls": 7,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.17369354443695736,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -2.8263064555630426,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-022",
+   "part": "development",
+   "family": "faint_priced",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.3155491265162434,
+      true,
+      false
+     ],
+     [
+      0.02017313442937077,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.6844508734837564,
+      false
+     ],
+     [
+      -3.979826865570629,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-023",
+   "part": "development",
+   "family": "clean",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0006990553020995357,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.4993009446979004,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-024",
+   "part": "development",
+   "family": "free_row",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-025",
+   "part": "development",
+   "family": "faint_free",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.004485400280259015,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -2.995514599719741,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-026",
+   "part": "development",
+   "family": "shared_band",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-027",
+   "part": "development",
+   "family": "faint_priced",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-028",
+   "part": "development",
+   "family": "clean",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-029",
+   "part": "development",
+   "family": "free_row",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-030",
+   "part": "development",
+   "family": "repeated",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-031",
+   "part": "development",
+   "family": "hard_codes",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -2.0,
+      false
+     ],
+     [
+      -1.0,
+      false
+     ],
+     [
+      -1.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -2.0,
+      false
+     ],
+     [
+      -1.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-032",
+   "part": "development",
+   "family": "row_damage",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     1.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     1.0,
+     0
+    ],
+    "fo_part": [
+     1.0,
+     0
+    ],
+    "fo_part@v3": [
+     1.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     0
+    ],
+    "near_expiry@v3": [
+     1.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      -0.2523269745066967,
+      false,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.7523269745066967,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 1.0,
+    "slips_legible": 0.0,
+    "missed": 1.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 1.0,
+    "slips_legible": 0.0,
+    "missed": 1.0,
+    "row_not_shown": 0,
+    "work": 8,
+    "page_to_count": true
+   },
+   "simple_equal": 1.0
+  },
+  {
+   "page": "v3d-033",
+   "part": "development",
+   "family": "thin",
+   "printed": 3,
+   "recalls": 3,
+   "recalls_not_legible": 0,
+   "thin": true,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 3
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     3.0,
+     2
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -0.30440082274124813,
+      false
+     ],
+     [
+      -0.8061710816670307,
+      false
+     ],
+     [
+      -0.9847332556520442,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 3,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-034",
+   "part": "development",
+   "family": "capture",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.06753857391395768,
+      true,
+      false
+     ],
+     [
+      0.006075351339773479,
+      true,
+      false
+     ],
+     [
+      0.5620342666438032,
+      true,
+      false
+     ],
+     [
+      0.001896297946481252,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.9324614260860424,
+      false
+     ],
+     [
+      -1.9939246486602265,
+      false
+     ],
+     [
+      -1.4379657333561968,
+      false
+     ],
+     [
+      -1.9981037020535188,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-035",
+   "part": "development",
+   "family": "hidden_fields",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-036",
+   "part": "development",
+   "family": "maker_beside",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-037",
+   "part": "development",
+   "family": "repeated",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "open",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-038",
+   "part": "development",
+   "family": "hard_codes",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.4447284225431763,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -2.5552715774568235,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-039",
+   "part": "development",
+   "family": "faint_priced",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -5.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-040",
+   "part": "development",
+   "family": "clean",
+   "printed": 7,
+   "recalls": 7,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     1
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     1
+    ],
+    "fo_part@v3": [
+     0.0,
+     1
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -2.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -2.0,
+      false
+     ],
+     [
+      0.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-041",
+   "part": "development",
+   "family": "shared_band",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-042",
+   "part": "development",
+   "family": "hidden_fields",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.13397813968885422,
+      false,
+      false
+     ],
+     [
+      0.2727060819842749,
+      false,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.3660218603111458,
+      false
+     ],
+     [
+      -1.2272939180157252,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-043",
+   "part": "development",
+   "family": "thin",
+   "printed": 1,
+   "recalls": 1,
+   "recalls_not_legible": 0,
+   "thin": true,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 1
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.046040170918888,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 1,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-044",
+   "part": "development",
+   "family": "faint_free",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-045",
+   "part": "development",
+   "family": "maker_beside",
+   "printed": 6,
+   "recalls": 6,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-046",
+   "part": "development",
+   "family": "free_row",
+   "printed": 7,
+   "recalls": 7,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-047",
+   "part": "development",
+   "family": "row_damage",
+   "printed": 8,
+   "recalls": 8,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.3250507720333597,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.67494922796664,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-048",
+   "part": "development",
+   "family": "capture",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     2.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     2.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     5.0,
+     0
+    ],
+    "near_expiry@v3": [
+     5.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      false,
+      false
+     ],
+     [
+      0.0461525869135669,
+      false,
+      false
+     ],
+     [
+      0.0007988804052309626,
+      false,
+      false
+     ],
+     [
+      0.029718787614434118,
+      false,
+      false
+     ],
+     [
+      0.0,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.4538474130864332,
+      false
+     ],
+     [
+      -1.499201119594769,
+      false
+     ],
+     [
+      -2.970281212385566,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 2.0,
+    "slips_legible": 2.0,
+    "missed": 2.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-049",
+   "part": "development",
+   "family": "repeated",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-050",
+   "part": "development",
+   "family": "shared_band",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-051",
+   "part": "development",
+   "family": "row_damage",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 1,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     1.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     1.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     1.0,
+     0
+    ],
+    "near_expiry@v3": [
+     1.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 1.0,
+    "slips_legible": 1.0,
+    "missed": 1.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-052",
+   "part": "development",
+   "family": "hidden_fields",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-053",
+   "part": "development",
+   "family": "capture",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -5.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-054",
+   "part": "development",
+   "family": "faint_priced",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-055",
+   "part": "development",
+   "family": "hard_codes",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-056",
+   "part": "development",
+   "family": "free_row",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-057",
+   "part": "development",
+   "family": "thin",
+   "printed": 2,
+   "recalls": 2,
+   "recalls_not_legible": 0,
+   "thin": true,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 2
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     2.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -2.033869815631781,
+      false
+     ],
+     [
+      -2.509647264186942,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 2,
+    "page_to_count": true
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-058",
+   "part": "development",
+   "family": "maker_beside",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     4.0,
+     0
+    ],
+    "near_expiry@v3": [
+     4.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.25424539217641384,
+      false,
+      false
+     ],
+     [
+      0.0028929032628261945,
+      false,
+      false
+     ],
+     [
+      0.10932628900294548,
+      false,
+      false
+     ],
+     [
+      0.008158305234884537,
+      false,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -0.24575460782358616,
+      false
+     ],
+     [
+      -1.4971070967371738,
+      false
+     ],
+     [
+      -1.3906737109970546,
+      false
+     ],
+     [
+      -3.9918416947651156,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-059",
+   "part": "development",
+   "family": "faint_free",
+   "printed": 5,
+   "recalls": 5,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  },
+  {
+   "page": "v3d-060",
+   "part": "development",
+   "family": "clean",
+   "printed": 4,
+   "recalls": 4,
+   "recalls_not_legible": 0,
+   "thin": false,
+   "turned": false,
+   "state": "accounted_for",
+   "rows_not_on_paper_shown": {
+    "V3": 0,
+    "simple": 0
+   },
+   "match": {
+    "decide": [
+     0.0,
+     0
+    ],
+    "fo_linkage": [
+     0.0,
+     0
+    ],
+    "fo_linkage@v3": [
+     0.0,
+     0
+    ],
+    "fo_part": [
+     0.0,
+     0
+    ],
+    "fo_part@v3": [
+     0.0,
+     0
+    ],
+    "near_expiry": [
+     0.0,
+     0
+    ],
+    "near_expiry@v3": [
+     0.0,
+     0
+    ]
+   },
+   "simple_needs": {
+    "recalls": [
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ],
+     [
+      0.0,
+      true,
+      false
+     ]
+    ],
+    "innocent": [
+     [
+      -4.0,
+      false
+     ],
+     [
+      -1.5,
+      false
+     ],
+     [
+      -3.0,
+      false
+     ],
+     [
+      -0.5,
+      false
+     ]
+    ]
+   },
+   "V3": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "careful": {
+    "slips": 0.0,
+    "slips_legible": 0.0,
+    "missed": 0.0,
+    "row_not_shown": 0,
+    "work": 0,
+    "page_to_count": false
+   },
+   "simple_equal": 0.0
+  }
+ ]
+}

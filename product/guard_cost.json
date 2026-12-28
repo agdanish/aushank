@@ -1,0 +1,337 @@
+{
+ "what": "cost of the guards in rows to look at, beside product/simple.py. Seen bills, recorded replies. No benefit was measured",
+ "guard": "guard-4",
+ "on": [
+  "everywhere",
+  "expiry_odd",
+  "gap",
+  "inside",
+  "left_out",
+  "look_alike",
+  "no_column",
+  "no_number",
+  "ocr_failed",
+  "ocr_nothing",
+  "odd_reply",
+  "one_reader",
+  "other_script",
+  "two_tables",
+  "wrong_kind"
+ ],
+ "rule": "a guard asks by default only when it costs under 1 look for 100 rows on the real bills",
+ "real bills of V1 that passed the gate": {
+  "bills": 89,
+  "rows": 224,
+  "rows_to_look_at_with_simple": 7,
+  "rows_of_plain_ocr_left_out_by_the_reader": 0,
+  "rows_with_two_different_numbers": 22,
+  "pages_without_a_recording": 0,
+  "guards": {
+   "tax_code": {
+    "fires": 4,
+    "extra_looks": 4,
+    "extra_looks_per_100_rows": 1.79,
+    "pages": []
+   },
+   "wrong_kind": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "inside": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "near_no_month": {
+    "fires": 3,
+    "extra_looks": 3,
+    "extra_looks_per_100_rows": 1.34,
+    "pages": []
+   },
+   "expiry_odd": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "twice": {
+    "fires": 3,
+    "extra_looks": 3,
+    "extra_looks_per_100_rows": 1.34,
+    "pages": []
+   },
+   "one_reader": {
+    "fires": 1,
+    "extra_looks": 1,
+    "extra_looks_per_100_rows": 0.45,
+    "pages": []
+   },
+   "look_alike": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "other_script": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "everywhere": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "differ": {
+    "fires": 22,
+    "extra_looks": 20,
+    "extra_looks_per_100_rows": 8.93,
+    "pages": []
+   },
+   "ocr_failed": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "ocr_nothing": {
+    "fires": 1,
+    "extra_looks": 1,
+    "extra_looks_per_100_rows": 0.45,
+    "pages": []
+   },
+   "odd_reply": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "left_out": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "no_number": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "gap": {
+    "fires": 1,
+    "extra_looks": 2,
+    "extra_looks_per_100_rows": 0.89,
+    "pages": []
+   },
+   "no_sum": {
+    "fires": 33,
+    "extra_looks": 81,
+    "extra_looks_per_100_rows": 36.16,
+    "pages": []
+   },
+   "all together": {
+    "fires": null,
+    "extra_looks": 96,
+    "extra_looks_per_100_rows": 42.86
+   },
+   "those that ask by default": {
+    "fires": null,
+    "extra_looks": 4,
+    "extra_looks_per_100_rows": 1.79
+   },
+   "two_tables": {
+    "not_measured": "needs every word that plain OCR saw on the picture. The recordings hold the rows of the table only. See product/two_tables.json"
+   },
+   "no_column": {
+    "not_measured": "needs every word that plain OCR saw on the picture. The recordings hold the rows of the table only. See product/two_tables.json"
+   }
+  }
+ },
+ "invented test pages": {
+  "bills": 100,
+  "rows": 1124,
+  "rows_to_look_at_with_simple": 29,
+  "rows_of_plain_ocr_left_out_by_the_reader": 7,
+  "rows_with_two_different_numbers": 120,
+  "pages_without_a_recording": 220,
+  "guards": {
+   "tax_code": {
+    "fires": 2,
+    "extra_looks": 2,
+    "extra_looks_per_100_rows": 0.18,
+    "pages": [
+     "test-0068"
+    ]
+   },
+   "wrong_kind": {
+    "fires": 1,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": [
+     "test-0276"
+    ]
+   },
+   "inside": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "near_no_month": {
+    "fires": 10,
+    "extra_looks": 7,
+    "extra_looks_per_100_rows": 0.62,
+    "pages": [
+     "test-0052",
+     "test-0059",
+     "test-0093",
+     "test-0225",
+     "test-0242",
+     "test-0291",
+     "test-0313",
+     "test-0314"
+    ]
+   },
+   "expiry_odd": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "twice": {
+    "fires": 1,
+    "extra_looks": 1,
+    "extra_looks_per_100_rows": 0.09,
+    "pages": [
+     "test-0281"
+    ]
+   },
+   "one_reader": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "look_alike": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "other_script": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "everywhere": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "differ": {
+    "fires": 120,
+    "extra_looks": 118,
+    "extra_looks_per_100_rows": 10.5,
+    "pages": [
+     "test-0004",
+     "test-0020",
+     "test-0023",
+     "test-0029",
+     "test-0052",
+     "test-0059",
+     "test-0060",
+     "test-0063",
+     "test-0064",
+     "test-0070",
+     "test-0075",
+     "test-0087"
+    ]
+   },
+   "ocr_failed": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "ocr_nothing": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "odd_reply": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "left_out": {
+    "fires": 2,
+    "extra_looks": 51,
+    "extra_looks_per_100_rows": 4.54,
+    "pages": [
+     "test-0101",
+     "test-0245"
+    ]
+   },
+   "no_number": {
+    "fires": 2,
+    "extra_looks": 5,
+    "extra_looks_per_100_rows": 0.44,
+    "pages": [
+     "test-0276",
+     "test-0312"
+    ]
+   },
+   "gap": {
+    "fires": 0,
+    "extra_looks": 0,
+    "extra_looks_per_100_rows": 0.0,
+    "pages": []
+   },
+   "no_sum": {
+    "fires": 14,
+    "extra_looks": 115,
+    "extra_looks_per_100_rows": 10.23,
+    "pages": [
+     "test-0004",
+     "test-0020",
+     "test-0039",
+     "test-0059",
+     "test-0075",
+     "test-0107",
+     "test-0114",
+     "test-0119",
+     "test-0151",
+     "test-0174",
+     "test-0210",
+     "test-0239"
+    ]
+   },
+   "all together": {
+    "fires": null,
+    "extra_looks": 282,
+    "extra_looks_per_100_rows": 25.09
+   },
+   "those that ask by default": {
+    "fires": null,
+    "extra_looks": 56,
+    "extra_looks_per_100_rows": 4.98
+   },
+   "two_tables": {
+    "not_measured": "needs every word that plain OCR saw on the picture. The recordings hold the rows of the table only. See product/two_tables.json"
+   },
+   "no_column": {
+    "not_measured": "needs every word that plain OCR saw on the picture. The recordings hold the rows of the table only. See product/two_tables.json"
+   }
+  }
+ }
+}

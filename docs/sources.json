@@ -1,0 +1,167 @@
+{
+ "patram": {
+  "name": "Patram 1.5",
+  "parameters_billion": 7,
+  "tiles": 24,
+  "tile_px": 378,
+  "token_px": 28,
+  "widest_page_px": 1176,
+  "context": 32768
+ },
+ "cag_kerala": {
+  "instances": 530,
+  "hospitals": 148,
+  "years": [
+   2016,
+   2017,
+   2021,
+   2022
+  ],
+  "url": "https://www.niyamasabha.org/codes/15kla/session_13/English_PHIMHS_20.01.2025.pdf",
+  "note": "period 2016-17 to 2021-22; the State disputed the finding and the auditor did not accept the reply (report 6 of 2024, page 68)"
+ },
+ "cag_tamil_nadu": {
+  "instances": 982,
+  "of": 25680,
+  "period": "2014 to 2017",
+  "url": "https://cag.gov.in/uploads/icisa_it_reports/f1f1036c615ef97612c6fd47ac03155d.pdf"
+ },
+ "list_november_2026": {
+  "failed": 305,
+  "url": "https://ehealth.eletsonline.com/2026/12/cdsco-nsq-alert-november-2026/",
+  "central": 53,
+  "state": 252
+ },
+ "rule_65": {
+  "rule": 65,
+  "wholesaler": "the memo shows the batch number, 65(5)(1)(c); carbon copies kept 3 years, 65(5)(2)",
+  "shop": "purchase records show the batch number, 65(4)(4)(i)(c); purchase bills are numbered and kept in order of date, 65(4)(4)(ii); records kept at least 2 years, 65(7)",
+  "url": "https://indiankanoon.org/doc/147665881"
+ },
+ "bills": {
+  "all": 134,
+  "dev": 33,
+  "holdout": 33,
+  "blind": 68,
+  "licence": "CC BY 4.0",
+  "blind_sampled": 95,
+  "blind_left_out": 27,
+  "years": {
+   "about": "2020 to 2023",
+   "how": "number of the 68 blind bills whose OCR text holds the year, asked from the dataset server without fetching any text: 2019 on 2, 2020 on 11, 2021 on 22, 2022 on 32, 2023 on 14, 2024 and 2025 on none",
+   "asked": "25 December 2026"
+  }
+ },
+ "plan": {
+  "budget_eye_checks": 3,
+  "interval_percent": 95,
+  "layouts": 8,
+  "held_out_layouts": 3,
+  "damages": [
+   9,
+   10
+  ],
+  "synthetic_tune": 60,
+  "synthetic_calibration": 200,
+  "synthetic_test": 320,
+  "dpi": 300,
+  "bits": "8 4",
+  "speed_pages": 200,
+  "single_pages": 20
+ },
+ "misc": {
+  "answers": 4,
+  "track": 4,
+  "python": 3.1,
+  "minutes": "2 3",
+  "apache": "2.0",
+  "years": [
+   1969,
+   2011,
+   2012,
+   2026
+  ],
+  "per": "100 1000"
+ },
+ "benchmark": {
+  "holdout_lines": 77,
+  "blind_lines": 125,
+  "best_blind": 81,
+  "second_blind": 80,
+  "tuned_4b_blind": 75,
+  "best_holdout": 55,
+  "model_sizes_billion": [
+   397,
+   4,
+   31,
+   26,
+   35
+  ],
+  "models": 9,
+  "url": "https://huggingface.co/datasets/rajdeepsingh67/indian-pharmacy-invoices",
+  "totals_reproduced": 18
+ },
+ "receipts": {
+  "test": 100,
+  "url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2"
+ },
+ "cag_tamil_nadu_later": {
+  "instances": 520,
+  "drugs": 17,
+  "period": "2016 to 2021",
+  "url": "https://cag.gov.in/uploads/download_audit_report/2022/9-Chapter-IV-0675aa22584b633.70199154.pdf"
+ },
+ "lists_held": {
+  "compiled": "January 2019 to September 2026",
+  "added": "October and November 2026, 324 and 305 samples",
+  "url": "https://blacklisted.co.in/data"
+ },
+ "survey_ujjain": {
+  "pharmacies": 56,
+  "without_digital_system": 37,
+  "percent": 66.1,
+  "url": "https://www.jrnls.org/jppcm/13/2/368"
+ },
+ "asli": {
+  "lines_found_percent": 50.0,
+  "real_bills": 6,
+  "published": "20 September 2026",
+  "url": "https://builder.aws.com/content/3JawuZpHjeya1puyW2oKmx7D6jV/the-medicine-in-your-cabinet-might-already-be-on-a-government-recall-list-youd-never-know"
+ },
+ "nazar": {
+  "published": "October 2026",
+  "alerts": 1404,
+  "url": "https://github.com/pranshurastogi/Nazar"
+ },
+ "serving": {
+  "gpu_memory_gb_recommended": 40,
+  "gpu_memory_gb_for_one_request_at_a_time": 24,
+  "why": "the weights need 15.5 GB and every token about 0.5 MiB",
+  "url": "https://huggingface.co/bharatgenai/Patram1.5-7B"
+ },
+ "privacy_check": {
+  "first_evaluation_pages": 132,
+  "passed": 89,
+  "new_pages": 174,
+  "new_passed": 127,
+  "note": "results/rigour/v1_gate.json and v2_gate.json; our own written check, docs/rigour/V2_PRIVACY_GATE.md"
+ },
+ "delhi_portal": {
+  "medicines": 13,
+  "circular_listed": "2026-08-24",
+  "procedure_published": "2026-09-10",
+  "url": "https://drugsmonitoring.delhi.gov.in/Uploads/66582effed584effaafc542b89503bef.pdf",
+  "circular": "https://drugs.delhi.gov.in/sites/default/files/drugs/universal/dms_live_order.pdf",
+  "sha256": {
+   "procedure": "e21f25632f778a65cfe6228034552e0d0d9b31b3619f0199a93c33cbef9f95ce",
+   "circular": "77f86992f48f1d49ed600f9de8a323d95c729b1ffc61bf2fa8a55f472e080185"
+  },
+  "note": "opened on 28 December 2026. Fields of the stock entry form: page 5 of the procedure"
+ },
+ "ministry_alerts": {
+  "samples_tested_2025_26": 141322,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349673",
+  "recall": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117207",
+  "note": "opened on 28 December 2026. Monthly alerts on the CDSCO website; makers are asked to recall"
+ }
+}

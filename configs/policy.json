@@ -1,0 +1,23 @@
+{
+ "budget_eye_checks_per_100": 3.0,
+ "channel": "",
+ "policy": {
+  "threshold": 0.0,
+  "use_expiry": true,
+  "use_product": true,
+  "expiry_misread": 0.04,
+  "months": 40.0,
+  "series": 0.02,
+  "affix": 0.01,
+  "ocr": {"sub": 0.005}
+ },
+ "registry": [
+  "data/registry/failed.csv",
+  "data/registry/late_2026.csv"
+ ],
+ "registry_for_old_bills": [
+  "data/registry/failed_all.csv",
+  "data/registry/late_2026.csv"
+ ],
+ "registry_sample": "data/registry/nsq_sample.csv"
+}
