@@ -10,11 +10,14 @@ Aushank reads a medicine purchase bill with Patram 1.5 and shows which lines cou
 
 Patram Innovision Hackathon by BharatGen. Track 4, Built for Bharat.
 
-[![The workspace of Aushank: an invented bill with a listed batch marked, the readings of Patram and plain OCR above the entry of the failed list, and the question to the person](docs/figures/readme-workspace.jpg)](https://agdanish.github.io/aushank/)
+<a href="https://youtu.be/fckd92ERg7s"><img src="docs/figures/button-film.png" height="44" alt="Watch the film on YouTube"></a>&nbsp;
+<a href="https://agdanish.github.io/aushank/"><img src="docs/figures/button-demo.png" height="44" alt="Open the demo in the browser"></a>
 
-*An invented bill. The readings are stored replies of Patram 1.5. The check against the list and the questions run in the app.*
+[![Play the film of Aushank on YouTube: an invented bill under a magnifier, one batch number marked, and the warning STOP SALE in the app](docs/figures/readme-film.jpg)](https://youtu.be/fckd92ERg7s)
 
-**[Open the Demo](https://agdanish.github.io/aushank/)** · **[Quick Start](#start-in-seconds)** · **[Two-Page Write-Up](docs/WRITEUP.pdf)** · **[Results](docs/EVALUATION.md)** · **[Judge Index](JUDGE_INDEX.md)** · **[Limits](docs/LIMITATIONS.md)**
+*The film, three minutes. The bill is invented, and the list entry that it meets is simulated.*
+
+**[Film](https://youtu.be/fckd92ERg7s)** · **[Demo](https://agdanish.github.io/aushank/)** · **[Quick Start](#start-in-seconds)** · **[Two-Page Write-Up](docs/WRITEUP.pdf)** · **[Results](docs/EVALUATION.md)** · **[Judge Index](JUDGE_INDEX.md)** · **[Limits](docs/LIMITATIONS.md)**
 
 The demo is a **Recorded Patram Demonstration, Included Samples Only**. It reads no upload. For your own bill, see [Read Your Own Bill](#read-your-own-bill).
 
@@ -194,6 +197,10 @@ flowchart TD
     N --> E
     E -. "a new list arrives" .-> R
 ```
+
+[![The workspace of Aushank: an invented bill with a listed batch marked, the readings of Patram and plain OCR above the entry of the failed list, and the question to the person](docs/figures/readme-workspace.jpg)](https://agdanish.github.io/aushank/)
+
+*An invented bill. The readings are stored replies of Patram 1.5. The check against the list and the questions run in the app.*
 
 - **Two readers.** Patram answers two questions about the picture: the whole table, and the totals. Plain OCR reads the same page once.
 - **STOP SALE** needs a listed number on which every reader that gave one agrees. If only one says so, if one character differs and the expiry month agrees, or if no number can be read, a person looks.
