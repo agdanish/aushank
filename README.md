@@ -14,7 +14,7 @@ Patram Innovision Hackathon by BharatGen. Track 4, Built for Bharat.
 
 *An invented bill. The readings are stored replies of Patram 1.5. The check against the list and the questions run in the app.*
 
-**[Open the Demo](https://agdanish.github.io/aushank/)** · **[Quick Start](#start-in-seconds)** · **[Two-Page Write-Up](docs/WRITEUP.pdf)** · **[Results](docs/EVALUATION.md)** · **[Judge Index](JUDGE_INDEX.md)** · **[Slides and Source ZIP](https://github.com/agdanish/aushank/releases)**
+**[Open the Demo](https://agdanish.github.io/aushank/)** · **[Quick Start](#start-in-seconds)** · **[Two-Page Write-Up](docs/WRITEUP.pdf)** · **[Results](docs/EVALUATION.md)** · **[Judge Index](JUDGE_INDEX.md)** · **[Limits](docs/LIMITATIONS.md)**
 
 The demo is a **Recorded Patram Demonstration, Included Samples Only**. It reads no upload. For your own bill, see [Read Your Own Bill](#read-your-own-bill).
 
@@ -42,8 +42,9 @@ On Windows write `py` for `python3`. It takes about 90 seconds and ends with `Ev
 <summary><b>What was tried on which system, and what to do when Windows or macOS blocks the file</b></summary>
 
 - **Linux:** started, all seven samples answered, all tests run inside the package.
-- **Windows:** one Windows 11 computer of the team started an earlier build with `py launch.py`. Smart App Control blocked the double click there.
-- **macOS:** the team reports a start. We hold no record of the version, so count it as not proven.
+- **Windows and macOS, automated:** GitHub's own Windows and macOS machines started the app with `python launch.py`, and all seven samples answered ([runs](https://github.com/agdanish/aushank/actions/workflows/launch.yml)). Nobody double clicked there.
+- **Windows, by hand:** one Windows 11 computer of the team started an earlier build with `py launch.py`. Smart App Control blocked the double click there.
+- **macOS, by hand:** the team reports a start. We hold no record of it.
 - The files are not signed. Leave the protection of your system on. Windows: use `py launch.py`. macOS: System Settings, Privacy & Security, "Open Anyway", or `sh aushank.sh`.
 
 [Quickstart with every detail](QUICKSTART.md). The same start as native programs: [`launcher`](launcher/README.md).

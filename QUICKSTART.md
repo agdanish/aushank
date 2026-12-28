@@ -13,12 +13,12 @@ No GPU, no key, no account and no model are needed for the recorded mode.
 
 First unzip the file. On Windows: right click, "Extract all".
 
-| System | With the mouse | One line in a terminal, in the folder that holds `aushank.zip` |
+| System | With the mouse | One line in a terminal, in the folder that holds `Aushank-Source.zip` |
 |---|---|---|
-| Windows | double click `Aushank-Windows.cmd` | PowerShell, with Python on the computer: `Expand-Archive aushank.zip .; cd aushank; py launch.py` |
-| macOS | double click `Aushank-macOS.command` | `unzip -q aushank.zip && sh aushank/aushank.sh` |
-| Linux | `aushank.sh`, "Run as a program" | `unzip -q aushank.zip && sh aushank/aushank.sh` |
-| A sandbox without a browser | | `unzip -q aushank.zip && sh aushank/aushank.sh --no-browser` |
+| Windows | double click `Aushank-Windows.cmd` | PowerShell, with Python on the computer: `Expand-Archive Aushank-Source.zip .; cd aushank; py launch.py` |
+| macOS | double click `Aushank-macOS.command` | `unzip -q Aushank-Source.zip && sh aushank/aushank.sh` |
+| Linux | `aushank.sh`, "Run as a program" | `unzip -q Aushank-Source.zip && sh aushank/aushank.sh` |
+| A sandbox without a browser | | `unzip -q Aushank-Source.zip && sh aushank/aushank.sh --no-browser` |
 
 With Python on the computer `python3 launch.py` in the folder does the same on every system.
 
@@ -87,6 +87,8 @@ Tried on 28 December 2026, on Ubuntu 24.04, x86-64, 4 processors, 16 GB, if the 
 | The fetched file has another fingerprint; no internet and no Python | deleted and not run; says why and stops |
 | `programs/Aushank-Linux`, with Python and without any | started from the ZIP: with Python the check of the computer answers; without, Python 3.12 is fetched and the app comes up. Ctrl+C stops both |
 | One Windows 11 computer (10.0.26300) with Smart App Control on and Python installed, started by a member of the team | double click on `Aushank-Windows.cmd` was blocked. `py launch.py` installed the libraries in 99 seconds and the app came up. The samples, the results and live mode were not checked there one by one |
+| GitHub's own machines on 28 December 2026, [run `launch`](https://github.com/agdanish/aushank/actions/workflows/launch.yml): Windows, macOS on Apple silicon, Linux on x86-64 and ARM, with Python 3.13 | the app comes up from the start program (on Windows after 31 seconds) and all seven samples answer as they do on our machine. Automated, in a terminal: nobody double clicked, and no browser was opened |
+| The same machines, with macOS on Apple silicon and Intel, and no Python on the path | `aushank.sh` fetches Python 3.12 and installs; the check of the computer answers |
 | `Aushank-Windows.exe` and `Aushank-Windows.cmd` under Wine 9, which is not Windows | Python is fetched and the check of the computer answers. The app does not start there, because Wine lacks a function that NumPy needs. For the `.cmd`, three programs of Windows 10 were stand-ins |
 | Second start | under 1 second, nothing installed |
 | No network after the first start | app and samples work |
@@ -100,9 +102,9 @@ The ZIP itself was also extracted into a new folder whose name has spaces and a 
 
 **Not tried:**
 
-- **macOS, Windows 10, and a Windows without Python.** On Windows the double click has not started the app yet, neither the script nor the native program: the one computer that we had blocks the script. The exact library versions for macOS were resolved, and were not installed there. For macOS we played the system on Linux: the right download is chosen for both kinds of Mac, and both files at the address have the fingerprint in the script. If a start fails, the message says what to do, and the three commands in the README work without the launcher.
+- **A double click on macOS, Windows 10, and a Windows without Python.** On Windows the double click has not started the app yet, neither the script nor the native program: the one computer that we had blocks the script. The macOS starts were automated, in a terminal; a member of the team reports a start on a Mac, and we hold no record of it. If a start fails, the message says what to do, and the three commands in the README work without the launcher.
 - **`--processor` and `--card` through this launcher.** The processor server itself made the recorded readings of the main test. The launcher's steps that download and start it were not run from start to end. The card script was never run with a card.
-- **Other processors,** such as ARM Linux. Linux with musl (Alpine) cannot run Aushank: one library has no ready-made package for it, and the start file says so.
+- **Linux with musl (Alpine).** It cannot run Aushank: one library has no ready-made package for it, and the start file says so.
 - **The `Dockerfile`.** Building it needs a Debian server that our machine could not reach.
 
 ## If something goes wrong
